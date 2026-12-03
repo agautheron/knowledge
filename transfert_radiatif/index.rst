@@ -5,6 +5,7 @@ Modèles de Transfert Radiatif
    :hidden:
    :maxdepth: 2
 
+   notations
    base/index
    da/index
    dom/index
@@ -48,6 +49,9 @@ Prérequis
 
 Plan du cours
 -------------
+
+Les symboles communs à tous les chapitres sont définis dans la page
+:doc:`notations`.
 
 .. list-table::
    :header-rows: 1

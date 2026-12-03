@@ -14,7 +14,7 @@ $\Phi(\mathbf{r},t)$.
 Développement $P_1$ — Fermeture d'Eddington
 --------------------------------------------
 
-À l'ordre 1 en harmoniques sphériques, l'intensité spécifique s'écrit :
+À l'ordre 1 en harmoniques sphériques, la luminance s'écrit :
 
 $$I(\mathbf{r},\hat{\mathbf{n}},t)
 \approx \frac{1}{4\pi}\left[\Phi(\mathbf{r},t) + 3\,\mathbf{J}(\mathbf{r},t)\cdot\hat{\mathbf{n}}\right]$$
