@@ -50,3 +50,7 @@ puis avec fluorescence.
 
 Les limites de l'approximation de la diffusion (voisinage des sources, forte
 absorption) motivent la résolution exacte de la partie :doc:`../dom/index`.
+
+.. seealso::
+
+   :doc:`../notations` — symboles et conventions communs à tous les chapitres.

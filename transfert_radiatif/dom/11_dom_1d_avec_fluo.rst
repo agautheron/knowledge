@@ -20,23 +20,25 @@ En géométrie plan-parallèle (dépendance en $\tau$ seule), les deux ETR sont 
 
 $$\mu\,\frac{dI_x(\tau_x,\mu)}{d\tau_x}
 = -I_x + \frac{\varpi_x}{2}\int_{-1}^{1}p_x(\mu',\mu)\,I_x(\tau_x,\mu')\,d\mu'
-+ (1-\varpi_x')\,B_x + S_x(\tau_x,\mu)$$
++ \frac{q_x(\tau_x,\mu)}{\mu_{tx}}$$
 
-avec l'albédo effectif $\varpi_x' = \sigma_x/(\kappa_x+\mu_{af}+\sigma_x)$ tenant
-compte de l'absorption du fluorophore, et $d\tau_x = (\kappa_x+\mu_{af}+\sigma_x)\,dz$.
+avec $d\tau_x = \mu_{tx}\,dz$, $\mu_{tx} = \mu_{ax}+\mu_{af}+\mu_{sx}$, et l'albédo
+$\varpi_x = \mu_{sx}/\mu_{tx}$, qui tient compte de l'absorption du fluorophore.
+$q_x$ est la source externe éventuelle (nulle si la lumière n'entre que par la
+condition en surface).
 
 **ETR d'émission :**
 
 $$\mu\,\frac{dI_m(\tau_m,\mu)}{d\tau_m}
 = -I_m + \frac{\varpi_m}{2}\int_{-1}^{1}p_m(\mu',\mu)\,I_m(\tau_m,\mu')\,d\mu'
-+ Q_f(\tau_m,\mu)$$
++ \frac{q_m(\tau_m,\mu)}{\mu_{tm}}$$
 
-avec le **terme source fluorescent** :
+avec le **terme source fluorescent** (même notation qu'au :doc:`../base/02_fluorescence_etr`) :
 
-$$Q_f(\tau_m,\mu) = \frac{\eta\,\mu_{af}}{4\pi}\,\Phi_x(z(\tau_m))
-= \frac{\eta\,\mu_{af}}{4\pi}\int_{-1}^{1}I_x(z(\tau_m),\mu')\,d\mu'$$
+$$q_m(\tau_m,\mu) = \frac{\eta\,\mu_{af}}{4\pi}\,\Phi_x(z(\tau_m))
+= \frac{\eta\,\mu_{af}}{2}\int_{-1}^{1}I_x(z(\tau_m),\mu')\,d\mu'$$
 
-et $d\tau_m = (\kappa_m+\sigma_m)\,dz$.
+et $d\tau_m = \mu_{tm}\,dz$, $\mu_{tm} = \mu_{am}+\mu_{sm}$, $\varpi_m = \mu_{sm}/\mu_{tm}$.
 
 Discrétisation Angulaire des Deux ETR
 ---------------------------------------
@@ -45,21 +47,21 @@ On applique la même quadrature de Gauss-Legendre à $N$ points à chaque ETR.
 
 **Système discret d'excitation** (identique à :doc:`10_dom_1d_sans_fluo`) :
 
-$$\frac{d\mathbf{I}_x}{d\tau_x} = \mathbf{A}_x\,\mathbf{I}_x + \mathbf{b}_x'$$
+$$\frac{d\mathbf{I}_x}{d\tau_x} = \mathbf{A}_x\,\mathbf{I}_x + \mathbf{b}_x$$
+
+où $\mathbf{b}_x$ provient de la source externe $q_x$ (nul pour une source en surface).
 
 **Système discret d'émission** :
 
-$$\frac{d\mathbf{I}_m}{d\tau_m} = \mathbf{A}_m\,\mathbf{I}_m + \mathbf{q}_f(\tau_m)$$
+$$\frac{d\mathbf{I}_m}{d\tau_m} = \mathbf{A}_m\,\mathbf{I}_m + \mathbf{q}_m(\tau_m)$$
 
-où le vecteur de terme source fluorescent est :
+où, l'émission de fluorescence étant isotrope ($f(\hat{\mathbf{n}}) = 1/4\pi$), le
+vecteur source a pour composantes (division par $\mu_i$ et par $\mu_{tm}$, comme
+dans le système discret) :
 
-$$q_{f,i}(\tau_m) = \frac{\eta\,\mu_{af}}{4\pi}(\mathbf{M}_x^{-1})_{ii}\sum_{j=1}^{N}w_j\,I_{x,j}(z(\tau_m))
-\quad\text{(isotropie de l'émission)}$$
-
-Plus simplement, comme l'émission de fluorescence est isotrope ($f(\hat{\mathbf{n}}) = 1/4\pi$) :
-
-$$q_{f,i} = \frac{\eta\,\mu_{af}}{4\pi}\,\Phi_x^{(N)}(z), \quad
-\Phi_x^{(N)}(z) = \sum_{j=1}^N w_j\,I_{x,j}(z)$$
+$$q_{m,i}(\tau_m) = \frac{1}{\mu_i\,\mu_{tm}}\,\frac{\eta\,\mu_{af}}{4\pi}\,\Phi_x^{(N)}(z(\tau_m)),
+\quad
+\Phi_x^{(N)}(z) = 2\pi\sum_{j=1}^N w_j\,I_{x,j}(z)$$
 
 Résolution — Étape 1 : Champ d'Excitation
 ------------------------------------------
@@ -71,14 +73,14 @@ la fluence discrétisée $\Phi_x^{(N)}(z)$.
 Résolution — Étape 2 : Champ d'Émission
 -----------------------------------------
 
-Le système d'émission est une EDO **non-homogène** avec un terme source connu $\mathbf{q}_f(z)$ :
+Le système d'émission est une EDO **non-homogène** avec un terme source connu $\mathbf{q}_m(z)$ :
 
-$$\frac{d\mathbf{I}_m}{d\tau_m} = \mathbf{A}_m\,\mathbf{I}_m + \mathbf{q}_f(\tau_m)$$
+$$\frac{d\mathbf{I}_m}{d\tau_m} = \mathbf{A}_m\,\mathbf{I}_m + \mathbf{q}_m(\tau_m)$$
 
 **Solution homogène :** $\mathbf{I}_m^\text{hom}(\tau_m) = \sum_k c_k\,\mathbf{v}_k^{(m)}\,e^{\lambda_k^{(m)}\tau_m}$,
 obtenue par décomposition en valeurs propres de $\mathbf{A}_m$.
 
-**Solution particulière :** comme $\mathbf{q}_f$ est une combinaison d'exponentielles
+**Solution particulière :** comme $\mathbf{q}_m$ est une combinaison d'exponentielles
 $e^{\lambda_k^{(x)}\tau}$ (héritées de la solution d'excitation), la solution particulière
 est cherchée sous la même forme par **variation des constantes** :
 
@@ -113,9 +115,9 @@ Extension Temporelle
 En régime temporel, la convolution avec le temps de vie $\tau_f$ s'exprime en domaine
 fréquentiel ($\omega$) par le facteur $(1+j\omega\tau_f)^{-1}$ appliqué au terme source :
 
-$$Q_f(\tau_m,\mu,\omega) = \frac{\eta\,\mu_{af}}{4\pi(1+j\omega\tau_f)}\,\tilde\Phi_x^{(N)}(z,\omega)$$
+$$q_m(\tau_m,\mu,\omega) = \frac{\eta\,\mu_{af}}{4\pi(1+j\omega\tau_f)}\,\tilde\Phi_x^{(N)}(z,\omega)$$
 
-De plus, le terme $j\omega/c$ s'ajoute à $\chi$ dans chaque ETR (termes temporels).
+De plus, le terme $j\omega/c$ s'ajoute à $\mu_{tx}$ et $\mu_{tm}$ dans chaque ETR (termes temporels).
 La transformée inverse donne la TPSF de fluorescence.
 
 Comparaison DOM vs DA — Cas Fluorescent

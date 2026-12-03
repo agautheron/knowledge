@@ -10,8 +10,15 @@ sans recourir à l'approximation de diffusion. Elle constitue donc une **résolu
 exacte** dans le cadre du modèle ETR choisi (fonction de phase, paramètres optiques),
 limitée ici au cas **1D** (milieu plan-parallèle, invariance transverse).
 
-L'intensité spécifique ne dépend que de $z$ et de l'angle polaire $\mu = \cos\theta$
+La luminance ne dépend que de $z$ et de l'angle polaire $\mu = \cos\theta$
 par rapport à l'axe $z$.
+
+.. note::
+
+   Dans les chapitres DOM, $\mu$ **sans indice** désigne le cosinus directeur
+   $\cos\theta$, selon l'usage de Chandrasekhar. Il ne faut pas le confondre avec les
+   coefficients $\mu_a$, $\mu_s$, $\mu_t$, qui portent toujours un indice
+   (voir :doc:`../notations`).
 
 Formulation 1D de l'ETR
 ------------------------
@@ -20,14 +27,15 @@ En géométrie 1D plan-parallèle, l'ETR stationnaire s'écrit :
 
 $$\mu\,\frac{dI(\tau,\mu)}{d\tau} = -I(\tau,\mu) + S(\tau,\mu)$$
 
-avec la profondeur optique $d\tau = \chi\,dz$ (positive vers le bas),
+avec la profondeur optique $d\tau = \mu_t\,dz$ (positive vers le bas),
 $\mu \in [-1,1]$ et la fonction source :
 
-$$S(\tau,\mu) = (1-\varpi)\,B(T) + \frac{\varpi}{2}\int_{-1}^{1}p(\mu',\mu)\,I(\tau,\mu')\,d\mu'$$
+$$S(\tau,\mu) = \frac{\varpi}{2}\int_{-1}^{1}p(\mu',\mu)\,I(\tau,\mu')\,d\mu'$$
 
-où $\varpi = \sigma/\chi$ est l'albédo de diffusion simple.
-Pour un milieu purement diffusant ($\varpi = 1$, pas d'absorption ni d'émission
-thermique), la fonction source se réduit au terme de diffusion.
+où $\varpi = \mu_s/\mu_t$ est l'albédo de diffusion simple. L'émission thermique
+est négligée (voir :doc:`../base/01_etablissement_etr`) et la lumière entre dans le
+milieu par les conditions aux limites : la fonction source se réduit donc au terme
+de diffusion. Pour un milieu purement diffusant, $\varpi = 1$.
 
 Discrétisation Angulaire — Quadrature de Gauss
 -----------------------------------------------
@@ -43,8 +51,8 @@ $w_{N+1-j} = w_j$) pour traiter séparément les directions montantes et descend
 
 L'ETR continue devient le **système de $N$ EDO couplées** :
 
-$$\mu_i\,\frac{dI_i(\tau)}{d\tau} = -I_i(\tau) + \frac{\varpi}{2}\sum_{j=1}^{N} w_j\,p(\mu_j,\mu_i)\,I_j(\tau)
-+ (1-\varpi)\,B(T), \quad i = 1,\ldots,N$$
+$$\mu_i\,\frac{dI_i(\tau)}{d\tau} = -I_i(\tau) + \frac{\varpi}{2}\sum_{j=1}^{N} w_j\,p(\mu_j,\mu_i)\,I_j(\tau),
+\quad i = 1,\ldots,N$$
 
 avec $I_i(\tau) = I(\tau,\mu_i)$.
 
@@ -53,11 +61,11 @@ Formulation Matricielle
 
 En posant $\mathbf{I} = (I_1,\ldots,I_N)^\top$, le système s'écrit :
 
-$$\mathbf{M}\,\frac{d\mathbf{I}}{d\tau} = -\mathbf{I} + \mathbf{P}\,\mathbf{I} + \mathbf{b}
-= (\mathbf{P}-\mathbf{I}_N)\,\mathbf{I} + \mathbf{b}$$
+$$\mathbf{M}\,\frac{d\mathbf{I}}{d\tau} = -\mathbf{I} + \mathbf{P}\,\mathbf{I}
+= (\mathbf{P}-\mathbf{I}_N)\,\mathbf{I}$$
 
-$$\frac{d\mathbf{I}}{d\tau} = \mathbf{M}^{-1}(\mathbf{P}-\mathbf{I}_N)\,\mathbf{I} + \mathbf{M}^{-1}\mathbf{b}
-= \mathbf{A}\,\mathbf{I} + \mathbf{b}'$$
+$$\frac{d\mathbf{I}}{d\tau} = \mathbf{M}^{-1}(\mathbf{P}-\mathbf{I}_N)\,\mathbf{I}
+= \mathbf{A}\,\mathbf{I}$$
 
 où $\mathbf{M} = \text{diag}(\mu_1,\ldots,\mu_N)$ et la matrice de diffusion est
 $P_{ij} = (\varpi/2)\,w_j\,p(\mu_j,\mu_i)$.

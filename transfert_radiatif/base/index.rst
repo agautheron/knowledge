@@ -19,3 +19,7 @@ Cette partie établit les équations sur lesquelles repose tout le cours.
 La suite du cours propose deux façons de résoudre ces équations :
 l'approximation de la diffusion (:doc:`../da/index`) et la méthode des
 ordonnées discrètes (:doc:`../dom/index`).
+
+.. seealso::
+
+   :doc:`../notations` — symboles et conventions communs à tous les chapitres.

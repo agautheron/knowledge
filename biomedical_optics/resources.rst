@@ -37,6 +37,12 @@ Articles and data
   `associated data <https://omlc.org/news/dec14/Jacques_PMB2013/index.html>`__.
 - S. Prahl, tabulated molar extinction coefficients of hemoglobin,
   `OMLC <https://omlc.org/spectra/hemoglobin/>`__.
+- G. M. Hale, M. R. Querry, "Optical constants of water in the 200-nm to
+  200-µm wavelength region", *Appl. Opt.* 12, 555 (1973),
+  `OMLC <https://omlc.org/spectra/water/abs/index.html>`__. The hemoglobin
+  and water spectra used in the figures are in
+  ``biomedical_optics/figures/data/``, transcribed from the
+  ``GetExtinctions.m`` function of Homer3 (BSD licence).
 - Measurement of tissue optical properties in a wide spectral range,
   *Biomed. Opt. Express* (2023),
   `PMC9841994 <https://pmc.ncbi.nlm.nih.gov/articles/PMC9841994>`__.

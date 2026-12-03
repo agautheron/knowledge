@@ -16,11 +16,14 @@ source fluorescent. Il faut donc résoudre un **système de deux ETR couplées**
 Notations
 ---------
 
-On note $I_x$ et $I_m$ les intensités spécifiques aux longueurs d'onde d'excitation
-et d'émission, $\kappa_x, \sigma_x$ et $\kappa_m, \sigma_m$ les coefficients
-d'absorption et de diffusion du milieu à chaque longueur d'onde, $\mu_{af}(\mathbf{r})$
-le coefficient d'absorption du fluorophore à $\lambda_x$, $\eta \in [0,1]$ le rendement
-quantique et $\tau_f$ le temps de vie de fluorescence.
+On note $I_x$ et $I_m$ les luminances aux longueurs d'onde d'excitation
+et d'émission, $\mu_{ax}, \mu_{sx}$ et $\mu_{am}, \mu_{sm}$ les coefficients
+d'absorption et de diffusion du milieu (hors fluorophore) à chaque longueur d'onde,
+$\mu_{af}(\mathbf{r})$ le coefficient d'absorption du fluorophore à $\lambda_x$,
+$\eta \in [0,1]$ le rendement quantique et $\tau_f$ le temps de vie de fluorescence.
+Les indices $x$ et $m$ s'appliquent de la même façon à toutes les grandeurs
+($\mu_{sx}'$, $\mu_{tx}'$, $D_x$, $\Phi_x$…) ; voir :doc:`../notations`.
+L'émission thermique (terme en $B_\nu(T)$ du chapitre 1) est négligée.
 
 Physique du Fluorophore
 ------------------------
@@ -28,7 +31,7 @@ Physique du Fluorophore
 Le processus se déroule en trois étapes : **(1)** absorption d'un photon d'excitation
 (transition $S_0 \to S_1^*$), **(2)** relaxation vibrationnelle non radiative
 (picosecondes) vers le bas de $S_1$, **(3)** émission spontanée d'un photon de
-fluorescence à $\lambda_m > \lambda_x$ avec un taux radiatif $k_r = \eta/\tau_f$.
+fluorescence à $\lambda_m > \lambda_x$ avec un taux radiatif $\eta/\tau_f$.
 
 Le terme source de fluorescence émis par unité de volume, de temps et d'angle solide est :
 
@@ -44,23 +47,25 @@ Le Système de Deux ETR Couplées
 ---------------------------------
 
 **ETR d'excitation.** Le fluorophore contribue à l'absorption totale :
-$\kappa_x^\text{tot} = \kappa_x + \mu_{af}$. L'ETR d'excitation est donc :
+$\mu_{ax}^\text{tot} = \mu_{ax} + \mu_{af}$, d'où l'atténuation totale
+$\mu_{tx} = \mu_{ax}^\text{tot} + \mu_{sx}$. L'ETR d'excitation est donc :
 
 .. math::
 
 	\frac{1}{c}\frac{\partial I_x}{\partial t}
 	+ \hat{\mathbf{n}}\cdot\nabla I_x
-	= -(\kappa_x^\text{tot}+\sigma_x)\,I_x
-	+ \kappa_x\,B_x(T)
-	+ \sigma_x\int_{4\pi} p_x\,I_x'\,\frac{d\Omega'}{4\pi}
-	+ S_x(\mathbf{r},\hat{\mathbf{n}},t)
+	= -\mu_{tx}\,I_x
+	+ \mu_{sx}\int_{4\pi} p_x\,I_x'\,\frac{d\Omega'}{4\pi}
+	+ q_x(\mathbf{r},\hat{\mathbf{n}},t)
+
+où $q_x$ est la source externe (laser) et $I_x' = I_x(\mathbf{r},\hat{\mathbf{n}}',t)$.
 
 **ETR d'émission.** Elle est pilotée par le terme source fluorescent $q_m$ :
 
 $$\frac{1}{c}\frac{\partial I_m}{\partial t}
 + \hat{\mathbf{n}}\cdot\nabla I_m
-= -(\kappa_m+\sigma_m)\,I_m
-+ \sigma_m\int_{4\pi} p_m\,I_m'\,\frac{d\Omega'}{4\pi}
+= -\mu_{tm}\,I_m
++ \mu_{sm}\int_{4\pi} p_m\,I_m'\,\frac{d\Omega'}{4\pi}
 + \frac{\eta\,\mu_{af}(\mathbf{r})}{4\pi}
 \int_{-\infty}^{t}\frac{e^{-(t-t')/\tau_f}}{\tau_f}\,\Phi_x(\mathbf{r},t')\,dt'$$
 
@@ -78,9 +83,11 @@ une équation de diffusion (voir :doc:`../da/03_approximation_diffusion`). Le sy
 
 **Équation de diffusion d'excitation :**
 
-$$\boxed{-\nabla\cdot(D_x\,\nabla\Phi_x) + (\mu_{ax}+\mu_{af})\,\Phi_x = S_x(\mathbf{r})}$$
+$$\boxed{-\nabla\cdot(D_x\,\nabla\Phi_x) + \mu_{ax}^\text{tot}\,\Phi_x = S_x(\mathbf{r})}$$
 
-avec $D_x = 1/[3(\mu_{ax}+\mu_{af}+\mu_{sx}')]$.
+avec $D_x = 1/(3\mu_{tx}')$, $\mu_{tx}' = \mu_{ax}^\text{tot}+\mu_{sx}'$, et $S_x$ le terme
+source isotrope de l'équation de diffusion (intégrale angulaire de $q_x$).
+De même, $D_m = 1/(3\mu_{tm}')$ avec $\mu_{tm}' = \mu_{am}+\mu_{sm}'$.
 
 **Équation de diffusion d'émission (CW) :**
 

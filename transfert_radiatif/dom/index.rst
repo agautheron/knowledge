@@ -22,3 +22,7 @@ La DOM reste valable près des sources, aux interfaces et pour des absorptions
 élevées, là où l'approximation de la diffusion
 (:doc:`../da/03_approximation_diffusion`) échoue. Elle sert aussi de
 référence pour évaluer la précision des solutions des chapitres 4 à 9.
+
+.. seealso::
+
+   :doc:`../notations` — symboles et conventions communs à tous les chapitres.

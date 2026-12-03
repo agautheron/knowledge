@@ -48,6 +48,15 @@ Since the index contrast is small (:math:`m = n_\text{sphere}/n_\text{medium}
 scattering in tissue is **strong, mostly forward, and slowly varying with
 wavelength**.
 
+.. figure:: ../figures/cm03_scattering_regimes.png
+   :width: 100%
+
+   Scattering regimes as a function of the size parameter
+   :math:`x = \pi d\, n_\text{med}/\lambda` at 800 nm, and size ranges of
+   the main tissue structures. Most cell components are in the Mie regime;
+   only the smallest structures (membranes, collagen fibrils) approach the
+   Rayleigh regime.
+
 The scattering coefficient
 --------------------------
 
@@ -166,6 +175,14 @@ from sources and boundaries. The **transport mean free path**
 is the distance after which the direction of propagation is randomised. It
 is of the order of 1 mm in soft tissue.
 
+.. figure:: ../figures/cm03_direction_memory.png
+   :width: 60%
+
+   After :math:`n` scattering events, the mean cosine between the current
+   and the initial direction is :math:`g^n`. The direction is forgotten
+   after about :math:`1/(1-g)` events (ticks), that is after a distance
+   :math:`1/[\mu_s(1-g)] = 1/\mu_s'`.
+
 Consequences:
 
 - **deep** in tissue (diffuse regime), only :math:`\mu_a` and :math:`\mu_s'`
@@ -230,6 +247,15 @@ computed from Bessel functions. The results are expressed by the
 and the anisotropy :math:`g`. Numerical codes are freely available, for
 instance the Python package `miepython <https://miepython.readthedocs.io/>`__
 used in :doc:`../tp/tp1_mie`.
+
+.. figure:: ../figures/cm03_mie_phase.png
+   :width: 60%
+
+   Phase functions computed with Mie theory for spheres of three diameters
+   (logarithmic radial scale). The small sphere scatters almost isotropically
+   (Rayleigh regime). As the size increases, scattering becomes strongly
+   forward and the phase function shows lobes due to interference between
+   waves scattered by different parts of the sphere.
 
 .. figure:: ../figures/cm03_mie_size.png
    :width: 60%
