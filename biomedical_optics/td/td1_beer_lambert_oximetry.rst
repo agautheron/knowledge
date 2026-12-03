@@ -48,6 +48,11 @@ Hemoglobin concentration in whole blood: 150 g/L; molar mass of hemoglobin:
    Extinction spectra of oxy- and deoxyhemoglobin between 600 and 1000 nm
    (Prahl). The dotted lines mark the wavelengths of the table.
 
+The full spectra (250 to 1000 nm) and scripts to load them in Python and
+MATLAB are given in :doc:`../cm/02_absorption`:
+:download:`prahl_hemoglobin.csv <../figures/data/prahl_hemoglobin.csv>`,
+:download:`hemoglobin_spectra.py`, :download:`hemoglobin_spectra.m`.
+
 Exercise 1 · Spectrophotometry
 ------------------------------
 

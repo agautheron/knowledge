@@ -145,6 +145,36 @@ depends on its oxygenation state:
    infrared on a linear scale, with the values of the table below (markers)
    and the near-infrared isosbestic point.
 
+**Spectra data and code.** The full spectra (250 to 1000 nm, every 2 nm)
+can be downloaded as a CSV file:
+:download:`prahl_hemoglobin.csv <../figures/data/prahl_hemoglobin.csv>`
+(columns: wavelength in nm, :math:`\varepsilon_{\text{HbO}_2}`,
+:math:`\varepsilon_\text{Hb}` in :math:`\text{cm}^{-1}\,\text{M}^{-1}`,
+decimal logarithm). The scripts below load the file, plot the spectra and the
+absorption coefficient of whole blood for several saturations, and
+interpolate the values at any wavelength.
+
+.. tab:: Python
+
+   :download:`hemoglobin_spectra.py <../td/hemoglobin_spectra.py>`
+
+   .. literalinclude:: ../td/hemoglobin_spectra.py
+      :language: python
+
+.. tab:: MATLAB
+
+   :download:`hemoglobin_spectra.m <../td/hemoglobin_spectra.m>`
+
+   .. literalinclude:: ../td/hemoglobin_spectra.m
+      :language: matlab
+
+.. fr::
+
+   Les spectres complets de l'oxy- et de la désoxyhémoglobine sont fournis
+   en CSV, avec un script Python et MATLAB qui les charge et les trace. Ils
+   servent dans le :doc:`../td/td1_beer_lambert_oximetry` pour lire
+   :math:`\varepsilon` à d'autres longueurs d'onde que celles du tableau.
+
 .. list-table:: Molar extinction coefficients (Prahl, OMLC), in :math:`\text{cm}^{-1}\,\text{M}^{-1}`
    :header-rows: 1
 
