@@ -8,8 +8,8 @@ Knowledge Hub
    :caption: Cours disponibles
 
    Accueil <self>
-   transfert_radiatif/index
    biomedical_optics/index
+   Radiative Transfer <transfert_radiatif/index>
 
 .. toctree::
    :hidden:
@@ -28,26 +28,6 @@ Knowledge Hub
 
    <div class="course-grid">
 
-     <a class="course-card" href="transfert_radiatif/index.html">
-       <div class="course-card__header course-card__header--rt">
-         <span class="course-card__badge">Physique</span>
-       </div>
-       <div class="course-card__body">
-         <h2 class="course-card__title">Transfert Radiatif</h2>
-         <p class="course-card__desc">
-           Équation du transfert radiatif et ses méthodes de résolution
-           dans les tissus : approximation de la diffusion et ordonnées
-           discrètes, sans puis avec fluorescence.
-         </p>
-         <ul class="course-card__topics">
-           <li>Fondements : ETR et couple d'ETR de fluorescence</li>
-           <li>Diffusion : dipôles 1D / 2D, méthode de Kienle</li>
-           <li>Résolution exacte : méthode DOM 1D</li>
-         </ul>
-         <span class="course-card__cta">Accéder au cours →</span>
-       </div>
-     </a>
-
      <a class="course-card" href="biomedical_optics/index.html">
        <div class="course-card__header course-card__header--bo">
          <span class="course-card__badge">Optique biomédicale</span>
@@ -63,6 +43,26 @@ Knowledge Hub
            <li>Absorption, diffusion, Beer-Lambert, Mie</li>
            <li>Transfert radiatif, diffusion, Monte Carlo</li>
            <li>PSF / OTF, speckle, OCT, imagerie diffuse</li>
+         </ul>
+         <span class="course-card__cta">Accéder au cours →</span>
+       </div>
+     </a>
+
+     <a class="course-card" href="transfert_radiatif/index.html">
+       <div class="course-card__header course-card__header--rt">
+         <span class="course-card__badge">Physique</span>
+       </div>
+       <div class="course-card__body">
+         <h2 class="course-card__title">Radiative Transfer</h2>
+         <p class="course-card__desc">
+           Équation du transfert radiatif et ses méthodes de résolution
+           dans les tissus : approximation de la diffusion et ordonnées
+           discrètes, sans puis avec fluorescence.
+         </p>
+         <ul class="course-card__topics">
+           <li>Fondements : ETR et couple d'ETR de fluorescence</li>
+           <li>Diffusion : dipôles 1D / 2D, méthode de Kienle</li>
+           <li>Résolution exacte : méthode DOM 1D</li>
          </ul>
          <span class="course-card__cta">Accéder au cours →</span>
        </div>

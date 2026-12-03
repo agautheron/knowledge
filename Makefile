@@ -87,12 +87,27 @@ BO_CM03_IMAGES = $(addprefix $(BO_FIG)/, \
 $(BO_CM03_IMAGES) &: $(BO_FIG)/cm03_figures.py $(BO_DEPS)
 	$(BO_RUN) $<
 
+BO_CM04_IMAGES = $(addprefix $(BO_FIG)/, \
+	cm04_rte_balance.png cm04_fluence_infinite.png cm04_dipole.png \
+	cm04_reflectance.png cm04_tpsf.png)
+$(BO_CM04_IMAGES) &: $(BO_FIG)/cm04_figures.py $(BO_FIG)/mc.py style.py
+	$(BO_RUN) $<
+
+BO_CM05_IMAGES = $(addprefix $(BO_FIG)/, cm05_flowchart.png cm05_sampling.png)
+$(BO_CM05_IMAGES) &: $(BO_FIG)/cm05_figures.py $(BO_FIG)/mc.py style.py
+	$(BO_RUN) $<
+
+BO_MC_IMAGES = $(addprefix $(BO_FIG)/, \
+	cm04_da_vs_mc.png cm05_fluence_map.png cm05_noise.png cm05_paths.png)
+$(BO_MC_IMAGES) &: $(BO_FIG)/mc_figures.py $(BO_FIG)/mc.py style.py
+	$(BO_RUN) $<
+
 BO_CM02_PATHS = $(BO_FIG)/cm02_photon_paths.png
 $(BO_CM02_PATHS): $(BO_FIG)/cm02_photon_paths.py style.py
 	$(BO_RUN) $<
 
 BIOMEDICAL_OPTICS_IMAGES = $(BO_CM01_IMAGES) $(BO_CM02_IMAGES) $(BO_CM02_PATHS) \
-	$(BO_CM03_IMAGES)
+	$(BO_CM03_IMAGES) $(BO_CM04_IMAGES) $(BO_CM05_IMAGES) $(BO_MC_IMAGES)
 
 #-------------------------------------------------------------------------------
 
