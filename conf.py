@@ -52,17 +52,17 @@ replacer.visit_TabContainer = replacer.default_visit
 # ---------------------------------------------------------------------------
 COURSES = {
     # slug (= préfixe exact du chemin Sphinx) : (label, chemin de l'index)
+    "biomedical_optics": (
+        "Biomedical Optics",
+        "biomedical_optics/index",
+    ),
     "transfert_radiatif": (
-        "Transfert Radiatif",
+        "Radiative Transfer",
         "transfert_radiatif/index",
     ),
     "verilog_fpga": (
         "Verilog / FPGA",
         "verilog_fpga/index",
-    ),
-    "biomedical_optics": (
-        "Biomedical Optics",
-        "biomedical_optics/index",
     ),
 }
 
