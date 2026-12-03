@@ -1,0 +1,266 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Lecture 1 · Radiative transfer in plane-parallel geometry"
+msgstr "Cours 1 · Transfert radiatif en géométrie plan-parallèle"
+
+msgid "Learning objectives"
+msgstr "Objectifs"
+
+msgid "Define the specific intensity, the flux and the energy density."
+msgstr "Définir l'intensité spécifique, le flux et la densité d'énergie."
+
+msgid "Derive the radiative transfer equation (RTE) by an energy balance."
+msgstr "Établir l'équation du transfert radiatif (ETR) par un bilan d'énergie."
+
+msgid "Know the usual phase functions and their normalisation."
+msgstr "Connaître les fonctions de phase usuelles et leur normalisation."
+
+msgid "Split the intensity into reduced and diffuse parts and solve the RTE in the first-order approximation."
+msgstr "Décomposer l'intensité en parties réduite et diffuse, et résoudre l'ETR dans l'approximation du premier ordre."
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "The transport theory of light (or **radiative transfer** formalism) models light propagation in a medium containing particles. It accounts for absorption and multiple scattering, possibly anisotropic, but neglects wave effects (diffraction, interference). It gives the **specific intensity**, so detailed angular effects can be studied."
+msgstr "La théorie du transport de la lumière (ou formalisme du **transfert radiatif**) modélise la propagation de la lumière dans un milieu contenant des particules. Elle prend en compte l'absorption et la diffusion multiple, éventuellement anisotrope, mais néglige les effets ondulatoires (diffraction, interférences). Elle donne l'**intensité spécifique**, ce qui permet d'étudier finement les effets angulaires."
+
+msgid "The formalism has been developed since the 1950s after the pioneering work of S. Chandrasekhar, Nobel Prize in physics in 1983 for his theoretical studies of stellar structure and evolution. Its applications include skin optics, marine optics, paper and paint optics, computer graphics (BRDF modelling) and the propagation of radiant energy in planetary and stellar atmospheres."
+msgstr "Ce formalisme est développé depuis les années 1950, à la suite des travaux pionniers de S. Chandrasekhar, prix Nobel de physique en 1983 pour ses études théoriques de la structure et de l'évolution des étoiles. Ses applications vont de l'optique de la peau à l'optique marine, à l'optique des papiers et des peintures, à la synthèse d'images (modélisation des BRDF) et à la propagation de l'énergie rayonnante dans les atmosphères des planètes et des étoiles."
+
+msgid "Plane-parallel geometry"
+msgstr "Géométrie plan-parallèle"
+
+msgid "Only the **plane-parallel** (or *slab*) geometry is considered: a layer of thickness :math:`d` between the planes :math:`z = 0` and :math:`z = d`. The semi-infinite medium is the limit :math:`d \\to \\infty`."
+msgstr "Seule la géométrie **plan-parallèle** (ou *slab*) est considérée : une couche d'épaisseur :math:`d` comprise entre les plans :math:`z = 0` et :math:`z = d`. Le milieu semi-infini est la limite :math:`d \\to \\infty`."
+
+msgid "The incident flux is collimated, at normal incidence and uniform over the illuminated surface. The problem is then invariant by translation along :math:`x` and :math:`y` and has an **azimuthal symmetry**: all quantities depend only on the depth :math:`z` and on the polar angle :math:`\\theta` measured from the :math:`+z` axis. This is no longer true at oblique incidence."
+msgstr "Le flux incident est collimaté, en incidence normale et uniforme sur la surface éclairée. Le problème est alors invariant par translation selon :math:`x` et :math:`y` et présente une **symétrie azimutale** : toutes les grandeurs ne dépendent que de la profondeur :math:`z` et de l'angle polaire :math:`\\theta` mesuré depuis l'axe :math:`+z`. Ce n'est plus vrai en incidence oblique."
+
+msgid "Specific intensity, flux and energy density"
+msgstr "Intensité spécifique, flux et densité d'énergie"
+
+msgid "The quantities of radiative transfer are those of radiometry. The **specific intensity** :math:`I` (also called radiance, *luminance* in French) is defined by the power flowing through a surface :math:`\\mathrm{d}S` around :math:`\\mathbf{r}`, within a solid angle :math:`\\mathrm{d}\\Omega` around the direction :math:`\\hat{\\boldsymbol{\\Omega}}` and in a frequency interval :math:`\\mathrm{d}\\nu`:"
+msgstr "Les grandeurs du transfert radiatif sont celles de la radiométrie. L'**intensité spécifique** :math:`I` (aussi appelée radiance, ou *luminance* en français) est définie par la puissance qui traverse une surface :math:`\\mathrm{d}S` autour de :math:`\\mathbf{r}`, dans un angle solide :math:`\\mathrm{d}\\Omega` autour de la direction :math:`\\hat{\\boldsymbol{\\Omega}}` et dans un intervalle de fréquence :math:`\\mathrm{d}\\nu` :"
+
+msgid ""
+"\\mathrm{d}\\Phi = I(\\mathbf{r}, \\hat{\\boldsymbol{\\Omega}}, \\nu)\\,\n"
+"\\cos\\alpha \\,\\mathrm{d}S\\,\\mathrm{d}\\Omega\\,\\mathrm{d}\\nu,\n"
+"\\qquad \\cos\\alpha = \\hat{\\mathbf{n}} \\cdot \\hat{\\boldsymbol{\\Omega}}."
+msgstr ""
+
+msgid "Its unit is W·m⁻²·sr⁻¹·Hz⁻¹. In most problems no energy is exchanged between frequencies, so the RTE is solved independently for each wavelength and the frequency is omitted."
+msgstr "Son unité est le W·m⁻²·sr⁻¹·Hz⁻¹. Dans la plupart des problèmes, aucune énergie n'est échangée entre fréquences : l'ETR se résout indépendamment pour chaque longueur d'onde et la fréquence est omise."
+
+msgid "The **flux** vector (W·m⁻²) is"
+msgstr "Le vecteur **flux** (W·m⁻²) vaut"
+
+msgid ""
+"\\mathbf{F}(\\mathbf{r}) = \\int_{4\\pi} I(\\mathbf{r}, \\hat{\\boldsymbol{\\Omega}})\n"
+"\\,\\hat{\\boldsymbol{\\Omega}}\\,\\mathrm{d}\\Omega ."
+msgstr ""
+
+msgid "In plane-parallel geometry, with :math:`\\mu = \\cos\\theta`, the fluxes flowing towards positive and negative :math:`z` are"
+msgstr "En géométrie plan-parallèle, avec :math:`\\mu = \\cos\\theta`, les flux dirigés vers les :math:`z` positifs et négatifs sont"
+
+msgid ""
+"F^+(z) = 2\\pi \\int_0^1 I(z, \\mu)\\,\\mu\\,\\mathrm{d}\\mu, \\qquad\n"
+"F^-(z) = -2\\pi \\int_{-1}^0 I(z, \\mu)\\,\\mu\\,\\mathrm{d}\\mu,"
+msgstr ""
+
+msgid "and the net flux is :math:`F = F^+ - F^- = 2\\pi\\int_{-1}^1 I\\,\\mu\\, \\mathrm{d}\\mu`. In radiometric terms, :math:`F^\\pm` is an irradiance for a flux arriving on a surface and an exitance for a flux leaving it."
+msgstr "et le flux net vaut :math:`F = F^+ - F^- = 2\\pi\\int_{-1}^1 I\\,\\mu\\, \\mathrm{d}\\mu`. En termes radiométriques, :math:`F^\\pm` est un éclairement pour un flux qui arrive sur une surface, et une exitance pour un flux qui la quitte."
+
+msgid "The **energy density** (J·m⁻³) is"
+msgstr "La **densité d'énergie** (J·m⁻³) vaut"
+
+msgid ""
+"u(z) = \\frac{1}{c}\\int_{4\\pi} I\\,\\mathrm{d}\\Omega\n"
+"     = \\frac{2\\pi}{c}\\int_{-1}^{1} I(z, \\mu)\\,\\mathrm{d}\\mu ."
+msgstr ""
+
+msgid "It follows from the energy :math:`I\\,\\mathrm{d}S\\,\\mathrm{d}\\Omega\\, \\mathrm{d}t` that crosses :math:`\\mathrm{d}S` during :math:`\\mathrm{d}t` and fills the volume :math:`\\mathrm{d}S\\,c\\,\\mathrm{d}t`."
+msgstr "Elle se déduit de l'énergie :math:`I\\,\\mathrm{d}S\\,\\mathrm{d}\\Omega\\, \\mathrm{d}t` qui traverse :math:`\\mathrm{d}S` pendant :math:`\\mathrm{d}t` et remplit le volume :math:`\\mathrm{d}S\\,c\\,\\mathrm{d}t`."
+
+msgid "The radiative transfer equation"
+msgstr "L'équation du transfert radiatif"
+
+msgid "Energy balance"
+msgstr "Bilan d'énergie"
+
+msgid "Consider a small cylinder of cross-section :math:`\\mathrm{d}S` and length :math:`\\mathrm{d}s` built around a direction :math:`\\hat{\\boldsymbol{\\Omega}}`. The power in the solid angle :math:`\\mathrm{d}\\Omega` changes along the cylinder by :math:`(\\mathrm{d}I/\\mathrm{d}s)\\,\\mathrm{d}S\\,\\mathrm{d}\\Omega\\, \\mathrm{d}s`. The change has three origins (emission is not considered):"
+msgstr "Considérons un petit cylindre de section :math:`\\mathrm{d}S` et de longueur :math:`\\mathrm{d}s` construit autour d'une direction :math:`\\hat{\\boldsymbol{\\Omega}}`. La puissance dans l'angle solide :math:`\\mathrm{d}\\Omega` varie le long du cylindre de :math:`(\\mathrm{d}I/\\mathrm{d}s)\\,\\mathrm{d}S\\,\\mathrm{d}\\Omega\\, \\mathrm{d}s`. Cette variation a trois origines (l'émission n'est pas considérée) :"
+
+msgid "**absorption**;"
+msgstr "l'**absorption** ;"
+
+msgid "light **scattered out** of :math:`\\mathrm{d}\\Omega`;"
+msgstr "la lumière **diffusée hors** de :math:`\\mathrm{d}\\Omega` ;"
+
+msgid "light **scattered into** :math:`\\mathrm{d}\\Omega` from all the other directions :math:`\\mathrm{d}\\Omega'`."
+msgstr "la lumière **diffusée dans** :math:`\\mathrm{d}\\Omega` depuis toutes les autres directions :math:`\\mathrm{d}\\Omega'`."
+
+msgid "Losses 1 and 2 are written with the absorption and scattering coefficients :math:`\\mu_a` and :math:`\\mu_s` (m⁻¹): :math:`-(\\mu_a + \\mu_s)\\,I\\,\\mathrm{d}S\\,\\mathrm{d}\\Omega\\,\\mathrm{d}s`. For identical particles scattering independently, :math:`\\mu_a = \\rho\\,\\sigma_a` and :math:`\\mu_s = \\rho\\,\\sigma_s`, with :math:`\\rho` the particle concentration and :math:`\\sigma_{a,s}` the absorption and scattering cross-sections. These can be computed with electromagnetic theory (Mie theory for spheres), but are most often measured."
+msgstr "Les pertes 1 et 2 s'écrivent avec les coefficients d'absorption et de diffusion :math:`\\mu_a` et :math:`\\mu_s` (m⁻¹) : :math:`-(\\mu_a + \\mu_s)\\,I\\,\\mathrm{d}S\\,\\mathrm{d}\\Omega\\,\\mathrm{d}s`. Pour des particules identiques qui diffusent indépendamment, :math:`\\mu_a = \\rho\\,\\sigma_a` et :math:`\\mu_s = \\rho\\,\\sigma_s`, avec :math:`\\rho` la concentration des particules et :math:`\\sigma_{a,s}` les sections efficaces d'absorption et de diffusion. Celles-ci peuvent être calculées par la théorie électromagnétique (théorie de Mie pour des sphères), mais sont le plus souvent mesurées."
+
+msgid "Phase function"
+msgstr "Fonction de phase"
+
+msgid "The gain 3 needs the **phase function** :math:`p(\\hat{\\boldsymbol{\\Omega}}, \\hat{\\boldsymbol{\\Omega}}')`: the fraction of the flux arriving from :math:`\\hat{\\boldsymbol{\\Omega}}'` that is scattered towards :math:`\\hat{\\boldsymbol{\\Omega}}`. In this course it is normalised to the **albedo** :math:`\\omega_0`:"
+msgstr "Le gain 3 fait intervenir la **fonction de phase** :math:`p(\\hat{\\boldsymbol{\\Omega}}, \\hat{\\boldsymbol{\\Omega}}')` : la fraction du flux arrivant de :math:`\\hat{\\boldsymbol{\\Omega}}'` qui est diffusée vers :math:`\\hat{\\boldsymbol{\\Omega}}`. Dans ce cours, elle est normalisée à l'**albédo** :math:`\\omega_0` :"
+
+msgid ""
+"\\frac{1}{4\\pi}\\int_{4\\pi} p(\\hat{\\boldsymbol{\\Omega}},\n"
+"\\hat{\\boldsymbol{\\Omega}}')\\,\\mathrm{d}\\Omega' = \\omega_0\n"
+"= \\frac{\\mu_s}{\\mu_a + \\mu_s}."
+msgstr ""
+
+msgid ":math:`\\omega_0 = 1` means no absorption (conservative transport). In a homogeneous medium the phase function depends only on the scattering angle :math:`\\Theta`, with"
+msgstr ":math:`\\omega_0 = 1` signifie l'absence d'absorption (transport conservatif). Dans un milieu homogène, la fonction de phase ne dépend que de l'angle de diffusion :math:`\\Theta`, avec"
+
+msgid ""
+"\\cos\\Theta = \\hat{\\boldsymbol{\\Omega}} \\cdot \\hat{\\boldsymbol{\\Omega}}'\n"
+"= \\mu\\mu' + \\sqrt{1-\\mu^2}\\sqrt{1-\\mu'^2}\\,\\cos(\\varphi - \\varphi')."
+msgstr ""
+
+msgid "The most used phase functions are:"
+msgstr "Les fonctions de phase les plus utilisées sont :"
+
+msgid "the **uniform** phase function (isotropic scattering);"
+msgstr "la fonction de phase **uniforme** (diffusion isotrope) ;"
+
+msgid "the **Rayleigh** phase function, for particles much smaller than the wavelength: :math:`p(\\cos\\Theta) \\propto 1 + \\cos^2\\Theta`;"
+msgstr "la fonction de phase de **Rayleigh**, pour des particules beaucoup plus petites que la longueur d'onde : :math:`p(\\cos\\Theta) \\propto 1 + \\cos^2\\Theta` ;"
+
+msgid "the **Mie** phase function, exact solution of Maxwell's equations for a spherical particle of any size;"
+msgstr "la fonction de phase de **Mie**, solution exacte des équations de Maxwell pour une particule sphérique de taille quelconque ;"
+
+msgid "the **Henyey-Greenstein** (HG) phase function, empirical, whose parameter :math:`g` (the mean cosine of the scattering angle, or anisotropy factor) tunes the anisotropy:"
+msgstr "la fonction de phase de **Henyey-Greenstein** (HG), empirique, dont le paramètre :math:`g` (cosinus moyen de l'angle de diffusion, ou facteur d'anisotropie) règle l'anisotropie :"
+
+msgid "p(\\cos\\Theta) \\propto \\frac{1-g^2}{(1+g^2-2g\\cos\\Theta)^{3/2}} ."
+msgstr ""
+
+msgid "Henyey-Greenstein phase functions for several values of :math:`g`, and Rayleigh phase function, normalised to :math:`\\omega_0 = 1` (radial log scale). :math:`g > 0`: forward scattering; :math:`g < 0`: backward scattering; :math:`g = 0`: isotropic."
+msgstr "Fonctions de phase de Henyey-Greenstein pour plusieurs valeurs de :math:`g`, et fonction de phase de Rayleigh, normalisées à :math:`\\omega_0 = 1` (échelle radiale logarithmique). :math:`g > 0` : diffusion vers l'avant ; :math:`g < 0` : diffusion vers l'arrière ; :math:`g = 0` : isotrope."
+
+msgid "Equation of transfer"
+msgstr "Équation de transfert"
+
+msgid "The energy balance gives"
+msgstr "Le bilan d'énergie donne"
+
+msgid ""
+"\\frac{\\mathrm{d}I}{\\mathrm{d}s} = -(\\mu_a + \\mu_s)\\,I(s,\n"
+"\\hat{\\boldsymbol{\\Omega}}) + \\frac{\\mu_a + \\mu_s}{4\\pi}\\int_{4\\pi}\n"
+"p(\\hat{\\boldsymbol{\\Omega}}, \\hat{\\boldsymbol{\\Omega}}')\\,\n"
+"I(s, \\hat{\\boldsymbol{\\Omega}}')\\,\\mathrm{d}\\Omega',"
+msgstr ""
+
+msgid "where the derivative is taken along the direction of propagation: :math:`\\mathrm{d}I/\\mathrm{d}s = \\hat{\\boldsymbol{\\Omega}}\\cdot\\nabla I`."
+msgstr "où la dérivée est prise le long de la direction de propagation : :math:`\\mathrm{d}I/\\mathrm{d}s = \\hat{\\boldsymbol{\\Omega}}\\cdot\\nabla I`."
+
+msgid "In plane-parallel geometry, :math:`\\mathrm{d}s = \\mathrm{d}z/\\mu`. Integrating over the azimuth removes the :math:`\\varphi` dependence and introduces the azimuth-averaged phase function"
+msgstr "En géométrie plan-parallèle, :math:`\\mathrm{d}s = \\mathrm{d}z/\\mu`. L'intégration sur l'azimut supprime la dépendance en :math:`\\varphi` et fait apparaître la fonction de phase moyennée en azimut"
+
+msgid ""
+"p_0(\\mu, \\mu') = \\frac{1}{2\\pi}\\int_0^{2\\pi}\\!\\!\\mathrm{d}\\varphi'\n"
+"\\int_0^{2\\pi}\\!\\!\\mathrm{d}\\varphi\\; p(\\mu, \\varphi, \\mu', \\varphi'),\n"
+"\\qquad \\frac{1}{2}\\int_{-1}^{1} p_0(\\mu, \\mu')\\,\\mathrm{d}\\mu' = \\omega_0 ."
+msgstr ""
+
+msgid "It is noted :math:`p` from now on (it can be expanded on Legendre polynomials). With the **optical depth** :math:`\\tau = (\\mu_a + \\mu_s)\\,z`:"
+msgstr "Elle est notée :math:`p` dans la suite (elle peut se développer sur les polynômes de Legendre). Avec la **profondeur optique** :math:`\\tau = (\\mu_a + \\mu_s)\\,z` :"
+
+msgid ""
+"\\mu\\,\\frac{\\mathrm{d}I}{\\mathrm{d}\\tau} = -I(\\tau, \\mu)\n"
+"+ \\frac{1}{2}\\int_{-1}^{1} p(\\mu, \\mu')\\,I(\\tau, \\mu')\\,\\mathrm{d}\\mu' ."
+msgstr ""
+
+msgid "Flux conservation"
+msgstr "Conservation du flux"
+
+msgid "Multiplying :eq:`ls-rte-slab` by :math:`2\\pi` and integrating over :math:`\\mu` gives"
+msgstr "En multipliant :eq:`ls-rte-slab` par :math:`2\\pi` et en intégrant sur :math:`\\mu`, on obtient"
+
+msgid ""
+"\\frac{\\mathrm{d}F}{\\mathrm{d}z} = 2\\pi(\\mu_a + \\mu_s)(\\omega_0 - 1)\n"
+"\\int_{-1}^{1} I(z, \\mu)\\,\\mathrm{d}\\mu ."
+msgstr ""
+
+msgid "The net flux is conserved (:math:`\\mathrm{d}F/\\mathrm{d}z = 0`) only when :math:`\\omega_0 = 1`, i.e. without absorption."
+msgstr "Le flux net n'est conservé (:math:`\\mathrm{d}F/\\mathrm{d}z = 0`) que si :math:`\\omega_0 = 1`, c'est-à-dire sans absorption."
+
+msgid "Reduced and diffuse intensities"
+msgstr "Intensités réduite et diffuse"
+
+msgid "The specific intensity is split into two parts, :math:`I = I_r + I_d`."
+msgstr "L'intensité spécifique se décompose en deux parties, :math:`I = I_r + I_d`."
+
+msgid "The **reduced incident intensity** :math:`I_r` is the part of the incident beam that has been neither absorbed nor scattered. It keeps its collimated form and follows the Beer-Lambert law, :math:`\\mathrm{d}I_r/\\mathrm{d}s = -(\\mu_a + \\mu_s)\\,I_r`. For a collimated irradiance :math:`F_0` at normal incidence,"
+msgstr "L'**intensité incidente réduite** :math:`I_r` est la partie du faisceau incident qui n'a été ni absorbée ni diffusée. Elle garde sa forme collimatée et suit la loi de Beer-Lambert, :math:`\\mathrm{d}I_r/\\mathrm{d}s = -(\\mu_a + \\mu_s)\\,I_r`. Pour un éclairement collimaté :math:`F_0` en incidence normale,"
+
+msgid "I_r(\\tau, \\mu) = \\frac{F_0}{2\\pi}\\,e^{-\\tau/\\mu}\\,\\delta(\\mu - 1),"
+msgstr ""
+
+msgid "where :math:`\\delta(\\mu - 1)` is a Dirac distribution on :math:`[-1, 1]` normalised so that :math:`\\int_{-1}^{1}\\delta(\\mu-1)\\,\\mathrm{d}\\mu = 1`. One can check that :math:`2\\pi\\int_0^1 I_r(0, \\mu)\\,\\mu\\,\\mathrm{d}\\mu = F_0`."
+msgstr "où :math:`\\delta(\\mu - 1)` est une distribution de Dirac sur :math:`[-1, 1]` normalisée de sorte que :math:`\\int_{-1}^{1}\\delta(\\mu-1)\\,\\mathrm{d}\\mu = 1`. On vérifie que :math:`2\\pi\\int_0^1 I_r(0, \\mu)\\,\\mu\\,\\mathrm{d}\\mu = F_0`."
+
+msgid "The **diffuse intensity** :math:`I_d` obeys the RTE with a source term due to the scattering of the reduced intensity:"
+msgstr "L'**intensité diffuse** :math:`I_d` obéit à l'ETR avec un terme source dû à la diffusion de l'intensité réduite :"
+
+msgid ""
+"\\mu\\,\\frac{\\mathrm{d}I_d}{\\mathrm{d}\\tau} = -I_d\n"
+"+ \\frac{1}{2}\\int_{-1}^{1} p(\\mu, \\mu')\\,I_d(\\tau, \\mu')\\,\\mathrm{d}\\mu'\n"
+"+ \\frac{F_0}{4\\pi}\\,e^{-\\tau}\\,p(\\mu, 1)."
+msgstr ""
+
+msgid "When no diffuse light enters the layer, the boundary conditions are simple:"
+msgstr "Quand aucune lumière diffuse n'entre dans la couche, les conditions aux limites sont simples :"
+
+msgid "I_d(\\tau = 0, \\mu > 0) = 0, \\qquad I_d(\\tau = \\tau_d, \\mu < 0) = 0,"
+msgstr ""
+
+msgid "with :math:`\\tau_d = (\\mu_a + \\mu_s)\\,d` the optical thickness of the layer."
+msgstr "avec :math:`\\tau_d = (\\mu_a + \\mu_s)\\,d` l'épaisseur optique de la couche."
+
+msgid "First-order solution"
+msgstr "Solution au premier ordre"
+
+msgid "Equation :eq:`ls-rte-diffuse` reads :math:`\\mu\\,\\mathrm{d}I_d/\\mathrm{d}\\tau = -I_d + S(\\tau, \\mu)`, where the source term :math:`S` contains both integral terms. Its formal solution, with the boundary conditions above, is"
+msgstr "L'équation :eq:`ls-rte-diffuse` s'écrit :math:`\\mu\\,\\mathrm{d}I_d/\\mathrm{d}\\tau = -I_d + S(\\tau, \\mu)`, où le terme source :math:`S` contient les deux termes intégraux. Sa solution formelle, avec les conditions aux limites ci-dessus, est"
+
+msgid ""
+"I_d(\\tau, \\mu > 0) = e^{-\\tau/\\mu}\\int_0^{\\tau}\n"
+"\\frac{S(u, \\mu)}{\\mu}\\,e^{u/\\mu}\\,\\mathrm{d}u, \\qquad\n"
+"I_d(\\tau, \\mu < 0) = -e^{-\\tau/\\mu}\\int_{\\tau}^{\\tau_d}\n"
+"\\frac{S(u, \\mu)}{\\mu}\\,e^{u/\\mu}\\,\\mathrm{d}u ."
+msgstr ""
+
+msgid "Since :math:`S` depends on :math:`I_d`, this is not a solution in general. In the **first-order** (single scattering) approximation, the scattering of the diffuse light is neglected in the source term: :math:`S(\\tau, \\mu) \\approx \\frac{F_0}{4\\pi}\\,e^{-\\tau}\\,p(\\mu, 1)`. The integrals can then be computed. The diffuse reflectance :math:`R_{d0} = -2\\pi\\int_{-1}^{0} I_d(0, \\mu)\\,\\mu\\,\\mathrm{d}\\mu / F_0` and transmittance :math:`T_{d0} = 2\\pi\\int_{0}^{1} I_d(\\tau_d, \\mu)\\,\\mu\\,\\mathrm{d}\\mu / F_0` for normal incidence are:"
+msgstr "Comme :math:`S` dépend de :math:`I_d`, ce n'est pas une solution dans le cas général. Dans l'approximation du **premier ordre** (diffusion simple), la diffusion de la lumière diffuse est négligée dans le terme source : :math:`S(\\tau, \\mu) \\approx \\frac{F_0}{4\\pi}\\,e^{-\\tau}\\,p(\\mu, 1)`. Les intégrales se calculent alors. La réflectance diffuse :math:`R_{d0} = -2\\pi\\int_{-1}^{0} I_d(0, \\mu)\\,\\mu\\,\\mathrm{d}\\mu / F_0` et la transmittance :math:`T_{d0} = 2\\pi\\int_{0}^{1} I_d(\\tau_d, \\mu)\\,\\mu\\,\\mathrm{d}\\mu / F_0` en incidence normale valent :"
+
+msgid ""
+"R_{d0} = \\frac{1}{2}\\int_{-1}^{0}\\frac{\\mu\\,p(\\mu, 1)}{1 - \\mu}\n"
+"\\left(e^{\\tau_d(1/\\mu - 1)} - 1\\right)\\mathrm{d}\\mu, \\qquad\n"
+"T_{d0} = \\frac{1}{2}\\int_{0}^{1}\\frac{\\mu\\,p(\\mu, 1)}{1 - \\mu}\n"
+"\\left(e^{-\\tau_d} - e^{-\\tau_d/\\mu}\\right)\\mathrm{d}\\mu ."
+msgstr ""
+
+msgid "These expressions hold when the diffuse light is weak compared with the collimated light: absorbing media (:math:`\\omega_0 < 0.9`) or thin layers (:math:`\\tau_d < 0.4`)."
+msgstr "Ces expressions sont valables quand la lumière diffuse est faible devant la lumière collimatée : milieux absorbants (:math:`\\omega_0 < 0.9`) ou couches minces (:math:`\\tau_d < 0.4`)."
+
+msgid "Exercise"
+msgstr "Exercice"
+
+msgid "Check that :math:`R_{d0}` and :math:`T_{d0}` are positive."
+msgstr "Vérifiez que :math:`R_{d0}` et :math:`T_{d0}` sont positives."
+
+msgid "Compute them numerically for isotropic scattering (:math:`p = \\omega_0`) and compare with the exact DOM solution of :doc:`02_discrete_ordinates_diffusion` as :math:`\\tau_d` increases."
+msgstr "Calculez-les numériquement pour une diffusion isotrope (:math:`p = \\omega_0`) et comparez-les à la solution DOM exacte de :doc:`02_discrete_ordinates_diffusion` quand :math:`\\tau_d` augmente."

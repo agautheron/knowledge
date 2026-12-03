@@ -1,0 +1,170 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Lectures"
+msgstr "Cours magistraux"
+
+msgid "Tutorial"
+msgstr "Travaux dirigés"
+
+msgid "Light Scattering for Material Appearance"
+msgstr "Diffusion de la lumière et apparence des matériaux"
+
+msgid "Course taught at the Institut d'Optique Graduate School, Saint-Étienne campus, engineering curriculum (MSc Eng level), 2023."
+msgstr "Cours enseigné à l'Institut d'Optique Graduate School, campus de Saint-Étienne, cycle ingénieur (niveau master), 2023."
+
+msgid "The main text is written in English, the language of the course; a French version is available with the language button at the top of the page."
+msgstr "Le texte principal est rédigé en anglais, langue du cours ; une version française est disponible avec le bouton de langue en haut de la page."
+
+msgid "Overview"
+msgstr "Présentation"
+
+msgid "The appearance of paints, papers, plastics, ceramics, teeth or skin is set by the way light is **absorbed and scattered** inside the material, and by the **reflections at its interfaces**. The course models this multiple scattering with the **radiative transfer** formalism. Radiative transfer accounts for absorption and for multiple, possibly anisotropic, scattering. It neglects wave effects such as diffraction and interference."
+msgstr "L'apparence des peintures, papiers, plastiques, céramiques, dents ou de la peau dépend de la façon dont la lumière est **absorbée et diffusée** dans le matériau, et des **réflexions à ses interfaces**. Le cours modélise cette diffusion multiple par le formalisme du **transfert radiatif**. Celui-ci prend en compte l'absorption et la diffusion multiple, éventuellement anisotrope. Il néglige les effets ondulatoires comme la diffraction et les interférences."
+
+msgid "The course covers:"
+msgstr "Le cours aborde :"
+
+msgid "**Radiative transfer in plane-parallel geometry**: specific intensity, flux, energy density, the radiative transfer equation (RTE) and the phase functions; first-order solution."
+msgstr "**le transfert radiatif en géométrie plan-parallèle** : intensité spécifique, flux, densité d'énergie, équation du transfert radiatif (ETR) et fonctions de phase ; solution au premier ordre ;"
+
+msgid "**Resolution methods**: the discrete ordinates method (DOM), which solves the full RTE, and the diffusion approximation, valid in highly scattering and weakly absorbing media."
+msgstr "**les méthodes de résolution** : la méthode des ordonnées discrètes (DOM), qui résout l'ETR complète, et l'approximation de la diffusion, valable dans les milieux très diffusants et peu absorbants ;"
+
+msgid "**Internal reflections at flat interfaces of translucent layers**: why the two-flux (Kubelka-Munk) model and the Saunderson correction fail for translucent materials, and how the DOM computes the angular distribution of light and the internal reflections."
+msgstr "**les réflexions internes aux interfaces planes de couches translucides** : pourquoi le modèle à deux flux (Kubelka-Munk) et la correction de Saunderson sont mis en défaut pour les matériaux translucides, et comment la DOM calcule la distribution angulaire de la lumière et les réflexions internes ;"
+
+msgid "**Monte Carlo simulations**: main concepts, use as a reference for photon transport, and a practical session with the MCX software."
+msgstr "**les simulations Monte Carlo** : concepts principaux, utilisation comme référence pour le transport de photons, et séance pratique avec le logiciel MCX."
+
+msgid "Learning outcomes"
+msgstr "Objectifs"
+
+msgid "At the end of the course, students should be able to:"
+msgstr "À l'issue du cours, les étudiants doivent savoir :"
+
+msgid "define the radiometric quantities of radiative transfer and derive the RTE by an energy balance;"
+msgstr "définir les grandeurs radiométriques du transfert radiatif et établir l'ETR par un bilan d'énergie ;"
+
+msgid "choose a phase function and relate its anisotropy factor to the scattering regime;"
+msgstr "choisir une fonction de phase et relier son facteur d'anisotropie au régime de diffusion ;"
+
+msgid "write the RTE in plane-parallel geometry and solve it in the first-order approximation;"
+msgstr "écrire l'ETR en géométrie plan-parallèle et la résoudre dans l'approximation du premier ordre ;"
+
+msgid "explain the principle of the discrete ordinates method and set its boundary conditions, with and without index matching;"
+msgstr "expliquer le principe de la méthode des ordonnées discrètes et poser ses conditions aux limites, avec et sans adaptation d'indice ;"
+
+msgid "state the assumptions of the Kubelka-Munk model and of the Saunderson correction, and explain why the internal reflectance depends on the angular distribution of light;"
+msgstr "énoncer les hypothèses du modèle de Kubelka-Munk et de la correction de Saunderson, et expliquer pourquoi la réflectance interne dépend de la distribution angulaire de la lumière ;"
+
+msgid "set up a Monte Carlo simulation and choose its parameters (number of photons, simulation time, size of the domain)."
+msgstr "mettre en place une simulation Monte Carlo et choisir ses paramètres (nombre de photons, durée de simulation, taille du domaine)."
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "#"
+msgstr ""
+
+msgid "Lecture"
+msgstr "Cours"
+
+msgid "Associated tutorial"
+msgstr "TD associé"
+
+msgid "1"
+msgstr ""
+
+msgid ":doc:`cm/01_radiative_transfer`"
+msgstr ""
+
+msgid "2"
+msgstr ""
+
+msgid ":doc:`cm/02_discrete_ordinates_diffusion`"
+msgstr ""
+
+msgid "3"
+msgstr ""
+
+msgid ":doc:`cm/03_internal_reflections`"
+msgstr ""
+
+msgid "4"
+msgstr ""
+
+msgid ":doc:`cm/04_monte_carlo`"
+msgstr ""
+
+msgid ":doc:`td/td_monte_carlo_mcx`"
+msgstr ""
+
+msgid "Prerequisites"
+msgstr "Prérequis"
+
+msgid "Radiometry: radiance, irradiance, solid angle."
+msgstr "Radiométrie : luminance, éclairement, angle solide."
+
+msgid "Fresnel equations at a flat interface."
+msgstr "Formules de Fresnel à une interface plane."
+
+msgid "Linear ordinary differential equations, eigenvalues and eigenvectors."
+msgstr "Équations différentielles ordinaires linéaires, valeurs propres et vecteurs propres."
+
+msgid "Basic programming in MATLAB (or Python) for the tutorial."
+msgstr "Bases de programmation en MATLAB (ou Python) pour le TD."
+
+msgid "Related courses"
+msgstr "Cours liés"
+
+msgid ":doc:`../transfert_radiatif/index` (in French): full derivation of the RTE, diffusion approximation (dipole and Kienle methods) and DOM, with and without fluorescence."
+msgstr ":doc:`../transfert_radiatif/index` (en français) : établissement complet de l'ETR, approximation de la diffusion (méthodes des dipôles et de Kienle) et DOM, avec et sans fluorescence."
+
+msgid ":doc:`../biomedical_optics/index`: optical properties of biological tissue and Monte Carlo simulation of light transport."
+msgstr ":doc:`../biomedical_optics/index` : propriétés optiques des tissus biologiques et simulation Monte Carlo du transport de la lumière."
+
+msgid "References"
+msgstr "Références"
+
+msgid "S\\. Chandrasekhar, *Radiative Transfer*, Dover, 1960."
+msgstr ""
+
+msgid "A\\. Ishimaru, *Wave Propagation and Scattering in Random Media*, Academic Press, 1978; reprinted by Wiley-IEEE Press, 1999."
+msgstr "A\\. Ishimaru, *Wave Propagation and Scattering in Random Media*, Academic Press, 1978 ; réédité par Wiley-IEEE Press, 1999."
+
+msgid "H\\. C. van de Hulst, *Multiple Light Scattering*, Elsevier, 1980."
+msgstr ""
+
+msgid "P\\. Kubelka and F. Munk, \"Ein Beitrag zur Optik der Farbanstriche\", *Z. Techn. Physik* 12, 593-601 (1931)."
+msgstr ""
+
+msgid "J\\. L. Saunderson, \"Calculation of the color of pigmented plastics\", *JOSA* 32(12), 727-736 (1942)."
+msgstr ""
+
+msgid "Q\\. Fang and D. A. Boas, \"Monte Carlo simulation of photon migration in 3D turbid media accelerated by graphics processing units\", *Opt. Express* 17(22), 20178-20190 (2009)."
+msgstr ""
+
+#~ msgid "Chandrasekhar, *Radiative Transfer*, Dover, 1960."
+#~ msgstr ""
+
+#~ msgid "A. Ishimaru, *Wave Propagation and Scattering in Random Media*, Academic Press, 1978; reprinted by Wiley-IEEE Press, 1999."
+#~ msgstr ""
+
+#~ msgid "van de Hulst, *Multiple Light Scattering*, Elsevier, 1980."
+#~ msgstr ""
+
+#~ msgid "P. Kubelka and F. Munk, \"Ein Beitrag zur Optik der Farbanstriche\", *Z. Techn. Physik* 12, 593-601 (1931)."
+#~ msgstr ""
+
+#~ msgid "J. L. Saunderson, \"Calculation of the color of pigmented plastics\", *JOSA* 32(12), 727-736 (1942)."
+#~ msgstr ""
+
+#~ msgid "Q. Fang and D. A. Boas, \"Monte Carlo simulation of photon migration in 3D turbid media accelerated by graphics processing units\", *Opt. Express* 17(22), 20178-20190 (2009)."
+#~ msgstr ""

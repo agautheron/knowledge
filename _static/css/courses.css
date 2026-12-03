@@ -22,6 +22,8 @@
   --rt-accent:        hsl(var(--rt-hue), 62%, 48%);
   --ci-accent: #2a7f62;
   --en-accent: #8a5a00;
+  --ts-accent: #1f6f9f;
+  --ls-accent: #5b4bb2;
   --rt-accent-dark:   hsl(var(--rt-hue), 62%, 36%);
   --rt-bg:            hsl(var(--rt-hue), 55%, 96%);
 
@@ -333,4 +335,41 @@
 
 .course-card__header--en ~ .course-card__body .course-card__cta {
   color: var(--en-accent);
+}
+
+.course-card__header--ts {
+  background: var(--ts-accent);
+}
+
+.course-card__header--ts ~ .course-card__body .course-card__topics li::before {
+  color: var(--ts-accent);
+}
+
+.course-card__header--ts ~ .course-card__body .course-card__cta {
+  color: var(--ts-accent);
+}
+
+.course-card__header--ls {
+  background: var(--ls-accent);
+}
+
+.course-card__header--ls ~ .course-card__body .course-card__topics li::before {
+  color: var(--ls-accent);
+}
+
+.course-card__header--ls ~ .course-card__body .course-card__cta {
+  color: var(--ls-accent);
+}
+
+/* ── Titres des groupes de cours (par établissement) ─────────────────── */
+
+.course-group__title {
+  margin: 2.5rem 0 0;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--color-background-border, #ddd);
+  font-size: 1.25rem;
+}
+
+.course-group__title + .course-grid {
+  margin-top: 1.25rem;
 }

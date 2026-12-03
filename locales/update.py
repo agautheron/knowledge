@@ -7,10 +7,10 @@ exemple avec Poedit. Une entrée laissée vide s'affiche dans la langue
 d'origine.
 
 Seuls les documents listés dans DOCUMENTS sont traduits : les cours d'optique
-(Biomedical Optics, rédigé en anglais, traduit en français ; Radiative
-Transfer, rédigé en français, traduit en anglais), Capteurs et
-instrumentation et Électronique numérique (rédigés en français, traduits
-en anglais) et la page d'accueil. Les
+(Biomedical Optics et Light Scattering, rédigés en anglais, traduits en
+français ; Radiative Transfer, rédigé en français, traduit en anglais),
+Capteurs et instrumentation, Électronique numérique et Traitement du
+signal (rédigés en français, traduits en anglais) et la page d'accueil. Les
 traductions existantes sont conservées. Quand un paragraphe source change,
 son entrée redevient vide et l'ancienne traduction est gardée en commentaire
 (entrée obsolète « #~ ») pour pouvoir être reprise.
@@ -23,9 +23,9 @@ import sys
 import polib
 
 DOCUMENTS = {
-    "fr": ["biomedical_optics/"],
+    "fr": ["biomedical_optics/", "light_scattering/"],
     "en": ["transfert_radiatif/", "capteurs_instrumentation/",
-           "electronique_numerique/", "index"],
+           "electronique_numerique/", "traitement_signal/", "index"],
 }
 
 here = os.path.dirname(os.path.abspath(__file__))

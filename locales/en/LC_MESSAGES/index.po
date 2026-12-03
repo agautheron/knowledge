@@ -10,12 +10,6 @@ msgstr ""
 msgid "Accueil"
 msgstr "Home"
 
-msgid "Modèles de Transfert Radiatif"
-msgstr "Radiative Transfer Models"
-
-msgid "Cours disponibles"
-msgstr "Available courses"
-
 msgid "Matériel & Systèmes"
 msgstr "Hardware & Systems"
 
@@ -24,3 +18,21 @@ msgstr "Appendices"
 
 msgid "Knowledge Hub"
 msgstr "Knowledge Hub"
+
+msgid "Université Claude Bernard Lyon 1 · Master Ingénierie de la santé"
+msgstr "Université Claude Bernard Lyon 1 · Master in Health Engineering"
+
+msgid "Polytech Lyon"
+msgstr "Polytech Lyon"
+
+msgid "ISTR Lyon"
+msgstr "ISTR Lyon"
+
+msgid "Institut d'Optique Graduate School"
+msgstr "Institut d'Optique Graduate School"
+
+msgid "Notes de cours"
+msgstr "Lecture notes"
+
+msgid "Modèles de Transfert Radiatif"
+msgstr "Radiative Transfer Models"

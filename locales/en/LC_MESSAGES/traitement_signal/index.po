@@ -1,0 +1,80 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Travaux pratiques (TP)"
+msgstr "Lab sessions (TP)"
+
+msgid "Traitement du signal"
+msgstr "Signal Processing"
+
+msgid "Module de bases du traitement du signal du diplôme d'État d'audioprothésiste (1\\ :sup:`re` année), à l'ISTR (Université Claude Bernard Lyon 1)."
+msgstr "Module on the basics of signal processing of the French state diploma of hearing aid specialist (1\\ :sup:`st` year), at ISTR (Université Claude Bernard Lyon 1)."
+
+msgid "Présentation"
+msgstr "Presentation"
+
+msgid "Le module apporte les bases théoriques du traitement du signal : signaux continus et discrets, transformée de Fourier, échantillonnage, convolution, corrélation. Il comprend des cours, des travaux dirigés et des travaux pratiques."
+msgstr "The module gives the theoretical basics of signal processing: continuous and discrete signals, Fourier transform, sampling, convolution, correlation. It includes lectures, tutorials and lab sessions."
+
+msgid "Les TP couvrent les bases du traitement numérique du signal (modélisation, échantillonnage, quantification, calcul de transformée de Fourier, convolution, corrélation). Ils se font avec le logiciel libre `GNU Octave <https://octave.org>`__, compatible avec MATLAB."
+msgstr "The lab sessions cover the basics of digital signal processing (modelling, sampling, quantisation, computation of the Fourier transform, convolution, correlation). They use the free software `GNU Octave <https://octave.org>`__, compatible with MATLAB."
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "Séance"
+msgstr "Session"
+
+msgid "Contenu"
+msgstr "Content"
+
+msgid ":doc:`tp/seance1_octave`"
+msgstr ":doc:`tp/seance1_octave`"
+
+msgid "Prise en main d'Octave : commandes, vecteurs, scripts, figures ; lecture d'un fichier son ``.wav``."
+msgstr "Getting started with Octave: commands, vectors, scripts, figures; reading a ``.wav`` sound file."
+
+msgid ":doc:`tp/seance2_convolution`"
+msgstr ":doc:`tp/seance2_convolution`"
+
+msgid "Génération d'un signal sinusoïdal ; convolution et corrélation."
+msgstr "Generating a sine signal; convolution and correlation."
+
+msgid ":doc:`tp/seance3_echantillonnage_fft`"
+msgstr ":doc:`tp/seance3_echantillonnage_fft`"
+
+msgid "Échantillonnage, signaux composites et aléatoires ; spectre par FFT, prolongement par des zéros, signal porte, spectrogramme."
+msgstr "Sampling, composite and random signals; spectrum by FFT, zero-padding, rectangular pulse, spectrogram."
+
+msgid ":doc:`tp/examen`"
+msgstr ":doc:`tp/examen`"
+
+msgid "Deux sujets d'examen de TP."
+msgstr "Two lab exam papers."
+
+msgid "Les corrigés ne sont pas publiés."
+msgstr "The solutions are not published."
+
+msgid "Compte rendu"
+msgstr "Lab report"
+
+msgid "Rédigez un compte rendu de TP qui indique les points jugés essentiels, les difficultés rencontrées et les solutions trouvées. Séparez bien ce qui relève du logiciel Octave de ce qui relève du traitement du signal."
+msgstr "Write a lab report stating the points you consider essential, the difficulties met and the solutions found. Clearly separate what relates to the Octave software from what relates to signal processing."
+
+msgid "Le compte rendu doit vous permettre de refaire très facilement le TP et de maîtriser toutes les notions abordées. Pour chaque question, indiquez donc : les commandes saisies, les copies d'écran des figures, et vos commentaires et conclusions."
+msgstr "The report must allow you to redo the lab session very easily and to master all the notions covered. For each question, give: the commands typed, screenshots of the figures, and your comments and conclusions."
+
+msgid "Certaines parties sont à préparer avant la séance : elles sont signalées dans les énoncés."
+msgstr "Some parts must be prepared before the session: they are indicated in the instructions."
+
+msgid "Fichiers"
+msgstr "Files"
+
+msgid "Les fichiers son (``song335.wav``) et les scripts ``audio_conv.m`` et ``audio_corr.m`` utilisés en séance sont distribués sur la plateforme pédagogique du cours."
+msgstr "The sound files (``song335.wav``) and the scripts ``audio_conv.m`` and ``audio_corr.m`` used in the sessions are distributed on the course's learning platform."

@@ -1,0 +1,290 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Tutorial · Monte Carlo simulation with MCX"
+msgstr "TD · Simulation Monte Carlo avec MCX"
+
+msgid "Learning objectives"
+msgstr "Objectifs"
+
+msgid "Choose the parameters of a Monte Carlo simulation correctly."
+msgstr "Choisir correctement les paramètres d'une simulation Monte Carlo."
+
+msgid "Run a simple simulation (layer model) with MCX Cloud."
+msgstr "Réaliser une simulation simple (modèle de couche) avec MCX Cloud."
+
+msgid "Process the results in MATLAB and study the influence of the simulation parameters."
+msgstr "Traiter les résultats sous MATLAB et étudier l'influence des paramètres de simulation."
+
+msgid "**Prerequisites**: a computer with MATLAB, a stable internet connection and basic MATLAB programming skills."
+msgstr "**Prérequis** : un ordinateur avec MATLAB, une connexion internet stable et des bases de programmation MATLAB."
+
+msgid "1. Getting started with MCX"
+msgstr "1. Prise en main de MCX"
+
+msgid "Presentation"
+msgstr "Présentation"
+
+msgid "Monte Carlo (MC) methods are statistical algorithms well suited to the simulation of complex systems. Unlike model-based methods that solve a set of differential equations, they estimate a probability distribution from a large number of independent random trials. Since they need no explicit analytical model of the system, they are popular in particle physics, finance and computer graphics."
+msgstr "Les méthodes de Monte Carlo (MC) sont des algorithmes statistiques bien adaptés à la simulation de systèmes complexes. Contrairement aux méthodes fondées sur un modèle, qui résolvent un ensemble d'équations différentielles, elles estiment une loi de probabilité à partir d'un grand nombre de tirages aléatoires indépendants. Comme elles ne nécessitent pas de modèle analytique explicite du système, elles sont très utilisées en physique des particules, en finance et en synthèse d'images."
+
+msgid "Photon migration in turbid media is one of these fields, in particular for bio-optical imaging (functional brain imaging, small animal imaging). MC handles arbitrary media, including weakly scattering ones, and is used as a reference where the radiative transfer equation cannot easily be solved in complex heterogeneous tissues (after Q. Fang and D. A. Boas, *Opt. Express* 17, 20178, 2009)."
+msgstr "La migration des photons dans les milieux troubles est l'un de ces domaines, en particulier pour l'imagerie bio-optique (imagerie cérébrale fonctionnelle, imagerie du petit animal). La méthode MC traite des milieux quelconques, y compris peu diffusants, et sert de référence là où l'équation du transfert radiatif ne se résout pas facilement dans des tissus hétérogènes complexes (d'après Q. Fang et D. A. Boas, *Opt. Express* 17, 20178, 2009)."
+
+msgid "This tutorial uses **Monte Carlo eXtreme** (MCX), a GPU-accelerated photon transport simulator developed by Q. Fang's team and freely available at `mcx.space <http://mcx.space/>`_. It runs on CPU or GPU and can be driven from MATLAB or Python. So that everyone has the same resources, we use the **cloud** version: `MCX Cloud <http://mcx.space/cloud/>`_."
+msgstr "Ce TD utilise **Monte Carlo eXtreme** (MCX), un simulateur de transport de photons accéléré sur GPU, développé par l'équipe de Q. Fang et disponible gratuitement sur `mcx.space <http://mcx.space/>`_. Il fonctionne sur CPU ou GPU et se pilote depuis MATLAB ou Python. Pour que chacun dispose des mêmes ressources, nous utilisons la version **cloud** : `MCX Cloud <http://mcx.space/cloud/>`_."
+
+msgid "MCX Cloud"
+msgstr "MCX Cloud"
+
+msgid "The web interface has several tabs:"
+msgstr "L'interface web comporte plusieurs onglets :"
+
+msgid "**Browse**: search for an existing simulation (for example ``colin27``, the \"Colin 27\" brain atlas);"
+msgstr "**Browse** : rechercher une simulation existante (par exemple ``colin27``, l'atlas cérébral « Colin 27 ») ;"
+
+msgid "**Create**: define the simulation parameters (used throughout this tutorial);"
+msgstr "**Create** : définir les paramètres de simulation (utilisé tout au long du TD) ;"
+
+msgid "**JSON**: enter the parameters as a ``.json`` file (expert mode); the generated file can be downloaded with *Download input*;"
+msgstr "**JSON** : saisir les paramètres sous forme de fichier ``.json`` (mode expert) ; le fichier généré peut être téléchargé avec *Download input* ;"
+
+msgid "**Preview**: 3D preview of the volume, sources and detectors; the results are downloaded from this tab after the simulation;"
+msgstr "**Preview** : prévisualisation 3D du volume, des sources et des détecteurs ; les résultats se téléchargent depuis cet onglet après la simulation ;"
+
+msgid "**Run**: launch the simulation on the remote server;"
+msgstr "**Run** : lancer la simulation sur le serveur distant ;"
+
+msgid "**Share** and **Link**: share a configuration;"
+msgstr "**Share** et **Link** : partager une configuration ;"
+
+msgid "**Schema**: edit the volume from a ``.json`` file (expert mode);"
+msgstr "**Schema** : modifier le volume à partir d'un fichier ``.json`` (mode expert) ;"
+
+msgid "**Reset**: restore the default settings;"
+msgstr "**Reset** : rétablir les paramètres par défaut ;"
+
+msgid "**Options**: change how the parameters are entered."
+msgstr "**Options** : changer le mode de saisie des paramètres."
+
+msgid "Preliminary steps:"
+msgstr "Étapes préliminaires :"
+
+msgid "In the **Options** tab, select \"Show optional properties (with checkbox)\"."
+msgstr "Dans l'onglet **Options**, choisissez « Show optional properties (with checkbox) »."
+
+msgid "Download the JSONLab toolbox: https://github.com/fangq/jsonlab/archive/refs/heads/master.zip"
+msgstr "Téléchargez la boîte à outils JSONLab : https://github.com/fangq/jsonlab/archive/refs/heads/master.zip"
+
+msgid "In your personal space, create a folder ``TD_MonteCarlo``."
+msgstr "Dans votre espace personnel, créez un dossier ``TD_MonteCarlo``."
+
+msgid "Unzip the archive into this folder: a ``jsonlab`` folder should appear."
+msgstr "Décompressez l'archive dans ce dossier : un dossier ``jsonlab`` doit apparaître."
+
+msgid "Processing the results"
+msgstr "Traitement des résultats"
+
+msgid "Launch MATLAB, with ``TD_MonteCarlo`` as the current folder."
+msgstr "Lancez MATLAB, avec ``TD_MonteCarlo`` comme dossier courant."
+
+msgid "Create a ``main.m`` file starting with:"
+msgstr "Créez un fichier ``main.m`` qui commence par :"
+
+msgid "A ``.json`` file is loaded with:"
+msgstr "Un fichier ``.json`` se charge avec :"
+
+msgid "2. Simple simulation (layer)"
+msgstr "2. Simulation simple (couche)"
+
+msgid "In MCX Cloud, the **Create** tab has five sub-tabs: Shapes, Session, Forward, Optode, Domain."
+msgstr "Dans MCX Cloud, l'onglet **Create** comporte cinq sous-onglets : Shapes, Session, Forward, Optode, Domain."
+
+msgid "Domain"
+msgstr ""
+
+msgid "Size of the enclosing volume (a rectangular box), by default 60 × 60 × 60 voxels. The Cloud version is limited to 300 × 300 × 300. Check *Voxel Size* to set the size of a voxel side in mm (1 mm by default). Keep the origin at [0, 0, 0]."
+msgstr "Taille du volume englobant (un parallélépipède rectangle), par défaut 60 × 60 × 60 voxels. La version Cloud est limitée à 300 × 300 × 300. Cochez *Voxel Size* pour fixer la taille du côté d'un voxel en mm (1 mm par défaut). Gardez l'origine en [0, 0, 0]."
+
+msgid "Shapes"
+msgstr ""
+
+msgid "Simple volume shapes that build the geometry. Here, a homogeneous medium: keep the default grid and set its size to that of the domain. The *Tag* field associates the shape with a set of optical properties (here, 1). Look at the examples *skinvessel* (cylindrical vessel) and *sphshells* (layers with a small sphere) in the Browse tab to see how several shapes are declared."
+msgstr "Formes volumiques simples qui construisent la géométrie. Ici, un milieu homogène : gardez la grille par défaut et donnez-lui la taille du domaine. Le champ *Tag* associe la forme à un jeu de propriétés optiques (ici, 1). Regardez les exemples *skinvessel* (vaisseau cylindrique) et *sphshells* (couches avec une petite sphère) dans l'onglet Browse pour voir comment déclarer plusieurs formes."
+
+msgid "Media"
+msgstr ""
+
+msgid "At the bottom of the Domain tab. Each row gives the four optical properties of a medium: absorption, scattering, anisotropy and refractive index. The first row is the surrounding medium (*background*), often air (:math:`\\mu_a = 0`, :math:`\\mu_s = 0`, :math:`g = 1`, :math:`n = 1`). The medium of tag 1 is therefore described on the second row."
+msgstr "En bas de l'onglet Domain. Chaque ligne donne les quatre propriétés optiques d'un milieu : absorption, diffusion, anisotropie et indice de réfraction. La première ligne est le milieu environnant (*background*), souvent l'air (:math:`\\mu_a = 0`, :math:`\\mu_s = 0`, :math:`g = 1`, :math:`n = 1`). Le milieu de tag 1 est donc décrit sur la deuxième ligne."
+
+msgid "Optode"
+msgstr ""
+
+msgid "Type of source: here a directional point source (*pencil*), with a position (X, Y, Z) and a direction. Detectors can also be defined; the parameters of the photons that reach them are recorded."
+msgstr "Type de source : ici une source ponctuelle directionnelle (*pencil*), avec une position (X, Y, Z) et une direction. On peut aussi définir des détecteurs ; les paramètres des photons qui les atteignent sont enregistrés."
+
+msgid "Forward"
+msgstr ""
+
+msgid "MCX simulates time-resolved photon migration: set the start time, the end time and the time gate width (in seconds). The total simulated time must be long enough for the simulation to be valid."
+msgstr "MCX simule la migration résolue en temps des photons : fixez le temps de début, le temps de fin et la largeur de la porte temporelle (en secondes). La durée totale simulée doit être suffisante pour que la simulation soit valide."
+
+msgid "Session"
+msgstr ""
+
+msgid "Number of photons, physical effects taken into account (reflection at interfaces, specular reflection, etc.) and outputs (fluence, detected photons, file format, data type)."
+msgstr "Nombre de photons, effets physiques pris en compte (réflexion aux interfaces, réflexion spéculaire, etc.) et sorties (fluence, photons détectés, format de fichier, type de données)."
+
+msgid "Many other options are documented on the MCXLAB page of the MCX wiki."
+msgstr "De nombreuses autres options sont documentées sur la page MCXLAB du wiki de MCX."
+
+msgid "3. Point spread function of the skin"
+msgstr "3. Réponse impulsionnelle spatiale de la peau"
+
+msgid "The **point spread function** (PSF) is the response of an imaging system to a point source. We look for the PSF of the skin at 555 nm by Monte Carlo simulation. The skin is modelled as a homogeneous medium with :math:`g = 0`, :math:`n = 1.45`, :math:`\\mu_a = 0.03374` mm⁻¹ and :math:`\\mu_s = 4.66811` mm⁻¹."
+msgstr "La **fonction d'étalement du point** (PSF) est la réponse d'un système d'imagerie à une source ponctuelle. On cherche la PSF de la peau à 555 nm par simulation Monte Carlo. La peau est modélisée par un milieu homogène avec :math:`g = 0`, :math:`n = 1.45`, :math:`\\mu_a = 0.03374` mm⁻¹ et :math:`\\mu_s = 4.66811` mm⁻¹."
+
+msgid "a. Result processing code"
+msgstr "a. Code de traitement des résultats"
+
+msgid "Enter the parameters in MCX Cloud."
+msgstr "Saisissez les paramètres dans MCX Cloud."
+
+msgid "In the **Session** tab: *Save Fluence* = true, *Do normalization* = true, *Do reflection* = true, *Do specular reflection* = true, *Output file format* = mc2, *Output data type* = f (fluence)."
+msgstr "Dans l'onglet **Session** : *Save Fluence* = true, *Do normalization* = true, *Do reflection* = true, *Do specular reflection* = true, *Output file format* = mc2, *Output data type* = f (fluence)."
+
+msgid "Run the simulation (**Run** tab)."
+msgstr "Lancez la simulation (onglet **Run**)."
+
+msgid "Download the results (*Download output* in the **Preview** tab)."
+msgstr "Téléchargez les résultats (*Download output* dans l'onglet **Preview**)."
+
+msgid "Load the downloaded ``.json`` file in MATLAB and display the fluence."
+msgstr "Chargez le fichier ``.json`` téléchargé dans MATLAB et affichez la fluence."
+
+msgid "b. Influence of the number of photons"
+msgstr "b. Influence du nombre de photons"
+
+msgid "Use a simulation time long enough (see c)."
+msgstr "Utilisez une durée de simulation suffisante (voir c)."
+
+msgid "Number of photons"
+msgstr "Nombre de photons"
+
+msgid "10²"
+msgstr ""
+
+msgid "10³"
+msgstr ""
+
+msgid "10⁵"
+msgstr ""
+
+msgid "10⁶"
+msgstr ""
+
+msgid "10⁸"
+msgstr ""
+
+msgid "Run 10 simulations for each number of photons."
+msgstr "Réalisez 10 simulations pour chaque nombre de photons."
+
+msgid "Compute the mean and the standard deviation of the fluence over the 10 simulations of each case."
+msgstr "Calculez la moyenne et l'écart type de la fluence sur les 10 simulations de chaque cas."
+
+msgid "Plot the mean and the standard deviation as functions of the number of photons. What do you conclude?"
+msgstr "Tracez la moyenne et l'écart type en fonction du nombre de photons. Que concluez-vous ?"
+
+msgid "c. Influence of the simulation time"
+msgstr "c. Influence de la durée de simulation"
+
+msgid "Simulation time *T* (s)"
+msgstr "Durée de simulation *T* (s)"
+
+msgid "10⁻¹²"
+msgstr ""
+
+msgid "10⁻¹¹"
+msgstr ""
+
+msgid "10⁻¹⁰"
+msgstr ""
+
+msgid "10⁻⁹"
+msgstr ""
+
+msgid "10⁻⁸"
+msgstr ""
+
+msgid "10⁻⁷"
+msgstr ""
+
+msgid "What do you observe on the fluence? Why?"
+msgstr "Qu'observez-vous sur la fluence ? Pourquoi ?"
+
+msgid "What is the shortest simulation time to use? Check that it is of the order of :math:`T \\approx d/c`, with :math:`c = 3 \\times 10^8` m/s and :math:`d` the largest distance in the volume (in m)."
+msgstr "Quelle est la plus petite durée de simulation à utiliser ? Vérifiez qu'elle est de l'ordre de :math:`T \\approx d/c`, avec :math:`c = 3 \\times 10^8` m/s et :math:`d` la plus grande distance du volume (en m)."
+
+msgid "d. Influence of the size of the volume"
+msgstr "d. Influence de la taille du volume"
+
+msgid "With a correct number of photons and simulation time, run the simulation for each of the following volumes:"
+msgstr "Avec un nombre de photons et une durée de simulation corrects, réalisez la simulation pour chacun des volumes suivants :"
+
+msgid "300 × 300 × 60 mm³;"
+msgstr "300 × 300 × 60 mm³ ;"
+
+msgid "150 × 150 × 30 mm³;"
+msgstr "150 × 150 × 30 mm³ ;"
+
+msgid "75 × 75 × 15 mm³;"
+msgstr "75 × 75 × 15 mm³ ;"
+
+msgid "30 × 30 × 6 mm³."
+msgstr "30 × 30 × 6 mm³."
+
+msgid "The number of voxels must be an integer (what would half a voxel be?): change the size of a voxel in mm between the simulations."
+msgstr "Le nombre de voxels doit être entier (que serait un demi-voxel ?) : changez la taille d'un voxel en mm d'une simulation à l'autre."
+
+msgid "What do you notice on the last simulation?"
+msgstr "Que remarquez-vous sur la dernière simulation ?"
+
+msgid "What relationship can you deduce between the size of the domain and the mean free path :math:`l_t = 1/(\\mu_a + \\mu_s)`?"
+msgstr "Quelle relation pouvez-vous en déduire entre la taille du domaine et le libre parcours moyen :math:`l_t = 1/(\\mu_a + \\mu_s)` ?"
+
+msgid "e. Influence of the anisotropy"
+msgstr "e. Influence de l'anisotropie"
+
+msgid "Anisotropy factor *g*"
+msgstr "Facteur d'anisotropie *g*"
+
+msgid "0.0"
+msgstr "0,0"
+
+msgid "0.5"
+msgstr "0,5"
+
+msgid "0.8"
+msgstr "0,8"
+
+msgid "Display the fluence volume in log₁₀ scale. What do you notice? Confirm it by plotting the fluence profile as a function of depth."
+msgstr "Affichez le volume de fluence en échelle log₁₀. Que remarquez-vous ? Confirmez-le en traçant le profil de fluence en fonction de la profondeur."
+
+msgid "Run a simulation with :math:`g = -0.8`. What do you notice? Using the plot of the Henyey-Greenstein phase function (see :doc:`../cm/01_radiative_transfer`), what can you conclude about the MCX software?"
+msgstr "Réalisez une simulation avec :math:`g = -0.8`. Que remarquez-vous ? À l'aide du tracé de la fonction de phase de Henyey-Greenstein (voir :doc:`../cm/01_radiative_transfer`), que pouvez-vous conclure sur le logiciel MCX ?"
+
+msgid "References"
+msgstr "Références"
+
+msgid "Q\\. Fang and D. A. Boas, \"Monte Carlo simulation of photon migration in 3D turbid media accelerated by graphics processing units\", *Opt. Express* 17(22), 20178-20190 (2009)."
+msgstr ""
+
+#~ msgid "Q. Fang and D. A. Boas, \"Monte Carlo simulation of photon migration in 3D turbid media accelerated by graphics processing units\", *Opt. Express* 17(22), 20178-20190 (2009)."
+#~ msgstr ""

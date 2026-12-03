@@ -1,0 +1,245 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Séance 1 · Prise en main d'Octave"
+msgstr "Session 1 · Getting started with Octave"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Découvrir l'environnement Octave et ses différentes fenêtres."
+msgstr "Discover the Octave environment and its windows."
+
+msgid "Utiliser les commandes de base : calculs, variables, vecteurs, figures."
+msgstr "Use the basic commands: calculations, variables, vectors, figures."
+
+msgid "Écrire un premier programme (script) bien structuré et commenté."
+msgstr "Write a first well-structured and commented program (script)."
+
+msgid "Lire et caractériser un signal sonore au format ``.wav``."
+msgstr "Read and characterise a sound signal in ``.wav`` format."
+
+msgid "1 · Environnement de travail"
+msgstr "1 · Working environment"
+
+msgid "Connectez-vous sur une station de travail."
+msgstr "Log in to a workstation."
+
+msgid "Démarrez Octave."
+msgstr "Start Octave."
+
+msgid "Repérez le répertoire où stocker vos fichiers."
+msgstr "Find the directory where you will store your files."
+
+msgid "Identifiez les différentes fenêtres de l'environnement Octave. En fin de TP, vous devrez avoir retenu le rôle et l'intérêt de chacune."
+msgstr "Identify the windows of the Octave environment. By the end of the session, you must know the role and the use of each of them."
+
+msgid "2 · Commandes de base"
+msgstr "2 · Basic commands"
+
+msgid "La commande la plus importante est ``help`` : elle vous servira régulièrement. Répondez aux questions suivantes avec Octave."
+msgstr "The most important command is ``help``: you will use it regularly. Answer the following questions with Octave."
+
+msgid "Calculs élémentaires"
+msgstr "Elementary calculations"
+
+msgid "Octave s'utilise d'abord comme une simple calculatrice."
+msgstr "Octave can first be used as a simple calculator."
+
+msgid "Tapez ``help sqrt`` dans la fenêtre de commande. Une telle aide existe pour toutes les fonctions Octave ; une aide en ligne plus complète donne aussi des exemples."
+msgstr "Type ``help sqrt`` in the command window. Such help exists for every Octave function; a more complete online help also gives examples."
+
+msgid "Calculez :math:`\\sqrt{10}` et vérifiez que :math:`\\left(\\sqrt{10}\\right)^2 = 10` (fonction ``sqrt``)."
+msgstr "Compute :math:`\\sqrt{10}` and check that :math:`\\left(\\sqrt{10}\\right)^2 = 10` (function ``sqrt``)."
+
+msgid "Affichez ``j`` et vérifiez que :math:`j^2 = -1` (fonction ``^`` ; ``i`` donne le même résultat)."
+msgstr "Display ``j`` and check that :math:`j^2 = -1` (function ``^``; ``i`` gives the same result)."
+
+msgid "Calculez :math:`\\cos(\\pi/2)`, :math:`\\sin(\\pi/2)` et :math:`\\exp(j\\pi/2)` (constante ``pi``)."
+msgstr "Compute :math:`\\cos(\\pi/2)`, :math:`\\sin(\\pi/2)` and :math:`\\exp(j\\pi/2)` (constant ``pi``)."
+
+msgid "« Nettoyage » de l'environnement"
+msgstr "\"Cleaning\" the environment"
+
+msgid "Effacez toutes les variables créées : ``clear all``."
+msgstr "Clear all the variables created: ``clear all``."
+
+msgid "Effacez l'affichage de la fenêtre de commande : ``clc``."
+msgstr "Clear the display of the command window: ``clc``."
+
+msgid "Fermez les fenêtres de figures : ``close all``."
+msgstr "Close the figure windows: ``close all``."
+
+msgid "Création de variables"
+msgstr "Creating variables"
+
+msgid "Pour créer une variable, il suffit d'écrire ``nom_de_la_variable = valeur``."
+msgstr "To create a variable, simply write ``variable_name = value``."
+
+msgid "Les noms de variables doivent être différents des noms de fonctions Octave."
+msgstr "Variable names must differ from the names of Octave functions."
+
+msgid "Saisissez et exécutez les lignes suivantes, en notant l'effet du ``;`` :"
+msgstr "Type and run the following lines, noting the effect of the ``;``:"
+
+msgid "Calculez :math:`x = (1 + 3i)(2 + 2i)(3 + i)`."
+msgstr "Compute :math:`x = (1 + 3i)(2 + 2i)(3 + i)`."
+
+msgid "Déduisez-en son module, noté ``mod`` (fonction ``abs``)."
+msgstr "Deduce its modulus, named ``mod`` (function ``abs``)."
+
+msgid "Déduisez-en son argument en degrés, noté ``ang`` (fonction ``angle``)."
+msgstr "Deduce its argument in degrees, named ``ang`` (function ``angle``)."
+
+msgid "Création de vecteurs"
+msgstr "Creating vectors"
+
+msgid "À l'aide de l'espace de travail (*workspace*), identifiez les vecteurs ligne et les vecteurs colonne. Retenez la syntaxe de chaque cas."
+msgstr "Using the workspace, identify the row vectors and the column vectors. Remember the syntax of each case."
+
+msgid "3 · Programmes Octave"
+msgstr "3 · Octave programs"
+
+msgid "Plutôt que de saisir les commandes une à une dans la fenêtre de commande, on les écrit dans un fichier texte d'extension ``.m``, appelé *script*, qu'Octave exécute."
+msgstr "Rather than typing the commands one by one in the command window, they are written in a text file with the ``.m`` extension, called a *script*, which Octave runs."
+
+msgid "Un premier exemple"
+msgstr "A first example"
+
+msgid "Le programme ci-dessous est correctement écrit : inspirez-vous de sa forme, avec ses nombreux commentaires et la séparation en parties. Sans le recopier ni l'exécuter, en le lisant seulement, déduisez-en les différentes fonctions réalisées."
+msgstr "The program below is correctly written: take inspiration from its form, with its many comments and its division into parts. Without copying or running it, only by reading it, deduce the tasks it performs."
+
+msgid "Premier programme et vecteurs"
+msgstr "First program and vectors"
+
+msgid "Créez un script ``TP1question3b.m`` et repérez le répertoire où il est créé. Le programme s'y écrit sous forme de lignes de code, exécutées séquentiellement (de haut en bas, de gauche à droite)."
+msgstr "Create a script ``TP1question3b.m`` and find the directory where it is created. The program is written in it as lines of code, run sequentially (from top to bottom, from left to right)."
+
+msgid "Exécutez le programme à tout moment pour vérifier qu'il fonctionne comme prévu : complétez-le en le testant au fur et à mesure."
+msgstr "Run the program at any time to check that it works as expected: complete it while testing it step by step."
+
+msgid "Les erreurs de syntaxe sont signalées dans la fenêtre de commande : vérifiez-la après chaque exécution."
+msgstr "Syntax errors are reported in the command window: check it after each run."
+
+msgid "Le cas échéant, corrigez les erreurs et relancez le programme."
+msgstr "If needed, fix the errors and run the program again."
+
+msgid "Écrivez les instructions qui répondent aux questions suivantes, en commençant par « nettoyer » l'environnement."
+msgstr "Write the instructions that answer the following questions, starting by \"cleaning\" the environment."
+
+msgid "*Calculs avec les vecteurs*"
+msgstr "*Calculations with vectors*"
+
+msgid "Construisez le vecteur ligne ``v`` des nombres entiers pairs de 1 à 20 (opérateur ``:``)."
+msgstr "Build the row vector ``v`` of the even integers from 1 to 20 (operator ``:``)."
+
+msgid "Utilisez ``v`` pour calculer la racine carrée des nombres pairs de 1 à 20."
+msgstr "Use ``v`` to compute the square root of the even numbers from 1 to 20."
+
+msgid "Ajoutez 1 à chaque élément de ``v`` et enregistrez le résultat dans un vecteur ``w``."
+msgstr "Add 1 to each element of ``v`` and store the result in a vector ``w``."
+
+msgid "Calculez le vecteur ``u`` des éléments de ``v`` au carré (opérateur ``.^``)."
+msgstr "Compute the vector ``u`` of the squared elements of ``v`` (operator ``.^``)."
+
+msgid "Calculez le vecteur ``prod`` des éléments de ``v`` et de ``w`` multipliés terme à terme (opérateur ``.*``)."
+msgstr "Compute the vector ``prod`` of the elements of ``v`` and ``w`` multiplied element-wise (operator ``.*``)."
+
+msgid "Vérifiez les résultats au fur et à mesure, notamment avec l'espace de travail : un double-clic sur une variable l'affiche."
+msgstr "Check the results as you go, in particular with the workspace: double-clicking on a variable displays it."
+
+msgid "*Vecteur ligne et vecteur colonne*"
+msgstr "*Row vector and column vector*"
+
+msgid "Transformez le vecteur ligne ``v`` en vecteur colonne (opérateur ``.'``)."
+msgstr "Turn the row vector ``v`` into a column vector (operator ``.'``)."
+
+msgid "L'opérateur ``'`` (sans le point) fait la même opération en conjuguant les valeurs complexes. Pour le vérifier, créez le vecteur colonne ``A`` de valeurs :math:`1 + i`, :math:`5`, :math:`3 - i`, puis calculez et comparez ``B = A'`` et ``C = A.'``."
+msgstr "The operator ``'`` (without the dot) does the same while conjugating complex values. To check it, create the column vector ``A`` of values :math:`1 + i`, :math:`5`, :math:`3 - i`, then compute and compare ``B = A'`` and ``C = A.'``."
+
+msgid "*Affichage graphique*"
+msgstr "*Graphical display*"
+
+msgid "Tracez le vecteur ``v`` (fonction ``plot``). Remarquez l'abscisse par défaut."
+msgstr "Plot the vector ``v`` (function ``plot``). Note the default x-axis."
+
+msgid "Dans une autre figure (fonction ``figure``), tracez ``w`` (ordonnée) en fonction de ``v`` (abscisse)."
+msgstr "In another figure (function ``figure``), plot ``w`` (y-axis) as a function of ``v`` (x-axis)."
+
+msgid "Ajoutez un titre et la signification de l'abscisse et de l'ordonnée (fonctions ``title``, ``xlabel``, ``ylabel``)."
+msgstr "Add a title and the meaning of the x-axis and of the y-axis (functions ``title``, ``xlabel``, ``ylabel``)."
+
+msgid "Dans une autre figure, tracez ``w`` et ``u`` en fonction de ``v`` : distinguez les courbes par deux couleurs, affichez un symbole sur chaque point et ajoutez la légende (fonction ``legend``)."
+msgstr "In another figure, plot ``w`` and ``u`` as functions of ``v``: distinguish the curves by two colours, display a marker on each point and add the legend (function ``legend``)."
+
+msgid "4 · Lecture et caractérisation d'un signal sonore ``.wav``"
+msgstr "4 · Reading and characterising a ``.wav`` sound signal"
+
+msgid "Créez un nouveau script et placez le fichier ``song335.wav`` dans le même répertoire de travail. Écrivez un programme qui :"
+msgstr "Create a new script and put the file ``song335.wav`` in the same working directory. Write a program that:"
+
+msgid "nettoie l'environnement de travail ;"
+msgstr "cleans the working environment;"
+
+msgid "à l'aide des commandes ``audioread`` et ``audioinfo`` :"
+msgstr "using the commands ``audioread`` and ``audioinfo``:"
+
+msgid "génère le vecteur :math:`s` des valeurs du signal enregistré ;"
+msgstr "generates the vector :math:`s` of the values of the recorded signal;"
+
+msgid "indique s'il s'agit d'un vecteur ligne ou colonne ;"
+msgstr "states whether it is a row or a column vector;"
+
+msgid "donne la fréquence d'échantillonnage :math:`F_e` ;"
+msgstr "gives the sampling frequency :math:`F_e`;"
+
+msgid "donne la période d'échantillonnage :math:`T_e` ;"
+msgstr "gives the sampling period :math:`T_e`;"
+
+msgid "donne le nombre de bits de quantification :math:`N_q` ;"
+msgstr "gives the number of quantisation bits :math:`N_q`;"
+
+msgid "donne le nombre total de points :math:`N` ;"
+msgstr "gives the total number of points :math:`N`;"
+
+msgid "donne la durée :math:`D` du signal."
+msgstr "gives the duration :math:`D` of the signal."
+
+msgid "Aide : lire un fichier ``.wav``"
+msgstr "Help: reading a ``.wav`` file"
+
+msgid "Pour un fichier ``nom_fichier.wav``, ``audioread`` donne le vecteur des valeurs ``x`` et la fréquence d'échantillonnage ``FS`` :"
+msgstr "For a file ``file_name.wav``, ``audioread`` gives the vector of values ``x`` and the sampling frequency ``FS``:"
+
+msgid "``audioinfo`` donne d'autres informations :"
+msgstr "``audioinfo`` gives other information:"
+
+msgid "Consultez l'aide d'Octave pour plus de détails."
+msgstr "See the Octave help for more details."
+
+msgid "Complétez (et exécutez) le programme au fur et à mesure :"
+msgstr "Complete (and run) the program step by step:"
+
+msgid "Représentez :math:`s` en fonction du temps :math:`t`, sur une figure avec un titre, en indiquant que l'abscisse est le temps."
+msgstr "Plot :math:`s` as a function of time :math:`t`, in a figure with a title, stating that the x-axis is time."
+
+msgid "D'après cette représentation, que pouvez-vous dire du signal ``song335`` ?"
+msgstr "From this plot, what can you say about the signal ``song335``?"
+
+msgid "Pour aller plus loin"
+msgstr "Going further"
+
+msgid "Extrayez de :math:`s` un signal ``s2``, égal à :math:`s` pendant les deux premières secondes."
+msgstr "Extract from :math:`s` a signal ``s2``, equal to :math:`s` during the first two seconds."
+
+msgid "Extrayez de :math:`s` un signal ``s3`` de 1000 échantillons, à partir de l'échantillon 10."
+msgstr "Extract from :math:`s` a signal ``s3`` of 1000 samples, starting at sample 10."
+
+msgid "Représentez :math:`s`, ``s2`` et ``s3`` en fonction du temps, chacun dans un graphe, les trois graphes sur une même figure (fonction ``subplot``)."
+msgstr "Plot :math:`s`, ``s2`` and ``s3`` as functions of time, each in its own graph, the three graphs in the same figure (function ``subplot``)."

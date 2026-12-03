@@ -1,0 +1,77 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Séance 2 · Génération de signaux, convolution et corrélation"
+msgstr "Session 2 · Signal generation, convolution and correlation"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Générer sous Octave un signal de caractéristiques données (plutôt que de lire un fichier ``.wav`` comme en séance 1)."
+msgstr "Generate with Octave a signal with given characteristics (rather than reading a ``.wav`` file as in session 1)."
+
+msgid "Étudier la convolution et la corrélation à l'aide de deux programmes fournis."
+msgstr "Study convolution and correlation with two programs provided."
+
+msgid "1 · Génération d'un signal et représentation temporelle"
+msgstr "1 · Signal generation and time representation"
+
+msgid "Créez un script ``TP1.m`` et repérez le répertoire où il est créé. En suivant les recommandations de la séance 1, écrivez un programme qui :"
+msgstr "Create a script ``TP1.m`` and find the directory where it is created. Following the recommendations of session 1, write a program that:"
+
+msgid "nettoie l'environnement de travail ;"
+msgstr "cleans the working environment;"
+
+msgid "crée un vecteur de 1024 points contenant un signal sinusoïdal de fréquence 100 Hz échantillonné à 1000 Hz ;"
+msgstr "creates a 1024-point vector containing a 100 Hz sine signal sampled at 1000 Hz;"
+
+msgid "affiche ce signal en fonction du numéro des points ;"
+msgstr "displays this signal as a function of the sample number;"
+
+msgid "affiche ce signal en fonction du temps en secondes, avec un titre et une légende sur chaque axe."
+msgstr "displays this signal as a function of time in seconds, with a title and a label on each axis."
+
+msgid "Exécutez le programme et vérifiez qu'aucune erreur de syntaxe n'est signalée dans la fenêtre de commande. S'il y en a une, corrigez-la et relancez ; sinon, créez-en une volontairement et observez le message affiché."
+msgstr "Run the program and check that no syntax error is reported in the command window. If there is one, fix it and run again; otherwise, introduce one on purpose and look at the message displayed."
+
+msgid "Modifiez la fréquence du signal sinusoïdal et observez le résultat."
+msgstr "Change the frequency of the sine signal and observe the result."
+
+msgid "2 · Convolution"
+msgstr "2 · Convolution"
+
+msgid "Récupérez les scripts ``audio_conv.m`` et ``audio_corr.m`` distribués pour le cours (cette partie se fait sous MATLAB)."
+msgstr "Get the scripts ``audio_conv.m`` and ``audio_corr.m`` distributed for the course (this part is done with MATLAB)."
+
+msgid "Lancez ``audio_conv.m``."
+msgstr "Run ``audio_conv.m``."
+
+msgid "Essayez différentes combinaisons de signaux et retrouvez (comprenez) le principe du calcul de la convolution, ici décomposé et illustré."
+msgstr "Try different combinations of signals and work out (understand) the principle of the computation of the convolution, broken down and illustrated here."
+
+msgid "Supposez que :math:`y` est la réponse impulsionnelle d'un filtre :"
+msgstr "Assume that :math:`y` is the impulse response of a filter:"
+
+msgid "observez le résultat de la convolution pour les deux sinus ; quel type de filtre est appliqué ?"
+msgstr "observe the result of the convolution for the two sines; which type of filter is applied?"
+
+msgid "quelle est la transformée de Fourier d'un sinus cardinal ? Déduisez-en la réponse en fréquence du filtre. Est-ce cohérent avec le résultat précédent ?"
+msgstr "what is the Fourier transform of a cardinal sine? Deduce the frequency response of the filter. Is it consistent with the previous result?"
+
+msgid "appliquez en entrée un Dirac. Quel signal obtenez-vous en sortie ?"
+msgstr "apply a Dirac impulse at the input. Which signal do you get at the output?"
+
+msgid "3 · Corrélation"
+msgstr "3 · Correlation"
+
+msgid "Lancez ``audio_corr.m``."
+msgstr "Run ``audio_corr.m``."
+
+msgid "Essayez différentes combinaisons de signaux et retrouvez (comprenez) des résultats connus."
+msgstr "Try different combinations of signals and recover (understand) known results."

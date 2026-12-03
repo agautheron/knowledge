@@ -1,0 +1,155 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Lecture 4 · Monte Carlo simulations: main concepts"
+msgstr "Cours 4 · Simulations Monte Carlo : concepts principaux"
+
+msgid "Learning objectives"
+msgstr "Objectifs"
+
+msgid "Describe the general pattern of a Monte Carlo method."
+msgstr "Décrire le schéma général d'une méthode de Monte Carlo."
+
+msgid "Estimate the statistical uncertainty of a Monte Carlo result."
+msgstr "Estimer l'incertitude statistique d'un résultat Monte Carlo."
+
+msgid "Explain how Monte Carlo methods simulate photon transport and why they serve as a reference."
+msgstr "Expliquer comment les méthodes de Monte Carlo simulent le transport de photons et pourquoi elles servent de référence."
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "**Monte Carlo** methods are a broad class of computational algorithms that rely on repeated random sampling to obtain numerical results. An early variant was devised in the 18th century to solve **Buffon's needle** problem."
+msgstr "Les méthodes de **Monte Carlo** forment une vaste famille d'algorithmes qui obtiennent des résultats numériques par des tirages aléatoires répétés. Une première variante a été imaginée au XVIIIe siècle pour résoudre le problème de l'**aiguille de Buffon**."
+
+msgid "Monte Carlo methods vary, but they tend to follow the same pattern:"
+msgstr "Les méthodes de Monte Carlo sont variées, mais suivent en général le même schéma :"
+
+msgid "define a domain of possible inputs;"
+msgstr "définir un domaine d'entrées possibles ;"
+
+msgid "generate inputs randomly from a probability distribution over the domain;"
+msgstr "générer des entrées aléatoires selon une loi de probabilité sur ce domaine ;"
+
+msgid "perform a deterministic computation on the inputs;"
+msgstr "effectuer un calcul déterministe sur ces entrées ;"
+
+msgid "aggregate the results."
+msgstr "agréger les résultats."
+
+msgid "Example: estimating π"
+msgstr "Exemple : estimer π"
+
+msgid "Draw a square and inscribe a quarter disc of radius 1 in it."
+msgstr "Tracer un carré et y inscrire un quart de disque de rayon 1."
+
+msgid "Scatter :math:`N` points uniformly over the square."
+msgstr "Répartir uniformément :math:`N` points dans le carré."
+
+msgid "Count the points inside the quarter disc, i.e. at a distance less than 1 from the origin."
+msgstr "Compter les points situés dans le quart de disque, c'est-à-dire à une distance inférieure à 1 de l'origine."
+
+msgid "The ratio of this count to :math:`N` estimates the ratio of the two areas, :math:`\\pi/4`. Multiply it by 4 to estimate :math:`\\pi`."
+msgstr "Le rapport de ce nombre à :math:`N` estime le rapport des deux aires, :math:`\\pi/4`. Le multiplier par 4 donne une estimation de :math:`\\pi`."
+
+msgid "Monte Carlo estimation of :math:`\\pi`. Left: 2000 random points, inside (blue) and outside (red) the quarter disc. Right: estimates for 5 independent runs as a function of the number of points; the dashed lines show one standard deviation."
+msgstr "Estimation de :math:`\\pi` par Monte Carlo. À gauche : 2000 points aléatoires, à l'intérieur (bleu) et à l'extérieur (rouge) du quart de disque. À droite : estimations pour 5 tirages indépendants en fonction du nombre de points ; les tirets indiquent un écart type."
+
+msgid "Two remarks:"
+msgstr "Deux remarques :"
+
+msgid "if the points are **not uniformly distributed**, the approximation is poor;"
+msgstr "si les points ne sont **pas répartis uniformément**, l'approximation est mauvaise ;"
+
+msgid "the approximation improves as **more points** are placed. Each point is a Bernoulli trial of probability :math:`\\pi/4`, so the standard deviation of the estimate decreases as :math:`1/\\sqrt{N}`. Gaining one digit of precision costs 100 times more points."
+msgstr "l'approximation s'améliore avec **plus de points**. Chaque point est une épreuve de Bernoulli de probabilité :math:`\\pi/4` : l'écart type de l'estimation décroît donc comme :math:`1/\\sqrt{N}`. Gagner un chiffre de précision coûte 100 fois plus de points."
+
+msgid "Use in photon transport"
+msgstr "Utilisation pour le transport de photons"
+
+msgid "In photon transport, the local rules of propagation are expressed as probability distributions:"
+msgstr "Pour le transport de photons, les règles locales de propagation s'expriment par des lois de probabilité :"
+
+msgid "the **step size** between two interactions follows an exponential law of parameter :math:`\\mu_t = \\mu_a + \\mu_s` (Beer-Lambert law);"
+msgstr "le **pas** entre deux interactions suit une loi exponentielle de paramètre :math:`\\mu_t = \\mu_a + \\mu_s` (loi de Beer-Lambert) ;"
+
+msgid "the **deflection angle** at each scattering event follows the phase function (for example Henyey-Greenstein);"
+msgstr "l'**angle de déviation** à chaque diffusion suit la fonction de phase (par exemple Henyey-Greenstein) ;"
+
+msgid "the azimuthal angle is uniform;"
+msgstr "l'angle azimutal est uniforme ;"
+
+msgid "at an interface, the photon is reflected or transmitted with the Fresnel probabilities."
+msgstr "à une interface, le photon est réfléchi ou transmis avec les probabilités de Fresnel."
+
+msgid "The photons (or photon packets, which lose a fraction of their weight at each interaction to account for absorption) are followed one by one, and the quantities of interest are accumulated: fluence, reflectance, transmittance, time of flight, path length, etc."
+msgstr "Les photons (ou paquets de photons, qui perdent une fraction de leur poids à chaque interaction pour rendre compte de l'absorption) sont suivis un par un, et les grandeurs d'intérêt sont accumulées : fluence, réflectance, transmittance, temps de vol, longueur de trajet, etc."
+
+msgid "Monte Carlo simulation is used in many fields: biomedical imaging, radiation therapy, photodynamic therapy, material appearance, etc. Its advantages:"
+msgstr "La simulation Monte Carlo est utilisée dans de nombreux domaines : imagerie biomédicale, radiothérapie, thérapie photodynamique, apparence des matériaux, etc. Ses avantages :"
+
+msgid "it solves the RTE **without approximation** and remains accurate in complex geometries (layers, inclusions, vessels);"
+msgstr "elle résout l'ETR **sans approximation** et reste précise dans les géométries complexes (couches, inclusions, vaisseaux) ;"
+
+msgid "it gives access to **several physical quantities at the same time**."
+msgstr "elle donne accès à **plusieurs grandeurs physiques en même temps**."
+
+msgid "Its drawback is the computation time: the method is statistical, so a precise result needs many photons. GPU implementations such as MCX reduce this time by several orders of magnitude. Monte Carlo simulations are therefore the usual **reference** to validate deterministic methods (see :doc:`03_internal_reflections`)."
+msgstr "Son inconvénient est le temps de calcul : la méthode est statistique, un résultat précis demande donc beaucoup de photons. Les implémentations sur GPU comme MCX réduisent ce temps de plusieurs ordres de grandeur. Les simulations Monte Carlo sont donc la **référence** habituelle pour valider les méthodes déterministes (voir :doc:`03_internal_reflections`)."
+
+msgid "The algorithm (sampling by inversion, photon weight, Russian roulette) and a step-by-step implementation are given in the lecture :doc:`../../biomedical_optics/cm/05_monte_carlo` of the :doc:`../../biomedical_optics/index` course."
+msgstr "L'algorithme (échantillonnage par inversion, poids du photon, roulette russe) et une implémentation pas à pas sont donnés dans le cours :doc:`../../biomedical_optics/cm/05_monte_carlo` du module :doc:`../../biomedical_optics/index`."
+
+msgid "Going further"
+msgstr "Pour aller plus loin"
+
+msgid "General concepts:"
+msgstr "Concepts généraux :"
+
+msgid "Application to light transport in tissue:"
+msgstr "Application au transport de la lumière dans les tissus :"
+
+msgid "To take away"
+msgstr "À retenir"
+
+msgid "Validating a code takes about ten times longer than writing it."
+msgstr "Valider un code prend environ dix fois plus de temps que l'écrire."
+
+msgid "Be aware of the hyper-parameters (number of photons, simulation time, size of the domain) and of the assumptions of the models."
+msgstr "Méfiez-vous des hyperparamètres (nombre de photons, durée de simulation, taille du domaine) et des hypothèses des modèles."
+
+msgid "W\\. L. Dunn and J. K. Shultis, *Exploring Monte Carlo Methods*, Elsevier, 2011."
+msgstr ""
+
+msgid "E\\. D. Cashwell and C. J. Everett, *A Practical Manual on the Monte Carlo Method for Random Walk Problems*, Pergamon Press, 1959."
+msgstr ""
+
+msgid "B\\. C. Wilson and G. Adam, \"A Monte Carlo model for the absorption and flux distributions of light in tissue\", *Med. Phys.* 10, 824-830 (1983)."
+msgstr ""
+
+msgid "L\\. Wang, S. L. Jacques and L. Zheng, \"MCML - Monte Carlo modeling of light transport in multi-layered tissues\", *Comput. Methods Programs Biomed.* 47, 131-146 (1995)."
+msgstr ""
+
+msgid "Q\\. Fang and D. A. Boas, \"Monte Carlo simulation of photon migration in 3D turbid media accelerated by graphics processing units\", *Opt. Express* 17, 20178-20190 (2009)."
+msgstr ""
+
+#~ msgid "W. L. Dunn and J. K. Shultis, *Exploring Monte Carlo Methods*, Elsevier, 2011."
+#~ msgstr ""
+
+#~ msgid "E. D. Cashwell and C. J. Everett, *A Practical Manual on the Monte Carlo Method for Random Walk Problems*, Pergamon Press, 1959."
+#~ msgstr ""
+
+#~ msgid "B. C. Wilson and G. Adam, \"A Monte Carlo model for the absorption and flux distributions of light in tissue\", *Med. Phys.* 10, 824-830 (1983)."
+#~ msgstr ""
+
+#~ msgid "L. Wang, S. L. Jacques and L. Zheng, \"MCML - Monte Carlo modeling of light transport in multi-layered tissues\", *Comput. Methods Programs Biomed.* 47, 131-146 (1995)."
+#~ msgstr ""
+
+#~ msgid "Q. Fang and D. A. Boas, \"Monte Carlo simulation of photon migration in 3D turbid media accelerated by graphics processing units\", *Opt. Express* 17, 20178-20190 (2009)."
+#~ msgstr ""

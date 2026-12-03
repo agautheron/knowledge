@@ -5,13 +5,39 @@ Knowledge Hub
 
 .. toctree::
    :hidden:
-   :caption: Cours disponibles
 
    Accueil <self>
+
+.. toctree::
+   :hidden:
+   :caption: Université Claude Bernard Lyon 1 · Master Ingénierie de la santé
+
    biomedical_optics/index
-   transfert_radiatif/index
+
+.. toctree::
+   :hidden:
+   :caption: Polytech Lyon
+
    capteurs_instrumentation/index
+
+.. toctree::
+   :hidden:
+   :caption: ISTR Lyon
+
    electronique_numerique/index
+   traitement_signal/index
+
+.. toctree::
+   :hidden:
+   :caption: Institut d'Optique Graduate School
+
+   light_scattering/index
+
+.. toctree::
+   :hidden:
+   :caption: Notes de cours
+
+   transfert_radiatif/index
 
 .. toctree::
    :hidden:
@@ -29,6 +55,8 @@ Knowledge Hub
 .. only:: lang_fr
 
    .. raw:: html
+
+      <h2 class="course-group__title">Université Claude Bernard Lyon 1 · Master Ingénierie de la santé</h2>
 
       <div class="course-grid">
 
@@ -52,26 +80,11 @@ Knowledge Hub
           </div>
         </a>
 
-        <a class="course-card" href="transfert_radiatif/index.html">
-          <div class="course-card__header course-card__header--rt">
-            <span class="course-card__badge">Physique</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Radiative Transfer</h2>
-            <p class="course-card__desc">
-              Équation du transfert radiatif et ses méthodes de résolution
-              dans les tissus : approximation de la diffusion et ordonnées
-              discrètes, sans puis avec fluorescence. Disponible en
-              français et en anglais.
-            </p>
-            <ul class="course-card__topics">
-              <li>Fondements : ETR et couple d'ETR de fluorescence</li>
-              <li>Diffusion : dipôles 1D / 2D, méthode de Kienle</li>
-              <li>Résolution exacte : méthode DOM 1D</li>
-            </ul>
-            <span class="course-card__cta">Accéder au cours →</span>
-          </div>
-        </a>
+      </div>
+
+      <h2 class="course-group__title">Polytech Lyon</h2>
+
+      <div class="course-grid">
 
         <a class="course-card" href="capteurs_instrumentation/index.html">
           <div class="course-card__header course-card__header--ci">
@@ -93,6 +106,12 @@ Knowledge Hub
           </div>
         </a>
 
+      </div>
+
+      <h2 class="course-group__title">ISTR Lyon</h2>
+
+      <div class="course-grid">
+
         <a class="course-card" href="electronique_numerique/index.html">
           <div class="course-card__header course-card__header--en">
             <span class="course-card__badge">Électronique</span>
@@ -112,6 +131,83 @@ Knowledge Hub
             <span class="course-card__cta">Accéder au cours →</span>
           </div>
         </a>
+
+        <a class="course-card" href="traitement_signal/index.html">
+          <div class="course-card__header course-card__header--ts">
+            <span class="course-card__badge">Signal</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Traitement du signal</h2>
+            <p class="course-card__desc">
+              ISTR Lyon, diplôme d'État d'audioprothésiste. Travaux pratiques
+              sous Octave et sujets d'examen. Disponible en français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Prise en main d'Octave, signaux audio</li>
+              <li>Convolution, filtrage</li>
+              <li>Échantillonnage, FFT, spectrogramme</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <h2 class="course-group__title">Institut d'Optique Graduate School</h2>
+
+      <div class="course-grid">
+
+        <a class="course-card" href="light_scattering/index.html">
+          <div class="course-card__header course-card__header--ls">
+            <span class="course-card__badge">Optique</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Light Scattering for Material Appearance</h2>
+            <p class="course-card__desc">
+              Institut d'Optique Graduate School, Saint-Étienne. Transfert
+              radiatif et apparence des matériaux. Rédigé en anglais, disponible en français.
+            </p>
+            <ul class="course-card__topics">
+              <li>ETR en géométrie plan-parallèle, fonctions de phase</li>
+              <li>Ordonnées discrètes, réflexions internes</li>
+              <li>Simulations Monte Carlo (MCX)</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <h2 class="course-group__title">Notes de cours</h2>
+
+      <div class="course-grid">
+
+        <a class="course-card" href="transfert_radiatif/index.html">
+          <div class="course-card__header course-card__header--rt">
+            <span class="course-card__badge">Physique</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Radiative Transfer</h2>
+            <p class="course-card__desc">
+              Équation du transfert radiatif et ses méthodes de résolution
+              dans les tissus : approximation de la diffusion et ordonnées
+              discrètes, sans puis avec fluorescence. Disponible en
+              français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Fondements : ETR et couple d'ETR de fluorescence</li>
+              <li>Diffusion : dipôles 1D / 2D, méthode de Kienle</li>
+              <li>Résolution exacte : méthode DOM 1D</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <h2 class="course-group__title">Matériel &amp; Systèmes</h2>
+
+      <div class="course-grid">
 
         <a class="course-card" href="verilog_fpga/index.html">
           <div class="course-card__header course-card__header--fpga">
@@ -159,6 +255,8 @@ Knowledge Hub
 
    .. raw:: html
 
+      <h2 class="course-group__title">Université Claude Bernard Lyon 1 · Master in Health Engineering</h2>
+
       <div class="course-grid">
 
         <a class="course-card" href="biomedical_optics/index.html">
@@ -181,26 +279,11 @@ Knowledge Hub
           </div>
         </a>
 
-        <a class="course-card" href="transfert_radiatif/index.html">
-          <div class="course-card__header course-card__header--rt">
-            <span class="course-card__badge">Physics</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Radiative Transfer</h2>
-            <p class="course-card__desc">
-              The radiative transfer equation and its solution methods in
-              tissues: diffusion approximation and discrete ordinates,
-              without and with fluorescence. Available in English and
-              French.
-            </p>
-            <ul class="course-card__topics">
-              <li>Foundations: RTE and coupled fluorescence RTEs</li>
-              <li>Diffusion: 1D / 2D dipoles, Kienle method</li>
-              <li>Exact solution: 1D DOM method</li>
-            </ul>
-            <span class="course-card__cta">Go to the course →</span>
-          </div>
-        </a>
+      </div>
+
+      <h2 class="course-group__title">Polytech Lyon</h2>
+
+      <div class="course-grid">
 
         <a class="course-card" href="capteurs_instrumentation/index.html">
           <div class="course-card__header course-card__header--ci">
@@ -222,6 +305,12 @@ Knowledge Hub
           </div>
         </a>
 
+      </div>
+
+      <h2 class="course-group__title">ISTR Lyon</h2>
+
+      <div class="course-grid">
+
         <a class="course-card" href="electronique_numerique/index.html">
           <div class="course-card__header course-card__header--en">
             <span class="course-card__badge">Electronics</span>
@@ -241,6 +330,83 @@ Knowledge Hub
             <span class="course-card__cta">Go to the course →</span>
           </div>
         </a>
+
+        <a class="course-card" href="traitement_signal/index.html">
+          <div class="course-card__header course-card__header--ts">
+            <span class="course-card__badge">Signal</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Signal Processing</h2>
+            <p class="course-card__desc">
+              ISTR Lyon, French state diploma of hearing aid specialist. Lab
+              sessions with Octave and exam papers. Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Getting started with Octave, audio signals</li>
+              <li>Convolution, filtering</li>
+              <li>Sampling, FFT, spectrogram</li>
+            </ul>
+            <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <h2 class="course-group__title">Institut d'Optique Graduate School</h2>
+
+      <div class="course-grid">
+
+        <a class="course-card" href="light_scattering/index.html">
+          <div class="course-card__header course-card__header--ls">
+            <span class="course-card__badge">Optics</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Light Scattering for Material Appearance</h2>
+            <p class="course-card__desc">
+              Institut d'Optique Graduate School, Saint-Étienne. Radiative
+              transfer and material appearance. Written in English, available in French.
+            </p>
+            <ul class="course-card__topics">
+              <li>RTE in plane-parallel geometry, phase functions</li>
+              <li>Discrete ordinates, internal reflections</li>
+              <li>Monte Carlo simulations (MCX)</li>
+            </ul>
+            <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <h2 class="course-group__title">Lecture notes</h2>
+
+      <div class="course-grid">
+
+        <a class="course-card" href="transfert_radiatif/index.html">
+          <div class="course-card__header course-card__header--rt">
+            <span class="course-card__badge">Physics</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Radiative Transfer</h2>
+            <p class="course-card__desc">
+              The radiative transfer equation and its solution methods in
+              tissues: diffusion approximation and discrete ordinates,
+              without and with fluorescence. Available in English and
+              French.
+            </p>
+            <ul class="course-card__topics">
+              <li>Foundations: RTE and coupled fluorescence RTEs</li>
+              <li>Diffusion: 1D / 2D dipoles, Kienle method</li>
+              <li>Exact solution: 1D DOM method</li>
+            </ul>
+            <span class="course-card__cta">Go to the course →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <h2 class="course-group__title">Hardware &amp; Systems</h2>
+
+      <div class="course-grid">
 
         <a class="course-card" href="verilog_fpga/index.html">
           <div class="course-card__header course-card__header--fpga">
