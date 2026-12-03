@@ -9,7 +9,8 @@
  *   Transfert Radiatif → bleu-violet  (physique théorique)
  *   Verilog / FPGA     → orange-ambre (électronique numérique)
  *
- * Compatible furo clair et sombre via [data-theme="dark"].
+ * Compatible furo clair et sombre : mode sombre forcé ([data-theme="dark"])
+ * ou mode automatique avec un système en sombre (prefers-color-scheme).
  * ════════════════════════════════════════════════════════════════════════
  */
 
@@ -45,6 +46,23 @@
   --bo-accent:        hsl(var(--bo-hue), 70%, 66%);
   --bo-accent-dark:   hsl(var(--bo-hue), 70%, 80%);
   --bo-bg:            hsl(var(--bo-hue), 25%, 16%);
+}
+
+/* Même palette sombre quand le thème est « auto » et le système en sombre */
+@media (prefers-color-scheme: dark) {
+  body:not([data-theme="light"]) {
+    --rt-accent:        hsl(var(--rt-hue), 70%, 68%);
+    --rt-accent-dark:   hsl(var(--rt-hue), 70%, 80%);
+    --rt-bg:            hsl(var(--rt-hue), 25%, 16%);
+
+    --fpga-accent:      hsl(var(--fpga-hue), 85%, 60%);
+    --fpga-accent-dark: hsl(var(--fpga-hue), 85%, 75%);
+    --fpga-bg:          hsl(var(--fpga-hue), 30%, 15%);
+
+    --bo-accent:        hsl(var(--bo-hue), 70%, 66%);
+    --bo-accent-dark:   hsl(var(--bo-hue), 70%, 80%);
+    --bo-bg:            hsl(var(--bo-hue), 25%, 16%);
+  }
 }
 
 
