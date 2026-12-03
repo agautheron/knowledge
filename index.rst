@@ -9,7 +9,7 @@ Knowledge Hub
 
    Accueil <self>
    biomedical_optics/index
-   Radiative Transfer <transfert_radiatif/index>
+   transfert_radiatif/index
 
 .. toctree::
    :hidden:
