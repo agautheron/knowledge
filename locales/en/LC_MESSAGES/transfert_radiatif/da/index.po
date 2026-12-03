@@ -1,0 +1,71 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "II. Approximation de la diffusion"
+msgstr "II. Diffusion approximation"
+
+msgid "Dans un milieu fortement diffusant (:math:`\\mu_s' \\gg \\mu_a`), loin des sources et des interfaces, l'ETR se réduit à une équation de diffusion pour la fluence. Le chapitre 3 établit cette approximation et ses conditions aux limites. Les chapitres suivants la résolvent pour un milieu semi-infini éclairé par un faisceau collimaté, avec trois méthodes de difficulté croissante, chacune sans puis avec fluorescence."
+msgstr "In a strongly scattering medium (:math:`\\mu_s' \\gg \\mu_a`), far from sources and interfaces, the RTE reduces to a diffusion equation for the fluence. Chapter 3 derives this approximation and its boundary conditions. The following chapters solve it for a semi-infinite medium illuminated by a collimated beam, with three methods of increasing difficulty, each one without and then with fluorescence."
+
+msgid "Méthode"
+msgstr "Method"
+
+msgid "Géométrie"
+msgstr "Geometry"
+
+msgid "Sans fluorescence"
+msgstr "Without fluorescence"
+
+msgid "Avec fluorescence"
+msgstr "With fluorescence"
+
+msgid "Dipôles (images)"
+msgstr "Dipoles (images)"
+
+msgid "1D : plan infini, :math:`\\Phi(z)`"
+msgstr "1D: infinite plane, :math:`\\Phi(z)`"
+
+msgid ":doc:`04_da_1d_dipoles_sans_fluo`"
+msgstr ""
+
+msgid ":doc:`05_da_1d_dipoles_avec_fluo`"
+msgstr ""
+
+msgid "2D : source ponctuelle, :math:`\\Phi(\\rho, z)`"
+msgstr "2D: point source, :math:`\\Phi(\\rho, z)`"
+
+msgid ":doc:`06_da_2d_dipoles_sans_fluo`"
+msgstr ""
+
+msgid ":doc:`07_da_2d_dipoles_avec_fluo`"
+msgstr ""
+
+msgid "Kienle (fréquences spatiales)"
+msgstr "Kienle (spatial frequencies)"
+
+msgid "2D : :math:`\\Phi(\\rho, z)` via Fourier / Hankel"
+msgstr "2D: :math:`\\Phi(\\rho, z)` via Fourier / Hankel"
+
+msgid ":doc:`08_da_2d_kienle_sans_fluo`"
+msgstr ""
+
+msgid ":doc:`09_da_2d_kienle_avec_fluo`"
+msgstr ""
+
+msgid "La **méthode des dipôles** remplace la condition aux limites par une source image. En 1D, elle donne des expressions très simples ; en 2D, elle aboutit aux formules de réflectance résolue spatialement utilisées en pratique."
+msgstr "The **dipole method** replaces the boundary condition by an image source. In 1D, it gives very simple expressions; in 2D, it leads to the spatially resolved reflectance formulas used in practice."
+
+msgid "La **méthode de Kienle** décompose la source en ondes planes transverses. Équivalente aux dipôles pour un milieu homogène, elle s'étend naturellement aux milieux multicouches et à l'imagerie dans le domaine des fréquences spatiales (SFDI)."
+msgstr "The **Kienle method** decomposes the source into transverse plane waves. Equivalent to the dipoles for a homogeneous medium, it extends naturally to multilayer media and to imaging in the spatial frequency domain (SFDI)."
+
+msgid "Les limites de l'approximation de la diffusion (voisinage des sources, forte absorption) motivent la résolution exacte de la partie :doc:`../dom/index`."
+msgstr "The limits of the diffusion approximation (near sources, strong absorption) motivate the exact solution of part :doc:`../dom/index`."
+
+msgid ":doc:`../notations` — symboles et conventions communs à tous les chapitres."
+msgstr ":doc:`../notations` — symbols and conventions common to all chapters."

@@ -1,20 +1,20 @@
 TP3 · 3D Monte Carlo simulations with MCX Cloud (3 h)
 =====================================================
 
-.. fr:: Objectifs du TP
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Utiliser un code de Monte Carlo 3D de référence, **MCX**, sans
-     installation, grâce à **MCX Cloud** : les simulations sont décrites
-     dans un fichier JSON et s'exécutent sur des GPU distants depuis le
-     navigateur.
-   - Vérifier les lois du cours (atténuation diffuse, relation de
-     similitude) dans un milieu homogène.
-   - Simuler un vaisseau sanguin dans la peau et discuter le choix de la
-     longueur d'onde en traitement laser.
-   - Étudier la sensibilité d'une mesure de surface à une inclusion
-     absorbante en profondeur (principe de la tomographie optique diffuse).
+   - Use a reference 3D Monte Carlo code, **MCX**, without any installation,
+     thanks to **MCX Cloud**: simulations are described in a JSON file and run
+     on remote GPUs from the browser.
+   - Check the laws of the course (diffuse attenuation, similarity relation) in
+     a homogeneous medium.
+   - Simulate a blood vessel in the skin and discuss the choice of wavelength
+     for laser treatment.
+   - Study the sensitivity of a surface measurement to a deep absorbing
+     inclusion (principle of diffuse optical tomography).
 
-   L'analyse des résultats se fait en Python ou en MATLAB, au choix.
+   The analysis of the results is done in Python or MATLAB, as you prefer.
 
 Introduction
 ------------
@@ -95,11 +95,11 @@ an optional one:
 - ``Optode``: source (``Type``, ``Pos`` and ``Dir`` in voxel units) and
   detectors.
 
-.. fr::
+.. warning::
 
-   Attention aux unités : dans MCX, les coefficients sont en
-   :math:`\text{mm}^{-1}` (et non en :math:`\text{cm}^{-1}` comme dans le
-   cours), et les positions sont en voxels.
+   Mind the units: in MCX, the coefficients are in :math:`\text{mm}^{-1}`
+   (not in :math:`\text{cm}^{-1}` as in the course), and the positions are
+   in voxels.
 
 **Q0.1.** What are the physical dimensions of the domain? Which values of
 :math:`\mu_a`, :math:`\mu_s`, :math:`g` and :math:`\mu_s'` are used, in
@@ -377,12 +377,10 @@ resolution of diffuse optical tomography (CM7)?
 Report
 ------
 
-.. fr:: Compte rendu
-
-   Le compte rendu (4 pages maximum, en français ou en anglais) présente
-   pour chaque partie les figures commentées et les réponses aux questions.
-   Joindre les fichiers JSON modifiés : ils suffisent à reproduire les
-   simulations, ce qui est l'un des intérêts de MCX et de MCX Cloud.
+The report (4 pages maximum, in French or in English) presents, for each
+part, the commented figures and the answers to the questions. Attach the
+modified JSON files: they are enough to reproduce the simulations, which is
+one of the advantages of MCX and MCX Cloud.
 
 Resources
 ---------

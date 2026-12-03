@@ -1,11 +1,11 @@
 Resources
 =========
 
-.. fr::
+.. note::
 
-   Liste des ressources retenues lors de la construction de l'UE (décembre
-   2026). Les liens sont à revérifier avant diffusion aux étudiants, ainsi
-   que les licences des codes (GPL pour MCX et Toast++, MIT pour miepython).
+   Resources selected while building the course (December 2026). The links
+   and the code licences (GPL for MCX and Toast++, MIT for miepython) should
+   be checked again before distribution to the students.
 
 Textbooks
 ---------

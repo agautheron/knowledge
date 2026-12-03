@@ -6,7 +6,7 @@ BUILDDIR      = _build
 KATEX := https://github.com/KaTeX/KaTeX/releases/download
 KATEX_VERSION := v0.16.9
 
-.PHONY: all html clean
+.PHONY: all html gettext clean
 
 all: html
 
@@ -119,26 +119,41 @@ IMAGES = \
 	$(QUANTIFICATION_IMAGES) \
 	$(BIOMEDICAL_OPTICS_IMAGES)
 
-html: Makefile _static/katex/katex.min.js $(IMAGES)
-	@$(SPHINXBUILD) -b $@ "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
-	cp simulator.py Simulator.m "$(BUILDDIR)"
-	mkdir -p "$(BUILDDIR)"/bloch
+# Le site est construit deux fois : français à la racine de $(BUILDDIR),
+# anglais dans $(BUILDDIR)/en (traductions dans locales/).
+define copy_extra
+	cp simulator.py Simulator.m "$(1)"
+	mkdir -p "$(1)"/bloch
 	cp old/bloch/saturation_recovery.py old/bloch/saturation_recovery.m \
-		"$(BUILDDIR)"/bloch
-	mkdir -p "$(BUILDDIR)"/spatial_encoding
+		"$(1)"/bloch
+	mkdir -p "$(1)"/spatial_encoding
 	cp \
 		old/spatial_encoding/spatial_encoding_1d.py \
 		old/spatial_encoding/spatial_encoding_1d.m \
 		old/spatial_encoding/spatial_encoding_zig_zag.py \
 		old/spatial_encoding/spatial_encoding_zig_zag.m \
-		"$(BUILDDIR)"/spatial_encoding
-	mkdir -p "$(BUILDDIR)"/spectroscopy
+		"$(1)"/spatial_encoding
+	mkdir -p "$(1)"/spectroscopy
 	cp old/spectroscopy/utils.py old/spectroscopy/read_LCMRAW.m \
 		old/spectroscopy/spectroscopy.py old/spectroscopy/spectroscopy.m \
 		old/spectroscopy/Cr.RAW \
-		old/spectroscopy/Cr3.RAW old/spectroscopy/Lac.RAW "$(BUILDDIR)"/spectroscopy
-	mkdir -p "$(BUILDDIR)"/quantification
-	cp old/quantification/quantification_T1.py "$(BUILDDIR)"/quantification
+		old/spectroscopy/Cr3.RAW old/spectroscopy/Lac.RAW "$(1)"/spectroscopy
+	mkdir -p "$(1)"/quantification
+	cp old/quantification/quantification_T1.py "$(1)"/quantification
+endef
+
+html: Makefile _static/katex/katex.min.js $(IMAGES)
+	SPHINX_LANGUAGE=fr $(SPHINXBUILD) -b html -d "$(BUILDDIR)/.doctrees/fr" \
+		"$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
+	$(call copy_extra,$(BUILDDIR))
+	SPHINX_LANGUAGE=en $(SPHINXBUILD) -b html -d "$(BUILDDIR)/.doctrees/en" \
+		"$(SOURCEDIR)" "$(BUILDDIR)/en" $(SPHINXOPTS) $(O)
+	$(call copy_extra,$(BUILDDIR)/en)
+
+# Mise à jour des catalogues de traduction après modification des sources
+gettext: Makefile
+	$(SPHINXBUILD) -b gettext "$(SOURCEDIR)" "$(BUILDDIR)/gettext" $(SPHINXOPTS) $(O)
+	python3 locales/update.py "$(BUILDDIR)/gettext"
 
 clean: Makefile
 	@$(SPHINXBUILD) -M $@ "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)

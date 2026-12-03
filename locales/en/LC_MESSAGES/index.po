@@ -1,0 +1,26 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Accueil"
+msgstr "Home"
+
+msgid "Radiative Transfer"
+msgstr "Radiative Transfer"
+
+msgid "Cours disponibles"
+msgstr "Available courses"
+
+msgid "Matériel & Systèmes"
+msgstr "Hardware & Systems"
+
+msgid "Annexes"
+msgstr "Appendices"
+
+msgid "Knowledge Hub"
+msgstr "Knowledge Hub"

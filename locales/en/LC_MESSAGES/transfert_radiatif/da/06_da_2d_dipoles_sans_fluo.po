@@ -1,0 +1,160 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "6 · DA 2D — Méthode des Dipôles sans Fluorescence"
+msgstr "6 · DA 2D — Dipole Method without Fluorescence"
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "On considère ici le cas **2D** réaliste : le milieu est semi-infini, homogène, la source est un faisceau **collimaté ponctuel** d'irradiance $F_0$ en $\\rho = 0$, s'atténuant exponentiellement en profondeur. La fluence dépend à la fois de la distance radiale $\\rho = \\sqrt{x^2+y^2}$ et de la profondeur $z$. La méthode des dipôles construit la solution par superposition de fonctions de Green de Yukawa 3D."
+msgstr "We consider here the realistic **2D** case: the medium is semi-infinite and homogeneous, the source is a **collimated point** beam of irradiance $F_0$ at $\\rho = 0$, attenuated exponentially with depth. The fluence depends both on the radial distance $\\rho = \\sqrt{x^2+y^2}$ and on the depth $z$. The dipole method builds the solution by superposition of 3D Yukawa Green's functions."
+
+msgid "Géométrie et Terme Source"
+msgstr "Geometry and Source Term"
+
+msgid "Milieu semi-infini $z \\ge 0$, paramètres $\\mu_a$, $\\mu_s'$, $D = 1/[3(\\mu_a+\\mu_s')]$, $\\delta = \\sqrt{D/\\mu_a}$, $z_b = 2AD$."
+msgstr "Semi-infinite medium $z \\ge 0$, parameters $\\mu_a$, $\\mu_s'$, $D = 1/[3(\\mu_a+\\mu_s')]$, $\\delta = \\sqrt{D/\\mu_a}$, $z_b = 2AD$."
+
+msgid "La source est un faisceau pencil beam en $\\rho = 0$ qui dépose ses photons diffus selon une distribution exponentielle :"
+msgstr "The source is a pencil beam at $\\rho = 0$ that deposits its diffuse photons with an exponential distribution:"
+
+msgid "$$S(\\mathbf{r}) = F_0\\,\\mu_s'\\,e^{-\\mu_t' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$$"
+msgstr ""
+
+msgid "où $\\delta^{(2)}$ est le Dirac 2D transverse. La profondeur caractéristique est $z_0 = 1/\\mu_t'$."
+msgstr "where $\\delta^{(2)}$ is the transverse 2D Dirac delta. The characteristic depth is $z_0 = 1/\\mu_t'$."
+
+msgid "Équation Gouvernante"
+msgstr "Governing Equation"
+
+msgid "$$-D\\,\\nabla^2\\Phi(\\mathbf{r}) + \\mu_a\\,\\Phi(\\mathbf{r}) = F_0\\,\\mu_s'\\,e^{-\\mu_t' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$$"
+msgstr ""
+
+msgid "Fonction de Green 3D (Yukawa)"
+msgstr "3D Green's Function (Yukawa)"
+
+msgid "La solution fondamentale en espace infini pour une source ponctuelle $\\delta^{(3)}$ est :"
+msgstr "The fundamental solution in infinite space for a point source $\\delta^{(3)}$ is:"
+
+msgid "G_\\infty(\\mathbf{r},\\mathbf{r}_0) = \\frac{1}{4\\pi D}\\,\\frac{e^{-|\\mathbf{r}-\\mathbf{r}_0|/\\delta}}{|\\mathbf{r}-\\mathbf{r}_0|}"
+msgstr ""
+
+msgid "Solution par Superposition — Intégrale sur la Source"
+msgstr "Solution by Superposition — Integral over the Source"
+
+msgid "En utilisant la linéarité, la solution est la convolution de $G_\\infty$ avec la distribution source sur l'axe $\\rho = 0$ :"
+msgstr "By linearity, the solution is the convolution of $G_\\infty$ with the source distribution on the axis $\\rho = 0$:"
+
+msgid "$$\\Phi(\\rho,z) = F_0\\,\\mu_s' \\int_0^\\infty e^{-\\mu_t' z'}\\,G_m(\\rho,z,z')\\,dz'$$"
+msgstr ""
+
+msgid "où $G_m$ est la fonction de Green avec condition aux limites extrapolée (dipôle réel en $z'$ + image en $-(z'+2z_b)$) :"
+msgstr "where $G_m$ is the Green's function with the extrapolated boundary condition (real dipole at $z'$ + image at $-(z'+2z_b)$):"
+
+msgid ""
+"G_m(\\rho,z,z') = \\frac{1}{4\\pi D}\\left[\n"
+"\\frac{e^{-r_+/\\delta}}{r_+} - \\frac{e^{-r_-/\\delta}}{r_-}\n"
+"\\right]"
+msgstr ""
+
+msgid "r_+ = \\sqrt{\\rho^2+(z-z')^2}, \\qquad r_- = \\sqrt{\\rho^2+(z+z'+2z_b)^2}"
+msgstr ""
+
+msgid "**Approximation dipôlaire.** En pratique $1/\\mu_t' \\ll \\delta$ (le terme source est très localisé devant la longueur de diffusion), ce qui permet d'approcher $\\mu_t' e^{-\\mu_t' z'} \\approx \\delta(z'-z_0)$ avec $z_0 = 1/\\mu_t'$. La solution se réduit alors à la **forme explicite dipôle** :"
+msgstr "**Dipole approximation.** In practice $1/\\mu_t' \\ll \\delta$ (the source term is very localised compared with the diffusion length), which makes it possible to approximate $\\mu_t' e^{-\\mu_t' z'} \\approx \\delta(z'-z_0)$ with $z_0 = 1/\\mu_t'$. The solution then reduces to the **explicit dipole form**:"
+
+msgid ""
+"\\boxed{\n"
+"\\Phi(\\rho,z) = \\frac{F_0\\,\\mu_s'}{4\\pi D\\,\\mu_t'}\\left[\n"
+"\\frac{e^{-\\rho_+/\\delta}}{\\rho_+} - \\frac{e^{-\\rho_-/\\delta}}{\\rho_-}\n"
+"\\right]\n"
+"}"
+msgstr ""
+
+msgid "avec :"
+msgstr "with:"
+
+msgid "$$\\rho_+ = \\sqrt{\\rho^2+(z-z_0)^2} \\quad\\text{(source réelle)}$$ $$\\rho_- = \\sqrt{\\rho^2+(z+z_0+2z_b)^2} \\quad\\text{(source image)}$$"
+msgstr "$$\\rho_+ = \\sqrt{\\rho^2+(z-z_0)^2} \\quad\\text{(real source)}$$ $$\\rho_- = \\sqrt{\\rho^2+(z+z_0+2z_b)^2} \\quad\\text{(image source)}$$"
+
+msgid "Solution"
+msgstr ""
+
+msgid "L'intégrale $\\int_0^\\infty e^{-\\mu_t' z'}\\,e^{-\\lvert z-z'\\rvert/\\delta}/\\lvert z-z'\\rvert\\,dz'$ n'a pas de forme explicite simple en général. L'approximation $\\mu_t' e^{-\\mu_t' z'} \\approx \\delta(z' - 1/\\mu_t')$ est valide quand $1/\\mu_t' \\ll \\delta$, c'est-à-dire $\\mu_t' \\gg \\mu_\\text{eff} = 1/\\delta$. Cette condition est bien satisfaite en tissu biologique où $\\mu_t' \\sim 10$–$100\\,\\mu_\\text{eff}$."
+msgstr "The integral $\\int_0^\\infty e^{-\\mu_t' z'}\\,e^{-\\lvert z-z'\\rvert/\\delta}/\\lvert z-z'\\rvert\\,dz'$ has no simple closed form in general. The approximation $\\mu_t' e^{-\\mu_t' z'} \\approx \\delta(z' - 1/\\mu_t')$ is valid when $1/\\mu_t' \\ll \\delta$, i.e. $\\mu_t' \\gg \\mu_\\text{eff} = 1/\\delta$. This condition is well satisfied in biological tissue where $\\mu_t' \\sim 10$–$100\\,\\mu_\\text{eff}$."
+
+msgid "Réflectance de Surface en $z = 0$"
+msgstr "Surface Reflectance at $z = 0$"
+
+msgid "La **réflectance** (flux sortant en surface par unité de surface) est :"
+msgstr "The **reflectance** (outgoing flux at the surface per unit area) is:"
+
+msgid "$$R(\\rho) = \\left.-D\\,\\frac{\\partial\\Phi}{\\partial z}\\right|_{z=0}$$"
+msgstr ""
+
+msgid "En calculant $\\partial_z(e^{-\\rho/\\delta}/\\rho)|_{z=0}$ :"
+msgstr "Computing $\\partial_z(e^{-\\rho/\\delta}/\\rho)|_{z=0}$:"
+
+msgid ""
+"\\boxed{\n"
+"R(\\rho) = \\frac{F_0\\,\\mu_s'}{4\\pi\\,\\mu_t'}\\left[\n"
+"z_0\\left(\\frac{1}{\\delta}+\\frac{1}{\\rho_+}\\right)\\frac{e^{-\\rho_+/\\delta}}{\\rho_+^2}\n"
+"+ (z_0+2z_b)\\left(\\frac{1}{\\delta}+\\frac{1}{\\rho_-}\\right)\\frac{e^{-\\rho_-/\\delta}}{\\rho_-^2}\n"
+"\\right]\n"
+"}"
+msgstr ""
+
+msgid "avec $\\rho_+ = \\sqrt{\\rho^2+z_0^2}$ et $\\rho_- = \\sqrt{\\rho^2+(z_0+2z_b)^2}$."
+msgstr "with $\\rho_+ = \\sqrt{\\rho^2+z_0^2}$ and $\\rho_- = \\sqrt{\\rho^2+(z_0+2z_b)^2}$."
+
+msgid "Comportements Asymptotiques"
+msgstr "Asymptotic Behaviour"
+
+msgid "**Proche de la source** ($\\rho \\to 0$) : la source réelle domine ($\\rho_- \\gg \\rho_+$) :"
+msgstr "**Close to the source** ($\\rho \\to 0$): the real source dominates ($\\rho_- \\gg \\rho_+$):"
+
+msgid "$$R(\\rho) \\xrightarrow{\\rho\\to 0} \\frac{F_0\\,\\mu_s'}{4\\pi\\,\\mu_t'}\\, z_0\\left(\\frac{1}{\\delta}+\\frac{1}{\\rho_+}\\right)\\frac{e^{-\\rho_+/\\delta}}{\\rho_+^2}$$"
+msgstr ""
+
+msgid "**Loin de la source** ($\\rho \\gg \\delta$) : un ajustement semi-logarithmique de $\\rho^2 R(\\rho)$ donne directement $\\delta$, puis $\\mu_a$ et $\\mu_s'$."
+msgstr "**Far from the source** ($\\rho \\gg \\delta$): a semi-logarithmic fit of $\\rho^2 R(\\rho)$ directly gives $\\delta$, then $\\mu_a$ and $\\mu_s'$."
+
+msgid "Réponse Impulsionnelle (TPSF)"
+msgstr "Impulse Response (TPSF)"
+
+msgid "Pour une source impulsionnelle $F_0\\,\\delta(t)\\,e^{-\\mu_t' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$, la fluence temporelle est :"
+msgstr "For a pulsed source $F_0\\,\\delta(t)\\,e^{-\\mu_t' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$, the time-resolved fluence is:"
+
+msgid "$$\\Phi(\\rho,z,t) = \\frac{F_0\\,\\mu_s'}{\\mu_t'}\\,\\frac{c}{(4\\pi Dct)^{3/2}}\\,e^{-\\mu_a ct} \\left[e^{-\\rho_+^2/(4Dct)} - e^{-\\rho_-^2/(4Dct)}\\right]$$"
+msgstr ""
+
+msgid "La réflectance temporelle (TPSF) en $z = 0$ :"
+msgstr "The time-resolved reflectance (TPSF) at $z = 0$:"
+
+msgid "$$R(\\rho,t) = \\frac{F_0\\,\\mu_s'}{\\mu_t'}\\,\\frac{c}{2(4\\pi Dc)^{3/2}}\\,t^{-5/2}\\,e^{-\\mu_a ct} \\left[z_0\\,e^{-\\rho_+^2/(4Dct)} + (z_0+2z_b)\\,e^{-\\rho_-^2/(4Dct)}\\right]$$"
+msgstr ""
+
+msgid "La décroissance en $e^{-\\mu_a ct}$ pour les grands $t$ permet d'extraire $\\mu_a$ indépendamment de $\\mu_s'$."
+msgstr "The decay as $e^{-\\mu_a ct}$ for large $t$ makes it possible to extract $\\mu_a$ independently of $\\mu_s'$."
+
+msgid "Extension : Milieu Multicouche (Slab)"
+msgstr "Extension: Multilayer Medium (Slab)"
+
+msgid "Pour un milieu à deux interfaces (slab d'épaisseur $L$), la méthode des images génère une série infinie de sources images en $z_{+,m} = 2m(L+2z_b)+z_0$ et $z_{-,m} = 2m(L+2z_b)-z_0-2z_b$, $m \\in \\mathbb{Z}$. La convergence est rapide car les termes décroissent en $e^{-2mL/\\delta}$."
+msgstr "For a medium with two interfaces (slab of thickness $L$), the method of images generates an infinite series of image sources at $z_{+,m} = 2m(L+2z_b)+z_0$ and $z_{-,m} = 2m(L+2z_b)-z_0-2z_b$, $m \\in \\mathbb{Z}$. Convergence is fast because the terms decrease as $e^{-2mL/\\delta}$."
+
+msgid ":doc:`04_da_1d_dipoles_sans_fluo` — cas 1D (plan infini) plus simple."
+msgstr ":doc:`04_da_1d_dipoles_sans_fluo` — simpler 1D case (infinite plane)."
+
+msgid ":doc:`07_da_2d_dipoles_avec_fluo` — extension au cas fluorescent."
+msgstr ":doc:`07_da_2d_dipoles_avec_fluo` — extension to the fluorescent case."
+
+msgid ":doc:`08_da_2d_kienle_sans_fluo` — résolution équivalente par fréquences spatiales."
+msgstr ":doc:`08_da_2d_kienle_sans_fluo` — equivalent solution with spatial frequencies."

@@ -6,11 +6,14 @@ TD3 · Diffusion approximation and spatially resolved reflectance
    **Status: outline.** The detailed content of this session has not been
    written yet. The outline below is the plan to follow.
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Appliquer la solution de la diffusion en milieu infini et semi-infini.
-   - Calculer la réflectance résolue spatialement et en déduire les propriétés optiques.
-   - Identifier les limites de l'approximation de la diffusion aux faibles distances source-détecteur.
+   - Apply the diffusion solution in infinite and semi-infinite media.
+   - Compute the spatially resolved reflectance and deduce the optical
+     properties from it.
+   - Identify the limits of the diffusion approximation at short
+     source-detector distances.
 
 Planned outline
 ---------------

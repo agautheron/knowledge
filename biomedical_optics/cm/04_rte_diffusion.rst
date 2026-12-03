@@ -1,12 +1,14 @@
 CM4 · Radiative transfer equation and diffusion approximation
 =============================================================
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Établir l'équation du transfert radiatif (ETR) par un bilan de photons.
-   - Dériver l'approximation de la diffusion et en connaître les conditions de validité.
-   - Utiliser les solutions en milieu infini et semi-infini (sources images, réflectance résolue spatialement).
-   - Définir :math:`\mu_\text{eff}` et la profondeur de pénétration.
+   - Derive the radiative transfer equation (RTE) from a photon balance.
+   - Derive the diffusion approximation and know its conditions of validity.
+   - Use the solutions in infinite and semi-infinite media (image sources,
+     spatially resolved reflectance).
+   - Define :math:`\mu_\text{eff}` and the penetration depth.
 
 CM2 and CM3 described a single interaction: one absorption, one scattering
 event. In tissue, a photon is scattered hundreds of times before it is
@@ -45,7 +47,7 @@ constantly:
 
 .. note::
 
-   The course :doc:`../../transfert_radiatif/index` (in French) writes the
+   The course :doc:`../../transfert_radiatif/index` writes the
    radiance :math:`I` and normalises the phase function to
    :math:`\int p\,\mathrm{d}\Omega = 4\pi`. Here, as in Wang & Wu and in
    CM3, the radiance is :math:`L` and :math:`\int_{4\pi} p\,\mathrm{d}\Omega
@@ -440,7 +442,7 @@ Further reading
 - A. Kienle, M. S. Patterson, "Improved solutions of the steady-state and
   the time-resolved diffusion equations for reflectance from a
   semi-infinite turbid medium", *J. Opt. Soc. Am. A* 14, 246 (1997).
-- Detailed derivations, in French, in the course
+- Detailed derivations in the course
   :doc:`../../transfert_radiatif/index`:
   :doc:`../../transfert_radiatif/base/01_etablissement_etr`,
   :doc:`../../transfert_radiatif/da/03_approximation_diffusion`,

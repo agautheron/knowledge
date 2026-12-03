@@ -1,18 +1,15 @@
 TD1 · Beer-Lambert law and oximetry
 ===================================
 
-.. fr:: Objectifs du TD
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Manipuler la loi de Beer-Lambert et passer de :math:`\varepsilon` à
+   - Use the Beer-Lambert law and convert :math:`\varepsilon` into
      :math:`\mu_a`.
-   - Estimer des profondeurs de pénétration et mesurer l'effet de la
-     diffusion.
-   - Calculer l'absorption du sang et estimer une saturation en oxygène à
-     partir de mesures à deux longueurs d'onde.
-   - Comprendre le principe de l'oxymètre de pouls et ses limites.
-
-   Les questions sont en anglais ; les réponses peuvent être rédigées en
-   français ou en anglais.
+   - Estimate penetration depths and measure the effect of scattering.
+   - Compute the absorption of blood and estimate an oxygen saturation from
+     measurements at two wavelengths.
+   - Understand the principle of the pulse oximeter and its limits.
 
 **Data.** Molar extinction coefficients of hemoglobin (decimal logarithm,
 S. Prahl, OMLC), in :math:`\text{cm}^{-1}\,\text{M}^{-1}`:

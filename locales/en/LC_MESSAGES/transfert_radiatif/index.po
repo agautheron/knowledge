@@ -1,0 +1,128 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Modèles de Transfert Radiatif"
+msgstr "Radiative Transfer Models"
+
+msgid "Ce cours établit l'**équation du transfert radiatif** (ETR), qui décrit la propagation de la lumière dans un milieu absorbant et diffusant, puis présente les principales méthodes pour la résoudre dans les tissus biologiques : l'**approximation de la diffusion**, résolue analytiquement par la méthode des dipôles ou par la méthode de Kienle, et la **méthode des ordonnées discrètes** (DOM), qui résout l'ETR complète."
+msgstr "This course derives the **radiative transfer equation** (RTE), which describes the propagation of light in an absorbing and scattering medium, then presents the main methods for solving it in biological tissues: the **diffusion approximation**, solved analytically by the dipole method or by the Kienle method, and the **discrete ordinates method** (DOM), which solves the full RTE."
+
+msgid "Chaque méthode est traitée d'abord **sans fluorescence**, puis **avec fluorescence** : l'excitation et l'émission sont alors décrites par deux équations couplées."
+msgstr "Each method is first treated **without fluorescence**, then **with fluorescence**: excitation and emission are then described by two coupled equations."
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "À l'issue du cours, vous saurez :"
+msgstr "At the end of the course, you will be able to:"
+
+msgid "établir l'ETR par un bilan de photons et en déduire les grandeurs mesurables (fluence, flux, réflectance) ;"
+msgstr "derive the RTE from a photon balance and deduce the measurable quantities from it (fluence, flux, reflectance);"
+
+msgid "dériver l'approximation de la diffusion et connaître son domaine de validité ;"
+msgstr "derive the diffusion approximation and know its domain of validity;"
+
+msgid "calculer la fluence et la réflectance d'un milieu semi-infini par la méthode des dipôles, en 1D et en 2D, en régime continu, temporel et fréquentiel ;"
+msgstr "compute the fluence and the reflectance of a semi-infinite medium with the dipole method, in 1D and 2D, in the continuous-wave, time and frequency domains;"
+
+msgid "utiliser la méthode de Kienle (fréquences spatiales) et la relier à la SFDI ;"
+msgstr "use the Kienle method (spatial frequencies) and relate it to SFDI;"
+
+msgid "résoudre l'ETR 1D par la méthode DOM et comparer ses résultats à ceux de l'approximation de la diffusion ;"
+msgstr "solve the 1D RTE with the DOM and compare its results with those of the diffusion approximation;"
+
+msgid "étendre chacune de ces méthodes à la fluorescence."
+msgstr "extend each of these methods to fluorescence."
+
+msgid "Prérequis"
+msgstr "Prerequisites"
+
+msgid "Optique des milieux diffusants : coefficients :math:`\\mu_a`, :math:`\\mu_s`, facteur d'anisotropie :math:`g`, coefficient réduit :math:`\\mu_s'` (voir par exemple les CM2 et CM3 du cours :doc:`../biomedical_optics/index`)."
+msgstr "Optics of scattering media: coefficients :math:`\\mu_a`, :math:`\\mu_s`, anisotropy factor :math:`g`, reduced coefficient :math:`\\mu_s'` (see for instance CM2 and CM3 of the course :doc:`../biomedical_optics/index`)."
+
+msgid "Équations différentielles ordinaires et aux dérivées partielles linéaires, fonctions de Green."
+msgstr "Linear ordinary and partial differential equations, Green's functions."
+
+msgid "Transformées de Fourier et de Hankel (chapitres 8 et 9), algèbre linéaire et valeurs propres (chapitres 10 et 11)."
+msgstr "Fourier and Hankel transforms (chapters 8 and 9), linear algebra and eigenvalues (chapters 10 and 11)."
+
+msgid "Plan du cours"
+msgstr "Course outline"
+
+msgid "Les symboles communs à tous les chapitres sont définis dans la page :doc:`notations`."
+msgstr "The symbols common to all chapters are defined on the :doc:`notations` page."
+
+msgid "Partie"
+msgstr "Part"
+
+msgid "Sans fluorescence"
+msgstr "Without fluorescence"
+
+msgid "Avec fluorescence"
+msgstr "With fluorescence"
+
+msgid ":doc:`I. Fondements <base/index>`"
+msgstr ":doc:`I. Foundations <base/index>`"
+
+msgid ":doc:`base/01_etablissement_etr`"
+msgstr ""
+
+msgid ":doc:`base/02_fluorescence_etr`"
+msgstr ""
+
+msgid ":doc:`II. Approximation de la diffusion <da/index>`"
+msgstr ":doc:`II. Diffusion approximation <da/index>`"
+
+msgid ":doc:`da/03_approximation_diffusion`"
+msgstr ""
+
+msgid "Dipôles, 1D"
+msgstr "Dipoles, 1D"
+
+msgid ":doc:`da/04_da_1d_dipoles_sans_fluo`"
+msgstr ""
+
+msgid ":doc:`da/05_da_1d_dipoles_avec_fluo`"
+msgstr ""
+
+msgid "Dipôles, 2D"
+msgstr "Dipoles, 2D"
+
+msgid ":doc:`da/06_da_2d_dipoles_sans_fluo`"
+msgstr ""
+
+msgid ":doc:`da/07_da_2d_dipoles_avec_fluo`"
+msgstr ""
+
+msgid "Kienle (fréquences spatiales), 2D"
+msgstr "Kienle (spatial frequencies), 2D"
+
+msgid ":doc:`da/08_da_2d_kienle_sans_fluo`"
+msgstr ""
+
+msgid ":doc:`da/09_da_2d_kienle_avec_fluo`"
+msgstr ""
+
+msgid ":doc:`III. Résolution exacte : DOM <dom/index>`"
+msgstr ":doc:`III. Exact solution: DOM <dom/index>`"
+
+msgid ":doc:`dom/10_dom_1d_sans_fluo`"
+msgstr ""
+
+msgid ":doc:`dom/11_dom_1d_avec_fluo`"
+msgstr ""
+
+msgid "Parcours de lecture"
+msgstr "Reading paths"
+
+msgid "**Parcours sans fluorescence** : chapitres 1, 3, 4, 6, 8 et 10."
+msgstr "**Path without fluorescence**: chapters 1, 3, 4, 6, 8 and 10."
+
+msgid "**Parcours complet** : les chapitres dans l'ordre. Chaque chapitre « avec fluorescence » suppose connu le chapitre « sans fluorescence » qui le précède, ainsi que le chapitre 2."
+msgstr "**Full path**: the chapters in order. Each \"with fluorescence\" chapter assumes that the preceding \"without fluorescence\" chapter is known, as well as chapter 2."

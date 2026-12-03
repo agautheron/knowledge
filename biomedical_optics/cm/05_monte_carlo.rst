@@ -1,12 +1,13 @@
 CM5 · Monte Carlo simulation of photon transport
 ================================================
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Comprendre le principe de la méthode de Monte Carlo pour le transport de photons.
-   - Savoir échantillonner une distance de libre parcours et un angle de diffusion.
-   - Connaître la technique des poids de photon et la roulette russe.
-   - Connaître les codes de référence (MCML, mcxyz, MCmatlab, MCX).
+   - Understand the principle of the Monte Carlo method for photon transport.
+   - Sample a free path length and a scattering angle.
+   - Know the photon weight technique and Russian roulette.
+   - Know the reference codes (MCML, mcxyz, MCmatlab, MCX).
 
 The diffusion approximation of :doc:`04_rte_diffusion` gives fast,
 analytical results, but it fails close to sources, at high absorption and in

@@ -1,17 +1,17 @@
 CM3 · Scattering
 ================
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Définir le coefficient de diffusion, la fonction de phase et le facteur
-     d'anisotropie :math:`g`.
-   - Comprendre pourquoi le coefficient de diffusion réduit
-     :math:`\mu_s' = \mu_s(1-g)` est la grandeur pertinente aux grandes
-     profondeurs.
-   - Connaître les régimes de Rayleigh et de Mie et le lien entre taille des
-     diffuseurs, anisotropie et dépendance spectrale.
-   - Savoir utiliser la loi de puissance :math:`\mu_s' = a(\lambda/500\,
-     \text{nm})^{-b}` décrivant les tissus.
+   - Define the scattering coefficient, the phase function and the anisotropy
+     factor :math:`g`.
+   - Understand why the reduced scattering coefficient
+     :math:`\mu_s' = \mu_s(1-g)` is the relevant quantity at large depths.
+   - Know the Rayleigh and Mie regimes and the link between scatterer size,
+     anisotropy and spectral dependence.
+   - Use the power law :math:`\mu_s' = a(\lambda/500\,\text{nm})^{-b}`
+     describing tissues.
 
 Origin of scattering in tissue
 ------------------------------
@@ -142,14 +142,6 @@ which is used in Monte Carlo codes.
    curve is normalised to its maximum. For :math:`g = 0.9`, almost all the
    light is scattered within a few tens of degrees of the forward direction.
 
-.. fr::
-
-   La **fonction de phase** donne la probabilité qu'un photon soit dévié
-   d'un angle :math:`\theta`. Son cosinus moyen est le **facteur
-   d'anisotropie** :math:`g`. Dans les tissus, :math:`g \approx 0.9` : la
-   diffusion est fortement orientée vers l'avant. La fonction de
-   Henyey-Greenstein est le modèle le plus utilisé.
-
 Reduced scattering coefficient
 ------------------------------
 
@@ -190,14 +182,6 @@ Consequences:
 - **close** to the source (distances below :math:`\ell^*`), and for
   ballistic imaging (OCT, microscopy), :math:`\mu_s` and the shape of the
   phase function matter.
-
-.. fr::
-
-   Le **coefficient de diffusion réduit** :math:`\mu_s' = \mu_s(1-g)` est
-   la grandeur pertinente dès que la lumière a parcouru plus de
-   :math:`\ell^* \approx 1` mm : un milieu anisotrope se comporte alors
-   comme un milieu isotrope de coefficient :math:`\mu_s'`. C'est cette
-   grandeur, et non :math:`\mu_s`, que mesurent les techniques diffuses.
 
 Rayleigh scattering
 -------------------
@@ -320,18 +304,6 @@ are used in :doc:`../td/td2_mie_anisotropy`.
 
    Power law for the reduced scattering coefficient, for several scattering
    powers :math:`b` (illustrative value :math:`a = 20\ \text{cm}^{-1}`).
-
-.. fr::
-
-   Les petites particules (régime de **Rayleigh**) diffusent peu, de façon
-   isotrope, avec une forte dépendance en :math:`\lambda^{-4}`. Les grosses
-   particules (régime de **Mie**) diffusent beaucoup, vers l'avant
-   (:math:`g` proche de 1), avec une faible dépendance spectrale. Les tissus
-   contiennent toutes les tailles : leur :math:`\mu_s'` suit une loi de
-   puissance dont l'exposant :math:`b` (entre 1 et 2 en général) renseigne
-   sur la taille moyenne des diffuseurs. C'est un marqueur utilisé, par
-   exemple, pour détecter des modifications des noyaux cellulaires dans les
-   lésions précancéreuses.
 
 Other aspects
 -------------

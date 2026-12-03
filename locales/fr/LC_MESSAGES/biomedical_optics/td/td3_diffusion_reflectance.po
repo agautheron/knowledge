@@ -1,0 +1,65 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TD3 · Diffusion approximation and spatially resolved reflectance"
+msgstr "TD3 · Approximation de la diffusion et réflectance résolue spatialement"
+
+msgid "**Status: outline.** The detailed content of this session has not been written yet. The outline below is the plan to follow."
+msgstr "**Statut : plan.** Le contenu détaillé de cette séance n'est pas encore rédigé. Le plan ci-dessous est celui à suivre."
+
+msgid "Learning objectives"
+msgstr "Objectifs de la séance"
+
+msgid "Apply the diffusion solution in infinite and semi-infinite media."
+msgstr "Appliquer la solution de la diffusion en milieu infini et semi-infini."
+
+msgid "Compute the spatially resolved reflectance and deduce the optical properties from it."
+msgstr "Calculer la réflectance résolue spatialement et en déduire les propriétés optiques."
+
+msgid "Identify the limits of the diffusion approximation at short source-detector distances."
+msgstr "Identifier les limites de l'approximation de la diffusion aux faibles distances source-détecteur."
+
+msgid "Planned outline"
+msgstr "Plan prévu"
+
+msgid "**Exercise 1 · Point source in an infinite medium**"
+msgstr "**Exercice 1 · Source ponctuelle en milieu infini**"
+
+msgid "Fluence rate, :math:`\\mu_\\text{eff}`, penetration depth for several tissues."
+msgstr "Taux de fluence, :math:`\\mu_\\text{eff}`, profondeur de pénétration pour plusieurs tissus."
+
+msgid "**Exercise 2 · Semi-infinite medium**"
+msgstr "**Exercice 2 · Milieu semi-infini**"
+
+msgid "Extrapolated boundary, image source, Farrell's formula for :math:`R(\\rho)`."
+msgstr "Frontière extrapolée, source image, formule de Farrell pour :math:`R(\\rho)`."
+
+msgid "**Exercise 3 · Inverse problem**"
+msgstr "**Exercice 3 · Problème inverse**"
+
+msgid "Slope of :math:`\\ln(\\rho^2 R(\\rho))` at large distances gives :math:`\\mu_\\text{eff}`; need of a second measurement to separate :math:`\\mu_a` and :math:`\\mu_s'`."
+msgstr "La pente de :math:`\\ln(\\rho^2 R(\\rho))` aux grandes distances donne :math:`\\mu_\\text{eff}` ; nécessité d'une seconde mesure pour séparer :math:`\\mu_a` et :math:`\\mu_s'`."
+
+msgid "**Exercise 4 · Validity**"
+msgstr "**Exercice 4 · Validité**"
+
+msgid "Compare with Monte Carlo results at short distances (:math:`\\rho < 1/\\mu_s'`)."
+msgstr "Comparer à des résultats de Monte Carlo aux faibles distances (:math:`\\rho < 1/\\mu_s'`)."
+
+msgid "Resources"
+msgstr "Ressources"
+
+msgid "CM4 :doc:`../cm/04_rte_diffusion`."
+msgstr "CM4 :doc:`../cm/04_rte_diffusion`."
+
+msgid "Course :doc:`../../transfert_radiatif/index`, dipole solutions."
+msgstr "Cours :doc:`../../transfert_radiatif/index`, solutions par dipôles."
+
+msgid "In vivo optical properties and fluence in PDT, PMC3321368 (limits at short distances)."
+msgstr "In vivo optical properties and fluence in PDT, PMC3321368 (limites aux faibles distances)."

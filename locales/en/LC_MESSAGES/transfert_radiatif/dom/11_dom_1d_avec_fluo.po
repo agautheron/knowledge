@@ -1,0 +1,209 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "11 · Méthode DOM 1D (Chandrasekhar) avec Fluorescence"
+msgstr "11 · 1D DOM (Chandrasekhar) with Fluorescence"
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "On étend ici la méthode DOM 1D (voir :doc:`10_dom_1d_sans_fluo`) au cas **fluorescent**. Le fluorophore crée un couplage entre le champ d'excitation à $\\lambda_x$ et le champ d'émission à $\\lambda_m > \\lambda_x$. Ce couplage apparaît comme un **terme source supplémentaire** dans l'ETR d'émission, proportionnel à la fluence d'excitation locale. Comme pour la DA (voir :doc:`../da/05_da_1d_dipoles_avec_fluo`), le système est résolu **séquentiellement** : d'abord l'ETR d'excitation, puis l'ETR d'émission."
+msgstr "We extend here the 1D DOM (see :doc:`10_dom_1d_sans_fluo`) to the **fluorescent** case. The fluorophore couples the excitation field at $\\lambda_x$ and the emission field at $\\lambda_m > \\lambda_x$. This coupling appears as an **additional source term** in the emission RTE, proportional to the local excitation fluence. As for the DA (see :doc:`../da/05_da_1d_dipoles_avec_fluo`), the system is solved **sequentially**: first the excitation RTE, then the emission RTE."
+
+msgid "Système de Deux ETR 1D Couplées"
+msgstr "System of Two Coupled 1D RTEs"
+
+msgid "En géométrie plan-parallèle (dépendance en $\\tau$ seule), les deux ETR sont :"
+msgstr "In plane-parallel geometry (dependence on $\\tau$ only), the two RTEs are:"
+
+msgid "**ETR d'excitation :**"
+msgstr "**Excitation RTE:**"
+
+msgid "$$\\mu\\,\\frac{dI_x(\\tau_x,\\mu)}{d\\tau_x} = -I_x + \\frac{\\varpi_x}{2}\\int_{-1}^{1}p_x(\\mu',\\mu)\\,I_x(\\tau_x,\\mu')\\,d\\mu' + \\frac{q_x(\\tau_x,\\mu)}{\\mu_{tx}}$$"
+msgstr ""
+
+msgid "avec $d\\tau_x = \\mu_{tx}\\,dz$, $\\mu_{tx} = \\mu_{ax}+\\mu_{af}+\\mu_{sx}$, et l'albédo $\\varpi_x = \\mu_{sx}/\\mu_{tx}$, qui tient compte de l'absorption du fluorophore. $q_x$ est la source externe éventuelle (nulle si la lumière n'entre que par la condition en surface)."
+msgstr "with $d\\tau_x = \\mu_{tx}\\,dz$, $\\mu_{tx} = \\mu_{ax}+\\mu_{af}+\\mu_{sx}$, and the albedo $\\varpi_x = \\mu_{sx}/\\mu_{tx}$, which accounts for the absorption of the fluorophore. $q_x$ is the possible external source (zero if light only enters through the surface condition)."
+
+msgid "**ETR d'émission :**"
+msgstr "**Emission RTE:**"
+
+msgid "$$\\mu\\,\\frac{dI_m(\\tau_m,\\mu)}{d\\tau_m} = -I_m + \\frac{\\varpi_m}{2}\\int_{-1}^{1}p_m(\\mu',\\mu)\\,I_m(\\tau_m,\\mu')\\,d\\mu' + \\frac{q_m(\\tau_m,\\mu)}{\\mu_{tm}}$$"
+msgstr ""
+
+msgid "avec le **terme source fluorescent** (même notation qu'au :doc:`../base/02_fluorescence_etr`) :"
+msgstr "with the **fluorescence source term** (same notation as in :doc:`../base/02_fluorescence_etr`):"
+
+msgid "$$q_m(\\tau_m,\\mu) = \\frac{\\eta\\,\\mu_{af}}{4\\pi}\\,\\Phi_x(z(\\tau_m)) = \\frac{\\eta\\,\\mu_{af}}{2}\\int_{-1}^{1}I_x(z(\\tau_m),\\mu')\\,d\\mu'$$"
+msgstr ""
+
+msgid "et $d\\tau_m = \\mu_{tm}\\,dz$, $\\mu_{tm} = \\mu_{am}+\\mu_{sm}$, $\\varpi_m = \\mu_{sm}/\\mu_{tm}$."
+msgstr "and $d\\tau_m = \\mu_{tm}\\,dz$, $\\mu_{tm} = \\mu_{am}+\\mu_{sm}$, $\\varpi_m = \\mu_{sm}/\\mu_{tm}$."
+
+msgid "Discrétisation Angulaire des Deux ETR"
+msgstr "Angular Discretisation of the Two RTEs"
+
+msgid "On applique la même quadrature de Gauss-Legendre à $N$ points à chaque ETR."
+msgstr "The same $N$-point Gauss-Legendre quadrature is applied to each RTE."
+
+msgid "**Système discret d'excitation** (identique à :doc:`10_dom_1d_sans_fluo`) :"
+msgstr "**Discrete excitation system** (identical to :doc:`10_dom_1d_sans_fluo`):"
+
+msgid "$$\\frac{d\\mathbf{I}_x}{d\\tau_x} = \\mathbf{A}_x\\,\\mathbf{I}_x + \\mathbf{b}_x$$"
+msgstr ""
+
+msgid "où $\\mathbf{b}_x$ provient de la source externe $q_x$ (nul pour une source en surface)."
+msgstr "where $\\mathbf{b}_x$ comes from the external source $q_x$ (zero for a surface source)."
+
+msgid "**Système discret d'émission** :"
+msgstr "**Discrete emission system**:"
+
+msgid "$$\\frac{d\\mathbf{I}_m}{d\\tau_m} = \\mathbf{A}_m\\,\\mathbf{I}_m + \\mathbf{q}_m(\\tau_m)$$"
+msgstr ""
+
+msgid "où, l'émission de fluorescence étant isotrope ($f(\\hat{\\mathbf{n}}) = 1/4\\pi$), le vecteur source a pour composantes (division par $\\mu_i$ et par $\\mu_{tm}$, comme dans le système discret) :"
+msgstr "where, since fluorescence emission is isotropic ($f(\\hat{\\mathbf{n}}) = 1/4\\pi$), the components of the source vector are (division by $\\mu_i$ and by $\\mu_{tm}$, as in the discrete system):"
+
+msgid "$$q_{m,i}(\\tau_m) = \\frac{1}{\\mu_i\\,\\mu_{tm}}\\,\\frac{\\eta\\,\\mu_{af}}{4\\pi}\\,\\Phi_x^{(N)}(z(\\tau_m)), \\quad \\Phi_x^{(N)}(z) = 2\\pi\\sum_{j=1}^N w_j\\,I_{x,j}(z)$$"
+msgstr ""
+
+msgid "Résolution — Étape 1 : Champ d'Excitation"
+msgstr "Solution — Step 1: Excitation Field"
+
+msgid "On résout le système d'excitation par décomposition en valeurs propres de $\\mathbf{A}_x$ (voir :doc:`10_dom_1d_sans_fluo`). On obtient $\\mathbf{I}_x(\\tau_x)$ et on en déduit la fluence discrétisée $\\Phi_x^{(N)}(z)$."
+msgstr "The excitation system is solved by eigenvalue decomposition of $\\mathbf{A}_x$ (see :doc:`10_dom_1d_sans_fluo`). This gives $\\mathbf{I}_x(\\tau_x)$, from which the discretised fluence $\\Phi_x^{(N)}(z)$ is deduced."
+
+msgid "Résolution — Étape 2 : Champ d'Émission"
+msgstr "Solution — Step 2: Emission Field"
+
+msgid "Le système d'émission est une EDO **non-homogène** avec un terme source connu $\\mathbf{q}_m(z)$ :"
+msgstr "The emission system is an **inhomogeneous** ODE with a known source term $\\mathbf{q}_m(z)$:"
+
+msgid "**Solution homogène :** $\\mathbf{I}_m^\\text{hom}(\\tau_m) = \\sum_k c_k\\,\\mathbf{v}_k^{(m)}\\,e^{\\lambda_k^{(m)}\\tau_m}$, obtenue par décomposition en valeurs propres de $\\mathbf{A}_m$."
+msgstr "**Homogeneous solution:** $\\mathbf{I}_m^\\text{hom}(\\tau_m) = \\sum_k c_k\\,\\mathbf{v}_k^{(m)}\\,e^{\\lambda_k^{(m)}\\tau_m}$, obtained by eigenvalue decomposition of $\\mathbf{A}_m$."
+
+msgid "**Solution particulière :** comme $\\mathbf{q}_m$ est une combinaison d'exponentielles $e^{\\lambda_k^{(x)}\\tau}$ (héritées de la solution d'excitation), la solution particulière est cherchée sous la même forme par **variation des constantes** :"
+msgstr "**Particular solution:** since $\\mathbf{q}_m$ is a combination of exponentials $e^{\\lambda_k^{(x)}\\tau}$ (inherited from the excitation solution), the particular solution is sought in the same form by **variation of constants**:"
+
+msgid "$$\\mathbf{I}_m^\\text{part}(\\tau_m) = \\sum_k \\mathbf{p}_k\\,e^{\\lambda_k^{(x)}\\tau_m}$$"
+msgstr ""
+
+msgid "$$\\left(\\lambda_k^{(x)}\\,\\mathbf{I}_N - \\mathbf{A}_m\\right)\\mathbf{p}_k = \\mathbf{r}_k$$"
+msgstr ""
+
+msgid "Ce système linéaire $N \\times N$ est résolu pour chaque $k$ (non singulier si $\\lambda_k^{(x)}$ n'est pas valeur propre de $\\mathbf{A}_m$, ce qui est généralement le cas car $\\lambda_x \\neq \\lambda_m$ dès que $\\delta_x \\neq \\delta_m$)."
+msgstr "This $N \\times N$ linear system is solved for each $k$ (it is non-singular if $\\lambda_k^{(x)}$ is not an eigenvalue of $\\mathbf{A}_m$, which is generally the case since $\\lambda_x \\neq \\lambda_m$ as soon as $\\delta_x \\neq \\delta_m$)."
+
+msgid "**Solution complète :**"
+msgstr "**Complete solution:**"
+
+msgid "$$\\mathbf{I}_m(\\tau_m) = \\mathbf{I}_m^\\text{hom}(\\tau_m) + \\mathbf{I}_m^\\text{part}(\\tau_m)$$"
+msgstr ""
+
+msgid "Les constantes $c_k$ sont fixées par les conditions aux limites : - Pas de flux incident de fluorescence en $\\tau_m = 0$ (directions montantes) ; - Termes croissants exclus (milieu semi-infini) ou conditions en $\\tau_m = \\tau_L$ (slab)."
+msgstr "The constants $c_k$ are set by the boundary conditions: - No incident fluorescence flux at $\\tau_m = 0$ (upward directions); - Growing terms excluded (semi-infinite medium) or conditions at $\\tau_m = \\tau_L$ (slab)."
+
+msgid "Réflectance de Fluorescence"
+msgstr "Fluorescence Reflectance"
+
+msgid "La réflectance de fluorescence en $\\tau_m = 0$ est :"
+msgstr "The fluorescence reflectance at $\\tau_m = 0$ is:"
+
+msgid "$$R_m = \\sum_{\\mu_i < 0} w_i\\,|\\mu_i|\\,I_{m,i}(0)$$"
+msgstr ""
+
+msgid "C'est la grandeur inversée en FDOT pour reconstruire $\\mu_{af}(\\mathbf{r})$."
+msgstr "This is the quantity inverted in FDOT to reconstruct $\\mu_{af}(\\mathbf{r})$."
+
+msgid "Extension Temporelle"
+msgstr "Time Domain Extension"
+
+msgid "En régime temporel, la convolution avec le temps de vie $\\tau_f$ s'exprime en domaine fréquentiel ($\\omega$) par le facteur $(1+j\\omega\\tau_f)^{-1}$ appliqué au terme source :"
+msgstr "In the time domain, the convolution with the lifetime $\\tau_f$ is expressed in the frequency domain ($\\omega$) by the factor $(1+j\\omega\\tau_f)^{-1}$ applied to the source term:"
+
+msgid "$$q_m(\\tau_m,\\mu,\\omega) = \\frac{\\eta\\,\\mu_{af}}{4\\pi(1+j\\omega\\tau_f)}\\,\\tilde\\Phi_x^{(N)}(z,\\omega)$$"
+msgstr ""
+
+msgid "De plus, le terme $j\\omega/c$ s'ajoute à $\\mu_{tx}$ et $\\mu_{tm}$ dans chaque ETR (termes temporels). La transformée inverse donne la TPSF de fluorescence."
+msgstr "In addition, the term $j\\omega/c$ is added to $\\mu_{tx}$ and $\\mu_{tm}$ in each RTE (time terms). The inverse transform gives the fluorescence TPSF."
+
+msgid "Comparaison DOM vs DA — Cas Fluorescent"
+msgstr "DOM vs DA Comparison — Fluorescent Case"
+
+msgid "Critère"
+msgstr "Criterion"
+
+msgid "DOM 1D"
+msgstr "1D DOM"
+
+msgid "DA 2D (Kienle/dipôles)"
+msgstr "2D DA (Kienle/dipoles)"
+
+msgid "Hypothèse sur $\\mu_s'/\\mu_a$"
+msgstr "Assumption on $\\mu_s'/\\mu_a$"
+
+msgid "Aucune"
+msgstr "None"
+
+msgid "$\\mu_s' \\gg \\mu_a$ requis"
+msgstr "$\\mu_s' \\gg \\mu_a$ required"
+
+msgid "Validité près des sources"
+msgstr "Valid near sources"
+
+msgid "Oui"
+msgstr "Yes"
+
+msgid "Non ($r \\lesssim \\ell^*$)"
+msgstr "No ($r \\lesssim \\ell^*$)"
+
+msgid "Géométrie"
+msgstr "Geometry"
+
+msgid "Plan-parallèle (1D)"
+msgstr "Plane-parallel (1D)"
+
+msgid "Semi-infini (2D)"
+msgstr "Semi-infinite (2D)"
+
+msgid "Coût de calcul"
+msgstr "Computational cost"
+
+msgid "$O(N^2)$ par profondeur"
+msgstr "$O(N^2)$ per depth"
+
+msgid "Analytique fermé"
+msgstr "Closed-form analytical"
+
+msgid "Terme source fluorescent"
+msgstr "Fluorescence source term"
+
+msgid "$\\Phi_x^{(N)}(z)$ discrète"
+msgstr "Discrete $\\Phi_x^{(N)}(z)$"
+
+msgid "$\\Phi_x(r,z)$ analytique"
+msgstr "Analytical $\\Phi_x(r,z)$"
+
+msgid "Extension multicouches"
+msgstr "Multilayer extension"
+
+msgid "Raccordement par couche"
+msgstr "Matching layer by layer"
+
+msgid "Série d'images ou Fourier"
+msgstr "Image series or Fourier"
+
+msgid ":doc:`10_dom_1d_sans_fluo` — DOM sans fluorescence dont ce fichier est l'extension."
+msgstr ":doc:`10_dom_1d_sans_fluo` — DOM without fluorescence, of which this file is the extension."
+
+msgid ":doc:`../da/07_da_2d_dipoles_avec_fluo` — résolution approchée 2D avec fluorescence."
+msgstr ":doc:`../da/07_da_2d_dipoles_avec_fluo` — approximate 2D solution with fluorescence."
+
+msgid ":doc:`../base/02_fluorescence_etr` — système d'ETR couplées à la base de ce traitement."
+msgstr ":doc:`../base/02_fluorescence_etr` — system of coupled RTEs on which this treatment is based."

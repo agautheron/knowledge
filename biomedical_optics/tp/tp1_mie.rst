@@ -6,11 +6,13 @@ TP1 · Mie scattering and optical properties of a suspension (2 h)
    **Status: outline.** The detailed content of this session has not been
    written yet. The outline below is the plan to follow.
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Utiliser le module miepython pour calculer efficacités, anisotropie et fonction de phase.
-   - Calculer les propriétés optiques d'une suspension de microsphères (fantôme).
-   - Comparer la fonction de phase de Mie à celle de Henyey-Greenstein.
+   - Use the miepython module to compute efficiencies, anisotropy and the
+     phase function.
+   - Compute the optical properties of a suspension of microspheres (phantom).
+   - Compare the Mie phase function with the Henyey-Greenstein one.
 
 Planned outline
 ---------------
@@ -36,10 +38,8 @@ Planned outline
      :math:`\mu_s' = 10\ \text{cm}^{-1}` at 800 nm; spectral dependence of
      :math:`\mu_s'`.
 
-.. fr::
-
-   Le TP se fait en Python ou en MATLAB, au choix. Les corrigés seront fournis
-   dans les deux langages (onglets).
+The lab can be done in Python or in MATLAB, as you prefer. The solutions
+will be provided in both languages (tabs).
 
 Resources
 ---------

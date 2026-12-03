@@ -5,15 +5,29 @@ sys.path.append(os.path.abspath("./_ext"))
 
 extensions = [
     "solution",
-    "bilingual",
     "sphinxcontrib.katex",
     "sphinx_inline_tabs",
     "sphinx_math_dollar",
     "sphinx_togglebutton",
 ]
 
+# ---------------------------------------------------------------------------
+# Langues : le site est construit deux fois, en français (racine) et en
+# anglais (sous-dossier en/). Les traductions sont dans locales/<langue>/.
+# Les cours d'optique sont rédigés en anglais (Biomedical Optics) ou en
+# français (Radiative Transfer) ; chacun n'a donc de traduction que dans
+# l'autre langue.
+# ---------------------------------------------------------------------------
+language       = os.environ.get("SPHINX_LANGUAGE", "fr")
+locale_dirs    = ["locales/"]
+gettext_compact = False
+gettext_uuid   = False
+gettext_location = False
+# Balise utilisée par les blocs « .. only:: lang_fr » / « lang_en »
+tags.add("lang_" + language)  # noqa: F821
+
 templates_path   = ["_templates"]
-exclude_patterns = ["_build"]
+exclude_patterns = ["_build", "public", "locales"]
 html_static_path = ["_static"]
 html_extra_path  = []
 
@@ -25,6 +39,8 @@ html_theme_options = {
     "sidebar_hide_name": False,
     # Furo gère l'accordéon nativement, rien à ajouter
 }
+
+html_js_files = ["js/lang-switch.js"]
 
 html_css_files = [
     "css/style.css",

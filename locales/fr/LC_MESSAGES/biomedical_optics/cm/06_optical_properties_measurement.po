@@ -1,0 +1,77 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "CM6 · Measuring optical properties"
+msgstr "CM6 · Mesure des propriétés optiques"
+
+msgid "**Status: outline.** The detailed content of this session has not been written yet. The outline below is the plan to follow."
+msgstr "**Statut : plan.** Le contenu détaillé de cette séance n'est pas encore rédigé. Le plan ci-dessous est celui à suivre."
+
+msgid "Learning objectives"
+msgstr "Objectifs de la séance"
+
+msgid "Know the methods for measuring optical properties ex vivo and in vivo."
+msgstr "Connaître les méthodes de mesure des propriétés optiques ex vivo et in vivo."
+
+msgid "Understand the principle of spatially, time- and frequency-resolved diffuse reflectance."
+msgstr "Comprendre le principe de la réflectance diffuse résolue spatialement, temporellement et en fréquence."
+
+msgid "Make and use optical phantoms."
+msgstr "Savoir fabriquer et utiliser des fantômes optiques."
+
+msgid "Planned outline"
+msgstr "Plan prévu"
+
+msgid "**Ex vivo methods**"
+msgstr "**Méthodes ex vivo**"
+
+msgid "Collimated transmission (:math:`\\mu_t`), goniometry (phase function)."
+msgstr "Transmission collimatée (:math:`\\mu_t`), goniométrie (fonction de phase)."
+
+msgid "Integrating spheres and the inverse adding-doubling method (IAD)."
+msgstr "Sphères intégrantes et méthode inverse adding-doubling (IAD)."
+
+msgid "**In vivo methods**"
+msgstr "**Méthodes in vivo**"
+
+msgid "Spatially resolved diffuse reflectance; fibre probes."
+msgstr "Réflectance diffuse résolue spatialement ; sondes à fibres."
+
+msgid "Time-domain and frequency-domain measurements: separating :math:`\\mu_a` and :math:`\\mu_s'`."
+msgstr "Mesures dans les domaines temporel et fréquentiel : séparer :math:`\\mu_a` et :math:`\\mu_s'`."
+
+msgid "Spatial frequency domain imaging (SFDI)."
+msgstr "Imagerie dans le domaine des fréquences spatiales (SFDI)."
+
+msgid "**Diffuse reflectance spectroscopy**"
+msgstr "**Spectroscopie de réflectance diffuse**"
+
+msgid "Fitting :math:`\\mu_a(\\lambda)` (chromophore model, CM2) and :math:`\\mu_s'(\\lambda)` (power law, CM3)."
+msgstr "Ajustement de :math:`\\mu_a(\\lambda)` (modèle de chromophores, CM2) et de :math:`\\mu_s'(\\lambda)` (loi de puissance, CM3)."
+
+msgid "**Optical phantoms**"
+msgstr "**Fantômes optiques**"
+
+msgid "Scatterers (Intralipid, TiO2, microspheres) and absorbers (India ink, dyes); liquid, gel, silicone and polyurethane phantoms."
+msgstr "Diffuseurs (Intralipid, TiO2, microsphères) et absorbeurs (encre de Chine, colorants) ; fantômes liquides, en gel, en silicone et en polyuréthane."
+
+msgid "Calibration and reproducibility."
+msgstr "Étalonnage et reproductibilité."
+
+msgid "Resources"
+msgstr "Ressources"
+
+msgid "Measurement of tissue optical properties in a wide spectral range, Biomed. Opt. Express (2023), PMC9841994."
+msgstr "Measurement of tissue optical properties in a wide spectral range, Biomed. Opt. Express (2023), PMC9841994."
+
+msgid "Moffitt, thesis (OHSU), chapter on polyurethane phantoms."
+msgstr "Moffitt, thèse (OHSU), chapitre sur les fantômes en polyuréthane."
+
+msgid "Bigio & Fantini, chapters on diffuse reflectance."
+msgstr "Bigio & Fantini, chapitres sur la réflectance diffuse."

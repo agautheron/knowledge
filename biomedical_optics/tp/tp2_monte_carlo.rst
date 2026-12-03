@@ -6,11 +6,12 @@ TP2 · Writing a Monte Carlo code (4 h)
    **Status: outline.** The detailed content of this session has not been
    written yet. The outline below is the plan to follow.
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Écrire soi-même un code de Monte Carlo pour le transport de photons.
-   - Le valider contre la loi de Beer-Lambert et l'approximation de la diffusion.
-   - L'étendre à un milieu multicouche (peau : épiderme, derme, hypoderme).
+   - Write your own Monte Carlo code for photon transport.
+   - Validate it against the Beer-Lambert law and the diffusion approximation.
+   - Extend it to a multilayer medium (skin: epidermis, dermis, hypodermis).
 
 Planned outline
 ---------------

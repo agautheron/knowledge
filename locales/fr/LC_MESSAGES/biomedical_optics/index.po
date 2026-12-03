@@ -1,0 +1,239 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Lectures (CM)"
+msgstr "Cours magistraux (CM)"
+
+msgid "Tutorials (TD)"
+msgstr "Travaux dirigés (TD)"
+
+msgid "Lab sessions (TP)"
+msgstr "Travaux pratiques (TP)"
+
+msgid "Resources"
+msgstr "Ressources"
+
+msgid "Biomedical Optics"
+msgstr "Optique biomédicale"
+
+msgid "Course POL2068M, Master *Ingénierie de la santé*, Université Claude Bernard Lyon 1. Shared by three M2 tracks: *Conception et optimisation des produits de santé*, *Medical device engineering* and *Medical imaging, signals and systems*."
+msgstr "UE POL2068M, Master *Ingénierie de la santé*, Université Claude Bernard Lyon 1. Commune à trois parcours de M2 : *Conception et optimisation des produits de santé*, *Medical device engineering* et *Medical imaging, signals and systems*."
+
+msgid "The main text is written in English, the language of the technical documents and of the literature of the field; a French version is available with the language button at the top of the page. The audience is mixed (health and engineering): the physics background is recalled along the sessions."
+msgstr "Le cours est rédigé en anglais, la langue des documents techniques et de la littérature du domaine ; cette version française est accessible avec le bouton de langue en haut de la page. Le public est mixte (santé et ingénierie) : les rappels de physique sont faits au fil des séances."
+
+msgid "Overview"
+msgstr "Présentation"
+
+msgid "Light is a non-ionising, inexpensive and fast probe of living tissue. It is sensitive to the molecular composition of tissue (through absorption) and to its microstructure (through scattering). The price to pay is that tissue scatters light strongly, which limits the depth at which sharp images can be formed."
+msgstr "La lumière est une sonde non ionisante, peu coûteuse et rapide des tissus vivants. Elle est sensible à la composition moléculaire des tissus (par l'absorption) et à leur microstructure (par la diffusion). En contrepartie, les tissus diffusent fortement la lumière, ce qui limite la profondeur à laquelle on peut former des images nettes."
+
+msgid "This course builds the physical models needed to understand and design optical devices for diagnosis and therapy:"
+msgstr "Ce cours construit les modèles physiques nécessaires pour comprendre et concevoir des dispositifs optiques de diagnostic et de thérapie :"
+
+msgid "**Optical properties of tissue**: absorption and scattering, and the parameters that describe them (:math:`\\mu_a`, :math:`\\mu_s`, :math:`g`, :math:`\\mu_s'`)."
+msgstr "**Propriétés optiques des tissus** : absorption et diffusion, et les paramètres qui les décrivent (:math:`\\mu_a`, :math:`\\mu_s`, :math:`g`, :math:`\\mu_s'`)."
+
+msgid "**Light propagation in tissue**: radiative transfer, diffusion approximation, Monte Carlo simulation."
+msgstr "**Propagation de la lumière dans les tissus** : transfert radiatif, approximation de la diffusion, simulation de Monte Carlo."
+
+msgid "**Incoherent imaging**: point spread function, optical transfer function, diffuse optical imaging and near-infrared spectroscopy."
+msgstr "**Imagerie incohérente** : réponse impulsionnelle, fonction de transfert optique, imagerie optique diffuse et spectroscopie proche infrarouge."
+
+msgid "**Coherent imaging**: Fourier optics, speckle, laser speckle contrast imaging, optical coherence tomography."
+msgstr "**Imagerie cohérente** : optique de Fourier, speckle, imagerie de contraste de speckle laser, tomographie par cohérence optique."
+
+msgid "Learning outcomes"
+msgstr "Acquis d'apprentissage"
+
+msgid "At the end of the course, students should be able to:"
+msgstr "À l'issue du cours, les étudiants doivent être capables de :"
+
+msgid "explain the physical origin of absorption and scattering in tissue and give orders of magnitude of :math:`\\mu_a`, :math:`\\mu_s'` and :math:`g` in the visible and near infrared;"
+msgstr "expliquer l'origine physique de l'absorption et de la diffusion dans les tissus et donner les ordres de grandeur de :math:`\\mu_a`, :math:`\\mu_s'` et :math:`g` dans le visible et le proche infrarouge ;"
+
+msgid "use the Beer-Lambert law and its limits, and estimate blood oxygen saturation from measurements at two wavelengths;"
+msgstr "utiliser la loi de Beer-Lambert et connaître ses limites, et estimer la saturation en oxygène du sang à partir de mesures à deux longueurs d'onde ;"
+
+msgid "relate the size of scatterers to the anisotropy factor and to the spectral dependence of scattering (Rayleigh and Mie regimes);"
+msgstr "relier la taille des diffuseurs au facteur d'anisotropie et à la dépendance spectrale de la diffusion (régimes de Rayleigh et de Mie) ;"
+
+msgid "choose between the radiative transfer equation, the diffusion approximation and Monte Carlo simulation for a given geometry and regime;"
+msgstr "choisir entre l'équation du transfert radiatif, l'approximation de la diffusion et la simulation de Monte Carlo pour une géométrie et un régime donnés ;"
+
+msgid "write a simple Monte Carlo photon transport code;"
+msgstr "écrire un code simple de Monte Carlo pour le transport de photons ;"
+
+msgid "describe an imaging system by its PSF and OTF, in coherent and incoherent illumination;"
+msgstr "décrire un système d'imagerie par sa PSF et son OTF, en éclairage cohérent et incohérent ;"
+
+msgid "explain the principle, resolution and limits of OCT, laser speckle contrast imaging and diffuse optical imaging."
+msgstr "expliquer le principe, la résolution et les limites de l'OCT, de l'imagerie de contraste de speckle laser et de l'imagerie optique diffuse."
+
+msgid "Organisation"
+msgstr ""
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Volume"
+msgstr "Volume"
+
+msgid "Content"
+msgstr "Contenu"
+
+msgid "10 × 2 h"
+msgstr "10 × 2 h"
+
+msgid "Physics of light-tissue interaction and imaging principles."
+msgstr "Physique de l'interaction lumière-tissu et principes d'imagerie."
+
+msgid "4 × 2 h"
+msgstr "4 × 2 h"
+
+msgid "Pen-and-paper problems with realistic tissue values."
+msgstr "Exercices sur papier avec des valeurs réalistes pour les tissus."
+
+msgid "12 h"
+msgstr "12 h"
+
+msgid "Numerical simulations in Python or MATLAB (Mie, Monte Carlo, speckle / OCT)."
+msgstr "Simulations numériques en Python ou en MATLAB (Mie, Monte Carlo, speckle / OCT)."
+
+msgid "Schedule"
+msgstr "Calendrier"
+
+msgid "#"
+msgstr ""
+
+msgid "Lecture"
+msgstr "Cours"
+
+msgid "Associated TD / TP"
+msgstr "TD / TP associés"
+
+msgid "1"
+msgstr ""
+
+msgid ":doc:`cm/01_introduction`"
+msgstr ""
+
+msgid "2"
+msgstr ""
+
+msgid ":doc:`cm/02_absorption`"
+msgstr ""
+
+msgid ":doc:`td/td1_beer_lambert_oximetry`"
+msgstr ""
+
+msgid "3"
+msgstr ""
+
+msgid ":doc:`cm/03_scattering`"
+msgstr ""
+
+msgid ":doc:`td/td2_mie_anisotropy`, :doc:`tp/tp1_mie`"
+msgstr ""
+
+msgid "4"
+msgstr ""
+
+msgid ":doc:`cm/04_rte_diffusion`"
+msgstr ""
+
+msgid ":doc:`td/td3_diffusion_reflectance`"
+msgstr ""
+
+msgid "5"
+msgstr ""
+
+msgid ":doc:`cm/05_monte_carlo`"
+msgstr ""
+
+msgid ":doc:`tp/tp2_monte_carlo`, :doc:`tp/tp3_monte_carlo_3d`"
+msgstr ""
+
+msgid "6"
+msgstr ""
+
+msgid ":doc:`cm/06_optical_properties_measurement`"
+msgstr ""
+
+msgid "7"
+msgstr ""
+
+msgid ":doc:`cm/07_incoherent_imaging`"
+msgstr ""
+
+msgid ":doc:`td/td4_psf_otf_oct`"
+msgstr ""
+
+msgid "8"
+msgstr ""
+
+msgid ":doc:`cm/08_coherent_imaging`"
+msgstr ""
+
+msgid ":doc:`tp/tp4_speckle_oct`"
+msgstr ""
+
+msgid "9"
+msgstr ""
+
+msgid ":doc:`cm/09_oct`"
+msgstr ""
+
+msgid ":doc:`td/td4_psf_otf_oct`, :doc:`tp/tp4_speckle_oct`"
+msgstr ""
+
+msgid "10"
+msgstr ""
+
+msgid ":doc:`cm/10_outlook`"
+msgstr ""
+
+msgid "The official course description plans 20 h of lectures. The 8 h of tutorials and 12 h of lab sessions come on top of them, about 40 h in total: the course description will have to be updated. The schedule above is a proposal to be checked against the master's programme."
+msgstr "La fiche officielle prévoit 20 h de CM. Les 8 h de TD et 12 h de TP s'y ajoutent, soit environ 40 h : la fiche de l'UE devra être mise à jour. Le découpage ci-dessus est une proposition à confronter à la maquette du master."
+
+msgid "**Planned assessment**: lab reports (continuous assessment) and a written exam on the lectures and tutorials."
+msgstr "**Évaluation envisagée** : comptes rendus de TP en contrôle continu et un examen écrit portant sur les CM et les TD."
+
+msgid "Prerequisites"
+msgstr "Prérequis"
+
+msgid "Geometrical optics and the wave description of light (wavelength, refractive index, intensity)."
+msgstr "Optique géométrique et description ondulatoire de la lumière (longueur d'onde, indice de réfraction, intensité)."
+
+msgid "Calculus: exponentials, integrals, first-order differential equations."
+msgstr "Analyse : exponentielles, intégrales, équations différentielles du premier ordre."
+
+msgid "Basic Fourier analysis (for lectures 7 to 9)."
+msgstr "Bases de l'analyse de Fourier (pour les CM 7 à 9)."
+
+msgid "Basic programming in Python or MATLAB (for the lab sessions)."
+msgstr "Bases de programmation en Python ou en MATLAB (pour les TP)."
+
+msgid "Textbooks"
+msgstr "Ouvrages de référence"
+
+msgid "L. V. Wang and H.-I. Wu, *Biomedical Optics: Principles and Imaging*, Wiley, 2007. Main reference for this course."
+msgstr "L. V. Wang et H.-I. Wu, *Biomedical Optics: Principles and Imaging*, Wiley, 2007. Référence principale du cours."
+
+msgid "I. J. Bigio and S. Fantini, *Quantitative Biomedical Optics*, Cambridge University Press, 2016."
+msgstr "I. J. Bigio et S. Fantini, *Quantitative Biomedical Optics*, Cambridge University Press, 2016."
+
+msgid "A. J. Welch and M. J. C. van Gemert (eds.), *Optical-Thermal Response of Laser-Irradiated Tissue*, Springer."
+msgstr "A. J. Welch et M. J. C. van Gemert (dir.), *Optical-Thermal Response of Laser-Irradiated Tissue*, Springer."
+
+msgid "S. L. Jacques, \"Optical properties of biological tissues: a review\", *Phys. Med. Biol.* 58, R37 (2013)."
+msgstr "S. L. Jacques, « Optical properties of biological tissues: a review », *Phys. Med. Biol.* 58, R37 (2013)."
+
+msgid "The full list of resources (software, data, articles) is on the :doc:`resources` page."
+msgstr "La liste complète des ressources (logiciels, données, articles) se trouve sur la page :doc:`resources`."

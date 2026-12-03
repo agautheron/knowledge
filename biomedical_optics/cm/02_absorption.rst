@@ -1,14 +1,15 @@
 CM2 · Absorption
 ================
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Définir le coefficient d'absorption et établir la loi de Beer-Lambert.
-   - Passer du coefficient d'extinction molaire :math:`\varepsilon` (chimie)
-     au coefficient d'absorption :math:`\mu_a` (optique des tissus).
-   - Connaître les principaux chromophores des tissus et leurs spectres.
-   - Comprendre le principe de l'oxymétrie à deux longueurs d'onde.
-   - Connaître les limites de la loi de Beer-Lambert dans un milieu diffusant.
+   - Define the absorption coefficient and derive the Beer-Lambert law.
+   - Go from the molar extinction coefficient :math:`\varepsilon` (chemistry)
+     to the absorption coefficient :math:`\mu_a` (tissue optics).
+   - Know the main tissue chromophores and their spectra.
+   - Understand the principle of two-wavelength oximetry.
+   - Know the limits of the Beer-Lambert law in a scattering medium.
 
 Physical origin of absorption
 -----------------------------
@@ -109,16 +110,6 @@ This linearity is the basis of all spectroscopic methods: measuring
 :math:`\mu_a` at :math:`N` wavelengths gives :math:`N` linear equations, from
 which up to :math:`N` concentrations can be estimated.
 
-.. fr::
-
-   La loi de Beer-Lambert relie l'atténuation à la concentration. Le
-   coefficient d'absorption :math:`\mu_a` (logarithme népérien, optique) et
-   le coefficient d'extinction molaire :math:`\varepsilon` (logarithme
-   décimal, chimie) diffèrent d'un facteur :math:`\ln 10 \approx 2.303`.
-   Les contributions des chromophores s'additionnent, ce qui permet de
-   remonter aux concentrations à partir de mesures à plusieurs longueurs
-   d'onde.
-
 Tissue chromophores
 -------------------
 
@@ -167,13 +158,6 @@ interpolate the values at any wavelength.
 
    .. literalinclude:: ../td/hemoglobin_spectra.m
       :language: matlab
-
-.. fr::
-
-   Les spectres complets de l'oxy- et de la désoxyhémoglobine sont fournis
-   en CSV, avec un script Python et MATLAB qui les charge et les trace. Ils
-   servent dans le :doc:`../td/td1_beer_lambert_oximetry` pour lire
-   :math:`\varepsilon` à d'autres longueurs d'onde que celles du tableau.
 
 .. list-table:: Molar extinction coefficients (Prahl, OMLC), in :math:`\text{cm}^{-1}\,\text{M}^{-1}`
    :header-rows: 1
@@ -263,14 +247,6 @@ blood contributes :math:`\mu_a \approx 0.13\ \text{cm}^{-1}` at 660 nm and
    Absorption spectrum of a tissue with 2 % blood at 70 % saturation and
    75 % water. Blood dominates below 900 nm; water dominates above, with its
    absorption band at 970 nm.
-
-.. fr::
-
-   Les chromophores principaux sont l'**hémoglobine** (oxygénée ou non),
-   l'**eau**, les **lipides** et la **mélanine**. Dans le rouge, la
-   désoxyhémoglobine absorbe environ dix fois plus que l'oxyhémoglobine :
-   c'est ce contraste qu'exploite l'oxymétrie. Vers 800 nm, les deux formes
-   absorbent autant (point isobestique).
 
 Oximetry
 --------
@@ -411,14 +387,6 @@ concentration can be measured:
 
 A rigorous treatment of absorption in scattering media requires the transport
 models of :doc:`04_rte_diffusion` and :doc:`05_monte_carlo`.
-
-.. fr::
-
-   Dans un tissu, la loi de Beer-Lambert n'est **pas directement
-   applicable** : la diffusion allonge les trajets des photons et fait perdre
-   une partie de la lumière. La loi de Beer-Lambert modifiée introduit un
-   facteur d'allongement (DPF) et ne permet de mesurer que des
-   **variations** de concentration.
 
 Summary
 -------
