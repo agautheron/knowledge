@@ -26,6 +26,11 @@
   --fpga-accent:      hsl(var(--fpga-hue), 90%, 40%);
   --fpga-accent-dark: hsl(var(--fpga-hue), 90%, 28%);
   --fpga-bg:          hsl(var(--fpga-hue), 90%, 95%);
+
+  --bo-hue:           350;          /* rouge hémoglobine */
+  --bo-accent:        hsl(var(--bo-hue), 65%, 45%);
+  --bo-accent-dark:   hsl(var(--bo-hue), 65%, 33%);
+  --bo-bg:            hsl(var(--bo-hue), 70%, 96%);
 }
 
 [data-theme="dark"] {
@@ -36,6 +41,10 @@
   --fpga-accent:      hsl(var(--fpga-hue), 85%, 60%);
   --fpga-accent-dark: hsl(var(--fpga-hue), 85%, 75%);
   --fpga-bg:          hsl(var(--fpga-hue), 30%, 15%);
+
+  --bo-accent:        hsl(var(--bo-hue), 70%, 66%);
+  --bo-accent-dark:   hsl(var(--bo-hue), 70%, 80%);
+  --bo-bg:            hsl(var(--bo-hue), 25%, 16%);
 }
 
 
@@ -81,6 +90,10 @@
 
 .course-card__header--fpga {
   background: var(--fpga-accent);
+}
+
+.course-card__header--bo {
+  background: var(--bo-accent);
 }
 
 .course-card__badge {
@@ -152,6 +165,10 @@
   color: var(--fpga-accent);
 }
 
+.course-card__header--bo ~ .course-card__body .course-card__topics li::before {
+  color: var(--bo-accent);
+}
+
 .course-card__cta {
   margin-top: auto;
   padding-top: .7rem;
@@ -165,6 +182,10 @@
 
 .course-card__header--fpga ~ .course-card__body .course-card__cta {
   color: var(--fpga-accent);
+}
+
+.course-card__header--bo ~ .course-card__body .course-card__cta {
+  color: var(--bo-accent);
 }
 
 

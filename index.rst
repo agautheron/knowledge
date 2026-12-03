@@ -9,6 +9,7 @@ Knowledge Hub
 
    Accueil <self>
    transfert_radiatif/index
+   biomedical_optics/index
 
 .. toctree::
    :hidden:
@@ -42,6 +43,26 @@ Knowledge Hub
            <li>Équation ETR — forme générale</li>
            <li>Profondeur optique &amp; albédo de diffusion</li>
            <li>Moments J, F, P du rayonnement</li>
+         </ul>
+         <span class="course-card__cta">Accéder au cours →</span>
+       </div>
+     </a>
+
+     <a class="course-card" href="biomedical_optics/index.html">
+       <div class="course-card__header course-card__header--bo">
+         <span class="course-card__badge">Optique biomédicale</span>
+       </div>
+       <div class="course-card__body">
+         <h2 class="course-card__title">Biomedical Optics</h2>
+         <p class="course-card__desc">
+           UE POL2068M, Master Ingénierie de la santé. Propriétés optiques
+           des tissus, propagation de la lumière, imagerie cohérente et
+           non cohérente. Cours bilingue anglais / français.
+         </p>
+         <ul class="course-card__topics">
+           <li>Absorption, diffusion, Beer-Lambert, Mie</li>
+           <li>Transfert radiatif, diffusion, Monte Carlo</li>
+           <li>PSF / OTF, speckle, OCT, imagerie diffuse</li>
          </ul>
          <span class="course-card__cta">Accéder au cours →</span>
        </div>

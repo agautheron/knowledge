@@ -1,6 +1,7 @@
 # Requirements for the simulation code
 numpy
 matplotlib
+miepython
 
 # Requirements for the generation of the web site
 sphinx
