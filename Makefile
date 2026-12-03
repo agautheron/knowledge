@@ -111,13 +111,24 @@ BIOMEDICAL_OPTICS_IMAGES = $(BO_CM01_IMAGES) $(BO_CM02_IMAGES) $(BO_CM02_PATHS) 
 
 #-------------------------------------------------------------------------------
 
+CI_FIG = capteurs_instrumentation/figures
+CAPTEURS_IMAGES = $(addprefix $(CI_FIG)/, \
+	td1_montage.png td2_pont.png td3_pont.png td4_sauty.png td5_montage.png \
+	tp1_diviseur.png tp2_pont.png tp3_linearisation.png tp4_compensation.png \
+	tp5_autoechauffement.png tp_ohm_2fils.png tp_ohm_4fils.png)
+$(CAPTEURS_IMAGES) &: $(CI_FIG)/circuits.py
+	python3 $<
+
+#-------------------------------------------------------------------------------
+
 IMAGES = \
 	$(BLOCH_IMAGES) \
 	$(SPECTRO_IMAGES) \
 	$(SPATIAL_ENCODING_1D_IMAGES) \
 	$(SPATIAL_ENCODING_2D_IMAGES) \
 	$(QUANTIFICATION_IMAGES) \
-	$(BIOMEDICAL_OPTICS_IMAGES)
+	$(BIOMEDICAL_OPTICS_IMAGES) \
+	$(CAPTEURS_IMAGES)
 
 # Le site est construit deux fois : français à la racine de $(BUILDDIR),
 # anglais dans $(BUILDDIR)/en (traductions dans locales/).

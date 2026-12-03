@@ -1,0 +1,92 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TD4 · Accéléromètre capacitif"
+msgstr "TD4 · Capacitive accelerometer"
+
+msgid "Objectifs"
+msgstr "Learning objectives"
+
+msgid "Décomposer un capteur composite en transductions élémentaires."
+msgstr "Break down a composite sensor into elementary transductions."
+
+msgid "Établir la tension de sortie d'un pont de Sauty."
+msgstr "Derive the output voltage of a Sauty bridge."
+
+msgid "Relier sensibilité et étendue de mesure."
+msgstr "Relate sensitivity and measurement range."
+
+msgid "Compenser un décalage par une résistance série."
+msgstr "Compensate an offset with a series resistor."
+
+msgid "Un capteur d'accélération est constitué d'une masse sismique :math:`m` portée par une lame en flexion. L'ensemble est forgé dans un support semi-conducteur et soumis à une accélération :math:`\\gamma` perpendiculaire à l'axe de la lame."
+msgstr "An acceleration sensor is made of a seismic mass :math:`m` carried by a bending blade. The whole is machined in a semiconductor substrate and subjected to an acceleration :math:`\\gamma` perpendicular to the axis of the blade."
+
+msgid "La force d'inertie provoque un déplacement latéral :math:`x` de la masse dans la direction de l'accélération :"
+msgstr "The inertial force causes a lateral displacement :math:`x` of the mass in the direction of the acceleration:"
+
+msgid "F = K\\,x = m\\,\\gamma,"
+msgstr ""
+
+msgid ":math:`K` étant la raideur de la lame."
+msgstr "where :math:`K` is the stiffness of the blade."
+
+msgid "La masse, métallisée sur ses faces latérales, forme avec deux armatures fixes A et B deux condensateurs :math:`C_1` et :math:`C_2`. Sans flexion (:math:`x = 0`), les deux condensateurs ont la même épaisseur de diélectrique :math:`d` et sont identiques : :math:`C_1 = C_2 = C_0`. Le déplacement :math:`x` de la masse entre les deux armatures rapproche l'une et éloigne l'autre, ce qui fait varier :math:`C_1` et :math:`C_2` en sens opposés."
+msgstr "The mass, metallised on its side faces, forms two capacitors :math:`C_1` and :math:`C_2` with two fixed electrodes A and B. Without bending (:math:`x = 0`), both capacitors have the same dielectric thickness :math:`d` and are identical: :math:`C_1 = C_2 = C_0`. A displacement :math:`x` of the mass between the two electrodes brings it closer to one and further from the other, so that :math:`C_1` and :math:`C_2` vary in opposite directions."
+
+msgid "Les deux condensateurs sont montés en pont de Sauty avec deux résistances fixes :math:`R` (figure 1). Le pont est alimenté par une tension alternative :math:`e = E\\sin(\\omega_0 t)` et délivre une tension de mesure :math:`V_m`."
+msgstr "The two capacitors are connected in a Sauty bridge with two fixed resistors :math:`R` (figure 1). The bridge is supplied by an AC voltage :math:`e = E\\sin(\\omega_0 t)` and delivers a measurement voltage :math:`V_m`."
+
+msgid "Applications numériques : :math:`m = 100` mg, :math:`K = 10^3\\ \\text{N/m}`, :math:`d = 100\\ \\mu\\text{m}`, :math:`E = 1` V, :math:`C_0 = 10^{-10}` F, :math:`R = 5\\ \\text{k}\\Omega`, :math:`\\omega_0 = 2\\times10^6\\ \\text{rad/s}`."
+msgstr "Numerical values: :math:`m = 100` mg, :math:`K = 10^3\\ \\text{N/m}`, :math:`d = 100\\ \\mu\\text{m}`, :math:`E = 1` V, :math:`C_0 = 10^{-10}` F, :math:`R = 5\\ \\text{k}\\Omega`, :math:`\\omega_0 = 2\\times10^6\\ \\text{rad/s}`."
+
+msgid "Figure 1 · Pont de Sauty : condensateurs :math:`C_1`, :math:`C_2` du capteur et résistances fixes :math:`R`."
+msgstr "Figure 1 · Sauty bridge: capacitors :math:`C_1`, :math:`C_2` of the sensor and fixed resistors :math:`R`."
+
+msgid "Questions"
+msgstr "Questions"
+
+msgid "Décomposer la fonction de transfert :math:`V_m(\\gamma)` en transductions élémentaires et donner la structure (corps d'épreuve et capteurs simples) du capteur composite correspondant."
+msgstr "Break down the transfer function :math:`V_m(\\gamma)` into elementary transductions and give the structure (test body and simple sensors) of the corresponding composite sensor."
+
+msgid "Établir l'expression de :math:`V_m` en fonction de :math:`C_1` et :math:`C_2` et montrer que"
+msgstr "Derive the expression of :math:`V_m` as a function of :math:`C_1` and :math:`C_2` and show that"
+
+msgid "V_m = \\frac{E}{2}\\,\\frac{1/C_2 - 1/C_1}{1/C_2 + 1/C_1}\\,\\sin\\omega_0 t."
+msgstr ""
+
+msgid "Déterminer la plage de variation :math:`\\Delta X` du déplacement :math:`x` et en déduire :"
+msgstr "Find the range of variation :math:`\\Delta X` of the displacement :math:`x` and deduce:"
+
+msgid "l'étendue de mesure :math:`\\Delta\\gamma` du capteur ;"
+msgstr "the measurement range :math:`\\Delta\\gamma` of the sensor;"
+
+msgid "l'excursion, en module, :math:`\\Delta V` de la sortie."
+msgstr "the excursion, in modulus, :math:`\\Delta V` of the output."
+
+msgid "Quelle est l'influence de :math:`d` sur la sensibilité et l'étendue de mesure ?"
+msgstr "How does :math:`d` affect the sensitivity and the measurement range?"
+
+msgid "Exprimer :math:`C_1` et :math:`C_2` en fonction de :math:`C_0`, :math:`x` et :math:`d`. En déduire la sensibilité :math:`S` (expression littérale et valeur numérique) définie par :math:`V_m = e\\,S\\,\\gamma`. Quelle relation lie :math:`S` à l'étendue de mesure :math:`\\Delta\\gamma` ? Calculer le module :math:`I` du courant dans la branche capacitive du pont."
+msgstr "Express :math:`C_1` and :math:`C_2` as functions of :math:`C_0`, :math:`x` and :math:`d`. Deduce the sensitivity :math:`S` (literal expression and numerical value) defined by :math:`V_m = e\\,S\\,\\gamma`. What relation links :math:`S` to the measurement range :math:`\\Delta\\gamma`? Compute the modulus :math:`I` of the current in the capacitive branch of the bridge."
+
+msgid "Un étalonnage à deux températures donne le module de la tension à vide :"
+msgstr "A calibration at two temperatures gives the modulus of the no-load voltage:"
+
+msgid ":math:`T_1 = 25` °C : :math:`V_m(0) = 2{,}2` mV ;"
+msgstr ":math:`T_1 = 25` °C: :math:`V_m(0) = 2.2` mV;"
+
+msgid ":math:`T_2 = 50` °C : :math:`V_m(0) = 2{,}4` mV."
+msgstr ":math:`T_2 = 50` °C: :math:`V_m(0) = 2.4` mV."
+
+msgid "Quelle imperfection du pont de Sauty cet étalonnage révèle-t-il ? Donner l'emplacement d'une résistance série :math:`r` de compensation. Exprimer :math:`r` en fonction de :math:`V_m(0)`. En déduire sa valeur de référence et son coefficient thermique."
+msgstr "Which imperfection of the Sauty bridge does this calibration reveal? Give the position of a series compensation resistor :math:`r`. Express :math:`r` as a function of :math:`V_m(0)`. Deduce its reference value and its temperature coefficient."
+
+msgid "Discuter l'influence de la fréquence d'alimentation sur la mesure."
+msgstr "Discuss the influence of the supply frequency on the measurement."

@@ -20,6 +20,7 @@
 :root {
   --rt-hue:           248;          /* bleu-violet */
   --rt-accent:        hsl(var(--rt-hue), 62%, 48%);
+  --ci-accent: #2a7f62;
   --rt-accent-dark:   hsl(var(--rt-hue), 62%, 36%);
   --rt-bg:            hsl(var(--rt-hue), 55%, 96%);
 
@@ -307,4 +308,16 @@
   .course-grid {
     grid-template-columns: 1fr;
   }
+}
+
+.course-card__header--ci {
+  background: var(--ci-accent);
+}
+
+.course-card__header--ci ~ .course-card__body .course-card__topics li::before {
+  color: var(--ci-accent);
+}
+
+.course-card__header--ci ~ .course-card__body .course-card__cta {
+  color: var(--ci-accent);
 }

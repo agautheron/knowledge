@@ -1,0 +1,74 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TD3 · Capteur de pression à jauges d'extensométrie"
+msgstr "TD3 · Strain-gauge pressure sensor"
+
+msgid "Objectifs"
+msgstr "Learning objectives"
+
+msgid "Relier la pression aux déformations d'un corps d'épreuve, puis aux variations de résistance des jauges."
+msgstr "Relate the pressure to the strains of a test body, then to the resistance changes of the gauges."
+
+msgid "Établir la tension de sortie d'un pont complet alimenté en courant."
+msgstr "Derive the output voltage of a full bridge driven by a current source."
+
+msgid "Compenser le décalage et sa dérive thermique par une résistance parallèle."
+msgstr "Compensate the offset and its thermal drift with a parallel resistor."
+
+msgid "Comparer l'alimentation en courant et l'alimentation en tension."
+msgstr "Compare current and voltage supply."
+
+msgid "Un capteur de pression :math:`P` est constitué d'un tube (cylindre creux) d'épaisseur :math:`e` et de diamètre interne :math:`D`, très petit devant sa longueur. Ce corps d'épreuve en alliage d'acier, de module d'Young :math:`Y` et de coefficient de Poisson :math:`\\nu`, porte quatre jauges d'extensométrie identiques de facteur de jauge :math:`K` et de résistance au repos :math:`R_0` (:math:`P = 0`)."
+msgstr "A pressure sensor :math:`P` is made of a tube (hollow cylinder) of thickness :math:`e` and inner diameter :math:`D`, both very small compared with its length. This test body, made of a steel alloy of Young's modulus :math:`Y` and Poisson's ratio :math:`\\nu`, carries four identical strain gauges of gauge factor :math:`K` and resistance at rest :math:`R_0` (:math:`P = 0`)."
+
+msgid "Deux jauges :math:`R_L` mesurent la déformation longitudinale :math:`\\varepsilon` (parallèle à l'axe du cylindre) et deux jauges :math:`R_T` la déformation tangentielle :math:`\\varepsilon'` (perpendiculaire à l'axe). Ces déformations sont liées à la pression par"
+msgstr "Two gauges :math:`R_L` measure the longitudinal strain :math:`\\varepsilon` (parallel to the axis of the cylinder) and two gauges :math:`R_T` the hoop strain :math:`\\varepsilon'` (perpendicular to the axis). These strains are related to the pressure by"
+
+msgid ""
+"\\varepsilon = \\frac{(1 - 2\\nu)\\,D}{4\\,Y e}\\,P = \\frac{R_L - R_0}{K R_0},\n"
+"\\qquad\n"
+"\\varepsilon' = \\frac{(2 - \\nu)\\,D}{4\\,Y e}\\,P = \\frac{R_T - R_0}{K R_0}."
+msgstr ""
+
+msgid "Les jauges sont montées en pont de Wheatstone (figure 1). Alimenté par une source de courant :math:`I_0`, le pont délivre une tension de mesure :math:`V_m`."
+msgstr "The gauges are connected in a Wheatstone bridge (figure 1). Supplied by a current source :math:`I_0`, the bridge delivers a measurement voltage :math:`V_m`."
+
+msgid "Applications numériques : :math:`D/e = 80`, :math:`K = 2`, :math:`R_0 = 5\\ \\text{k}\\Omega`, :math:`\\nu = 0{,}2`, :math:`Y = 2\\times10^{11}\\ \\text{N/m}^2`, :math:`I_0 = 2` mA."
+msgstr "Numerical values: :math:`D/e = 80`, :math:`K = 2`, :math:`R_0 = 5\\ \\text{k}\\Omega`, :math:`\\nu = 0.2`, :math:`Y = 2\\times10^{11}\\ \\text{N/m}^2`, :math:`I_0 = 2` mA."
+
+msgid "Figure 1 · Pont complet de jauges alimenté en courant. Les jauges longitudinales :math:`R_L` et tangentielles :math:`R_T` occupent des bras opposés."
+msgstr "Figure 1 · Full bridge of gauges driven by a current source. The longitudinal gauges :math:`R_L` and the hoop gauges :math:`R_T` sit in opposite arms."
+
+msgid "Questions"
+msgstr "Questions"
+
+msgid "Établir l'expression de :math:`V_m` en fonction de :math:`R_L` et :math:`R_T`. Exprimer :math:`R_L` et :math:`R_T` en fonction de :math:`P`, puis donner la fonction :math:`V_m(P)`. En déduire la pression et les déformations longitudinale et tangentielle pour une mesure :math:`V_m = 24` mV."
+msgstr "Derive the expression of :math:`V_m` as a function of :math:`R_L` and :math:`R_T`. Express :math:`R_L` and :math:`R_T` as functions of :math:`P`, then give the function :math:`V_m(P)`. Deduce the pressure and the longitudinal and hoop strains for a reading :math:`V_m = 24` mV."
+
+msgid "La déformation maximale autorisée en tout point du tube est :math:`\\varepsilon_M = 0{,}36\\ \\%` (limite du domaine élastique). En déduire la pression maximale :math:`P_M`, qui fixe l'étendue de mesure. Exprimer la sensibilité propre du capteur, :math:`S = \\dfrac{1}{R_0 I_0}\\,\\dfrac{\\partial V_m}{\\partial P}`, en fonction de :math:`P_M` et :math:`\\varepsilon_M`. En donner la valeur en µV/V/bar. Discuter le produit :math:`S\\,P_M`."
+msgstr "The maximum strain allowed anywhere in the tube is :math:`\\varepsilon_M = 0.36\\ \\%` (limit of the elastic domain). Deduce the maximum pressure :math:`P_M`, which sets the measurement range. Express the intrinsic sensitivity of the sensor, :math:`S = \\dfrac{1}{R_0 I_0}\\,\\dfrac{\\partial V_m}{\\partial P}`, as a function of :math:`P_M` and :math:`\\varepsilon_M`. Give its value in µV/V/bar. Discuss the product :math:`S\\,P_M`."
+
+msgid "Un étalonnage à deux températures du montage alimenté en courant donne les tensions à vide suivantes :"
+msgstr "A calibration of the current-driven circuit at two temperatures gives the following no-load voltages:"
+
+msgid ":math:`T_1 = 25` °C : :math:`V_m(0) = 2{,}25` mV ;"
+msgstr ":math:`T_1 = 25` °C: :math:`V_m(0) = 2.25` mV;"
+
+msgid ":math:`T_2 = 100` °C : :math:`V_m(0) = 2{,}5` mV."
+msgstr ":math:`T_2 = 100` °C: :math:`V_m(0) = 2.5` mV."
+
+msgid "Quelle imperfection du pont cet étalonnage révèle-t-il ? Donner l'emplacement d'une résistance parallèle :math:`R_p` de compensation. Exprimer :math:`R_p` en fonction de :math:`V_m(0)`. En déduire sa valeur de référence et son coefficient thermique."
+msgstr "Which imperfection of the bridge does this calibration reveal? Give the position of a parallel compensation resistor :math:`R_p`. Express :math:`R_p` as a function of :math:`V_m(0)`. Deduce its reference value and its temperature coefficient."
+
+msgid "Déterminer une nouvelle valeur du courant :math:`I_0` donnant une sortie en lecture directe (:math:`V_m = 10^n\\,P`), sachant que la puissance maximale admissible dans chaque jauge au repos est de 10 mW."
+msgstr "Find a new value of the current :math:`I_0` that gives a direct-reading output (:math:`V_m = 10^n\\,P`), given that the maximum power allowed in each gauge at rest is 10 mW."
+
+msgid "Le montage est maintenant alimenté par une tension :math:`E = R_0 I_0`. Établir :math:`V_m(P)` et comparer au montage alimenté en courant."
+msgstr "The circuit is now supplied by a voltage :math:`E = R_0 I_0`. Derive :math:`V_m(P)` and compare with the current-driven circuit."

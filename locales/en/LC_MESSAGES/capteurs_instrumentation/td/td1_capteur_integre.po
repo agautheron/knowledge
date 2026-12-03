@@ -1,0 +1,86 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TD1 · Capteur de température intégré"
+msgstr "TD1 · Integrated temperature sensor"
+
+msgid "Objectifs"
+msgstr "Learning objectives"
+
+msgid "Établir la tension de sortie d'un montage différentiel comportant un capteur en source de courant."
+msgstr "Derive the output voltage of a differential circuit that contains a sensor acting as a current source."
+
+msgid "Dimensionner le conditionneur (sensibilité, plage de tension, équilibre au repos)."
+msgstr "Design the conditioning circuit (sensitivity, voltage range, balance at rest)."
+
+msgid "Calculer une incertitude de mesure et l'effet de l'impédance d'entrée du voltmètre."
+msgstr "Compute a measurement uncertainty and the effect of the input impedance of the voltmeter."
+
+msgid "Compenser un décalage et estimer l'erreur d'auto-échauffement."
+msgstr "Compensate an offset and estimate the self-heating error."
+
+msgid "Un capteur de température intégré se comporte en source de courant :math:`I` liée à la température Celsius :math:`\\theta` du capteur par"
+msgstr "An integrated temperature sensor behaves as a current source :math:`I` related to the Celsius temperature :math:`\\theta` of the sensor by"
+
+msgid "I = a\\,\\theta + I_0,"
+msgstr ""
+
+msgid ":math:`a` étant sa sensibilité et :math:`I_0` un courant constant."
+msgstr "where :math:`a` is its sensitivity and :math:`I_0` a constant current."
+
+msgid "Le capteur est conditionné par une tension :math:`E` alimentant un circuit comportant le capteur, deux résistances :math:`R` et une résistance :math:`R'` (figure 1). Les valeurs de :math:`E`, :math:`R` et :math:`R'` sont ajustées pour avoir :"
+msgstr "The sensor is conditioned by a voltage :math:`E` that supplies a circuit made of the sensor, two resistors :math:`R` and one resistor :math:`R'` (figure 1). The values of :math:`E`, :math:`R` and :math:`R'` are adjusted to obtain:"
+
+msgid "une sensibilité :math:`S = \\Delta V/\\Delta\\theta = 10\\ \\text{mV/°C}` ;"
+msgstr "a sensitivity :math:`S = \\Delta V/\\Delta\\theta = 10\\ \\text{mV/°C}`;"
+
+msgid "une tension :math:`U` aux bornes du capteur telle que :math:`4 < U < 6{,}5\\ \\text{V}` pour une étendue de mesure de :math:`-50` °C à 200 °C ;"
+msgstr "a voltage :math:`U` across the sensor such that :math:`4 < U < 6.5\\ \\text{V}` over a measurement range from :math:`-50` °C to 200 °C;"
+
+msgid "un montage équilibré au repos (:math:`V = 0` pour :math:`\\theta = 0`)."
+msgstr "a circuit balanced at rest (:math:`V = 0` for :math:`\\theta = 0`)."
+
+msgid "La tension de sortie :math:`V` est mesurée avec un voltmètre dont l'incertitude est de ±0,2 % de la lecture + 0,06 % du calibre. Il a trois calibres : 10 V, 1 V et 0,1 V."
+msgstr "The output voltage :math:`V` is measured with a voltmeter whose uncertainty is ±0.2 % of the reading + 0.06 % of the range. It has three ranges: 10 V, 1 V and 0.1 V."
+
+msgid "Applications numériques : :math:`a = 10^{-6}\\ \\text{A/°C}`, :math:`I_0 = 300\\ \\mu\\text{A}`."
+msgstr "Numerical values: :math:`a = 10^{-6}\\ \\text{A/°C}`, :math:`I_0 = 300\\ \\mu\\text{A}`."
+
+msgid "Figure 1 · Montage différentiel. Le capteur, en haut à gauche, impose le courant :math:`I(\\theta)` dans sa branche ; :math:`U` est la tension à ses bornes."
+msgstr "Figure 1 · Differential circuit. The sensor, top left, imposes the current :math:`I(\\theta)` in its branch; :math:`U` is the voltage across it."
+
+msgid "Questions"
+msgstr "Questions"
+
+msgid "Établir l'expression littérale de la tension :math:`V` en fonction de la température :math:`\\theta`. En déduire les valeurs de :math:`E`, :math:`R` et :math:`R'`."
+msgstr "Derive the literal expression of the voltage :math:`V` as a function of the temperature :math:`\\theta`. Deduce the values of :math:`E`, :math:`R` and :math:`R'`."
+
+msgid "Le voltmètre mesure :math:`V_{m1} = 1{,}50` V. Quelle est la température :math:`\\theta_1` correspondante ? Calculer l'intervalle d'incertitude absolue :math:`\\Delta\\theta_1`. Que devient :math:`\\Delta\\theta_1` avec un voltmètre d'impédance d'entrée :math:`R_i > 800\\ \\text{k}\\Omega`, puis :math:`R_i > 800\\ \\text{M}\\Omega` ?"
+msgstr "The voltmeter reads :math:`V_{m1} = 1.50` V. What is the corresponding temperature :math:`\\theta_1`? Compute the absolute uncertainty interval :math:`\\Delta\\theta_1`. How does :math:`\\Delta\\theta_1` change with a voltmeter of input impedance :math:`R_i > 800\\ \\text{k}\\Omega`, then :math:`R_i > 800\\ \\text{M}\\Omega`?"
+
+msgid "Lors d'un étalonnage au repos (:math:`\\theta = 0`), on mesure une tension :math:`V_0 = 6` mV. Déterminer la position d'une résistance série :math:`r` de compensation du décalage :math:`V_0`. En donner la valeur."
+msgstr "During a calibration at rest (:math:`\\theta = 0`), a voltage :math:`V_0 = 6` mV is measured. Find where to place a series resistor :math:`r` that compensates the offset :math:`V_0`. Give its value."
+
+msgid "Exprimer la puissance électrique dissipée par le capteur en fonction de :math:`\\theta`. En déduire sa valeur maximale et l'erreur d'auto-échauffement :math:`\\Delta\\theta_M` correspondante, sachant que la conductance thermique entre le capteur et son milieu est :math:`G = 2\\ \\text{mW/°C}`. Comparer :math:`\\Delta\\theta_M` à :math:`\\Delta\\theta_1` et commenter."
+msgstr "Express the electrical power dissipated by the sensor as a function of :math:`\\theta`. Deduce its maximum value and the corresponding self-heating error :math:`\\Delta\\theta_M`, given that the thermal conductance between the sensor and its surroundings is :math:`G = 2\\ \\text{mW/°C}`. Compare :math:`\\Delta\\theta_M` with :math:`\\Delta\\theta_1` and comment."
+
+msgid "On désire limiter la tension :math:`U` aux bornes du capteur à la plage 4 V – 4,5 V pour la même étendue de mesure (:math:`-50` °C à 200 °C). Déterminer les nouvelles valeurs de :math:`E`, :math:`R` et :math:`R'` permettant :"
+msgstr "The voltage :math:`U` across the sensor must now stay between 4 V and 4.5 V over the same measurement range (:math:`-50` °C to 200 °C). Find the new values of :math:`E`, :math:`R` and :math:`R'` that give:"
+
+msgid "d'avoir :math:`4\\ \\text{V} \\le U \\le 4{,}5\\ \\text{V}` ;"
+msgstr ":math:`4\\ \\text{V} \\le U \\le 4.5\\ \\text{V}`;"
+
+msgid "la sensibilité la plus élevée ;"
+msgstr "the highest sensitivity;"
+
+msgid "Donner et commenter les valeurs de la sensibilité et de l'auto-échauffement maximal."
+msgstr "Give and comment on the values of the sensitivity and of the maximum self-heating."
+
+msgid "Pour une mesure à distance, le capteur intégré AD590 est relié au pont par deux fils de cuivre de résistivité :math:`\\rho = 10^{-6}\\ \\Omega\\cdot\\text{cm}`, de longueur :math:`L = 500` m et de section :math:`s = 0{,}1\\ \\text{mm}^2` chacun. Calculer la résistance :math:`r` de chaque fil. Y a-t-il un effet sur la mesure de température ?"
+msgstr "For a remote measurement, the integrated sensor AD590 is connected to the bridge by two copper wires, each of resistivity :math:`\\rho = 10^{-6}\\ \\Omega\\cdot\\text{cm}`, length :math:`L = 500` m and cross-section :math:`s = 0.1\\ \\text{mm}^2`. Compute the resistance :math:`r` of each wire. Does it affect the temperature measurement?"
