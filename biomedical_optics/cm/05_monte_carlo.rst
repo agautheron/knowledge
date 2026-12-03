@@ -37,8 +37,8 @@ Planned outline
 
 4. **Statistical noise and cost**
 
-   - Variance in :math:`1/\sqrt{N}`; GPU acceleration (MCX); variance
-     reduction.
+   - Variance in :math:`1/\sqrt{N}`; GPU acceleration (MCX, and MCX Cloud
+     to run it from a web browser); variance reduction.
 
 5. **Validation**
 

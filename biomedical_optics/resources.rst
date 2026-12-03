@@ -76,11 +76,20 @@ Software
        `tiny_mc.c, mcxyz.c <https://omlc.org/software/mc/>`__
      - Minimal Monte Carlo codes (Jacques, Prahl).
      - TP2
-   * - `MCmatlab <https://gitlab.gbar.dtu.dk/biophotonics/MCmatlab>`__
-     - 3D Monte Carlo solver integrated in MATLAB.
+   * - `MCX Cloud <https://mcx.space/cloud>`__
+     - MCX in a web browser, on cloud GPUs: no installation and no local GPU
+       needed. Inputs are JSON files, outputs JNIfTI files.
      - TP3
    * - `MCX / pmcx <https://github.com/fangq/mcx>`__
-     - GPU Monte Carlo (requires an NVIDIA GPU).
+     - GPU Monte Carlo (local use requires an NVIDIA GPU); Python (pmcx) and
+       MATLAB (MCXLAB) interfaces.
+     - TP3 (via MCX Cloud)
+   * - `MCmatlab <https://gitlab.gbar.dtu.dk/biophotonics/MCmatlab>`__
+     - 3D Monte Carlo solver integrated in MATLAB.
+     - Alternative to MCX
+   * - `jdata <https://pypi.org/project/jdata/>`__,
+       `JSONLab <https://neurojson.org/download/jsonlab>`__
+     - Readers for the JNIfTI files produced by MCX (Python, MATLAB).
      - TP3
    * - `Toast++ <https://sourceforge.net/projects/toastpp/>`__
      - Finite-element diffuse optical tomography.

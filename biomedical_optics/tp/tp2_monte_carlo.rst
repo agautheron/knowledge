@@ -33,7 +33,7 @@ Planned outline
 4. **Analysis**
 
    - Statistical noise versus number of photons; computing time; comparison
-     with MCML.
+     with MCML and with the same geometry simulated in MCX Cloud (TP3).
 
 Resources
 ---------
