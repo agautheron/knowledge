@@ -1,0 +1,86 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TP3 · Compteur et afficheur"
+msgstr "TP3 · Counter and display"
+
+msgid "Objectifs"
+msgstr "Learning objectives"
+
+msgid "Mettre en œuvre un compteur asynchrone et en faire un compteur modulo 10."
+msgstr "Use an asynchronous counter and turn it into a modulo-10 counter."
+
+msgid "Afficher le comptage en binaire sur 4 LED, puis en décimal sur un afficheur 7 segments par l'intermédiaire d'un décodeur BCD (*Binary Coded Decimal*)."
+msgstr "Display the count in binary on 4 LEDs, then in decimal on a 7-segment display through a BCD (*Binary Coded Decimal*) decoder."
+
+msgid "1 · Étude du compteur asynchrone double 4 bits"
+msgstr "1 · The dual 4-bit asynchronous counter"
+
+msgid "Le compteur asynchrone utilisé est le SN74LS393N : un compteur double, formé de deux compteurs 4 bits. À l'aide de la notice, repérez les broches des entrées d'horloge et des 4 bits de sortie de chaque compteur."
+msgstr "The asynchronous counter is the SN74LS393N: a dual counter made of two 4-bit counters. Using the datasheet, find the pins of the clock inputs and of the 4 output bits of each counter."
+
+msgid "C'est un compteur modulo :math:`n`. Rappelez le sens du terme « modulo » et donnez la valeur de :math:`n` pour ce compteur."
+msgstr "It is a modulo-:math:`n` counter. Recall the meaning of \"modulo\" and give the value of :math:`n` for this counter."
+
+msgid "D'après la notice, quelle est la tension d'alimentation recommandée ? Quelles broches faut-il connecter pour alimenter correctement le composant ?"
+msgstr "According to the datasheet, what is the recommended supply voltage? Which pins must be connected to supply the component correctly?"
+
+msgid "Quels niveaux limites haut et bas faut-il appliquer sur l'entrée d'horloge pour que le composant fonctionne correctement ? Quelle valeur ne doit-elle surtout pas dépasser ?"
+msgstr "Which high and low limit levels must be applied to the clock input for the component to work correctly? Which value must it never exceed?"
+
+msgid "Quel est le rôle de l'entrée CLR ? Comment la câbler pour que le compteur fonctionne ?"
+msgstr "What is the role of the CLR input? How should it be wired for the counter to work?"
+
+msgid "2 · Câblage du compteur"
+msgstr "2 · Wiring the counter"
+
+msgid "Câblez le composant (alimentation, entrée CLR) et appliquez sur l'entrée 1CKA un créneau de 1 kHz et de 3 V crête. Observez à l'oscilloscope l'entrée d'horloge et successivement les sorties :math:`Q_A` à :math:`Q_D`."
+msgstr "Wire the component (supply, CLR input) and apply a 1 kHz, 3 V peak square wave to the 1CKA input. Observe with the oscilloscope the clock input and, in turn, the outputs :math:`Q_A` to :math:`Q_D`."
+
+msgid "Pour afficher en même temps l'horloge et une sortie :math:`Q` du compteur, réglez le déclenchement (*trigger*) de l'oscilloscope sur la voie de la sortie :math:`Q`."
+msgstr "To display the clock and one :math:`Q` output of the counter at the same time, set the oscilloscope trigger on the channel of the :math:`Q` output."
+
+msgid "Les signaux obtenus sont-ils conformes à ce que vous attendiez ?"
+msgstr "Are the signals as you expected?"
+
+msgid "Réduisez la fréquence d'horloge à environ 1 Hz et placez sur les 4 sorties du compteur des LED protégées par des résistances d'environ 500 Ω, pour visualiser le nombre binaire en sortie. Vérifiez le fonctionnement."
+msgstr "Lower the clock frequency to about 1 Hz and put LEDs, protected by resistors of about 500 Ω, on the 4 outputs of the counter to see the binary number at the output. Check that it works."
+
+msgid "Réalisez maintenant un compteur modulo 10. Quelle entrée du compteur utilisez-vous ? Quelle combinaison binaire doit déclencher la remise à zéro ? Codez la fonction correspondante avec des portes NAND (composant SN7400) et modifiez le montage. Vérifiez le fonctionnement."
+msgstr "Now build a modulo-10 counter. Which input of the counter do you use? Which binary combination must trigger the reset? Implement the corresponding function with NAND gates (SN7400 chip) and modify the circuit. Check that it works."
+
+msgid "3 · Décodeur binaire-décimal"
+msgstr "3 · Binary-to-decimal decoder"
+
+msgid "Le décodeur BCD utilisé est le SN74LS47N. À l'aide du schéma de la première page de sa documentation, repérez les broches des 7 sorties et des 4 entrées binaires."
+msgstr "The BCD decoder is the SN74LS47N. Using the diagram on the first page of its datasheet, find the pins of the 7 outputs and of the 4 binary inputs."
+
+msgid "Reliez les sorties :math:`Q_A`, :math:`Q_B`, :math:`Q_C` et :math:`Q_D` du compteur aux entrées A, B, C et D du décodeur."
+msgstr "Connect the outputs :math:`Q_A`, :math:`Q_B`, :math:`Q_C` and :math:`Q_D` of the counter to the inputs A, B, C and D of the decoder."
+
+msgid "Les entrées 3, 4 et 5 ne servent pas ici. Non connectées, elles sont par défaut à l'état haut, donc inactives."
+msgstr "Inputs 3, 4 and 5 are not used here. When left unconnected, they are high by default, hence inactive."
+
+msgid "Repérez les broches d'alimentation du composant et déterminez sa tension d'alimentation."
+msgstr "Find the supply pins of the component and its supply voltage."
+
+msgid "Consultez la page de la notice qui donne le schéma d'une sortie. Le transistor de sortie n'a pas de liaison entre son collecteur et :math:`V_{CC}` (sortie à collecteur ouvert). Pour qu'il fonctionne, reliez chaque sortie du décodeur à :math:`V_{CC}` par une résistance de rappel (*pull-up*) d'environ 2,2 kΩ."
+msgstr "Look at the datasheet page that shows the diagram of one output. The output transistor has no connection between its collector and :math:`V_{CC}` (open-collector output). For it to work, connect each output of the decoder to :math:`V_{CC}` through a pull-up resistor of about 2.2 kΩ."
+
+msgid "4 · Afficheur 7 segments"
+msgstr "4 · 7-segment display"
+
+msgid "L'afficheur (SA10-11EWA) est un composant passif : 7 LED disposées en segments pour représenter les chiffres décimaux. D'après la notice, est-il à anode commune ou à cathode commune ? À quel potentiel devez-vous donc relier l'une des trois broches communes (3, 6 et 14) ?"
+msgstr "The display (SA10-11EWA) is a passive component: 7 LEDs arranged as segments to show decimal digits. According to the datasheet, is it common-anode or common-cathode? To which potential must you therefore connect one of the three common pins (3, 6 and 14)?"
+
+msgid "Repérez le schéma de votre afficheur et établissez la correspondance entre numéro de broche et segment. Reliez soigneusement chaque sortie du décodeur à la broche correspondante de l'afficheur. Vérifiez l'affichage des chiffres fournis par le compteur."
+msgstr "Find the diagram of your display and match each pin number with its segment. Carefully connect each output of the decoder to the corresponding pin of the display. Check that the digits given by the counter are displayed."
+
+msgid "Si le montage ne fonctionne pas, l'entrée LT (*lamp test*) du décodeur force l'allumage de tous les segments : elle aide à localiser la panne."
+msgstr "If the circuit does not work, the LT (*lamp test*) input of the decoder lights all the segments: it helps to locate the fault."

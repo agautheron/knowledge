@@ -119,6 +119,12 @@ CAPTEURS_IMAGES = $(addprefix $(CI_FIG)/, \
 $(CAPTEURS_IMAGES) &: $(CI_FIG)/circuits.py
 	python3 $<
 
+EN_FIG = electronique_numerique/figures
+ELECTRONIQUE_IMAGES = $(addprefix $(EN_FIG)/, \
+	tp1_entree.png tp2_bascule_rs.png tp2_maitre_esclave.png tp4_cna_r2r.png)
+$(ELECTRONIQUE_IMAGES) &: $(EN_FIG)/schemas.py
+	python3 $<
+
 #-------------------------------------------------------------------------------
 
 IMAGES = \
@@ -128,7 +134,8 @@ IMAGES = \
 	$(SPATIAL_ENCODING_2D_IMAGES) \
 	$(QUANTIFICATION_IMAGES) \
 	$(BIOMEDICAL_OPTICS_IMAGES) \
-	$(CAPTEURS_IMAGES)
+	$(CAPTEURS_IMAGES) \
+	$(ELECTRONIQUE_IMAGES)
 
 # Le site est construit deux fois : français à la racine de $(BUILDDIR),
 # anglais dans $(BUILDDIR)/en (traductions dans locales/).

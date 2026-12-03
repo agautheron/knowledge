@@ -1,0 +1,83 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Travaux pratiques (TP)"
+msgstr "Lab sessions (TP)"
+
+msgid "Électronique numérique"
+msgstr "Digital Electronics"
+
+msgid "Module d'électronique numérique du diplôme d'État d'audioprothésiste, à l'ISTR (Institut des sciences et techniques de la réadaptation, Université Claude Bernard Lyon 1)."
+msgstr "Digital electronics module of the French state diploma for hearing-aid specialists (*diplôme d'État d'audioprothésiste*), at ISTR (Institut des sciences et techniques de la réadaptation, Université Claude Bernard Lyon 1)."
+
+msgid "Présentation"
+msgstr "Overview"
+
+msgid "Le module donne aux futurs audioprothésistes une base de connaissances en électronique numérique. Il fait suite à un module d'électronique analogique, où sont enseignées les bases théoriques (tension, courant…) et pratiques (manipulation des instruments)."
+msgstr "The module gives future hearing-aid specialists a basic knowledge of digital electronics. It follows an analogue electronics module, which covers the theoretical basics (voltage, current…) and the practical ones (handling the instruments)."
+
+msgid "Les travaux pratiques ont deux objectifs :"
+msgstr "The lab sessions have two aims:"
+
+msgid "(re)prendre en main les instruments et le matériel de base : platine de câblage, composants passifs, composants actifs, alimentation stabilisée, multimètre, générateur basse fréquence (GBF) et oscilloscope ;"
+msgstr "to get (back) to grips with the basic instruments and equipment: breadboard, passive components, active components, regulated power supply, multimeter, function generator and oscilloscope;"
+
+msgid "câbler différents circuits d'électronique numérique : portes logiques, bascules RS et D maître-esclave, compteur et afficheur, convertisseur numérique-analogique."
+msgstr "to wire several digital electronics circuits: logic gates, RS and master-slave D flip-flops, counter and display, digital-to-analogue converter."
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "Séance"
+msgstr "Session"
+
+msgid "Contenu"
+msgstr "Content"
+
+msgid ":doc:`tp/tp1_initiation`"
+msgstr ":doc:`tp/tp1_initiation`"
+
+msgid "Alimentation stabilisée, GBF, oscilloscope, LED ; portes logiques du circuit SN7400."
+msgstr "Regulated power supply, function generator, oscilloscope, LED; logic gates of the SN7400 chip."
+
+msgid ":doc:`tp/tp2_bascules`"
+msgstr ":doc:`tp/tp2_bascules`"
+
+msgid "Bascule RS asynchrone, bascule RSH et bascule D, bascule D maître-esclave."
+msgstr "Asynchronous RS flip-flop, clocked RS and D flip-flops, master-slave D flip-flop."
+
+msgid ":doc:`tp/tp3_compteur_afficheur`"
+msgstr ":doc:`tp/tp3_compteur_afficheur`"
+
+msgid "Compteur modulo 10, décodeur BCD et afficheur 7 segments."
+msgstr "Modulo-10 counter, BCD decoder and 7-segment display."
+
+msgid ":doc:`tp/tp4_cna`"
+msgstr ":doc:`tp/tp4_cna`"
+
+msgid "Convertisseur numérique-analogique à échelle R-2R."
+msgstr "R-2R ladder digital-to-analogue converter."
+
+msgid "Les corrigés ne sont pas publiés."
+msgstr "The solutions are not published."
+
+msgid "Conseils"
+msgstr "Advice"
+
+msgid "Gardez à portée de main la documentation technique (*datasheet*) de chaque circuit intégré : brochage, tension d'alimentation, niveaux logiques."
+msgstr "Keep the datasheet of each integrated circuit at hand: pin-out, supply voltage, logic levels."
+
+msgid "Repérez l'encoche du boîtier : elle donne le sens de numérotation des broches."
+msgstr "Find the notch on the package: it gives the direction in which the pins are numbered."
+
+msgid "Protégez toujours une LED par une résistance en série."
+msgstr "Always protect an LED with a series resistor."
+
+msgid "Une entrée de porte laissée en l'air n'est ni à l'état haut ni à l'état bas : reliez chaque entrée utilisée à un niveau défini."
+msgstr "A gate input left floating is neither high nor low: tie every input you use to a defined level."

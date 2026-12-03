@@ -1,0 +1,71 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TP2 · Bascules RS et D"
+msgstr "TP2 · RS and D flip-flops"
+
+msgid "Objectifs"
+msgstr "Learning objectives"
+
+msgid "Câbler une bascule RS asynchrone et vérifier sa table de vérité."
+msgstr "Wire an asynchronous RS flip-flop and check its truth table."
+
+msgid "Ajouter une entrée d'horloge, puis obtenir une bascule D."
+msgstr "Add a clock input, then obtain a D flip-flop."
+
+msgid "Réaliser une bascule D maître-esclave synchrone et identifier le front actif."
+msgstr "Build a synchronous master-slave D flip-flop and identify the active edge."
+
+msgid "1 · Bascule RS asynchrone"
+msgstr "1 · Asynchronous RS flip-flop"
+
+msgid "Bascule RS réalisée avec des portes NAND."
+msgstr "RS flip-flop built with NAND gates."
+
+msgid "Rappelez l'expression algébrique et la table de vérité de la bascule RS asynchrone."
+msgstr "Recall the algebraic expression and the truth table of the asynchronous RS flip-flop."
+
+msgid "Câblez la bascule RS et vérifiez sa table de vérité. Commandez les entrées avec un bloc d'interrupteurs, et visualisez l'état des sorties :math:`Q` et :math:`Q'` avec des LED protégées par des résistances d'au moins 100 Ω."
+msgstr "Wire the RS flip-flop and check its truth table. Drive the inputs with a switch block, and show the state of the outputs :math:`Q` and :math:`Q'` with LEDs protected by resistors of at least 100 Ω."
+
+msgid "2 · Bascule RSH"
+msgstr "2 · Clocked RS flip-flop"
+
+msgid "Proposez un montage qui ajoute une entrée d'horloge :math:`H`."
+msgstr "Propose a circuit that adds a clock input :math:`H`."
+
+msgid "Câblez cette bascule et vérifiez son fonctionnement pour :math:`H = 0` et :math:`H = 1`. Utilisez pour l'horloge un créneau de 0 à 4 V, de fréquence inférieure à 0,5 Hz."
+msgstr "Wire this flip-flop and check how it works for :math:`H = 0` and :math:`H = 1`. Use as clock a square wave from 0 to 4 V, with a frequency below 0.5 Hz."
+
+msgid "Pourquoi cette bascule n'est-elle pas, à strictement parler, une bascule synchrone ?"
+msgstr "Why is this flip-flop not, strictly speaking, a synchronous flip-flop?"
+
+msgid "Modifiez le montage pour obtenir une bascule D. Vérifiez sa table de vérité."
+msgstr "Modify the circuit to obtain a D flip-flop. Check its truth table."
+
+msgid "3 · Bascule D maître-esclave"
+msgstr "3 · Master-slave D flip-flop"
+
+msgid "On réalise maintenant une bascule D maître-esclave synchrone avec le composant SN74LS75N, qui contient quatre bascules D asynchrones (verrous). Ces bascules ont une entrée de validation (*enable*, notée C) qui sert ici d'entrée d'horloge. Le schéma de principe est le suivant :"
+msgstr "We now build a synchronous master-slave D flip-flop with the SN74LS75N chip, which contains four asynchronous D flip-flops (latches). These latches have an enable input (noted C), used here as the clock input. The principle diagram is the following:"
+
+msgid "Bascule D maître-esclave : le verrou 1 (maître) reçoit l'horloge inversée, le verrou 2 (esclave) l'horloge directe."
+msgstr "Master-slave D flip-flop: latch 1 (master) receives the inverted clock, latch 2 (slave) the direct clock."
+
+msgid "Rappelez le principe de fonctionnement d'une bascule synchrone."
+msgstr "Recall the operating principle of a synchronous flip-flop."
+
+msgid "Câblez cette bascule maître-esclave."
+msgstr "Wire this master-slave flip-flop."
+
+msgid "Vérifiez son fonctionnement en observant, avec des LED protégées, l'état des sorties :math:`Q` du maître et de l'esclave. Sur quel front (montant ou descendant) le changement d'état a-t-il lieu ?"
+msgstr "Check how it works by observing, with protected LEDs, the state of the :math:`Q` outputs of the master and of the slave. On which edge (rising or falling) does the state change?"
+
+msgid "Modifiez le câblage pour que le changement d'état se produise sur le front opposé."
+msgstr "Modify the wiring so that the state changes on the opposite edge."

@@ -11,6 +11,7 @@ Knowledge Hub
    biomedical_optics/index
    transfert_radiatif/index
    capteurs_instrumentation/index
+   electronique_numerique/index
 
 .. toctree::
    :hidden:
@@ -87,6 +88,26 @@ Knowledge Hub
               <li>Ponts de Wheatstone et de Sauty</li>
               <li>Température, pression, pesage, accélération</li>
               <li>Incertitudes, linéarisation, auto-échauffement</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="electronique_numerique/index.html">
+          <div class="course-card__header course-card__header--en">
+            <span class="course-card__badge">Électronique</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Électronique numérique</h2>
+            <p class="course-card__desc">
+              ISTR Lyon, diplôme d'État d'audioprothésiste. Travaux pratiques
+              d'électronique numérique sur platine de câblage. Disponible en
+              français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Instruments, portes logiques SN7400</li>
+              <li>Bascules RS, D maître-esclave</li>
+              <li>Compteur, afficheur 7 segments, CNA R-2R</li>
             </ul>
             <span class="course-card__cta">Accéder au cours →</span>
           </div>
@@ -196,6 +217,26 @@ Knowledge Hub
               <li>Wheatstone and Sauty bridges</li>
               <li>Temperature, pressure, weighing, acceleration</li>
               <li>Uncertainty, linearisation, self-heating</li>
+            </ul>
+            <span class="course-card__cta">Go to the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="electronique_numerique/index.html">
+          <div class="course-card__header course-card__header--en">
+            <span class="course-card__badge">Electronics</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Digital Electronics</h2>
+            <p class="course-card__desc">
+              ISTR Lyon, French state diploma in audiology (hearing-aid
+              specialists). Breadboard lab sessions in digital electronics.
+              Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Instruments, SN7400 logic gates</li>
+              <li>RS and master-slave D flip-flops</li>
+              <li>Counter, 7-segment display, R-2R DAC</li>
             </ul>
             <span class="course-card__cta">Go to the course →</span>
           </div>
