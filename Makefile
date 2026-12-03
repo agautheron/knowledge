@@ -63,25 +63,36 @@ $(QUANTIFICATION_IMAGES) &: old/quantification/quantification_T1.py style.py
 #-------------------------------------------------------------------------------
 
 BO_FIG = biomedical_optics/figures
-BO_DEPS = style.py $(BO_FIG)/hemoglobin.py
+BO_DEPS = style.py $(BO_FIG)/hemoglobin.py \
+	$(BO_FIG)/data/prahl_hemoglobin.csv $(BO_FIG)/data/hale_querry_water.csv
 BO_RUN = PYTHONPATH="$(PWD)":"$(PWD)/$(BO_FIG)":$(PYTHONPATH) python3
 
-BO_CM01_IMAGES = $(BO_FIG)/cm01_attenuation.png
+BO_CM01_IMAGES = $(addprefix $(BO_FIG)/, \
+	cm01_attenuation.png cm01_fresnel.png cm01_therapeutic_window.png \
+	cm01_interactions.png)
 $(BO_CM01_IMAGES) &: $(BO_FIG)/cm01_figures.py $(BO_DEPS)
 	$(BO_RUN) $<
 
 BO_CM02_IMAGES = $(addprefix $(BO_FIG)/, \
-	cm02_beer_lambert.png cm02_hemoglobin_nir.png cm02_blood_saturation.png)
+	cm02_beer_lambert.png cm02_hemoglobin_spectra.png cm02_blood_saturation.png \
+	cm02_blood_spectra.png cm02_tissue_absorption.png cm02_ppg.png \
+	cm02_ratio_calibration.png cm02_pulse_oximeter.png td1_wavelengths.png)
 $(BO_CM02_IMAGES) &: $(BO_FIG)/cm02_figures.py $(BO_DEPS)
 	$(BO_RUN) $<
 
 BO_CM03_IMAGES = $(addprefix $(BO_FIG)/, \
 	cm03_henyey_greenstein.png cm03_mie_size.png cm03_mie_spectra.png \
-	cm03_power_law.png)
+	cm03_power_law.png cm03_mie_phase.png cm03_scattering_regimes.png \
+	cm03_direction_memory.png)
 $(BO_CM03_IMAGES) &: $(BO_FIG)/cm03_figures.py $(BO_DEPS)
 	$(BO_RUN) $<
 
-BIOMEDICAL_OPTICS_IMAGES = $(BO_CM01_IMAGES) $(BO_CM02_IMAGES) $(BO_CM03_IMAGES)
+BO_CM02_PATHS = $(BO_FIG)/cm02_photon_paths.png
+$(BO_CM02_PATHS): $(BO_FIG)/cm02_photon_paths.py style.py
+	$(BO_RUN) $<
+
+BIOMEDICAL_OPTICS_IMAGES = $(BO_CM01_IMAGES) $(BO_CM02_IMAGES) $(BO_CM02_PATHS) \
+	$(BO_CM03_IMAGES)
 
 #-------------------------------------------------------------------------------
 

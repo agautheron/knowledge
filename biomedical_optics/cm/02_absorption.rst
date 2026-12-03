@@ -136,12 +136,14 @@ depends on its oxygenation state:
 - the two spectra cross at **isosbestic points** (around 800 nm in the near
   infrared), where absorption does not depend on oxygenation.
 
-.. figure:: ../figures/cm02_hemoglobin_nir.png
-   :width: 65%
+.. figure:: ../figures/cm02_hemoglobin_spectra.png
+   :width: 100%
 
-   Molar extinction coefficients of oxy- and deoxyhemoglobin at a few red and
-   near-infrared wavelengths (data compiled by S. Prahl, OMLC). The full
-   spectra are available on the OMLC website.
+   Molar extinction coefficients of oxy- and deoxyhemoglobin (decimal
+   logarithm, data compiled by S. Prahl, OMLC). Left: from 250 to 1000 nm,
+   logarithmic scale, with the Soret and Q bands. Right: red and near
+   infrared on a linear scale, with the values of the table below (markers)
+   and the near-infrared isosbestic point.
 
 .. list-table:: Molar extinction coefficients (Prahl, OMLC), in :math:`\text{cm}^{-1}\,\text{M}^{-1}`
    :header-rows: 1
@@ -225,6 +227,13 @@ melanosome volume fraction in the epidermis.
 blood contributes :math:`\mu_a \approx 0.13\ \text{cm}^{-1}` at 660 nm and
 :math:`0.10\ \text{cm}^{-1}` at 850 nm.
 
+.. figure:: ../figures/cm02_tissue_absorption.png
+   :width: 65%
+
+   Absorption spectrum of a tissue with 2 % blood at 70 % saturation and
+   75 % water. Blood dominates below 900 nm; water dominates above, with its
+   absorption band at 970 nm.
+
 .. fr::
 
    Les chromophores principaux sont l'**hémoglobine** (oxygénée ou non),
@@ -264,6 +273,14 @@ The system is well conditioned when the two wavelengths are on either side
 of the isosbestic point, where the spectra of Hb and HbO\ :sub:`2` differ
 most.
 
+.. figure:: ../figures/cm02_blood_spectra.png
+   :width: 65%
+
+   Absorption spectrum of whole blood for several oxygen saturations. All the
+   curves cross near 800 nm (isosbestic point). Below, absorption decreases
+   with saturation; above, it increases slightly. The wavelengths of pulse
+   oximeters (660 and 940 nm) are marked.
+
 Pulse oximetry
 ~~~~~~~~~~~~~~
 
@@ -277,6 +294,15 @@ heartbeat. The pulsatile (AC) part of the signal, normalised by the constant
 
    \frac{\Delta I}{I} \approx -\Delta\mu_a\, L.
 
+.. figure:: ../figures/cm02_pulse_oximeter.png
+   :width: 100%
+
+   Left: transmission pulse oximeter. Two LEDs (660 and 940 nm) illuminate a
+   finger and a photodiode measures the transmitted light. Right:
+   decomposition of the absorbance over time. Only the arterial blood
+   volume varies with the heartbeat (AC part); tissue, bone, venous blood and
+   the constant part of arterial blood give the DC part.
+
 The **ratio of ratios**
 
 .. math::
@@ -285,10 +311,31 @@ The **ratio of ratios**
 
 removes the unknown path length :math:`L` if it is the same at both
 wavelengths, and depends only on the arterial saturation
-:math:`S_\text{p}\text{O}_2`. In practice, because the path length differs
-between wavelengths in a scattering medium, the relation :math:`S(R)` is
+:math:`S_\text{p}\text{O}_2`.
+
+.. figure:: ../figures/cm02_ppg.png
+   :width: 100%
+
+   Simulated photoplethysmograms at 660 and 940 nm. At high saturation
+   (left), the red signal varies much less than the infrared one, because
+   oxygenated blood absorbs little at 660 nm, and :math:`R` is small. At
+   75 % saturation (right), the two signals have similar amplitudes and
+   :math:`R` is close to 1.
+
+In practice, because the path length differs between wavelengths in a
+scattering medium, the relation :math:`S(R)` is
 **calibrated empirically** on volunteers. This is studied in
 :doc:`../td/td1_beer_lambert_oximetry`.
+
+.. figure:: ../figures/cm02_ratio_calibration.png
+   :width: 60%
+
+   Relation between the ratio of ratios :math:`R` and the saturation. Solid
+   line: Beer-Lambert law with the same path length at both wavelengths.
+   Dashed line: a linear approximation often quoted for empirical
+   calibrations; real calibration curves depend on the device. The
+   difference between the two curves comes from scattering, which makes the
+   path length depend on the wavelength.
 
 Limits of the Beer-Lambert law in tissue
 ----------------------------------------
@@ -302,6 +349,17 @@ saturation). In tissue:
 - part of the light is **lost by scattering** and never reaches the
   detector, even without absorption;
 - the medium is **heterogeneous** (blood is concentrated in vessels).
+
+.. figure:: ../figures/cm02_photon_paths.png
+   :width: 85%
+
+   Paths of the photons detected 10 mm away from the source in diffuse
+   reflectance (Monte Carlo simulation, isotropic scattering,
+   :math:`\mu_s' = 1\ \text{mm}^{-1}`, :math:`\mu_a = 0.01\
+   \text{mm}^{-1}`). Colour: density of the paths of all detected photons;
+   blue lines: two individual paths. The detected photons explore a
+   banana-shaped region a few millimetres deep. Their mean path length is
+   about six times the source-detector distance (the DPF defined below).
 
 The **modified Beer-Lambert law** (MBLL), used in near-infrared spectroscopy,
 accounts for these effects empirically:

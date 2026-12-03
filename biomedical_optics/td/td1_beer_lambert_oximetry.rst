@@ -42,6 +42,12 @@ S. Prahl, OMLC), in :math:`\text{cm}^{-1}\,\text{M}^{-1}`:
 Hemoglobin concentration in whole blood: 150 g/L; molar mass of hemoglobin:
 64 500 g/mol. :math:`\ln 10 \approx 2.303`.
 
+.. figure:: ../figures/td1_wavelengths.png
+   :width: 65%
+
+   Extinction spectra of oxy- and deoxyhemoglobin between 600 and 1000 nm
+   (Prahl). The dotted lines mark the wavelengths of the table.
+
 Exercise 1 · Spectrophotometry
 ------------------------------
 
@@ -223,6 +229,12 @@ A pulse oximeter measures the light transmitted through a finger at 660 nm and
 increases absorption by :math:`\Delta\mu_a(\lambda)` over an effective path
 length :math:`L`.
 
+.. figure:: ../figures/cm02_pulse_oximeter.png
+   :width: 100%
+
+   Transmission pulse oximeter (left) and decomposition of the absorbance
+   into a constant part (DC) and a pulsatile part (AC) (right).
+
 1. Show that the relative variation of the transmitted intensity is
    :math:`\Delta I/I \approx -\Delta\mu_a\, L` when
    :math:`\Delta\mu_a L \ll 1`.
@@ -266,6 +278,12 @@ length :math:`L`.
 
    4. :math:`R(98\,\%) = 0.31` and :math:`R(70\,\%) = 1.13`. For
       :math:`R = 0.5`: :math:`S = 91\,\%`.
+
+      .. figure:: ../figures/cm02_ratio_calibration.png
+         :width: 60%
+
+         Relation :math:`S(R)` obtained in question 3 (solid line),
+         compared with a linear empirical approximation (dashed line).
    5. - In a scattering medium, the effective path length :math:`L` is
         **not the same** at 660 and 940 nm, because :math:`\mu_a` and
         :math:`\mu_s'` differ: the cancellation of question 2 is not

@@ -65,6 +65,14 @@ Light-tissue interactions
 
 When a light beam hits tissue, several phenomena take place.
 
+.. figure:: ../figures/cm01_interactions.png
+   :width: 85%
+
+   Main light-tissue interactions: specular reflection at the surface,
+   refraction, absorption, multiple scattering (which produces the diffuse
+   reflectance), fluorescence, and ballistic photons that cross the tissue
+   without being scattered.
+
 **Reflection and refraction** at the surface. The refractive index of tissue
 is about :math:`n \approx 1.33` to :math:`1.45`. At normal incidence from
 air, the Fresnel reflection coefficient is
@@ -72,6 +80,43 @@ air, the Fresnel reflection coefficient is
 .. math::
 
    R = \left(\frac{n - 1}{n + 1}\right)^2 \approx 2 \text{ to } 3\,\%.
+
+At oblique incidence, the reflectance depends on the polarisation of the
+light (Fresnel equations). For the component polarised perpendicular to the
+plane of incidence (s, or TE) and the component polarised in this plane
+(p, or TM):
+
+.. math::
+
+   R_s = \left(\frac{n_1\cos\theta_i - n_2\cos\theta_t}
+                    {n_1\cos\theta_i + n_2\cos\theta_t}\right)^2,
+   \qquad
+   R_p = \left(\frac{n_2\cos\theta_i - n_1\cos\theta_t}
+                    {n_2\cos\theta_i + n_1\cos\theta_t}\right)^2,
+
+where the transmission angle :math:`\theta_t` is given by the Snell-Descartes
+law :math:`n_1 \sin\theta_i = n_2 \sin\theta_t`. For unpolarised light,
+:math:`R = (R_s + R_p)/2`.
+
+.. figure:: ../figures/cm01_fresnel.png
+   :width: 100%
+
+   Fresnel reflectance as a function of the angle of incidence, for a tissue
+   of index 1.4. Left: light entering the tissue from air. :math:`R_p`
+   vanishes at the Brewster angle :math:`\theta_B = \arctan(n_2/n_1)`.
+   Right: light leaving the tissue. Beyond the critical angle
+   :math:`\theta_c = \arcsin(n_2/n_1)`, the light is totally reflected.
+
+Two consequences matter in practice:
+
+- at incidence close to normal, only a few percent of the light is
+  reflected; this **specular reflection** carries no information on the
+  tissue and is often rejected with crossed polarisers;
+- inside the tissue, diffuse light reaches the surface at all angles. Only
+  photons inside the **escape cone** (:math:`\theta < \theta_c \approx 46°`)
+  leave the tissue; the others are reflected back. This internal reflection
+  is taken into account in the boundary conditions of the diffusion model
+  (:doc:`04_rte_diffusion`).
 
 **Absorption.** A photon gives its energy to a molecule, which goes to an
 excited state. The energy is then released mostly as heat, sometimes as a
@@ -224,6 +269,16 @@ several centimetres there, which is why pulse oximeters, NIRS systems and
 photodynamic therapy use red or near-infrared light. A second window (NIR-II,
 1000 to 1350 nm) is used in fluorescence imaging, where scattering is
 lower.
+
+.. figure:: ../figures/cm01_therapeutic_window.png
+   :width: 70%
+
+   Top: absorption coefficients of the main tissue chromophores (whole blood
+   with 150 g/L of hemoglobin, data compiled by S. Prahl; pure water, Hale and
+   Querry; interior of a melanosome, power law from Jacques 2013). Bottom:
+   penetration depth :math:`\delta = 1/\mu_\text{eff}` of diffuse light in
+   a generic soft tissue. It is largest between 650 and 950 nm (green band),
+   where it reaches several millimetres.
 
 .. fr::
 
