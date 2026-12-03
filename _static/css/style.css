@@ -1,3 +1,16 @@
+/*
+ * Thème clair / sombre
+ * ────────────────────────────────────────────────────────────────────────
+ * Furo place data-theme="auto" | "light" | "dark" sur <body> :
+ *   - "auto" (défaut) suit le réglage du système (prefers-color-scheme) ;
+ *   - le bouton en haut à droite fait défiler auto → sombre → clair
+ *     (ou auto → clair → sombre si le système est en sombre), et le choix
+ *     est mémorisé dans le navigateur (localStorage).
+ * Les couleurs sombres sont donc déclarées deux fois : pour le mode forcé
+ * ([data-theme="dark"]) et pour le mode automatique quand le système est
+ * en sombre (media query).
+ */
+
 body
 {
     --admonition-font-size: 1rem;
@@ -13,6 +26,33 @@ body
     --color-admonition-title-background: var(--r-pale-blue);
 }
 
+body[data-theme="dark"]
+{
+    --r-blue: #5aa9e6ff;
+    --r-faded-blue: #5aa9e650;
+    --r-pale-blue: #5aa9e626;
+    
+    --color-brand-primary: var(--r-blue);
+    --color-brand-content: var(--r-blue);
+    --color-admonition-title: var(--r-blue);
+    --color-admonition-title-background: var(--r-pale-blue);
+}
+
+@media (prefers-color-scheme: dark)
+{
+    body:not([data-theme="light"])
+    {
+        --r-blue: #5aa9e6ff;
+        --r-faded-blue: #5aa9e650;
+        --r-pale-blue: #5aa9e626;
+        
+        --color-brand-primary: var(--r-blue);
+        --color-brand-content: var(--r-blue);
+        --color-admonition-title: var(--r-blue);
+        --color-admonition-title-background: var(--r-pale-blue);
+    }
+}
+
 p { text-align: justify; }
 
 .katex { font-size: 1em !important; }
@@ -20,7 +60,6 @@ p { text-align: justify; }
 .left-details { visibility: hidden; }
 
 .back-to-top { visibility: hidden; }
-.theme-toggle-container { visibility: hidden; }
 
 /* Encadrés « En français » des cours bilingues (directive .. fr::) */
 .admonition.fr {
