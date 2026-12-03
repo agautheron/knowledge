@@ -1,5 +1,5 @@
-DA 2D — Méthode des Dipôles avec Fluorescence
-==============================================
+7 · DA 2D — Méthode des Dipôles avec Fluorescence
+=================================================
 
 Introduction
 ------------
@@ -40,6 +40,7 @@ Par l'approximation dipôlaire $\mu_{tx}\,e^{-\mu_{tx} z'} \approx \delta(z'-z_{
 (voir :doc:`06_da_2d_dipoles_sans_fluo`), la solution est :
 
 .. math::
+	:label: phi_x
 
 	\Phi_x(\rho,z) = \frac{F_0\,\mu_{sx}'}{4\pi D_x\,\mu_{tx}}\left[
 	\frac{e^{-\rho_{x+}/\delta_x}}{\rho_{x+}} - \frac{e^{-\rho_{x-}/\delta_x}}{\rho_{x-}}

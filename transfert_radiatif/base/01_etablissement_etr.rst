@@ -1,5 +1,5 @@
-Établissement de l'Équation du Transfert Radiatif
-==================================================
+1 · Établissement de l'Équation du Transfert Radiatif
+=====================================================
 
 Introduction
 ------------

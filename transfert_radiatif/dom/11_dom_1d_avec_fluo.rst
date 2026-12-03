@@ -1,5 +1,5 @@
-Méthode DOM 1D (Chandrasekhar) avec Fluorescence
-=================================================
+11 · Méthode DOM 1D (Chandrasekhar) avec Fluorescence
+=====================================================
 
 Introduction
 ------------

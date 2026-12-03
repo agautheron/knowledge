@@ -1,5 +1,5 @@
-DA 1D — Méthode des Dipôles sans Fluorescence
-==============================================
+4 · DA 1D — Méthode des Dipôles sans Fluorescence
+=================================================
 
 Introduction
 ------------

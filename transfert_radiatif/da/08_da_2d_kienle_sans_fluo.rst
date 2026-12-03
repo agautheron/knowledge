@@ -1,5 +1,5 @@
-DA 2D — Méthode de Kienle sans Fluorescence (Fréquences Spatiales)
-===================================================================
+8 · DA 2D — Méthode de Kienle sans Fluorescence (Fréquences Spatiales)
+======================================================================
 
 Introduction
 ------------

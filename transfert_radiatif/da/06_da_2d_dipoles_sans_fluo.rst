@@ -1,5 +1,5 @@
-DA 2D — Méthode des Dipôles sans Fluorescence
-==============================================
+6 · DA 2D — Méthode des Dipôles sans Fluorescence
+=================================================
 
 Introduction
 ------------
@@ -55,7 +55,9 @@ où $G_m$ est la fonction de Green avec condition aux limites extrapolée
 	\frac{e^{-r_+/\delta}}{r_+} - \frac{e^{-r_-/\delta}}{r_-}
 	\right]
 
-$$r_+ = \sqrt{\rho^2+(z-z')^2}, \qquad r_- = \sqrt{\rho^2+(z+z'+2z_b)^2}$$
+.. math::
+
+	r_+ = \sqrt{\rho^2+(z-z')^2}, \qquad r_- = \sqrt{\rho^2+(z+z'+2z_b)^2}
 
 **Approximation dipôlaire.** En pratique $1/\mu_t \ll \delta$ (le terme source
 est très localisé devant la longueur de diffusion), ce qui permet d'approcher
@@ -77,7 +79,7 @@ $$\rho_- = \sqrt{\rho^2+(z+z_0+2z_b)^2} \quad\text{(source image)}$$
 
 .. solution::
 
-   L'intégrale $\int_0^\infty e^{-\mu_t z'}\,e^{-|z-z'|/\delta}/|z-z'|\,dz'$
+   L'intégrale $\int_0^\infty e^{-\mu_t z'}\,e^{-\lvert z-z'\rvert/\delta}/\lvert z-z'\rvert\,dz'$
    n'a pas de forme explicite simple en général. L'approximation
    $\mu_t e^{-\mu_t z'} \approx \delta(z' - 1/\mu_t)$ est valide quand
    $1/\mu_t \ll \delta$, c'est-à-dire $\mu_t \gg \mu_\text{eff} = 1/\delta$.

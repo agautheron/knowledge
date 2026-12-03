@@ -1,5 +1,5 @@
-Approximation de la Diffusion
-==============================
+3 · Approximation de la Diffusion
+=================================
 
 Introduction
 ------------

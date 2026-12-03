@@ -1,5 +1,5 @@
-Extension à la Fluorescence — Couple d'ETR
-==========================================
+2 · Extension à la Fluorescence — Couple d'ETR
+==============================================
 
 Introduction
 ------------
