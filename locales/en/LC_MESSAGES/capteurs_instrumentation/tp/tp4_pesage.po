@@ -1,0 +1,71 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TP4 · Capteur de pesage à jauges d'extensométrie"
+msgstr "TP4 · Strain-gauge load cell"
+
+msgid "Objectifs"
+msgstr "Learning objectives"
+
+msgid "Étudier un capteur de force à jauges destiné au pesage industriel."
+msgstr "Study a strain-gauge force sensor designed for industrial weighing."
+
+msgid "L'étalonner, compenser son décalage et réaliser une lecture directe."
+msgstr "Calibrate it, compensate its offset and build a direct readout."
+
+msgid "**Matériel** : capteur BEF-F5 de portée 5 kg avec plateau, masses marquées, alimentation variable, multimètre de précision."
+msgstr "**Equipment**: BEF-F5 load cell, 5 kg capacity, with tray; calibrated masses; adjustable power supply; precision multimeter."
+
+msgid "Principe de la mesure"
+msgstr "Measurement principle"
+
+msgid "Le capteur est une double lame en flexion, encastrée à une extrémité sur une potence. Le poids de la masse pesée, appliqué à l'extrémité libre, déforme la lame et les quatre jauges qui y sont collées. La variation de résistance des jauges permet de déterminer la masse."
+msgstr "The sensor is a double bending beam, clamped at one end on a bracket. The weight of the mass, applied at the free end, bends the beam and the four gauges bonded to it. The change in resistance of the gauges gives the mass."
+
+msgid "Le corps d'épreuve présente quatre zones de déformation optimale, notées 1 à 4 : les zones 1 et 4 sont en traction (déformation positive), les zones 2 et 3 en compression (déformation négative)."
+msgstr "The test body has four zones of optimal strain, numbered 1 to 4: zones 1 and 4 are in tension (positive strain), zones 2 and 3 in compression (negative strain)."
+
+msgid "Les jauges d'extensométrie sont des capteurs résistifs dont la variation relative de résistance est proportionnelle à la déformation relative subie :"
+msgstr "Strain gauges are resistive sensors whose relative change in resistance is proportional to the relative strain they undergo:"
+
+msgid "\\frac{\\Delta R}{R} = K\\,\\frac{\\Delta l}{l} = S\\,m,"
+msgstr ""
+
+msgid "où :math:`K` est le facteur de jauge (quelques unités pour des jauges métalliques), :math:`m` la masse pesée et :math:`S` la sensibilité propre du capteur. Les jauges sont montées en pont de Wheatstone : la résistance :math:`R_i` occupe la zone :math:`i` du corps d'épreuve."
+msgstr "where :math:`K` is the gauge factor (a few units for metal gauges), :math:`m` the weighed mass and :math:`S` the intrinsic sensitivity of the sensor. The gauges are connected in a Wheatstone bridge: resistor :math:`R_i` sits in zone :math:`i` of the test body."
+
+msgid "Pont de jauges et résistances parallèles de compensation possibles :math:`R_{P1}`, :math:`R_{P2}` (en pointillés)."
+msgstr "Gauge bridge and possible parallel compensation resistors :math:`R_{P1}`, :math:`R_{P2}` (dashed)."
+
+msgid "Préparation"
+msgstr "Preparation"
+
+msgid "Les mesures sont des mesures de précision : faites ou refaites le zéro du multimètre si nécessaire. Le capteur est alimenté sous une tension :math:`E` d'environ 9 V. Pourquoi faut-il la mesurer avec exactitude, en charge ?"
+msgstr "These are precision measurements: zero the multimeter (again) if needed. The sensor is supplied with a voltage :math:`E` of about 9 V. Why must it be measured accurately, under load?"
+
+msgid "Mesures préliminaires, à température ambiante, capteur non alimenté et à vide : comment déterminer la résistance des jauges montées en pont complet ?"
+msgstr "Preliminary measurements, at room temperature, with the sensor unpowered and unloaded: how can the resistance of the gauges in a full bridge be found?"
+
+msgid "Sensibilité propre :math:`S` et décalage :math:`V_0` du capteur, définis par"
+msgstr "Intrinsic sensitivity :math:`S` and offset :math:`V_0` of the sensor, defined by"
+
+msgid "V_m = E\\,S\\,m + V_0."
+msgstr ""
+
+msgid "Quelles mesures faut-il faire ? Quel est l'intérêt d'utiliser la sensibilité propre ? Quel inconvénient le décalage :math:`V_0` entraîne-t-il ?"
+msgstr "Which measurements are needed? Why use the intrinsic sensitivity? What drawback does the offset :math:`V_0` bring?"
+
+msgid "Comment compenser le décalage ? Déterminer l'emplacement (:math:`R_{P1}` et/ou :math:`R_{P2}`) et la valeur d'une résistance parallèle de compensation en fonction de :math:`V_0`. Dans quel cas faut-il une ou deux résistances ?"
+msgstr "How can the offset be compensated? Find the position (:math:`R_{P1}` and/or :math:`R_{P2}`) and the value of a parallel compensation resistor as a function of :math:`V_0`. When are one or two resistors needed?"
+
+msgid "Manipulation"
+msgstr "Experiments"
+
+msgid "Étalonnez le capteur avec les masses marquées, réalisez la compensation du décalage, puis un montage à lecture directe de la masse."
+msgstr "Calibrate the sensor with the calibrated masses, compensate the offset, then build a direct readout of the mass."

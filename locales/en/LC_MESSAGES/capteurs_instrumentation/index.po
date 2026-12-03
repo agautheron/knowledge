@@ -1,0 +1,134 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Travaux dirigés (TD)"
+msgstr "Tutorials (TD)"
+
+msgid "Travaux pratiques (TP)"
+msgstr "Lab sessions (TP)"
+
+msgid "Capteurs et instrumentation"
+msgstr "Sensors and Instrumentation"
+
+msgid "Unité d'enseignement *Capteurs et instrumentation* (EI8 GB002) du département Génie biomédical de Polytech Lyon (Université Claude Bernard Lyon 1), en 4\\ :sup:`e` année."
+msgstr "Course *Capteurs et instrumentation* (Sensors and Instrumentation, EI8 GB002) of the Biomedical Engineering department of Polytech Lyon (Université Claude Bernard Lyon 1), 4th year."
+
+msgid "Présentation"
+msgstr "Overview"
+
+msgid "Le module étudie le principe de la mesure par un capteur : principes généraux des mesures et des capteurs, élément de transduction, conditionnement pour la lecture. Les TD traitent différents conditionneurs (mesure directe, mesure différentielle en pont) ainsi que la compensation du décalage ou de la dérive, pour réduire l'erreur de mesure. Les TP proposent l'étude pratique de capteurs de pression, de température et de pesage, et des erreurs d'auto-échauffement ; ils demandent de réaliser une compensation de décalage ou de calculer les éléments d'un conditionneur pour obtenir une lecture directe."
+msgstr "The course studies the principle of measurement with a sensor: general principles of measurements and sensors, transduction element, signal conditioning for the readout. The tutorials deal with several conditioning circuits (direct measurement, differential measurement in a bridge) and with the compensation of offset and drift, to reduce the measurement error. The lab sessions give hands-on practice with pressure, temperature and weighing sensors, and with self-heating errors; they ask students to compensate an offset or to compute the components of a conditioning circuit for a direct readout."
+
+msgid "Objectifs"
+msgstr "Learning objectives"
+
+msgid "À l'issue du module, vous saurez :"
+msgstr "At the end of the course, you will be able to:"
+
+msgid "décomposer un capteur composite en corps d'épreuve et en transductions élémentaires ;"
+msgstr "break down a composite sensor into a test body and elementary transductions;"
+
+msgid "établir la tension de sortie d'un montage potentiométrique ou d'un pont (Wheatstone, Sauty) et en déduire sa sensibilité ;"
+msgstr "derive the output voltage of a potentiometric circuit or of a bridge (Wheatstone, Sauty) and deduce its sensitivity;"
+
+msgid "dimensionner un conditionneur pour une étendue de mesure, une sensibilité et un équilibre au repos imposés ;"
+msgstr "design a conditioning circuit for a given measurement range, sensitivity and balance at rest;"
+
+msgid "compenser un décalage par une résistance série ou parallèle, et analyser sa dérive en température ;"
+msgstr "compensate an offset with a series or parallel resistor, and analyse its temperature drift;"
+
+msgid "linéariser un capteur non linéaire (thermistance) ;"
+msgstr "linearise a non-linear sensor (thermistor);"
+
+msgid "estimer les incertitudes de mesure, l'erreur de linéarité et l'erreur d'auto-échauffement."
+msgstr "estimate measurement uncertainties, the linearity error and the self-heating error."
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "Séance"
+msgstr "Session"
+
+msgid "Contenu"
+msgstr "Content"
+
+msgid ":doc:`td/td1_capteur_integre`"
+msgstr ":doc:`td/td1_capteur_integre`"
+
+msgid "Capteur de température intégré en source de courant ; montage différentiel, incertitudes, décalage, auto-échauffement."
+msgstr "Integrated temperature sensor acting as a current source; differential circuit, uncertainties, offset, self-heating."
+
+msgid ":doc:`td/td2_thermistance`"
+msgstr ":doc:`td/td2_thermistance`"
+
+msgid "Thermistance en pont de Wheatstone ; linéarisation, erreur de linéarité, auto-échauffement."
+msgstr "Thermistor in a Wheatstone bridge; linearisation, linearity error, self-heating."
+
+msgid ":doc:`td/td3_jauges_pression`"
+msgstr ":doc:`td/td3_jauges_pression`"
+
+msgid "Capteur de pression à jauges d'extensométrie ; pont alimenté en courant, compensation thermique du décalage."
+msgstr "Pressure sensor with strain gauges; current-driven bridge, thermal compensation of the offset."
+
+msgid ":doc:`td/td4_accelerometre`"
+msgstr ":doc:`td/td4_accelerometre`"
+
+msgid "Accéléromètre capacitif ; pont de Sauty, compensation du décalage."
+msgstr "Capacitive accelerometer; Sauty bridge, offset compensation."
+
+msgid ":doc:`td/td5_dosage_chimique`"
+msgstr ":doc:`td/td5_dosage_chimique`"
+
+msgid "Capteur composite : dosage d'une espèce chimique par conduction thermique."
+msgstr "Composite sensor: measuring the concentration of a chemical species through thermal conduction."
+
+msgid ":doc:`tp/tp1_reglages`"
+msgstr ":doc:`tp/tp1_reglages`"
+
+msgid "Prise en main du multimètre et de l'alimentation ; mesures 2 et 4 fils, pont diviseur réglable."
+msgstr "Getting started with the multimeter and the power supply; 2-wire and 4-wire measurements, adjustable voltage divider."
+
+msgid ":doc:`tp/tp2_pression`"
+msgstr ":doc:`tp/tp2_pression`"
+
+msgid "Étalonnage d'un capteur de pression différentielle intégré ; compensation de l'offset, lecture directe."
+msgstr "Calibration of an integrated differential pressure sensor; offset compensation, direct readout."
+
+msgid ":doc:`tp/tp3_temperature`"
+msgstr ":doc:`tp/tp3_temperature`"
+
+msgid "Capteur de température AD590 et linéarisation d'une thermistance."
+msgstr "AD590 temperature sensor and linearisation of a thermistor."
+
+msgid ":doc:`tp/tp4_pesage`"
+msgstr ":doc:`tp/tp4_pesage`"
+
+msgid "Capteur de pesage à jauges ; étalonnage, compensation, lecture directe."
+msgstr "Strain-gauge load cell; calibration, compensation, direct readout."
+
+msgid ":doc:`tp/tp5_quatre_fils`"
+msgstr ":doc:`tp/tp5_quatre_fils`"
+
+msgid "Mesure de résistance en 4 fils ; erreur d'auto-échauffement d'une sonde Pt100."
+msgstr "4-wire resistance measurement; self-heating error of a Pt100 probe."
+
+msgid "Les corrigés ne sont pas publiés."
+msgstr "The solutions are not published."
+
+msgid "Conseils"
+msgstr "Advice"
+
+msgid "Donnez toujours l'expression littérale avant l'application numérique."
+msgstr "Always give the literal expression before the numerical application."
+
+msgid "Les questions d'un même exercice sont souvent indépendantes : ne restez pas bloqué sur l'une d'elles."
+msgstr "The questions of an exercise are often independent: do not stay stuck on one of them."
+
+msgid "En TP, les mesures sont des mesures de précision : refaites le zéro du multimètre à chaque changement de fonction, et notez l'incertitude de chaque lecture (voir la notice de l'appareil)."
+msgstr "In the lab, measurements are precision measurements: zero the multimeter again each time you change function, and write down the uncertainty of every reading (see the instrument manual)."

@@ -1,0 +1,118 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TD2 · Thermistance en pont de Wheatstone"
+msgstr "TD2 · Thermistor in a Wheatstone bridge"
+
+msgid "Objectifs"
+msgstr "Learning objectives"
+
+msgid "Dimensionner un pont de Wheatstone à partir d'un étalonnage."
+msgstr "Design a Wheatstone bridge from a calibration table."
+
+msgid "Comprendre la linéarisation d'un capteur non linéaire par le choix d'une résistance du pont."
+msgstr "Understand how the choice of a bridge resistor linearises a non-linear sensor."
+
+msgid "Calculer l'erreur de linéarité et l'erreur d'auto-échauffement."
+msgstr "Compute the linearity error and the self-heating error."
+
+msgid "La température d'une enceinte, comprise entre :math:`-20` °C et 20 °C, est mesurée par une thermistance :math:`R_c` insérée dans un pont de Wheatstone alimenté par une tension :math:`E` (figure 1). Les résistances :math:`R` et :math:`R'` sont fixes ; la résistance du capteur varie avec sa température :math:`\\theta` selon l'étalonnage suivant :"
+msgstr "The temperature of an enclosure, between :math:`-20` °C and 20 °C, is measured by a thermistor :math:`R_c` inserted in a Wheatstone bridge supplied by a voltage :math:`E` (figure 1). The resistors :math:`R` and :math:`R'` are fixed; the resistance of the sensor varies with its temperature :math:`\\theta` according to the following calibration:"
+
+msgid ":math:`\\theta` (°C)"
+msgstr ":math:`\\theta` (°C)"
+
+msgid "−20"
+msgstr "−20"
+
+msgid "−10"
+msgstr "−10"
+
+msgid "0"
+msgstr "0"
+
+msgid "10"
+msgstr "10"
+
+msgid "20"
+msgstr "20"
+
+msgid ":math:`R_c` (kΩ)"
+msgstr ":math:`R_c` (kΩ)"
+
+msgid "7"
+msgstr "7"
+
+msgid "4,1"
+msgstr "4.1"
+
+msgid "2,5"
+msgstr "2.5"
+
+msgid "1,55"
+msgstr "1.55"
+
+msgid "1"
+msgstr "1"
+
+msgid "On veut déterminer :math:`E`, :math:`R` et :math:`R'` pour obtenir les valeurs suivantes de la tension de déséquilibre :math:`V` du pont :"
+msgstr "We want to find :math:`E`, :math:`R` and :math:`R'` that give the following values of the bridge unbalance voltage :math:`V`:"
+
+msgid ":math:`V` (V)"
+msgstr ":math:`V` (V)"
+
+msgid "−2"
+msgstr "−2"
+
+msgid "2"
+msgstr "2"
+
+msgid "Figure 1 · Pont de Wheatstone : thermistance :math:`R_c`, résistances fixes :math:`R` et résistance réglable :math:`R'`."
+msgstr "Figure 1 · Wheatstone bridge: thermistor :math:`R_c`, fixed resistors :math:`R` and adjustable resistor :math:`R'`."
+
+msgid "Questions"
+msgstr "Questions"
+
+msgid "Donner l'expression, supposée linéaire, :math:`V_l(\\theta)` liant la tension de sortie à la température. En déduire la sensibilité :math:`S = \\Delta V_l/\\Delta\\theta` du montage."
+msgstr "Give the expression, assumed linear, :math:`V_l(\\theta)` that relates the output voltage to the temperature. Deduce the sensitivity :math:`S = \\Delta V_l/\\Delta\\theta` of the circuit."
+
+msgid "Établir l'expression de :math:`V` en fonction de :math:`R_c`. En déduire la valeur de :math:`R'`. Quel réglage permet cette résistance ?"
+msgstr "Derive the expression of :math:`V` as a function of :math:`R_c`. Deduce the value of :math:`R'`. What adjustment does this resistor allow?"
+
+msgid "Établir l'expression suivante de la résistance :math:`R` :"
+msgstr "Derive the following expression of the resistor :math:`R`:"
+
+msgid ""
+"R = \\frac{2\\,R_c(20)\\,R_c(-20) - R_c(0)\\,\\left[R_c(20) + R_c(-20)\\right]}\n"
+"         {2\\,R_c(0) - \\left[R_c(20) + R_c(-20)\\right]}"
+msgstr ""
+
+msgid "En déduire :"
+msgstr "Deduce:"
+
+msgid "la valeur de :math:`R`, et commenter l'intérêt de cette valeur particulière ;"
+msgstr "the value of :math:`R`, and comment on the interest of this particular value;"
+
+msgid "la valeur de la tension d'alimentation :math:`E` ;"
+msgstr "the value of the supply voltage :math:`E`;"
+
+msgid "les valeurs exactes de :math:`V` à :math:`-10` °C et 10 °C."
+msgstr "the exact values of :math:`V` at :math:`-10` °C and 10 °C."
+
+msgid "Déterminer l'erreur de linéarité :math:`\\Delta\\theta_l` à :math:`-10` °C et 10 °C. Représenter l'allure de l'erreur de linéarité entre :math:`-20` °C et 20 °C."
+msgstr "Find the linearity error :math:`\\Delta\\theta_l` at :math:`-10` °C and 10 °C. Sketch the linearity error between :math:`-20` °C and 20 °C."
+
+msgid "Calculer la puissance maximale :math:`P_M` dissipée par le capteur. En déduire la température correspondante de la thermistance."
+msgstr "Compute the maximum power :math:`P_M` dissipated by the sensor. Deduce the corresponding temperature of the thermistor."
+
+msgid "La conductance thermique entre le capteur et son milieu est :math:`G = 20\\ \\text{mW/°C}`. Calculer l'auto-échauffement :math:`\\Delta\\theta_j` du capteur lorsque la tension mesurée est :math:`V = -1{,}05` V. Discuter l'erreur combinée de linéarité et d'auto-échauffement."
+msgstr "The thermal conductance between the sensor and its surroundings is :math:`G = 20\\ \\text{mW/°C}`. Compute the self-heating :math:`\\Delta\\theta_j` of the sensor when the measured voltage is :math:`V = -1.05` V. Discuss the combined linearity and self-heating error."
+
+msgid "On modifie le conditionneur en imposant :math:`E = 9` V, :math:`V(0\\ \\text{°C}) = 0` et :math:`V(20\\ \\text{°C})` maximale. Calculer et commenter les nouvelles valeurs de :math:`R'`, :math:`R`, :math:`V(20\\ \\text{°C})` et :math:`V(-20\\ \\text{°C})`."
+msgstr "The conditioning circuit is modified with :math:`E = 9` V, :math:`V(0\\ \\text{°C}) = 0` and :math:`V(20\\ \\text{°C})` as large as possible. Compute and comment on the new values of :math:`R'`, :math:`R`, :math:`V(20\\ \\text{°C})` and :math:`V(-20\\ \\text{°C})`."

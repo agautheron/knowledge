@@ -1,0 +1,200 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TP2 · Capteur de pression (KPR)"
+msgstr "TP2 · Pressure sensor (KPR)"
+
+msgid "Objectifs"
+msgstr "Learning objectives"
+
+msgid "Lire la documentation d'un capteur et en extraire ses caractéristiques."
+msgstr "Read the datasheet of a sensor and extract its characteristics."
+
+msgid "Étalonner un capteur de pression différentielle intégré."
+msgstr "Calibrate an integrated differential pressure sensor."
+
+msgid "Compenser l'offset d'un pont de jauges et réaliser un affichage direct."
+msgstr "Compensate the offset of a gauge bridge and build a direct display."
+
+msgid "Présentation"
+msgstr "Overview"
+
+msgid "On étudie et on étalonne un capteur de pression différentielle intégré. Il est constitué d'une membrane en silicium (corps d'épreuve) qui se déforme sous l'effet de la différence de pression appliquée sur ses deux ports. Quatre jauges de contrainte, montées en pont de Wheatstone complet, sont disposées sur la membrane."
+msgstr "We study and calibrate an integrated differential pressure sensor. It is made of a silicon membrane (test body) that deforms under the pressure difference applied to its two ports. Four strain gauges, connected in a full Wheatstone bridge, are placed on the membrane."
+
+msgid "En régime élastique, la résistance :math:`R` de chaque jauge varie linéairement avec la déformation de la membrane, donc avec la pression :"
+msgstr "In the elastic regime, the resistance :math:`R` of each gauge varies linearly with the strain of the membrane, hence with the pressure:"
+
+msgid "\\left|\\frac{\\Delta R}{R}\\right| = A\\,\\Delta P,"
+msgstr ""
+
+msgid "où :math:`A` dépend de la nature des jauges, de leur position sur la membrane, des caractéristiques mécaniques de celle-ci et de la géométrie du corps d'épreuve. La disposition des jauges assure un fonctionnement en pont complet : les jauges d'une même branche varient en sens opposés et les deux branches sont inversées."
+msgstr "where :math:`A` depends on the type of gauges, on their position on the membrane, on the mechanical properties of the membrane and on the geometry of the test body. The layout of the gauges gives a full-bridge operation: the gauges of one branch vary in opposite directions and the two branches are reversed."
+
+msgid "Le banc comprend un calibrateur numérique de pression, dont l'entrée est reliée à la fois au capteur et à une pompe manuelle. Le calibrateur affiche la pression relative (à l'atmosphère), ce qui permet d'étalonner le capteur. Celui-ci est alimenté par une tension continue réglable ; un multimètre mesure sa tension de sortie :math:`V_m`."
+msgstr "The bench includes a digital pressure calibrator whose input is connected both to the sensor and to a hand pump. The calibrator displays the relative pressure (with respect to the atmosphere), which is used to calibrate the sensor. The sensor is supplied by an adjustable DC voltage; a multimeter measures its output voltage :math:`V_m`."
+
+msgid "Pont de jauges du capteur. Repérez sur la documentation les broches d'alimentation et de sortie."
+msgstr "Gauge bridge of the sensor. Find the supply and output pins in the datasheet."
+
+msgid "Préparation"
+msgstr "Preparation"
+
+msgid "Le capteur est un SCX30DNC (série SCX…C, Sensym / Sensortechnics). Lisez sa documentation technique et répondez :"
+msgstr "The sensor is an SCX30DNC (SCX…C series, Sensym / Sensortechnics). Read its datasheet and answer:"
+
+msgid "Quelle est, en psi et en bar, la plage d'utilisation du capteur ?"
+msgstr "What is the operating range of the sensor, in psi and in bar?"
+
+msgid "Quelle est la tension d'alimentation maximale ?"
+msgstr "What is the maximum supply voltage?"
+
+msgid "Quelle est, en mV/V/psi, la sensibilité intrinsèque typique du capteur ? Convertissez-la en mV/V/bar."
+msgstr "What is the typical intrinsic sensitivity of the sensor, in mV/V/psi? Convert it to mV/V/bar."
+
+msgid "Quel est le sens physique de la résistance d'entrée du capteur ? Quelle est sa valeur typique à 25 °C ?"
+msgstr "What is the physical meaning of the input resistance of the sensor? What is its typical value at 25 °C?"
+
+msgid "Manipulation"
+msgstr "Experiments"
+
+msgid "Mesurez la résistance d'entrée du capteur. Déduisez-en une estimation de la valeur de chaque résistance du pont, sachant qu'elles sont égales au repos en première approximation."
+msgstr "Measure the input resistance of the sensor. Deduce an estimate of each bridge resistance, knowing that they are equal at rest to a first approximation."
+
+msgid "Après avoir repéré le brochage du capteur, étalonnez-le sous une tension d'alimentation de 10 V, entre 0 et 2 bar. Tracez la tension de mesure en fonction de la pression appliquée. Déterminez sur ce graphique l'offset et la sensibilité intrinsèque du capteur. Concluez."
+msgstr "After identifying the pin-out of the sensor, calibrate it with a 10 V supply, between 0 and 2 bar. Plot the measured voltage against the applied pressure. Find the offset and the intrinsic sensitivity of the sensor from this plot. Conclude."
+
+msgid "Compte tenu de l'offset mesuré, déterminez l'emplacement et la valeur d'une résistance parallèle :math:`R_p` qui équilibre le pont à vide (pression différentielle nulle, température ambiante). Cette valeur vous semble-t-elle réaliste ? Réalisez la compensation avec deux résistances :math:`R_p`."
+msgstr "Given the measured offset, find the position and the value of a parallel resistor :math:`R_p` that balances the bridge at no load (zero differential pressure, room temperature). Does this value seem realistic? Make the compensation with two resistors :math:`R_p`."
+
+msgid "Réalisez un affichage direct de la pression en mmHg."
+msgstr "Build a direct display of the pressure in mmHg."
+
+msgid "Conversion d'unités de pression"
+msgstr "Pressure unit conversion"
+
+msgid "Pa"
+msgstr "Pa"
+
+msgid "bar"
+msgstr "bar"
+
+msgid "kg/cm²"
+msgstr "kg/cm²"
+
+msgid "atm"
+msgstr "atm"
+
+msgid "g/cm²"
+msgstr "g/cm²"
+
+msgid "mmHg"
+msgstr "mmHg"
+
+msgid "mbar"
+msgstr "mbar"
+
+msgid "psi"
+msgstr "psi"
+
+msgid "1 Pa"
+msgstr "1 Pa"
+
+msgid "1"
+msgstr "1"
+
+msgid "10\\ :sup:`−5`"
+msgstr "10\\ :sup:`−5`"
+
+msgid "1,02·10\\ :sup:`−5`"
+msgstr "1.02·10\\ :sup:`−5`"
+
+msgid "0,987·10\\ :sup:`−5`"
+msgstr "0.987·10\\ :sup:`−5`"
+
+msgid "1,02·10\\ :sup:`−2`"
+msgstr "1.02·10\\ :sup:`−2`"
+
+msgid "0,75·10\\ :sup:`−2`"
+msgstr "0.75·10\\ :sup:`−2`"
+
+msgid "10\\ :sup:`−2`"
+msgstr "10\\ :sup:`−2`"
+
+msgid "0,1451·10\\ :sup:`−3`"
+msgstr "0.1451·10\\ :sup:`−3`"
+
+msgid "1 bar"
+msgstr "1 bar"
+
+msgid "10\\ :sup:`5`"
+msgstr "10\\ :sup:`5`"
+
+msgid "1,02"
+msgstr "1.02"
+
+msgid "0,9869"
+msgstr "0.9869"
+
+msgid "1020"
+msgstr "1020"
+
+msgid "750"
+msgstr "750"
+
+msgid "1000"
+msgstr "1000"
+
+msgid "14,51"
+msgstr "14.51"
+
+msgid "1 kg/cm²"
+msgstr "1 kg/cm²"
+
+msgid "0,98·10\\ :sup:`5`"
+msgstr "0.98·10\\ :sup:`5`"
+
+msgid "0,98"
+msgstr "0.98"
+
+msgid "0,968"
+msgstr "0.968"
+
+msgid "735"
+msgstr "735"
+
+msgid "980"
+msgstr "980"
+
+msgid "14,22"
+msgstr "14.22"
+
+msgid "1 atm"
+msgstr "1 atm"
+
+msgid "1,013·10\\ :sup:`5`"
+msgstr "1.013·10\\ :sup:`5`"
+
+msgid "1,013"
+msgstr "1.013"
+
+msgid "1,033"
+msgstr "1.033"
+
+msgid "1033"
+msgstr "1033"
+
+msgid "760"
+msgstr "760"
+
+msgid "1013"
+msgstr "1013"
+
+msgid "14,70"
+msgstr "14.70"

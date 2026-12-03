@@ -2,6 +2,7 @@
 numpy
 matplotlib
 miepython
+schemdraw
 
 # Requirements for the generation of the web site
 sphinx

@@ -10,6 +10,7 @@ Knowledge Hub
    Accueil <self>
    biomedical_optics/index
    transfert_radiatif/index
+   capteurs_instrumentation/index
 
 .. toctree::
    :hidden:
@@ -66,6 +67,26 @@ Knowledge Hub
               <li>Fondements : ETR et couple d'ETR de fluorescence</li>
               <li>Diffusion : dipôles 1D / 2D, méthode de Kienle</li>
               <li>Résolution exacte : méthode DOM 1D</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="capteurs_instrumentation/index.html">
+          <div class="course-card__header course-card__header--ci">
+            <span class="course-card__badge">Instrumentation</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Capteurs et instrumentation</h2>
+            <p class="course-card__desc">
+              Polytech Lyon, Génie biomédical. Principe de la mesure par un
+              capteur, conditionnement en pont, compensation du décalage.
+              Disponible en français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Ponts de Wheatstone et de Sauty</li>
+              <li>Température, pression, pesage, accélération</li>
+              <li>Incertitudes, linéarisation, auto-échauffement</li>
             </ul>
             <span class="course-card__cta">Accéder au cours →</span>
           </div>
@@ -155,6 +176,26 @@ Knowledge Hub
               <li>Foundations: RTE and coupled fluorescence RTEs</li>
               <li>Diffusion: 1D / 2D dipoles, Kienle method</li>
               <li>Exact solution: 1D DOM method</li>
+            </ul>
+            <span class="course-card__cta">Go to the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="capteurs_instrumentation/index.html">
+          <div class="course-card__header course-card__header--ci">
+            <span class="course-card__badge">Instrumentation</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Sensors and Instrumentation</h2>
+            <p class="course-card__desc">
+              Polytech Lyon, Biomedical Engineering. Principles of measurement
+              with sensors, bridge signal conditioning, offset compensation.
+              Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Wheatstone and Sauty bridges</li>
+              <li>Temperature, pressure, weighing, acceleration</li>
+              <li>Uncertainty, linearisation, self-heating</li>
             </ul>
             <span class="course-card__cta">Go to the course →</span>
           </div>

@@ -1,0 +1,413 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TP5 · Mesure en 4 fils et auto-échauffement"
+msgstr "TP5 · 4-wire measurement and self-heating"
+
+msgid "Objectifs"
+msgstr "Learning objectives"
+
+msgid "Comprendre et pratiquer la mesure de résistance en 4 fils."
+msgstr "Understand and practise the 4-wire resistance measurement."
+
+msgid "Mesurer l'erreur d'auto-échauffement d'une sonde de température résistive (Pt100) et en déduire la température vraie du milieu."
+msgstr "Measure the self-heating error of a resistive temperature probe (Pt100) and deduce the true temperature of the medium."
+
+msgid "**Matériel** : sonde Pt100, multimètre DMM2000, alimentation, fils de mesure de 1 m."
+msgstr "**Equipment**: Pt100 probe, DMM2000 multimeter, power supply, 1 m test leads."
+
+msgid "1 · Mesure de résistance en 4 fils"
+msgstr "1 · 4-wire resistance measurement"
+
+msgid "Principe"
+msgstr "Principle"
+
+msgid "La méthode 4 fils s'affranchit de la résistance des fils de liaison. On l'utilise quand celle-ci n'est pas négligeable devant la résistance à mesurer. Si :math:`R_x` est la résistance à mesurer et :math:`R_f` celle d'un fil (tous supposés identiques) :"
+msgstr "The 4-wire method removes the resistance of the connecting wires. It is used when this resistance is not negligible compared with the resistance to be measured. If :math:`R_x` is the resistance to be measured and :math:`R_f` that of one wire (all assumed identical):"
+
+msgid "en 2 fils, on mesure :math:`R_x + 2R_f` ;"
+msgstr "with 2 wires, one measures :math:`R_x + 2R_f`;"
+
+msgid "en 4 fils, on mesure :math:`R_x`."
+msgstr "with 4 wires, one measures :math:`R_x`."
+
+msgid "Expliquer pourquoi."
+msgstr "Explain why."
+
+msgid "Mesure en 2 fils."
+msgstr "2-wire measurement."
+
+msgid "Mesure en 4 fils."
+msgstr "4-wire measurement."
+
+msgid "Les résistances additionnelles (environ 100 kΩ) placées entre les bornes de l'ohmmètre et les bornes « sense » n'interviennent pas : elles sont à la fois très supérieures à :math:`R_f` et très inférieures à la résistance d'entrée du voltmètre."
+msgstr "The additional resistors (about 100 kΩ) between the ohmmeter terminals and the \"sense\" terminals play no role: they are both much larger than :math:`R_f` and much smaller than the input resistance of the voltmeter."
+
+msgid "Manipulation"
+msgstr "Experiments"
+
+msgid "Court-circuitez les entrées de l'appareil pour faire le zéro de l'ohmmètre."
+msgstr "Short-circuit the inputs of the instrument to zero the ohmmeter."
+
+msgid "Avec des fils de 1 m identiques, mesurez :math:`R_x + 2R_f` en 2 fils, puis :math:`R_x` en 4 fils. Indiquez :"
+msgstr "With identical 1 m leads, measure :math:`R_x + 2R_f` with 2 wires, then :math:`R_x` with 4 wires. Give:"
+
+msgid "la vraie valeur de :math:`R_x` ;"
+msgstr "the true value of :math:`R_x`;"
+
+msgid "la valeur de :math:`R_f` déduite des mesures ;"
+msgstr "the value of :math:`R_f` deduced from the measurements;"
+
+msgid "les erreurs absolue et relative commises en utilisant la mesure 2 fils sans discernement, c'est-à-dire en croyant mesurer :math:`R_x` alors qu'on mesure :math:`R_x + 2R_f` ;"
+msgstr "the absolute and relative errors made when using the 2-wire measurement blindly, that is, believing one measures :math:`R_x` while one measures :math:`R_x + 2R_f`;"
+
+msgid "la valeur de :math:`R_x` mesurée directement aux bornes de l'appareil (sans fils de mesure)."
+msgstr "the value of :math:`R_x` measured directly at the terminals of the instrument (without leads)."
+
+msgid "Avec un appareil comme le DMM2000, on peut faire une mesure précise en 2 fils à condition d'inclure les fils de liaison lors du zéro de l'ohmmètre. Indiquez la valeur de :math:`R_x` mesurée ainsi en 2 fils et comparez-la aux précédentes."
+msgstr "With an instrument such as the DMM2000, an accurate 2-wire measurement is possible if the connecting leads are included when zeroing the ohmmeter. Give the value of :math:`R_x` measured this way with 2 wires and compare it with the previous ones."
+
+msgid "Quelle méthode préférer en ambiance propre (laboratoire) ou difficile (mesure industrielle) ?"
+msgstr "Which method should be preferred in a clean environment (laboratory) or a harsh one (industrial measurement)?"
+
+msgid "Sur le calibre 1 kΩ, quelle est la valeur maximale admissible de :math:`R_f` pour que l'erreur sur une résistance d'environ 100 Ω reste admissible, même en 2 fils non compensés ?"
+msgstr "On the 1 kΩ range, what is the maximum acceptable value of :math:`R_f` for the error on a resistance of about 100 Ω to remain acceptable, even with uncompensated 2 wires?"
+
+msgid "2 · Auto-échauffement d'un capteur résistif de température"
+msgstr "2 · Self-heating of a resistive temperature sensor"
+
+msgid "Théorie"
+msgstr "Theory"
+
+msgid "Soit :math:`T_{Ci}` la température du capteur parcouru par le courant :math:`I`, et :math:`T_C` la température (inconnue) qu'il aurait sans ce courant : :math:`T_{Ci} - T_C` est l'erreur d'auto-échauffement."
+msgstr "Let :math:`T_{Ci}` be the temperature of the sensor carrying the current :math:`I`, and :math:`T_C` the (unknown) temperature it would have without this current: :math:`T_{Ci} - T_C` is the self-heating error."
+
+msgid "On note :math:`G` les conductances thermiques et :math:`Z` les résistances thermiques, avec les indices des milieux : C pour le capteur, X pour le milieu étudié, A pour le milieu ambiant. :math:`T_{Ci}` résulte de trois apports de puissance :"
+msgstr "We write :math:`G` for thermal conductances and :math:`Z` for thermal resistances, with the indices of the media: C for the sensor, X for the medium under study, A for the ambient. :math:`T_{Ci}` results from three power inputs:"
+
+msgid ":math:`G_{XC}\\,(T_X - T_{Ci})`, venant du milieu étudié à la température :math:`T_X` ;"
+msgstr ":math:`G_{XC}\\,(T_X - T_{Ci})`, from the medium under study at temperature :math:`T_X`;"
+
+msgid ":math:`G_{AC}\\,(T_A - T_{Ci})`, venant du milieu ambiant à la température :math:`T_A` ;"
+msgstr ":math:`G_{AC}\\,(T_A - T_{Ci})`, from the ambient at temperature :math:`T_A`;"
+
+msgid ":math:`R_{Ci}\\,I^2`, par effet Joule (:math:`R_{Ci}` : résistance du capteur à :math:`T_{Ci}`)."
+msgstr ":math:`R_{Ci}\\,I^2`, by Joule heating (:math:`R_{Ci}`: resistance of the sensor at :math:`T_{Ci}`)."
+
+msgid "Montrer qu'à l'équilibre thermique"
+msgstr "Show that, at thermal equilibrium,"
+
+msgid "T_{Ci} = \\frac{G_{XC}\\,T_X + G_{AC}\\,T_A + R_{Ci}\\,I^2}{G_{XC} + G_{AC}}."
+msgstr ""
+
+msgid "On néglige désormais :math:`G_{AC}` devant :math:`G_{XC}`. Montrer que l'erreur d'auto-échauffement s'écrit"
+msgstr "From now on, :math:`G_{AC}` is neglected compared with :math:`G_{XC}`. Show that the self-heating error reads"
+
+msgid "T_{Ci} - T_X = Z_{XC}\\,R_{Ci}\\,I^2."
+msgstr ""
+
+msgid "Il faut évaluer cette erreur pour corriger au besoin l'étalonnage dans les conditions d'utilisation. Le constructeur ne fournit pas forcément :math:`Z_{XC}` dans ces conditions : on fait donc deux mesures in situ, avec deux courants :math:`I_1` et :math:`I_2`, à la même température du milieu. Des couples :math:`(R_{C1}, T_{C1})` et :math:`(R_{C2}, T_{C2})` on déduit, pour tout courant :math:`I` :"
+msgstr "This error must be evaluated to correct the calibration, if needed, in the conditions of use. The manufacturer does not always give :math:`Z_{XC}` in these conditions: two in situ measurements are therefore made, with two currents :math:`I_1` and :math:`I_2`, at the same temperature of the medium. From the pairs :math:`(R_{C1}, T_{C1})` and :math:`(R_{C2}, T_{C2})` one deduces, for any current :math:`I`:"
+
+msgid ""
+"Z_{XC} = \\frac{T_{C2} - T_{C1}}{R_{C2}\\,I_2^2 - R_{C1}\\,I_1^2},\n"
+"\\qquad\n"
+"T_{Ci} - T_X = Z_{XC}\\,R_{Ci}\\,I^2."
+msgstr ""
+
+msgid "Autre approche : si le coefficient de température :math:`h` de la résistance thermométrique est constant entre :math:`T_{C1}` et :math:`T_{C2}`,"
+msgstr "Another approach: if the temperature coefficient :math:`h` of the thermometric resistance is constant between :math:`T_{C1}` and :math:`T_{C2}`,"
+
+msgid ""
+"R_{C1} = R_C\\left[1 + h\\,(T_{C1} - T_X)\\right],\n"
+"\\quad T_{C1} - T_X = Z_{XC}\\,R_{C1}\\,I_1^2,"
+msgstr ""
+
+msgid ""
+"R_{C2} = R_C\\left[1 + h\\,(T_{C2} - T_X)\\right],\n"
+"\\quad T_{C2} - T_X = Z_{XC}\\,R_{C2}\\,I_2^2."
+msgstr ""
+
+msgid "On en déduit la valeur de :math:`R_C` à courant nul,"
+msgstr "One deduces the value of :math:`R_C` at zero current,"
+
+msgid ""
+"R_C = \\frac{(n^2 - 1)\\,R_{C1}\\,R_{C2}}{n^2\\,R_{C2} - R_{C1}},\n"
+"\\qquad n = \\frac{I_2}{I_1},"
+msgstr ""
+
+msgid "puis celle de :math:`T_C`, assimilée à :math:`T_X` puisque :math:`G_{AC}` est négligée."
+msgstr "then that of :math:`T_C`, taken equal to :math:`T_X` since :math:`G_{AC}` is neglected."
+
+msgid "Branchez la sonde Pt100 en série avec la résistance :math:`R_X` caractérisée dans la première partie, et alimentez sous une tension continue :math:`E = E_1 = 1` V."
+msgstr "Connect the Pt100 probe in series with the resistor :math:`R_X` characterised in the first part, and supply a DC voltage :math:`E = E_1 = 1` V."
+
+msgid "Sonde Pt100 en série avec :math:`R_X`."
+msgstr "Pt100 probe in series with :math:`R_X`."
+
+msgid "En mesurant la tension :math:`V_{X1}` aux bornes de :math:`R_X`, déterminez le courant :math:`I_1` ; en mesurant la tension :math:`V_{C1}` aux bornes de la sonde, déterminez :math:`R_{Pt} = R_{C1}`. Recommencez sous :math:`E = E_2 = 9` V pour obtenir :math:`I_2` et :math:`R_{C2}`."
+msgstr "By measuring the voltage :math:`V_{X1}` across :math:`R_X`, find the current :math:`I_1`; by measuring the voltage :math:`V_{C1}` across the probe, find :math:`R_{Pt} = R_{C1}`. Repeat with :math:`E = E_2 = 9` V to obtain :math:`I_2` and :math:`R_{C2}`."
+
+msgid "De ces deux séries de mesures, déduisez :"
+msgstr "From these two sets of measurements, deduce:"
+
+msgid "les températures :math:`T_{C1}` et :math:`T_{C2}` de la sonde sous les courants :math:`I_1` et :math:`I_2` ;"
+msgstr "the temperatures :math:`T_{C1}` and :math:`T_{C2}` of the probe under the currents :math:`I_1` and :math:`I_2`;"
+
+msgid "la résistance thermique :math:`Z_{XC}` ;"
+msgstr "the thermal resistance :math:`Z_{XC}`;"
+
+msgid "l'erreur d'auto-échauffement sous :math:`I_1` et sous :math:`I_2` ;"
+msgstr "the self-heating error under :math:`I_1` and under :math:`I_2`;"
+
+msgid "la température exacte :math:`T_X` du milieu et la résistance :math:`R_C` correspondante."
+msgstr "the exact temperature :math:`T_X` of the medium and the corresponding resistance :math:`R_C`."
+
+msgid "Comparez cette valeur à celle mesurée directement par le DMM2000 en ohmmètre, et estimez le courant délivré par le DMM2000 dans ce mode."
+msgstr "Compare this value with the one measured directly by the DMM2000 used as an ohmmeter, and estimate the current delivered by the DMM2000 in this mode."
+
+msgid "Table de la sonde Pt100"
+msgstr "Pt100 table"
+
+msgid "Résistance :math:`R_{Pt100}` (Ω) en fonction de la température :math:`\\theta` (°C) ; la ligne donne les dizaines, la colonne les unités."
+msgstr "Resistance :math:`R_{Pt100}` (Ω) as a function of temperature :math:`\\theta` (°C); the row gives the tens, the column the units."
+
+msgid "θ"
+msgstr "θ"
+
+msgid "+0"
+msgstr "+0"
+
+msgid "+1"
+msgstr "+1"
+
+msgid "+2"
+msgstr "+2"
+
+msgid "+3"
+msgstr "+3"
+
+msgid "+4"
+msgstr "+4"
+
+msgid "+5"
+msgstr "+5"
+
+msgid "+6"
+msgstr "+6"
+
+msgid "+7"
+msgstr "+7"
+
+msgid "+8"
+msgstr "+8"
+
+msgid "+9"
+msgstr "+9"
+
+msgid "0"
+msgstr "0"
+
+msgid "100,00"
+msgstr "100.00"
+
+msgid "100,39"
+msgstr "100.39"
+
+msgid "100,78"
+msgstr "100.78"
+
+msgid "101,17"
+msgstr "101.17"
+
+msgid "101,56"
+msgstr "101.56"
+
+msgid "101,95"
+msgstr "101.95"
+
+msgid "102,34"
+msgstr "102.34"
+
+msgid "102,73"
+msgstr "102.73"
+
+msgid "103,12"
+msgstr "103.12"
+
+msgid "103,51"
+msgstr "103.51"
+
+msgid "10"
+msgstr "10"
+
+msgid "103,90"
+msgstr "103.90"
+
+msgid "104,29"
+msgstr "104.29"
+
+msgid "104,68"
+msgstr "104.68"
+
+msgid "105,07"
+msgstr "105.07"
+
+msgid "105,46"
+msgstr "105.46"
+
+msgid "105,85"
+msgstr "105.85"
+
+msgid "106,24"
+msgstr "106.24"
+
+msgid "106,63"
+msgstr "106.63"
+
+msgid "107,02"
+msgstr "107.02"
+
+msgid "107,40"
+msgstr "107.40"
+
+msgid "20"
+msgstr "20"
+
+msgid "107,79"
+msgstr "107.79"
+
+msgid "108,18"
+msgstr "108.18"
+
+msgid "108,57"
+msgstr "108.57"
+
+msgid "108,96"
+msgstr "108.96"
+
+msgid "109,35"
+msgstr "109.35"
+
+msgid "109,73"
+msgstr "109.73"
+
+msgid "110,12"
+msgstr "110.12"
+
+msgid "110,51"
+msgstr "110.51"
+
+msgid "110,90"
+msgstr "110.90"
+
+msgid "111,29"
+msgstr "111.29"
+
+msgid "30"
+msgstr "30"
+
+msgid "111,67"
+msgstr "111.67"
+
+msgid "112,06"
+msgstr "112.06"
+
+msgid "112,45"
+msgstr "112.45"
+
+msgid "112,83"
+msgstr "112.83"
+
+msgid "113,22"
+msgstr "113.22"
+
+msgid "113,61"
+msgstr "113.61"
+
+msgid "114,00"
+msgstr "114.00"
+
+msgid "114,38"
+msgstr "114.38"
+
+msgid "114,77"
+msgstr "114.77"
+
+msgid "115,15"
+msgstr "115.15"
+
+msgid "40"
+msgstr "40"
+
+msgid "115,54"
+msgstr "115.54"
+
+msgid "115,93"
+msgstr "115.93"
+
+msgid "116,31"
+msgstr "116.31"
+
+msgid "116,70"
+msgstr "116.70"
+
+msgid "117,08"
+msgstr "117.08"
+
+msgid "117,47"
+msgstr "117.47"
+
+msgid "117,86"
+msgstr "117.86"
+
+msgid "118,24"
+msgstr "118.24"
+
+msgid "118,63"
+msgstr "118.63"
+
+msgid "119,01"
+msgstr "119.01"
+
+msgid "50"
+msgstr "50"
+
+msgid "119,40"
+msgstr "119.40"
+
+msgid "119,78"
+msgstr "119.78"
+
+msgid "120,17"
+msgstr "120.17"
+
+msgid "120,55"
+msgstr "120.55"
+
+msgid "120,94"
+msgstr "120.94"
+
+msgid "121,32"
+msgstr "121.32"
+
+msgid "121,71"
+msgstr "121.71"
+
+msgid "122,09"
+msgstr "122.09"
+
+msgid "122,47"
+msgstr "122.47"
+
+msgid "122,86"
+msgstr "122.86"
+
+msgid "Valeurs de la norme IEC 60751 (:math:`\\alpha = 0{,}00385\\ \\text{K}^{-1}`)."
+msgstr "Values of the IEC 60751 standard (:math:`\\alpha = 0.00385\\ \\text{K}^{-1}`)."

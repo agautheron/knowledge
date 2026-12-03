@@ -1,0 +1,105 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TP3 · Capteurs de température"
+msgstr "TP3 · Temperature sensors"
+
+msgid "Objectifs"
+msgstr "Learning objectives"
+
+msgid "Étudier et mettre en œuvre un capteur de température intégré AD590, sans amplification du signal."
+msgstr "Study and use an AD590 integrated temperature sensor, without signal amplification."
+
+msgid "Linéariser une thermistance par une résistance en parallèle."
+msgstr "Linearise a thermistor with a parallel resistor."
+
+msgid "**Matériel** : capteurs AD590 et thermistance, alimentation variable, résistances fixes et variables, multimètre de précision, four étalonneur."
+msgstr "**Equipment**: AD590 sensor and thermistor, adjustable power supply, fixed and variable resistors, precision multimeter, calibration oven."
+
+msgid "Pour gagner du temps, l'AD590 et la thermistance sont étalonnés simultanément dans le four."
+msgstr "To save time, the AD590 and the thermistor are calibrated at the same time in the oven."
+
+msgid "1 · Capteur AD590 (Analog Devices)"
+msgstr "1 · AD590 sensor (Analog Devices)"
+
+msgid "Étendue de mesure : :math:`-55` à 150 °C. Sensibilité nominale : 1 µA/K. Consultez sa documentation technique."
+msgstr "Measurement range: :math:`-55` to 150 °C. Nominal sensitivity: 1 µA/K. See its datasheet."
+
+msgid "Principe de fonctionnement"
+msgstr "Operating principle"
+
+msgid "Pour un transistor monté en diode (:math:`V_{CE} = V_{BE}`), le courant d'émetteur s'écrit"
+msgstr "For a diode-connected transistor (:math:`V_{CE} = V_{BE}`), the emitter current reads"
+
+msgid "I = I_0 \\exp\\!\\left(\\frac{q V_{BE}}{k T}\\right),"
+msgstr ""
+
+msgid "avec :math:`k = 1{,}3805\\times10^{-23}` J/K la constante de Boltzmann, :math:`q = 1{,}6021\\times10^{-19}` C la charge de l'électron et :math:`T` la température absolue du circuit. Dans le circuit de l'AD590, deux transistors identiques forment un miroir de courant, et l'un des transistors de la paire de mesure est fait de 8 transistors identiques en parallèle. On peut montrer qu'alors :math:`I_T = 10^{-6}\\,T` (A, K)."
+msgstr "with :math:`k = 1.3805\\times10^{-23}` J/K the Boltzmann constant, :math:`q = 1.6021\\times10^{-19}` C the electron charge and :math:`T` the absolute temperature of the circuit. In the AD590 circuit, two identical transistors form a current mirror, and one of the transistors of the measurement pair is made of 8 identical transistors in parallel. One can show that :math:`I_T = 10^{-6}\\,T` (A, K)."
+
+msgid "Quel est l'intérêt d'un capteur qui fournit un courant, et non une tension, proportionnel au mesurande ?"
+msgstr "What is the advantage of a sensor that delivers a current, rather than a voltage, proportional to the measurand?"
+
+msgid "Le capteur est mis en série avec une résistance de mesure :math:`R_m`. Quelle doit être la valeur de :math:`R_m`, et entre quelles limites choisir la tension d'alimentation, sachant que : :math:`U_{\\min} = 4` V, :math:`U_{\\max} = 30` V, :math:`\\theta_{\\max} = 120` °C, :math:`\\theta_{\\min} = -25` °C, et que la sensibilité souhaitée est de 10 mV/K ?"
+msgstr "The sensor is placed in series with a measurement resistor :math:`R_m`. What should the value of :math:`R_m` be, and between which limits should the supply voltage be chosen, given that :math:`U_{\\min} = 4` V, :math:`U_{\\max} = 30` V, :math:`\\theta_{\\max} = 120` °C, :math:`\\theta_{\\min} = -25` °C, and that the desired sensitivity is 10 mV/K?"
+
+msgid "Manipulation"
+msgstr "Experiments"
+
+msgid "Le capteur étant supposé linéaire, mesurez sa sensibilité propre et son décalage de zéro avec un montage adéquat, et comparez-les aux spécifications du constructeur. Prenez comme consignes du calibrateur : la température ambiante, puis environ 40, 50 et 60 °C."
+msgstr "Assuming the sensor is linear, measure its intrinsic sensitivity and its zero offset with a suitable circuit, and compare them with the manufacturer's specifications. Use as calibrator set points: room temperature, then about 40, 50 and 60 °C."
+
+msgid "Calculez et construisez un montage qui fournit une tension proportionnelle à la température en °C, de sensibilité 10 mV/°C. Vérifiez son étalonnage en quelques points de la gamme."
+msgstr "Design and build a circuit that delivers a voltage proportional to the temperature in °C, with a sensitivity of 10 mV/°C. Check its calibration at a few points of the range."
+
+msgid "2 · Thermistance"
+msgstr "2 · Thermistor"
+
+msgid "Les thermistances sont des capteurs de température résistifs, très sensibles et fortement non linéaires. On peut les linéariser approximativement sur un domaine restreint en plaçant, en parallèle sur la résistance :math:`R_c` du capteur, une résistance de linéarisation :math:`R` à calculer. On note :math:`R_l = R_c /\\!/ R` la résistance de la sonde linéarisée."
+msgstr "Thermistors are resistive temperature sensors, very sensitive and strongly non-linear. They can be approximately linearised over a narrow range by placing a linearisation resistor :math:`R`, to be computed, in parallel with the resistance :math:`R_c` of the sensor. We write :math:`R_l = R_c /\\!/ R` for the resistance of the linearised probe."
+
+msgid "Linéarisation par une résistance parallèle."
+msgstr "Linearisation with a parallel resistor."
+
+msgid "Principe"
+msgstr "Principle"
+
+msgid "Les courbes :math:`R_c(\\theta)` et :math:`R_l(R_c)` présentent des non-linéarités de sens opposés. Elles peuvent donc se compenser dans un domaine restreint :math:`\\theta_1 < \\theta < \\theta_2`, où :math:`R_l(\\theta)` devient quasi linéaire."
+msgstr "The curves :math:`R_c(\\theta)` and :math:`R_l(R_c)` have non-linearities of opposite signs. They can therefore cancel out over a narrow range :math:`\\theta_1 < \\theta < \\theta_2`, where :math:`R_l(\\theta)` becomes almost linear."
+
+msgid "Méthode"
+msgstr "Method"
+
+msgid "On choisit :math:`R` de sorte que"
+msgstr ":math:`R` is chosen so that"
+
+msgid ""
+"R_l\\!\\left(\\frac{\\theta_1 + \\theta_2}{2}\\right)\n"
+"= \\frac{1}{2}\\left[R_l(\\theta_1) + R_l(\\theta_2)\\right],"
+msgstr ""
+
+msgid "ce qui donne, pour :math:`\\theta_1 = 40` °C et :math:`\\theta_2 = 60` °C,"
+msgstr "which gives, for :math:`\\theta_1 = 40` °C and :math:`\\theta_2 = 60` °C,"
+
+msgid ""
+"R = \\frac{2\\,R_c(60)\\,R_c(40) - R_c(50)\\left[R_c(40) + R_c(60)\\right]}\n"
+"         {2\\,R_c(50) - R_c(40) - R_c(60)}."
+msgstr ""
+
+msgid "Cette condition implique que la courbe :math:`R_l(\\theta)` présente un point d'inflexion en :math:`(\\theta_1 + \\theta_2)/2`."
+msgstr "This condition implies that the curve :math:`R_l(\\theta)` has an inflection point at :math:`(\\theta_1 + \\theta_2)/2`."
+
+msgid "Étalonnez la thermistance à la température ambiante, puis à environ 40, 50 et 60 °C. Tracez la courbe."
+msgstr "Calibrate the thermistor at room temperature, then at about 40, 50 and 60 °C. Plot the curve."
+
+msgid "Calculez :math:`R` pour une linéarisation entre 40 °C et 60 °C."
+msgstr "Compute :math:`R` for a linearisation between 40 °C and 60 °C."
+
+msgid "Câblez, et vérifiez la linéarisation entre 40 °C et 60 °C."
+msgstr "Wire the circuit, and check the linearisation between 40 °C and 60 °C."

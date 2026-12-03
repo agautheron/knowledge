@@ -1,0 +1,80 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TP1 · Réglages : alimentation et multimètre"
+msgstr "TP1 · Settings: power supply and multimeter"
+
+msgid "Objectifs"
+msgstr "Learning objectives"
+
+msgid "Prendre en main les instruments de base des TP suivants."
+msgstr "Get to know the basic instruments used in the following lab sessions."
+
+msgid "Mettre en évidence l'influence des câbles dans une mesure d'impédance."
+msgstr "Show the influence of the cables in an impedance measurement."
+
+msgid "Régler finement la tension de sortie d'un pont diviseur."
+msgstr "Finely adjust the output voltage of a voltage divider."
+
+msgid "Ce premier TP sert à prendre contact avec les instruments et les méthodes utilisés dans les TP suivants. Il comporte deux expériences :"
+msgstr "This first lab session introduces the instruments and methods used in the following ones. It has two experiments:"
+
+msgid "l'influence des câbles de liaison dans les mesures d'impédance ;"
+msgstr "the influence of the connecting cables in impedance measurements;"
+
+msgid "une méthode de réglage fin d'un pont diviseur."
+msgstr "a method to finely adjust a voltage divider."
+
+msgid "1 · Mesure de résistance"
+msgstr "1 · Resistance measurement"
+
+msgid "Le multimètre est un Keithley DMM2000 (6½ digits). Repérez comment changer de fonction de mesure (voltmètre, ohmmètre, ampèremètre). Compensez l'offset en mode ohmmètre à l'aide du cavalier fourni (équivalent à un court-circuit). Expliquez ce qu'est la compensation d'offset."
+msgstr "The multimeter is a Keithley DMM2000 (6½ digits). Find out how to change the measurement function (voltmeter, ohmmeter, ammeter). Compensate the offset in ohmmeter mode with the jumper provided (equivalent to a short circuit). Explain what offset compensation is."
+
+msgid "Il faut compenser l'offset à chaque changement de fonction."
+msgstr "The offset must be compensated each time you change function."
+
+msgid "Dans son principe, un ohmmètre est une source de courant reliée à un voltmètre par deux résistances :math:`r` négligeables devant l'impédance interne du voltmètre. La tension mesurée à courant fixé est affichée directement en valeur de résistance."
+msgstr "In principle, an ohmmeter is a current source connected to a voltmeter through two resistances :math:`r` that are negligible compared with the internal impedance of the voltmeter. The voltage measured at fixed current is displayed directly as a resistance value."
+
+msgid "Mesure en 2 fils."
+msgstr "2-wire measurement."
+
+msgid "Mesure en 4 fils."
+msgstr "4-wire measurement."
+
+msgid "Repérez les quatre bornes correspondant à la sortie de la source de courant et à l'entrée du voltmètre, puis mesurez la résistance :math:`R_x` de valeur nominale 100 Ω. Montrez que l'ohmmètre affiche :"
+msgstr "Identify the four terminals that correspond to the output of the current source and to the input of the voltmeter, then measure the resistor :math:`R_x` of nominal value 100 Ω. Show that the ohmmeter displays:"
+
+msgid ":math:`R_x + 2R_f` en 2 fils (fils de résistance :math:`R_f`) ;"
+msgstr ":math:`R_x + 2R_f` with 2 wires (wires of resistance :math:`R_f`);"
+
+msgid ":math:`R_x` en 4 fils."
+msgstr ":math:`R_x` with 4 wires."
+
+msgid "Faites la démonstration avec des fils de mesure de 1 m, pour avoir une résistance de fil suffisante. Comment s'affranchir de la résistance des fils sans recourir à la méthode 4 fils ?"
+msgstr "Demonstrate it with 1 m test leads, so that the wire resistance is large enough. How can you get rid of the wire resistance without using the 4-wire method?"
+
+msgid "2 · Source de tension continue réglable"
+msgstr "2 · Adjustable DC voltage source"
+
+msgid "Affichez une alimentation d'environ 10 V. Mesurez précisément cette tension et calculez l'incertitude expérimentale."
+msgstr "Set the power supply to about 10 V. Measure this voltage precisely and compute the experimental uncertainty."
+
+msgid "Prenez deux résistances :math:`R_1 = 1\\ \\text{k}\\Omega` et :math:`R_2 = 10\\ \\text{k}\\Omega`. Mesurez-les précisément et donnez les incertitudes de mesure. Discutez la différence entre votre incertitude et celle indiquée par le code des couleurs (ici 5 %)."
+msgstr "Take two resistors :math:`R_1 = 1\\ \\text{k}\\Omega` and :math:`R_2 = 10\\ \\text{k}\\Omega`. Measure them precisely and give the measurement uncertainties. Discuss the difference between your uncertainty and the one given by the colour code (here 5 %)."
+
+msgid "Avec la source de 10 V et les résistances :math:`R_1` et :math:`R_2`, réalisez une source de tension continue (pont diviseur, figure ci-dessous). Mesurez la tension obtenue et calculez son incertitude. Comparez à la valeur théorique, en incluant l'incertitude calculée sur celle-ci."
+msgstr "With the 10 V source and the resistors :math:`R_1` and :math:`R_2`, build a DC voltage source (voltage divider, figure below). Measure the voltage obtained and compute its uncertainty. Compare with the theoretical value, including the uncertainty computed on it."
+
+msgid "On veut obtenir une tension continue de 1 V, aussi précise que possible. Montrez que c'est possible avec :math:`R_1`, :math:`R_2` et une résistance variable de réglage :math:`R_{aj}`. Où placez-vous cette résistance dans le montage ? Calculez sa valeur, réalisez le montage et mesurez la tension de sortie :math:`V`."
+msgstr "We want a DC voltage of 1 V, as accurate as possible. Show that this is possible with :math:`R_1`, :math:`R_2` and an adjustable resistor :math:`R_{aj}`. Where do you place this resistor in the circuit? Compute its value, build the circuit and measure the output voltage :math:`V`."
+
+msgid "Pont diviseur. La place de la résistance d'ajustage :math:`R_{aj}` est à déterminer."
+msgstr "Voltage divider. The position of the trimming resistor :math:`R_{aj}` is to be found."

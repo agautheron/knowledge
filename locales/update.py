@@ -8,7 +8,8 @@ d'origine.
 
 Seuls les documents listés dans DOCUMENTS sont traduits : les cours d'optique
 (Biomedical Optics, rédigé en anglais, traduit en français ; Radiative
-Transfer, rédigé en français, traduit en anglais) et la page d'accueil. Les
+Transfer, rédigé en français, traduit en anglais), Capteurs et
+instrumentation (rédigé en français, traduit en anglais) et la page d'accueil. Les
 traductions existantes sont conservées. Quand un paragraphe source change,
 son entrée redevient vide et l'ancienne traduction est gardée en commentaire
 (entrée obsolète « #~ ») pour pouvoir être reprise.
@@ -22,7 +23,7 @@ import polib
 
 DOCUMENTS = {
     "fr": ["biomedical_optics/"],
-    "en": ["transfert_radiatif/", "index"],
+    "en": ["transfert_radiatif/", "capteurs_instrumentation/", "index"],
 }
 
 here = os.path.dirname(os.path.abspath(__file__))
