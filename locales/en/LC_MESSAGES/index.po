@@ -10,8 +10,8 @@ msgstr ""
 msgid "Accueil"
 msgstr "Home"
 
-msgid "Radiative Transfer"
-msgstr "Radiative Transfer"
+msgid "Modèles de Transfert Radiatif"
+msgstr "Radiative Transfer Models"
 
 msgid "Cours disponibles"
 msgstr "Available courses"
