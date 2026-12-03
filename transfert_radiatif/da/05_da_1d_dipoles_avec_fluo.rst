@@ -1,5 +1,5 @@
-DA 1D — Méthode des Dipôles avec Fluorescence
-==============================================
+5 · DA 1D — Méthode des Dipôles avec Fluorescence
+=================================================
 
 Introduction
 ------------
@@ -61,7 +61,7 @@ Le membre de droite de l'équation d'émission
 $\eta\,\mu_{af}\!\left[\Phi_x(z) + F_0\,e^{-\mu_{tx} z}\right]$
 est une combinaison de trois types de termes exponentiels :
 $e^{-\mu_{tx} z}$ (terme balistique direct + contribution balistique de $\Phi_x$)
-et $e^{-|z-z_s|/\delta_x}$ (termes diffus de $\Phi_x$).
+et $e^{-\lvert z-z_s\rvert/\delta_x}$ (termes diffus de $\Phi_x$).
 On cherche la solution particulière pour chaque exponentielle par la **méthode de Green 1D**.
 
 **Solution particulière pour le terme balistique total**
@@ -72,7 +72,7 @@ est le coefficient du terme $e^{-\mu_{tx}z}$ dans $\Phi_x$ :
 $$\Phi_{m,\text{balist}}^\text{part}(z)
 = \frac{\eta\,\mu_{af}\,(A_0 + F_0)}{\mu_{am} - D_m\mu_{tx}^2}\,e^{-\mu_{tx} z}$$
 
-**Solution particulière pour un terme diffus** $A_s\,e^{-|z-z_s|/\delta_x}$
+**Solution particulière pour un terme diffus** $A_s\,e^{-\lvert z-z_s\rvert/\delta_x}$
 ($\delta_x \neq \delta_m$) :
 
 .. math::
@@ -81,7 +81,7 @@ $$\Phi_{m,\text{balist}}^\text{part}(z)
 
 .. solution::
 
-   On injecte $\Phi^\text{part} = B\,e^{-|z-z_s|/\delta_x}$ dans l'EDO d'émission :
+   On injecte $\Phi^\text{part} = B\,e^{-\lvert z-z_s\rvert/\delta_x}$ dans l'EDO d'émission :
 
    $$-D_m\,\frac{d^2}{dz^2}\left(B\,e^{-z/\delta_x}\right) + \mu_{am}\,B\,e^{-z/\delta_x}
    = B\left(-\frac{D_m}{\delta_x^2} + \mu_{am}\right)e^{-z/\delta_x}
