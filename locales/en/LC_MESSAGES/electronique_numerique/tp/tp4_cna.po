@@ -1,0 +1,71 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TP4 · Convertisseur numérique-analogique"
+msgstr "TP4 · Digital-to-analogue converter"
+
+msgid "Objectifs"
+msgstr "Learning objectives"
+
+msgid "Étudier un convertisseur numérique-analogique (CNA) à échelle R-2R."
+msgstr "Study an R-2R ladder digital-to-analogue converter (DAC)."
+
+msgid "Câbler un amplificateur opérationnel (TL081)."
+msgstr "Wire an operational amplifier (TL081)."
+
+msgid "Mesurer la caractéristique du CNA et discuter sa linéarité."
+msgstr "Measure the characteristic of the DAC and discuss its linearity."
+
+msgid "1 · Étude théorique du CNA à échelle R-2R"
+msgstr "1 · Theory of the R-2R ladder DAC"
+
+msgid "Le montage à réaliser est le suivant."
+msgstr "The circuit to build is the following."
+
+msgid "CNA 4 bits à échelle R-2R. Les interrupteurs :math:`a_0` à :math:`a_3` relient les points P à :math:`V_{ref}` ; une résistance :math:`R'` relie chaque point P à la masse."
+msgstr "4-bit R-2R ladder DAC. The switches :math:`a_0` to :math:`a_3` connect the points P to :math:`V_{ref}`; a resistor :math:`R'` connects each point P to ground."
+
+msgid "Quel est le seul élément actif du montage ? De quoi est constituée la partie numérique ?"
+msgstr "What is the only active element of the circuit? What makes up the digital part?"
+
+msgid "C'est un CNA à :math:`n` bits. Combien vaut :math:`n` ?"
+msgstr "This is an :math:`n`-bit DAC. What is :math:`n`?"
+
+msgid "Rappelez, d'après le cours ou le TD, l'expression de :math:`V_S` en fonction des états (1 ou 0) des interrupteurs :math:`a_0`, :math:`a_1`, :math:`a_2` et :math:`a_3`. Pour :math:`V_{ref}` donné, quelle est la plage théorique des valeurs de :math:`V_S` ? Quelle est la résolution de la conversion ?"
+msgstr "Recall, from the lecture or the tutorial, the expression of :math:`V_S` as a function of the states (1 or 0) of the switches :math:`a_0`, :math:`a_1`, :math:`a_2` and :math:`a_3`. For a given :math:`V_{ref}`, what is the theoretical range of :math:`V_S`? What is the resolution of the conversion?"
+
+msgid "Ce montage diffère légèrement de celui du cours ou du TD. Que vaut :math:`V_P`, le potentiel au point P, quand l'interrupteur :math:`a_0` est fermé ? Que vaut :math:`V_P`, en fonction de :math:`R`, :math:`R'` et :math:`V_L`, quand il est ouvert ? Que dire de :math:`V_L - V_P` lorsque :math:`R' \\ll R` ? Peut-on choisir :math:`R' = 0` ? En pratique, quelle différence y a-t-il entre ce montage et celui du TD, du point de vue des interrupteurs ?"
+msgstr "This circuit differs slightly from the one of the lecture or tutorial. What is :math:`V_P`, the potential at point P, when switch :math:`a_0` is closed? What is :math:`V_P`, as a function of :math:`R`, :math:`R'` and :math:`V_L`, when it is open? What can be said of :math:`V_L - V_P` when :math:`R' \\ll R`? Can :math:`R' = 0` be chosen? In practice, what is the difference between this circuit and the one of the tutorial, as far as the switches are concerned?"
+
+msgid "2 · Câblage du TL081"
+msgstr "2 · Wiring the TL081"
+
+msgid "Quelle est la fonction de ce composant ? Comment faut-il l'alimenter ?"
+msgstr "What is the function of this component? How must it be supplied?"
+
+msgid "Câblez-le sur la platine en réservant deux lignes pour l'alimentation et une troisième pour la masse."
+msgstr "Wire it on the breadboard, keeping two rows for the supply and a third one for ground."
+
+msgid "Quelle précaution prendre entre le point milieu de l'alimentation symétrique et la masse du schéma ?"
+msgstr "Which precaution must be taken between the midpoint of the symmetric supply and the ground of the diagram?"
+
+msgid "Quelle valeur :math:`V_{ref}` ne doit-elle pas dépasser pour ne pas saturer le composant ?"
+msgstr "Which value must :math:`V_{ref}` not exceed so as not to saturate the component?"
+
+msgid "Câblez le montage avec la série d'interrupteurs. Prenez :math:`R' \\approx 100\\ \\Omega` et :math:`R` de l'ordre de 100 kΩ (300 kΩ au maximum). Ordonnez proprement le montage et espacez les résistances pour éviter tout contact entre pattes voisines."
+msgstr "Wire the circuit with the switch array. Take :math:`R' \\approx 100\\ \\Omega` and :math:`R` of the order of 100 kΩ (300 kΩ at most). Lay out the circuit neatly and space the resistors to avoid any contact between neighbouring leads."
+
+msgid "Mesurez au multimètre la tension de sortie :math:`V_S` pour chacun des nombres binaires codés. Reportez les résultats dans un tableau, puis sur un graphique."
+msgstr "Measure with the multimeter the output voltage :math:`V_S` for each coded binary number. Write the results in a table, then plot them."
+
+msgid "Le CNA est-il linéaire ? Pour argumenter, calculez la résolution moyenne :math:`\\bar r` et l'écart type autour de cette valeur :"
+msgstr "Is the DAC linear? To support your answer, compute the mean resolution :math:`\\bar r` and the standard deviation around this value:"
+
+msgid "\\sigma = \\sqrt{\\frac{1}{n}\\sum_{i=1}^{n} \\left(r_i - \\bar r\\right)^2}."
+msgstr ""
