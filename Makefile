@@ -62,12 +62,36 @@ $(QUANTIFICATION_IMAGES) &: old/quantification/quantification_T1.py style.py
 
 #-------------------------------------------------------------------------------
 
+BO_FIG = biomedical_optics/figures
+BO_DEPS = style.py $(BO_FIG)/hemoglobin.py
+BO_RUN = PYTHONPATH="$(PWD)":"$(PWD)/$(BO_FIG)":$(PYTHONPATH) python3
+
+BO_CM01_IMAGES = $(BO_FIG)/cm01_attenuation.png
+$(BO_CM01_IMAGES) &: $(BO_FIG)/cm01_figures.py $(BO_DEPS)
+	$(BO_RUN) $<
+
+BO_CM02_IMAGES = $(addprefix $(BO_FIG)/, \
+	cm02_beer_lambert.png cm02_hemoglobin_nir.png cm02_blood_saturation.png)
+$(BO_CM02_IMAGES) &: $(BO_FIG)/cm02_figures.py $(BO_DEPS)
+	$(BO_RUN) $<
+
+BO_CM03_IMAGES = $(addprefix $(BO_FIG)/, \
+	cm03_henyey_greenstein.png cm03_mie_size.png cm03_mie_spectra.png \
+	cm03_power_law.png)
+$(BO_CM03_IMAGES) &: $(BO_FIG)/cm03_figures.py $(BO_DEPS)
+	$(BO_RUN) $<
+
+BIOMEDICAL_OPTICS_IMAGES = $(BO_CM01_IMAGES) $(BO_CM02_IMAGES) $(BO_CM03_IMAGES)
+
+#-------------------------------------------------------------------------------
+
 IMAGES = \
 	$(BLOCH_IMAGES) \
 	$(SPECTRO_IMAGES) \
 	$(SPATIAL_ENCODING_1D_IMAGES) \
 	$(SPATIAL_ENCODING_2D_IMAGES) \
-	$(QUANTIFICATION_IMAGES)
+	$(QUANTIFICATION_IMAGES) \
+	$(BIOMEDICAL_OPTICS_IMAGES)
 
 html: Makefile _static/katex/katex.min.js $(IMAGES)
 	@$(SPHINXBUILD) -b $@ "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)

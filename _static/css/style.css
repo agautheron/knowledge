@@ -21,3 +21,15 @@ p { text-align: justify; }
 
 .back-to-top { visibility: hidden; }
 .theme-toggle-container { visibility: hidden; }
+
+/* Encadrés « En français » des cours bilingues (directive .. fr::) */
+.admonition.fr {
+    border-left-color: var(--bo-accent, #b8243d);
+}
+.admonition.fr > .admonition-title {
+    background-color: var(--bo-bg, #fbeef0);
+    color: var(--bo-accent-dark, #8a1b2e);
+}
+.admonition.fr > .admonition-title::before {
+    background-color: var(--bo-accent, #b8243d);
+}

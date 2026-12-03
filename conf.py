@@ -5,6 +5,7 @@ sys.path.append(os.path.abspath("./_ext"))
 
 extensions = [
     "solution",
+    "bilingual",
     "sphinxcontrib.katex",
     "sphinx_inline_tabs",
     "sphinx_math_dollar",
@@ -58,6 +59,10 @@ COURSES = {
     "verilog_fpga": (
         "Verilog / FPGA",
         "verilog_fpga/index",
+    ),
+    "biomedical_optics": (
+        "Biomedical Optics",
+        "biomedical_optics/index",
     ),
 }
 
