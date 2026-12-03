@@ -6,12 +6,14 @@ CM9 · Optical coherence tomography
    **Status: outline.** The detailed content of this session has not been
    written yet. The outline below is the plan to follow.
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Comprendre le principe de l'interférométrie à faible cohérence.
-   - Distinguer OCT temporelle (TD-OCT) et OCT fréquentielle (SD-OCT, SS-OCT).
-   - Calculer les résolutions axiale et latérale et la profondeur d'imagerie.
-   - Connaître les applications cliniques (ophtalmologie, dermatologie, cardiologie).
+   - Understand the principle of low-coherence interferometry.
+   - Distinguish time-domain OCT (TD-OCT) and Fourier-domain OCT (SD-OCT,
+     SS-OCT).
+   - Compute the axial and lateral resolutions and the imaging depth.
+   - Know the clinical applications (ophthalmology, dermatology, cardiology).
 
 Planned outline
 ---------------

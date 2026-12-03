@@ -1,0 +1,86 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "CM9 · Optical coherence tomography"
+msgstr "CM9 · Tomographie par cohérence optique"
+
+msgid "**Status: outline.** The detailed content of this session has not been written yet. The outline below is the plan to follow."
+msgstr "**Statut : plan.** Le contenu détaillé de cette séance n'est pas encore rédigé. Le plan ci-dessous est celui à suivre."
+
+msgid "Learning objectives"
+msgstr "Objectifs de la séance"
+
+msgid "Understand the principle of low-coherence interferometry."
+msgstr "Comprendre le principe de l'interférométrie à faible cohérence."
+
+msgid "Distinguish time-domain OCT (TD-OCT) and Fourier-domain OCT (SD-OCT, SS-OCT)."
+msgstr "Distinguer OCT temporelle (TD-OCT) et OCT fréquentielle (SD-OCT, SS-OCT)."
+
+msgid "Compute the axial and lateral resolutions and the imaging depth."
+msgstr "Calculer les résolutions axiale et latérale et la profondeur d'imagerie."
+
+msgid "Know the clinical applications (ophthalmology, dermatology, cardiology)."
+msgstr "Connaître les applications cliniques (ophtalmologie, dermatologie, cardiologie)."
+
+msgid "Planned outline"
+msgstr "Plan prévu"
+
+msgid "**Low-coherence interferometry**"
+msgstr "**Interférométrie à faible cohérence**"
+
+msgid "Michelson interferometer with a broadband source; interference only within the coherence length."
+msgstr "Interféromètre de Michelson avec une source large bande ; interférences seulement dans la longueur de cohérence."
+
+msgid "**Time-domain OCT**"
+msgstr "**OCT temporelle**"
+
+msgid "Scanning reference arm; A-scan, B-scan, C-scan."
+msgstr "Balayage du bras de référence ; A-scan, B-scan, C-scan."
+
+msgid "**Fourier-domain OCT**"
+msgstr "**OCT fréquentielle**"
+
+msgid "Spectral-domain (spectrometer) and swept-source OCT; depth profile by Fourier transform of the spectral interferogram."
+msgstr "OCT spectrale (spectromètre) et à source balayée ; profil en profondeur par transformée de Fourier de l'interférogramme spectral."
+
+msgid "Sensitivity advantage; mirror image and depth range."
+msgstr "Avantage en sensibilité ; image miroir et profondeur accessible."
+
+msgid "**Resolution**"
+msgstr "**Résolution**"
+
+msgid "Axial: :math:`\\delta z = \\frac{2\\ln 2}{\\pi}\\frac{\\lambda_0^2}{\\Delta\\lambda}` (Gaussian source)."
+msgstr "Axiale : :math:`\\delta z = \\frac{2\\ln 2}{\\pi}\\frac{\\lambda_0^2}{\\Delta\\lambda}` (source gaussienne)."
+
+msgid "Lateral: set by the focusing optics; trade-off with depth of field."
+msgstr "Latérale : fixée par l'optique de focalisation ; compromis avec la profondeur de champ."
+
+msgid "**Extensions and applications**"
+msgstr "**Extensions et applications**"
+
+msgid "Doppler OCT, OCT angiography, polarisation-sensitive OCT."
+msgstr "OCT Doppler, angiographie OCT, OCT sensible à la polarisation."
+
+msgid "Retina, coronary arteries, skin; penetration limited to 1 to 2 mm by scattering."
+msgstr "Rétine, artères coronaires, peau ; pénétration limitée à 1 à 2 mm par la diffusion."
+
+msgid "Resources"
+msgstr "Ressources"
+
+msgid "Wang & Wu, chapter 9."
+msgstr "Wang & Wu, chapitre 9."
+
+msgid "softOCT tutorial, arXiv:2501.04522."
+msgstr "Tutoriel softOCT, arXiv:2501.04522."
+
+msgid "MIT OCW 2.717J, OCT basics."
+msgstr "MIT OCW 2.717J, bases de l'OCT."
+
+msgid "Tutorial :doc:`../td/td4_psf_otf_oct`, lab session :doc:`../tp/tp4_speckle_oct`."
+msgstr "TD :doc:`../td/td4_psf_otf_oct`, TP :doc:`../tp/tp4_speckle_oct`."

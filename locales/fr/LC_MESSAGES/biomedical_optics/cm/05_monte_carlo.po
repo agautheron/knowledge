@@ -1,0 +1,329 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "CM5 · Monte Carlo simulation of photon transport"
+msgstr "CM5 · Simulation de Monte Carlo du transport de photons"
+
+msgid "Learning objectives"
+msgstr "Objectifs de la séance"
+
+msgid "Understand the principle of the Monte Carlo method for photon transport."
+msgstr "Comprendre le principe de la méthode de Monte Carlo pour le transport de photons."
+
+msgid "Sample a free path length and a scattering angle."
+msgstr "Savoir échantillonner une distance de libre parcours et un angle de diffusion."
+
+msgid "Know the photon weight technique and Russian roulette."
+msgstr "Connaître la technique des poids de photon et la roulette russe."
+
+msgid "Know the reference codes (MCML, mcxyz, MCmatlab, MCX)."
+msgstr "Connaître les codes de référence (MCML, mcxyz, MCmatlab, MCX)."
+
+msgid "The diffusion approximation of :doc:`04_rte_diffusion` gives fast, analytical results, but it fails close to sources, at high absorption and in complex geometries. The **Monte Carlo method** solves the radiative transfer equation without approximation, by simulating the random walks of a large number of photons. It is the reference method of tissue optics: it is used to validate the other models, to design instruments and to plan light-based treatments. This session presents the algorithm used by most codes, from MCML (Wang and Jacques, 1995) to the GPU code MCX used in :doc:`../tp/tp3_monte_carlo_3d`."
+msgstr "L'approximation de la diffusion du :doc:`04_rte_diffusion` donne des résultats rapides et analytiques, mais elle échoue près des sources, à forte absorption et dans les géométries complexes. La **méthode de Monte Carlo** résout l'équation du transfert radiatif sans approximation, en simulant les marches aléatoires d'un grand nombre de photons. C'est la méthode de référence de l'optique des tissus : elle sert à valider les autres modèles, à concevoir des instruments et à planifier les traitements par la lumière. Cette séance présente l'algorithme utilisé par la plupart des codes, de MCML (Wang et Jacques, 1995) au code sur GPU MCX utilisé dans le :doc:`../tp/tp3_monte_carlo_3d`."
+
+msgid "Principle"
+msgstr "Principe"
+
+msgid "Light as a random walk"
+msgstr "La lumière comme marche aléatoire"
+
+msgid "In a scattering medium, each photon follows a random path: it travels a random distance, is scattered in a random direction, travels again, and so on, until it is absorbed or leaves the tissue. The probabilities of each step are known from CM2 and CM3:"
+msgstr "Dans un milieu diffusant, chaque photon suit un trajet aléatoire : il parcourt une distance aléatoire, est diffusé dans une direction aléatoire, repart, et ainsi de suite, jusqu'à être absorbé ou sortir du tissu. Les probabilités de chaque étape sont connues depuis les CM2 et CM3 :"
+
+msgid "the distance between two interactions follows the exponential law :math:`p(s) = \\mu_t\\, e^{-\\mu_t s}` (eq. :eq:`free_path` of CM3);"
+msgstr "la distance entre deux interactions suit la loi exponentielle :math:`p(s) = \\mu_t\\, e^{-\\mu_t s}` (éq. :eq:`free_path` du CM3) ;"
+
+msgid "at each interaction, the photon is absorbed with probability :math:`\\mu_a/\\mu_t` and scattered with probability :math:`\\mu_s/\\mu_t`;"
+msgstr "à chaque interaction, le photon est absorbé avec la probabilité :math:`\\mu_a/\\mu_t` et diffusé avec la probabilité :math:`\\mu_s/\\mu_t` ;"
+
+msgid "the scattering angle follows the phase function, usually the Henyey-Greenstein function."
+msgstr "l'angle de diffusion suit la fonction de phase, en général celle de Henyey-Greenstein."
+
+msgid "Simulating many such random walks and **counting** where the photons are absorbed, where they leave the tissue and how long their paths are gives the solution of the RTE, with a statistical error that decreases as the number of photons increases. No assumption is made on the radiance, the geometry or the optical properties, which can vary in space."
+msgstr "En simulant un grand nombre de telles marches aléatoires et en **comptant** où les photons sont absorbés, où ils sortent du tissu et quelle est la longueur de leurs trajets, on obtient la solution de l'ETR, avec une erreur statistique qui diminue quand le nombre de photons augmente. Aucune hypothèse n'est faite sur la luminance, la géométrie ou les propriétés optiques, qui peuvent varier dans l'espace."
+
+msgid "Paths of four photon packets launched at the origin in a scattering medium. Each dot is an interaction. One packet leaves the tissue through the surface; the others are still travelling at the edge of the figure."
+msgstr "Trajets de quatre paquets de photons lancés à l'origine dans un milieu diffusant. Chaque point est une interaction. Un paquet ressort du tissu par la surface ; les autres se propagent encore au bord de la figure."
+
+msgid "Sampling a random variable"
+msgstr "Tirer une variable aléatoire"
+
+msgid "The computer provides random numbers :math:`\\xi` uniformly distributed in :math:`[0, 1)`. To draw a variable :math:`x` with probability density :math:`p(x)`, one uses the **inversion of the cumulative distribution function** :math:`F(x) = \\int_{-\\infty}^{x} p(x')\\,\\mathrm{d}x'`:"
+msgstr "L'ordinateur fournit des nombres aléatoires :math:`\\xi` uniformément répartis dans :math:`[0, 1)`. Pour tirer une variable :math:`x` de densité de probabilité :math:`p(x)`, on utilise l'**inversion de la fonction de répartition** :math:`F(x) = \\int_{-\\infty}^{x} p(x')\\,\\mathrm{d}x'` :"
+
+msgid "x = F^{-1}(\\xi)."
+msgstr ""
+
+msgid "Since :math:`F` goes from 0 to 1 and is increasing, :math:`x` has the right distribution. For the step size, :math:`F(s) = 1 - e^{-\\mu_t s}`, and because :math:`1 - \\xi` is also uniform:"
+msgstr "Comme :math:`F` est croissante et va de 0 à 1, :math:`x` suit la bonne loi. Pour la longueur du pas, :math:`F(s) = 1 - e^{-\\mu_t s}`, et comme :math:`1 - \\xi` est lui aussi uniforme :"
+
+msgid "s = -\\frac{\\ln \\xi}{\\mu_t}."
+msgstr ""
+
+msgid "For the Henyey-Greenstein phase function, the inversion is also analytical:"
+msgstr "Pour la fonction de phase de Henyey-Greenstein, l'inversion est elle aussi analytique :"
+
+msgid ""
+"\\cos\\theta = \\frac{1}{2g}\\left[1 + g^2 -\n"
+"\\left(\\frac{1 - g^2}{1 - g + 2g\\xi}\\right)^2\\right]\n"
+"\\quad (g \\neq 0),\n"
+"\\qquad \\cos\\theta = 2\\xi - 1 \\quad (g = 0)."
+msgstr ""
+
+msgid "The azimuthal angle is uniform: :math:`\\psi = 2\\pi\\xi`."
+msgstr "L'angle azimutal est uniforme : :math:`\\psi = 2\\pi\\xi`."
+
+msgid "Sampling by inversion. Left: a uniform random number :math:`\\xi` is mapped onto the step size through the inverse of the cumulative distribution. Centre: histogram of :math:`10^5` steps drawn with :eq:`step` and the exponential law. Right: histograms of :math:`\\cos\\theta` drawn with :eq:`hg_sampling` and the Henyey-Greenstein density."
+msgstr "Tirage par inversion. À gauche : un nombre aléatoire uniforme :math:`\\xi` est transformé en longueur de pas par l'inverse de la fonction de répartition. Au centre : histogramme de :math:`10^5` pas tirés avec :eq:`step` et loi exponentielle. À droite : histogrammes de :math:`\\cos\\theta` tirés avec :eq:`hg_sampling` et densité de Henyey-Greenstein."
+
+msgid "The algorithm"
+msgstr "L'algorithme"
+
+msgid "Photon packets and weights"
+msgstr "Paquets de photons et poids"
+
+msgid "Simulating individual photons wastes most of the computation: a photon absorbed at the first interaction contributes almost nothing. Codes therefore propagate **photon packets** carrying a **weight** :math:`W`, initially 1. At each interaction, instead of deciding randomly whether the whole packet is absorbed, the packet deposits the fraction :math:`\\mu_a/\\mu_t` of its weight and continues with the rest:"
+msgstr "Simuler des photons individuels gaspille l'essentiel du calcul : un photon absorbé dès la première interaction n'apporte presque rien. Les codes propagent donc des **paquets de photons** portant un **poids** :math:`W`, initialement égal à 1. À chaque interaction, au lieu de décider au hasard si tout le paquet est absorbé, le paquet dépose la fraction :math:`\\mu_a/\\mu_t` de son poids et continue avec le reste :"
+
+msgid ""
+"\\Delta W = W\\,\\frac{\\mu_a}{\\mu_t},\n"
+"\\qquad\n"
+"W \\leftarrow W - \\Delta W = W\\,\\frac{\\mu_s}{\\mu_t}."
+msgstr ""
+
+msgid "This is an example of **variance reduction**: the result has the same mean as the analog simulation, with less noise."
+msgstr "C'est un exemple de **réduction de variance** : le résultat a la même moyenne que la simulation analogue, avec moins de bruit."
+
+msgid "Steps of the algorithm"
+msgstr "Étapes de l'algorithme"
+
+msgid "Flowchart of the MCML algorithm for one photon packet. The loop is repeated for :math:`N` packets."
+msgstr "Organigramme de l'algorithme de MCML pour un paquet de photons. La boucle est répétée pour :math:`N` paquets."
+
+msgid "**Launch.** The packet enters the tissue at the surface, with weight :math:`W = 1 - R_{sp}`, where :math:`R_{sp} = [(n_0 - n_1)/(n_0 + n_1)]^2` is the specular reflectance of CM1. Its direction is given by its **direction cosines** :math:`(u_x, u_y, u_z)`, initially :math:`(0, 0, 1)` for a normal beam."
+msgstr "**Lancement.** Le paquet entre dans le tissu à la surface, avec le poids :math:`W = 1 - R_{sp}`, où :math:`R_{sp} = [(n_0 - n_1)/(n_0 + n_1)]^2` est la réflectance spéculaire du CM1. Sa direction est donnée par ses **cosinus directeurs** :math:`(u_x, u_y, u_z)`, initialement :math:`(0, 0, 1)` pour un faisceau normal."
+
+msgid "**Step.** Draw a step :math:`s` with :eq:`step`."
+msgstr "**Pas.** Tirer un pas :math:`s` avec :eq:`step`."
+
+msgid "**Boundary.** If the step crosses a boundary, the packet is moved to the boundary. The Fresnel reflectance :math:`R(\\theta_i)` is computed (CM1). A random number decides whether the packet is reflected back inside, or leaves the tissue (its weight is then added to the diffuse reflectance or transmittance). The rest of the step is used after the reflection. In layered media, the packet can also be refracted into the next layer."
+msgstr "**Frontière.** Si le pas traverse une frontière, le paquet est déplacé jusqu'à la frontière. La réflectance de Fresnel :math:`R(\\theta_i)` est calculée (CM1). Un nombre aléatoire décide si le paquet est réfléchi vers l'intérieur ou s'il sort du tissu (son poids est alors ajouté à la réflectance ou à la transmittance diffuse). Le reste du pas est utilisé après la réflexion. Dans un milieu en couches, le paquet peut aussi être réfracté dans la couche suivante."
+
+msgid "**Move.** Otherwise, the packet moves by :math:`s` along its direction."
+msgstr "**Déplacement.** Sinon, le paquet avance de :math:`s` selon sa direction."
+
+msgid "**Absorb.** Deposit :math:`\\Delta W` from :eq:`weight` in the grid element containing the packet."
+msgstr "**Absorption.** Déposer :math:`\\Delta W` donné par :eq:`weight` dans l'élément de la grille qui contient le paquet."
+
+msgid "**Scatter.** Draw :math:`\\cos\\theta` with :eq:`hg_sampling` and :math:`\\psi = 2\\pi\\xi`, and rotate the direction. In terms of the old direction cosines (MCML):"
+msgstr "**Diffusion.** Tirer :math:`\\cos\\theta` avec :eq:`hg_sampling` et :math:`\\psi = 2\\pi\\xi`, puis faire tourner la direction. En fonction des anciens cosinus directeurs (MCML) :"
+
+msgid ""
+"u_x' = \\frac{\\sin\\theta\\,(u_x u_z\\cos\\psi - u_y\\sin\\psi)}\n"
+"            {\\sqrt{1 - u_z^2}} + u_x\\cos\\theta,\n"
+"\\quad\n"
+"u_y' = \\frac{\\sin\\theta\\,(u_y u_z\\cos\\psi + u_x\\sin\\psi)}\n"
+"            {\\sqrt{1 - u_z^2}} + u_y\\cos\\theta,"
+msgstr ""
+
+msgid "u_z' = -\\sin\\theta\\cos\\psi\\,\\sqrt{1 - u_z^2} + u_z\\cos\\theta,"
+msgstr ""
+
+msgid "with special formulas when the packet travels almost along :math:`z` (:math:`\\lvert u_z\\rvert \\approx 1`)."
+msgstr "avec des formules particulières quand le paquet se déplace presque selon :math:`z` (:math:`\\lvert u_z\\rvert \\approx 1`)."
+
+msgid "**Terminate.** A packet is never completely absorbed by :eq:`weight`. When its weight falls below a threshold (typically :math:`10^{-4}`), **Russian roulette** decides its fate: with probability :math:`1/m` (:math:`m = 10`), the packet survives with weight :math:`mW`; otherwise it dies. Energy is conserved on average, and the simulation ends."
+msgstr "**Fin.** Un paquet n'est jamais complètement absorbé par :eq:`weight`. Quand son poids passe sous un seuil (typiquement :math:`10^{-4}`), la **roulette russe** décide de son sort : avec la probabilité :math:`1/m` (:math:`m = 10`), le paquet survit avec le poids :math:`mW` ; sinon il disparaît. L'énergie est conservée en moyenne, et la simulation se termine."
+
+msgid "Then go back to step 2. When the packet has left the tissue or died, the next packet is launched."
+msgstr "Revenir ensuite à l'étape 2. Quand le paquet est sorti du tissu ou a disparu, le paquet suivant est lancé."
+
+msgid "The algorithm uses the direction cosines :math:`u_x, u_y, u_z` rather than the angles, to avoid trigonometric functions in the inner loop. The symbols :math:`u` are used here instead of the :math:`\\mu_x, \\mu_y, \\mu_z` of the MCML manual, to avoid any confusion with the optical coefficients."
+msgstr "L'algorithme utilise les cosinus directeurs :math:`u_x, u_y, u_z` plutôt que les angles, pour éviter les fonctions trigonométriques dans la boucle interne. Les symboles :math:`u` sont utilisés ici à la place des :math:`\\mu_x, \\mu_y, \\mu_z` du manuel de MCML, pour éviter toute confusion avec les coefficients optiques."
+
+msgid "Scoring"
+msgstr "Comptage"
+
+msgid "The quantities of interest are accumulated (**scored**) during the simulation:"
+msgstr "Les grandeurs d'intérêt sont accumulées (**comptées**) pendant la simulation :"
+
+msgid "**Absorbed energy** :math:`A(\\mathbf{r})`: sum of the deposited weights :math:`\\Delta W` in each element of a spatial grid, divided by the element volume and by :math:`N`. The **fluence** follows from :math:`\\Phi = A/\\mu_a`."
+msgstr "**Énergie absorbée** :math:`A(\\mathbf{r})` : somme des poids déposés :math:`\\Delta W` dans chaque élément d'une grille spatiale, divisée par le volume de l'élément et par :math:`N`. La **fluence** s'en déduit par :math:`\\Phi = A/\\mu_a`."
+
+msgid "**Diffuse reflectance and transmittance**: weights of the packets leaving the tissue, as a function of the exit position :math:`\\rho` and angle; :math:`R(\\rho)` is obtained by dividing by the area of each annulus."
+msgstr "**Réflectance et transmittance diffuses** : poids des paquets qui sortent du tissu, en fonction de la position :math:`\\rho` et de l'angle de sortie ; :math:`R(\\rho)` s'obtient en divisant par l'aire de chaque anneau."
+
+msgid "**Path length** and **time of flight**: the total path :math:`\\ell` of each detected packet gives the time :math:`t = \\ell/c`, hence the TPSF of CM4, and the mean path length gives the differential path length factor (DPF) of CM2."
+msgstr "**Longueur de trajet** et **temps de vol** : le trajet total :math:`\\ell` de chaque paquet détecté donne le temps :math:`t = \\ell/c`, donc la TPSF du CM4, et la longueur de trajet moyenne donne le facteur différentiel de longueur de trajet (DPF) du CM2."
+
+msgid "Energy conservation is a useful check: :math:`R_{sp} + R_d + T_d + A = 1`, where :math:`A` is the total absorbed fraction."
+msgstr "La conservation de l'énergie est un contrôle utile : :math:`R_{sp} + R_d + T_d + A = 1`, où :math:`A` est la fraction totale absorbée."
+
+msgid "Fluence in a semi-infinite tissue illuminated by a pencil beam (:math:`\\mu_a = 0.01\\ \\text{mm}^{-1}`, :math:`\\mu_s = 10 \\text{mm}^{-1}`, :math:`g = 0.9`, :math:`10^5` packets), computed from the absorbed energy. Light spreads in a bulb a few millimetres wide and deep around the entry point; the contours are spaced by a factor of ten."
+msgstr "Fluence dans un tissu semi-infini éclairé par un pinceau lumineux (:math:`\\mu_a = 0.01\\ \\text{mm}^{-1}`, :math:`\\mu_s = 10 \\text{mm}^{-1}`, :math:`g = 0.9`, :math:`10^5` paquets), calculée à partir de l'énergie absorbée. La lumière s'étale dans un bulbe de quelques millimètres de large et de profondeur autour du point d'entrée ; les isocontours sont espacés d'un facteur dix."
+
+msgid "Statistical noise and cost"
+msgstr "Bruit statistique et coût"
+
+msgid "Each scored quantity is an average over :math:`N` independent packets. By the central limit theorem, its relative standard deviation decreases as"
+msgstr "Chaque grandeur comptée est une moyenne sur :math:`N` paquets indépendants. D'après le théorème central limite, son écart-type relatif décroît comme"
+
+msgid "\\frac{\\sigma}{\\langle X \\rangle} \\propto \\frac{1}{\\sqrt{N}}."
+msgstr ""
+
+msgid "Dividing the noise by 10 requires 100 times more packets. Quantities that few packets contribute to (reflectance far from the source, deep fluence, a small detector) are much noisier than global ones, such as the total diffuse reflectance."
+msgstr "Diviser le bruit par 10 demande 100 fois plus de paquets. Les grandeurs auxquelles peu de paquets contribuent (réflectance loin de la source, fluence en profondeur, petit détecteur) sont bien plus bruitées que les grandeurs globales, comme la réflectance diffuse totale."
+
+msgid "Relative standard deviation of two quantities estimated from :math:`N` packets. Both follow :math:`1/\\sqrt{N}`, but the reflectance in a 1 mm wide ring at 5 mm from the source is ten times noisier than the total diffuse reflectance."
+msgstr "Écart-type relatif de deux grandeurs estimées à partir de :math:`N` paquets. Les deux suivent :math:`1/\\sqrt{N}`, mais la réflectance dans un anneau de 1 mm de large à 5 mm de la source est dix fois plus bruitée que la réflectance diffuse totale."
+
+msgid "The cost depends on the number of interactions per packet, about :math:`\\mu_s/\\mu_a` before the weight becomes small: :math:`10^3` to :math:`10^4` in tissue in the near infrared. A simulation of :math:`10^6` packets in a single-thread C code takes from minutes to hours."
+msgstr "Le coût dépend du nombre d'interactions par paquet, environ :math:`\\mu_s/\\mu_a` avant que le poids ne devienne petit : :math:`10^3` à :math:`10^4` dans les tissus dans le proche infrarouge. Une simulation de :math:`10^6` paquets avec un code C monothread prend de quelques minutes à quelques heures."
+
+msgid "Two approaches reduce this time:"
+msgstr "Deux approches réduisent ce temps :"
+
+msgid "**Parallel computing**: packets are independent, so the method is perfectly parallel. On a graphics card, **MCX** (Fang and Boas, 2009) propagates thousands of packets at once and is 100 to 1000 times faster than a CPU code. **MCX Cloud** runs MCX on remote GPUs from a web browser, with no installation (:doc:`../tp/tp3_monte_carlo_3d`)."
+msgstr "**Calcul parallèle** : les paquets sont indépendants, la méthode est donc parfaitement parallèle. Sur une carte graphique, **MCX** (Fang et Boas, 2009) propage des milliers de paquets à la fois et est 100 à 1000 fois plus rapide qu'un code sur CPU. **MCX Cloud** exécute MCX sur des GPU distants depuis un navigateur web, sans installation (:doc:`../tp/tp3_monte_carlo_3d`)."
+
+msgid "**Variance reduction** and **scaling**: photon weights, roulette, and \"white\" Monte Carlo, where one simulation without absorption is rescaled for any :math:`\\mu_a` using the path length of each packet (:math:`W = e^{-\\mu_a \\ell}`)."
+msgstr "**Réduction de variance** et **mise à l'échelle** : poids des photons, roulette, et Monte Carlo « blanc », où une seule simulation sans absorption est remise à l'échelle pour n'importe quel :math:`\\mu_a` grâce à la longueur de trajet de chaque paquet (:math:`W = e^{-\\mu_a \\ell}`)."
+
+msgid "Validation"
+msgstr "Validation"
+
+msgid "A new Monte Carlo code is validated against:"
+msgstr "Un nouveau code de Monte Carlo se valide par comparaison avec :"
+
+msgid "**analytical limits**: Beer-Lambert attenuation of the unscattered light, :math:`e^{-\\mu_t z}`; the diffusion solutions of CM4 far from the source (figure in :doc:`04_rte_diffusion`);"
+msgstr "des **limites analytiques** : atténuation de Beer-Lambert de la lumière non diffusée, :math:`e^{-\\mu_t z}` ; solutions de la diffusion du CM4 loin de la source (figure du :doc:`04_rte_diffusion`) ;"
+
+msgid "**reference codes**: the tables of MCML (Wang, Jacques and Zheng, 1995) for layered media, for instance total diffuse reflectance and transmittance of a slab;"
+msgstr "des **codes de référence** : les tables de MCML (Wang, Jacques et Zheng, 1995) pour les milieux en couches, par exemple la réflectance et la transmittance diffuses totales d'une lame ;"
+
+msgid "**energy conservation** (see above)."
+msgstr "la **conservation de l'énergie** (voir plus haut)."
+
+msgid "Reference codes"
+msgstr "Codes de référence"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Geometry and features"
+msgstr "Géométrie et fonctionnalités"
+
+msgid "Language"
+msgstr "Langage"
+
+msgid "mc321, tiny_mc"
+msgstr ""
+
+msgid "Infinite or semi-infinite homogeneous medium; a few dozen lines; ideal to learn."
+msgstr "Milieu homogène infini ou semi-infini ; quelques dizaines de lignes ; idéal pour apprendre."
+
+msgid "C"
+msgstr ""
+
+msgid "MCML"
+msgstr ""
+
+msgid "Layered media, cylindrical symmetry; the historical reference."
+msgstr "Milieux en couches, symétrie cylindrique ; la référence historique."
+
+msgid "mcxyz"
+msgstr ""
+
+msgid "3D voxel grid of tissue types."
+msgstr "Grille 3D de voxels de types de tissus."
+
+msgid "MCmatlab"
+msgstr ""
+
+msgid "3D voxels, fluorescence, heat diffusion; graphical outputs."
+msgstr "Voxels 3D, fluorescence, diffusion de la chaleur ; sorties graphiques."
+
+msgid "MATLAB (C core)"
+msgstr "MATLAB (cœur en C)"
+
+msgid "MCX, MCX Cloud"
+msgstr ""
+
+msgid "3D voxels, time-resolved, very fast on GPU; Python (pmcx) and MATLAB (MCXLAB) interfaces."
+msgstr "Voxels 3D, résolu en temps, très rapide sur GPU ; interfaces Python (pmcx) et MATLAB (MCXLAB)."
+
+msgid "CUDA / OpenCL"
+msgstr ""
+
+msgid "You will write a simple code in :doc:`../tp/tp2_monte_carlo` and use MCX Cloud in :doc:`../tp/tp3_monte_carlo_3d`."
+msgstr "Vous écrirez un code simple dans le :doc:`../tp/tp2_monte_carlo` et utiliserez MCX Cloud dans le :doc:`../tp/tp3_monte_carlo_3d`."
+
+msgid "Summary"
+msgstr "Résumé"
+
+msgid "Monte Carlo solves the RTE statistically by simulating the random walks of photon packets, with no approximation on the geometry or the radiance."
+msgstr "Le Monte Carlo résout l'ETR statistiquement en simulant les marches aléatoires de paquets de photons, sans approximation sur la géométrie ni sur la luminance."
+
+msgid "Random variables are drawn by inversion of their cumulative distribution: :math:`s = -\\ln\\xi/\\mu_t`, and an analytical formula for the Henyey-Greenstein angle."
+msgstr "Les variables aléatoires sont tirées par inversion de leur fonction de répartition : :math:`s = -\\ln\\xi/\\mu_t`, et une formule analytique pour l'angle de Henyey-Greenstein."
+
+msgid "Packets carry a weight, reduced by :math:`\\mu_a/\\mu_t` at each interaction; Russian roulette ends them without bias."
+msgstr "Les paquets portent un poids, réduit de :math:`\\mu_a/\\mu_t` à chaque interaction ; la roulette russe les termine sans biais."
+
+msgid "Absorbed energy, fluence, reflectance, transmittance and path lengths are scored during the simulation."
+msgstr "L'énergie absorbée, la fluence, la réflectance, la transmittance et les longueurs de trajet sont comptées pendant la simulation."
+
+msgid "The noise decreases as :math:`1/\\sqrt{N}`; GPUs (MCX) make large 3D simulations practical."
+msgstr "Le bruit décroît comme :math:`1/\\sqrt{N}` ; les GPU (MCX) rendent praticables de grandes simulations 3D."
+
+msgid "Self-assessment questions"
+msgstr "Questions d'autoévaluation"
+
+msgid "Show that :math:`s = -\\ln\\xi/\\mu_t` has the density :math:`\\mu_t e^{-\\mu_t s}` when :math:`\\xi` is uniform in :math:`(0, 1]`."
+msgstr "Montrer que :math:`s = -\\ln\\xi/\\mu_t` a pour densité :math:`\\mu_t e^{-\\mu_t s}` quand :math:`\\xi` est uniforme dans :math:`(0, 1]`."
+
+msgid "In a tissue with :math:`\\mu_a = 0.01\\ \\text{mm}^{-1}` and :math:`\\mu_s = 10\\ \\text{mm}^{-1}`, how many interactions does a packet undergo before its weight falls below :math:`10^{-4}`?"
+msgstr "Dans un tissu avec :math:`\\mu_a = 0.01\\ \\text{mm}^{-1}` et :math:`\\mu_s = 10\\ \\text{mm}^{-1}`, combien d'interactions un paquet subit-il avant que son poids ne passe sous :math:`10^{-4}` ?"
+
+msgid "A simulation of :math:`10^5` packets gives :math:`R(\\rho = 10 \\text{mm})` with 20 % noise. How many packets are needed for 2 %?"
+msgstr "Une simulation de :math:`10^5` paquets donne :math:`R(\\rho = 10 \\text{mm})` avec un bruit de 20 %. Combien de paquets faut-il pour 2 % ?"
+
+msgid "Why is the Russian roulette unbiased?"
+msgstr "Pourquoi la roulette russe est-elle sans biais ?"
+
+msgid ":math:`P(s > x) = P(-\\ln\\xi > \\mu_t x) = P(\\xi < e^{-\\mu_t x}) = e^{-\\mu_t x}`. The cumulative distribution is :math:`1 - e^{-\\mu_t x}`; its derivative is :math:`\\mu_t e^{-\\mu_t x}`."
+msgstr ":math:`P(s > x) = P(-\\ln\\xi > \\mu_t x) = P(\\xi < e^{-\\mu_t x}) = e^{-\\mu_t x}`. La fonction de répartition vaut :math:`1 - e^{-\\mu_t x}` ; sa dérivée vaut :math:`\\mu_t e^{-\\mu_t x}`."
+
+msgid "After :math:`k` interactions, :math:`W = (\\mu_s/\\mu_t)^k`. With :math:`\\mu_s/\\mu_t = 10/10.01`, :math:`k = \\ln(10^{-4})/\\ln(0.999) \\approx 9200` interactions, if the packet stays in the tissue."
+msgstr "Après :math:`k` interactions, :math:`W = (\\mu_s/\\mu_t)^k`. Avec :math:`\\mu_s/\\mu_t = 10/10.01`, :math:`k = \\ln(10^{-4})/\\ln(0.999) \\approx 9200` interactions, si le paquet reste dans le tissu."
+
+msgid "The noise must be divided by 10, hence :math:`N` multiplied by 100: :math:`10^7` packets."
+msgstr "Il faut diviser le bruit par 10, donc multiplier :math:`N` par 100 : :math:`10^7` paquets."
+
+msgid "A packet of weight :math:`W` becomes :math:`mW` with probability :math:`1/m` and 0 otherwise. Its expected weight after the roulette is :math:`mW/m + 0 = W`: on average, no energy is created or lost."
+msgstr "Un paquet de poids :math:`W` devient :math:`mW` avec la probabilité :math:`1/m` et 0 sinon. Son poids moyen après la roulette vaut :math:`mW/m + 0 = W` : en moyenne, aucune énergie n'est créée ni perdue."
+
+msgid "Further reading"
+msgstr "Pour aller plus loin"
+
+msgid "Wang & Wu, chapter 3."
+msgstr "Wang & Wu, chapitre 3."
+
+msgid "L. Wang, S. L. Jacques, L. Zheng, \"MCML: Monte Carlo modeling of light transport in multi-layered tissues\", *Comput. Methods Programs Biomed.* 47, 131 (1995), and the MCML manual (see :doc:`../resources`)."
+msgstr "L. Wang, S. L. Jacques, L. Zheng, « MCML: Monte Carlo modeling of light transport in multi-layered tissues », *Comput. Methods Programs Biomed.* 47, 131 (1995), et le manuel de MCML (voir :doc:`../resources`)."
+
+msgid "Q. Fang, D. A. Boas, \"Monte Carlo simulation of photon migration in 3D turbid media accelerated by graphics processing units\", *Opt. Express* 17, 20178 (2009)."
+msgstr ""
+
+msgid "mc321.c and tiny_mc.c on the OMLC website."
+msgstr "mc321.c et tiny_mc.c sur le site de l'OMLC."
+
+msgid "Lab sessions :doc:`../tp/tp2_monte_carlo` and :doc:`../tp/tp3_monte_carlo_3d`."
+msgstr "TP :doc:`../tp/tp2_monte_carlo` et :doc:`../tp/tp3_monte_carlo_3d`."

@@ -1,0 +1,65 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TD2 · Mie scattering and anisotropy"
+msgstr "TD2 · Diffusion de Mie et anisotropie"
+
+msgid "**Status: outline.** The detailed content of this session has not been written yet. The outline below is the plan to follow."
+msgstr "**Statut : plan.** Le contenu détaillé de cette séance n'est pas encore rédigé. Le plan ci-dessous est celui à suivre."
+
+msgid "Learning objectives"
+msgstr "Objectifs de la séance"
+
+msgid "Relate the size of the scatterers to :math:`g` and to the spectral dependence of scattering."
+msgstr "Relier la taille des diffuseurs à :math:`g` et à la dépendance spectrale de la diffusion."
+
+msgid "Go from :math:`\\mu_s` to :math:`\\mu_s'`."
+msgstr "Passer de :math:`\\mu_s` à :math:`\\mu_s'`."
+
+msgid "Use realistic values from the review by Jacques (2013)."
+msgstr "Exploiter des valeurs réalistes de la revue de Jacques (2013)."
+
+msgid "Planned outline"
+msgstr "Plan prévu"
+
+msgid "**Exercise 1 · Rayleigh scattering**"
+msgstr "**Exercice 1 · Diffusion de Rayleigh**"
+
+msgid "Compute the scattering cross-section of a 50 nm vesicle at 450 and 800 nm; ratio between the two."
+msgstr "Calculer la section efficace de diffusion d'une vésicule de 50 nm à 450 et à 800 nm ; rapport entre les deux."
+
+msgid "**Exercise 2 · Anisotropy and reduced scattering**"
+msgstr "**Exercice 2 · Anisotropie et diffusion réduite**"
+
+msgid "Compute :math:`g` for an HG function; number of events to randomise the direction; :math:`\\mu_s'` from :math:`\\mu_s` and :math:`g`."
+msgstr "Calculer :math:`g` pour une fonction HG ; nombre de diffusions pour rendre la direction aléatoire ; :math:`\\mu_s'` à partir de :math:`\\mu_s` et de :math:`g`."
+
+msgid "**Exercise 3 · Monodisperse suspension**"
+msgstr "**Exercice 3 · Suspension monodisperse**"
+
+msgid "Given :math:`Q_\\text{sca}` and :math:`g` from a Mie table, compute :math:`\\mu_s` and :math:`\\mu_s'` of a microsphere suspension (phantom design)."
+msgstr "À partir de :math:`Q_\\text{sca}` et de :math:`g` lus dans une table de Mie, calculer :math:`\\mu_s` et :math:`\\mu_s'` d'une suspension de microsphères (conception d'un fantôme)."
+
+msgid "**Exercise 4 · Tissue scattering spectra**"
+msgstr "**Exercice 4 · Spectres de diffusion des tissus**"
+
+msgid "Use the power law :math:`a(\\lambda/500)^{-b}` with values from Jacques (2013) to compare skin, brain and breast; interpret :math:`b` in terms of scatterer size."
+msgstr "Utiliser la loi de puissance :math:`a(\\lambda/500)^{-b}` avec les valeurs de Jacques (2013) pour comparer la peau, le cerveau et le sein ; interpréter :math:`b` en termes de taille des diffuseurs."
+
+msgid "Resources"
+msgstr "Ressources"
+
+msgid "CM3 :doc:`../cm/03_scattering`."
+msgstr "CM3 :doc:`../cm/03_scattering`."
+
+msgid "Jacques 2013, tables 1 and 2 and online data."
+msgstr "Jacques 2013, tableaux 1 et 2 et données en ligne."
+
+msgid "Wang & Wu, problems of chapters 2 and 3."
+msgstr "Wang & Wu, exercices des chapitres 2 et 3."

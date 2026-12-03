@@ -1,0 +1,423 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "CM1 · Light-tissue interaction: an introduction"
+msgstr "CM1 · Interaction lumière-tissu : introduction"
+
+msgid "Learning objectives"
+msgstr "Objectifs de la séance"
+
+msgid "Place biomedical optics among the medical imaging modalities."
+msgstr "Situer l'optique biomédicale parmi les modalités d'imagerie médicale."
+
+msgid "Know the light-tissue interaction phenomena: reflection, absorption, scattering, fluorescence, thermal effects."
+msgstr "Connaître les phénomènes d'interaction lumière-tissu : réflexion, absorption, diffusion, fluorescence, effets thermiques."
+
+msgid "Define the basic quantities (:math:`\\mu_a`, :math:`\\mu_s`, :math:`g`, :math:`\\mu_s'`) and remember their orders of magnitude."
+msgstr "Définir les grandeurs de base (:math:`\\mu_a`, :math:`\\mu_s`, :math:`g`, :math:`\\mu_s'`) et retenir leurs ordres de grandeur."
+
+msgid "Understand the origin of the \"therapeutic window\" and the ballistic and diffusive regimes."
+msgstr "Comprendre l'origine de la « fenêtre thérapeutique » et les régimes balistique et diffusif."
+
+msgid "Why use light in medicine?"
+msgstr "Pourquoi utiliser la lumière en médecine ?"
+
+msgid "Optical methods occupy a specific place among medical imaging modalities:"
+msgstr "Les méthodes optiques occupent une place particulière parmi les modalités d'imagerie médicale :"
+
+msgid "Modality"
+msgstr "Modalité"
+
+msgid "Probe"
+msgstr "Sonde"
+
+msgid "Contrast"
+msgstr "Contraste"
+
+msgid "Typical resolution / depth"
+msgstr "Résolution / profondeur typiques"
+
+msgid "X-ray CT"
+msgstr "Scanner X"
+
+msgid "Ionising photons (keV)"
+msgstr "Photons ionisants (keV)"
+
+msgid "Electron density"
+msgstr "Densité électronique"
+
+msgid "0.5 mm / whole body"
+msgstr "0,5 mm / corps entier"
+
+msgid "MRI"
+msgstr "IRM"
+
+msgid "Radiofrequency + magnetic field"
+msgstr "Radiofréquence + champ magnétique"
+
+msgid "Proton density, relaxation times"
+msgstr "Densité de protons, temps de relaxation"
+
+msgid "1 mm / whole body"
+msgstr "1 mm / corps entier"
+
+msgid "Ultrasound"
+msgstr "Échographie"
+
+msgid "Acoustic waves (MHz)"
+msgstr "Ondes acoustiques (MHz)"
+
+msgid "Acoustic impedance"
+msgstr "Impédance acoustique"
+
+msgid "0.1 to 1 mm / 10 cm"
+msgstr "0,1 à 1 mm / 10 cm"
+
+msgid "**Optical**"
+msgstr "**Optique**"
+
+msgid "**Photons (≈ 1 to 3 eV)**"
+msgstr "**Photons (≈ 1 à 3 eV)**"
+
+msgid "**Absorption, scattering, fluorescence**"
+msgstr "**Absorption, diffusion, fluorescence**"
+
+msgid "**1 µm to 1 cm / 1 mm to 5 cm**"
+msgstr "**1 µm à 1 cm / 1 mm à 5 cm**"
+
+msgid "The advantages of light are:"
+msgstr "Les avantages de la lumière sont les suivants :"
+
+msgid "it is **non-ionising** (photon energy of a few eV, compared to tens of keV for X-rays);"
+msgstr "elle est **non ionisante** (énergie des photons de quelques eV, contre plusieurs dizaines de keV pour les rayons X) ;"
+
+msgid "it gives a **molecular contrast**: the absorption spectrum identifies chromophores such as oxy- and deoxyhemoglobin, and fluorescence reveals specific molecules;"
+msgstr "elle donne un **contraste moléculaire** : le spectre d'absorption identifie des chromophores comme l'oxy- et la désoxyhémoglobine, et la fluorescence révèle des molécules spécifiques ;"
+
+msgid "it is **fast and inexpensive**: LEDs, laser diodes and cameras are cheap, compact and allow real-time measurements at the bedside;"
+msgstr "elle est **rapide et peu coûteuse** : LED, diodes laser et caméras sont bon marché, compactes et permettent des mesures en temps réel au lit du patient ;"
+
+msgid "it offers a **wide range of resolutions**, from subcellular (microscopy) to centimetric (diffuse imaging)."
+msgstr "elle offre une **large gamme de résolutions**, de la résolution subcellulaire (microscopie) à la résolution centimétrique (imagerie diffuse)."
+
+msgid "The main limitation is **scattering**: tissue is turbid, and after about one millimetre almost no photon has kept its initial direction. Imaging deep tissue with light therefore requires either very selective detection of unscattered photons (microscopy, OCT) or models of diffuse light propagation (near-infrared spectroscopy, diffuse optical tomography). The trade-off between **depth and resolution** is the common thread of this course."
+msgstr "La principale limite est la **diffusion** : les tissus sont troubles, et au-delà d'environ un millimètre presque aucun photon n'a gardé sa direction initiale. Pour imager en profondeur avec la lumière, il faut donc soit détecter de façon très sélective les photons non diffusés (microscopie, OCT), soit modéliser la propagation de la lumière diffuse (spectroscopie proche infrarouge, tomographie optique diffuse). Le compromis entre **profondeur et résolution** est le fil conducteur de ce cours."
+
+msgid "Light-tissue interactions"
+msgstr "Interactions lumière-tissu"
+
+msgid "When a light beam hits tissue, several phenomena take place."
+msgstr "Lorsqu'un faisceau lumineux atteint un tissu, plusieurs phénomènes se produisent."
+
+msgid "Main light-tissue interactions: specular reflection at the surface, refraction, absorption, multiple scattering (which produces the diffuse reflectance), fluorescence, and ballistic photons that cross the tissue without being scattered."
+msgstr "Principales interactions lumière-tissu : réflexion spéculaire à la surface, réfraction, absorption, diffusion multiple (qui produit la réflectance diffuse), fluorescence, et photons balistiques qui traversent le tissu sans être diffusés."
+
+msgid "**Reflection and refraction** at the surface. The refractive index of tissue is about :math:`n \\approx 1.33` to :math:`1.45`. At normal incidence from air, the Fresnel reflection coefficient is"
+msgstr "**Réflexion et réfraction** à la surface. L'indice de réfraction des tissus vaut environ :math:`n \\approx 1.33` à :math:`1.45`. En incidence normale depuis l'air, le coefficient de réflexion de Fresnel vaut"
+
+msgid "R = \\left(\\frac{n - 1}{n + 1}\\right)^2 \\approx 2 \\text{ to } 3\\,\\%."
+msgstr ""
+
+msgid "At oblique incidence, the reflectance depends on the polarisation of the light (Fresnel equations). For the component polarised perpendicular to the plane of incidence (s, or TE) and the component polarised in this plane (p, or TM):"
+msgstr "En incidence oblique, la réflectance dépend de la polarisation de la lumière (équations de Fresnel). Pour la composante polarisée perpendiculairement au plan d'incidence (s, ou TE) et la composante polarisée dans ce plan (p, ou TM) :"
+
+msgid ""
+"R_s = \\left(\\frac{n_1\\cos\\theta_i - n_2\\cos\\theta_t}\n"
+"                 {n_1\\cos\\theta_i + n_2\\cos\\theta_t}\\right)^2,\n"
+"\\qquad\n"
+"R_p = \\left(\\frac{n_2\\cos\\theta_i - n_1\\cos\\theta_t}\n"
+"                 {n_2\\cos\\theta_i + n_1\\cos\\theta_t}\\right)^2,"
+msgstr ""
+
+msgid "where the transmission angle :math:`\\theta_t` is given by the Snell-Descartes law :math:`n_1 \\sin\\theta_i = n_2 \\sin\\theta_t`. For unpolarised light, :math:`R = (R_s + R_p)/2`."
+msgstr "où l'angle de transmission :math:`\\theta_t` est donné par la loi de Snell-Descartes :math:`n_1 \\sin\\theta_i = n_2 \\sin\\theta_t`. Pour une lumière non polarisée, :math:`R = (R_s + R_p)/2`."
+
+msgid "Fresnel reflectance as a function of the angle of incidence, for a tissue of index 1.4. Left: light entering the tissue from air. :math:`R_p` vanishes at the Brewster angle :math:`\\theta_B = \\arctan(n_2/n_1)`. Right: light leaving the tissue. Beyond the critical angle :math:`\\theta_c = \\arcsin(n_2/n_1)`, the light is totally reflected."
+msgstr "Réflectance de Fresnel en fonction de l'angle d'incidence, pour un tissu d'indice 1,4. À gauche : lumière entrant dans le tissu depuis l'air. :math:`R_p` s'annule à l'angle de Brewster :math:`\\theta_B = \\arctan(n_2/n_1)`. À droite : lumière sortant du tissu. Au-delà de l'angle critique :math:`\\theta_c = \\arcsin(n_2/n_1)`, la lumière est totalement réfléchie."
+
+msgid "Two consequences matter in practice:"
+msgstr "Deux conséquences comptent en pratique :"
+
+msgid "at incidence close to normal, only a few percent of the light is reflected; this **specular reflection** carries no information on the tissue and is often rejected with crossed polarisers;"
+msgstr "en incidence proche de la normale, seuls quelques pourcents de la lumière sont réfléchis ; cette **réflexion spéculaire** ne porte aucune information sur le tissu et est souvent éliminée par des polariseurs croisés ;"
+
+msgid "inside the tissue, diffuse light reaches the surface at all angles. Only photons inside the **escape cone** (:math:`\\theta < \\theta_c \\approx 46°`) leave the tissue; the others are reflected back. This internal reflection is taken into account in the boundary conditions of the diffusion model (:doc:`04_rte_diffusion`)."
+msgstr "dans le tissu, la lumière diffuse atteint la surface sous tous les angles. Seuls les photons situés dans le **cône d'échappement** (:math:`\\theta < \\theta_c \\approx 46°`) sortent du tissu ; les autres sont réfléchis vers l'intérieur. Cette réflexion interne est prise en compte dans les conditions aux limites du modèle de diffusion (:doc:`04_rte_diffusion`)."
+
+msgid "**Absorption.** A photon gives its energy to a molecule, which goes to an excited state. The energy is then released mostly as heat, sometimes as a fluorescence photon, or used in a photochemical reaction. Absorption is described by the **absorption coefficient** :math:`\\mu_a` (:doc:`02_absorption`)."
+msgstr "**Absorption.** Un photon cède son énergie à une molécule, qui passe dans un état excité. L'énergie est ensuite libérée surtout sous forme de chaleur, parfois sous forme d'un photon de fluorescence, ou utilisée dans une réaction photochimique. L'absorption est décrite par le **coefficient d'absorption** :math:`\\mu_a` (:doc:`02_absorption`)."
+
+msgid "**Elastic scattering.** The photon changes direction without losing energy, because of refractive index fluctuations in the tissue (membranes, nuclei, mitochondria, collagen fibres). It is described by the **scattering coefficient** :math:`\\mu_s` and the **phase function** (:doc:`03_scattering`)."
+msgstr "**Diffusion élastique.** Le photon change de direction sans perdre d'énergie, à cause des fluctuations d'indice de réfraction dans le tissu (membranes, noyaux, mitochondries, fibres de collagène). Elle est décrite par le **coefficient de diffusion** :math:`\\mu_s` et la **fonction de phase** (:doc:`03_scattering`)."
+
+msgid "**Inelastic scattering and emission.** Fluorescence (absorption followed by emission at a longer wavelength, nanosecond lifetime) and Raman scattering (very weak, about :math:`10^{-6}` of elastic scattering) carry molecular information and are used in spectroscopy and guided surgery."
+msgstr "**Diffusion inélastique et émission.** La fluorescence (absorption suivie d'une émission à une longueur d'onde plus grande, durée de vie de l'ordre de la nanoseconde) et la diffusion Raman (très faible, environ :math:`10^{-6}` de la diffusion élastique) portent une information moléculaire et sont utilisées en spectroscopie et en chirurgie guidée."
+
+msgid "**Therapeutic effects.** At high power, absorbed light changes the tissue. Depending on irradiance and exposure time, the effect is photochemical (photodynamic therapy), thermal (coagulation, laser-induced thermotherapy), photoablative or plasma-induced (ophthalmic surgery)."
+msgstr "**Effets thérapeutiques.** À forte puissance, la lumière absorbée modifie le tissu. Selon l'irradiance et la durée d'exposition, l'effet est photochimique (thérapie photodynamique), thermique (coagulation, thermothérapie laser), photoablatif ou induit par plasma (chirurgie ophtalmique)."
+
+msgid "Optical properties: definitions"
+msgstr "Propriétés optiques : définitions"
+
+msgid "Tissue is described as a random medium characterised by a few coefficients, expressed per unit length (usually :math:`\\text{cm}^{-1}` or :math:`\\text{mm}^{-1}`)."
+msgstr "Le tissu est décrit comme un milieu aléatoire caractérisé par quelques coefficients, exprimés par unité de longueur (en général en :math:`\\text{cm}^{-1}` ou en :math:`\\text{mm}^{-1}`)."
+
+msgid "Symbol"
+msgstr "Symbole"
+
+msgid "Definition"
+msgstr "Définition"
+
+msgid "Typical value in soft tissue (NIR)"
+msgstr "Valeur typique dans les tissus mous (PIR)"
+
+msgid ":math:`\\mu_a`"
+msgstr ""
+
+msgid "Absorption coefficient: probability of absorption per unit length."
+msgstr "Coefficient d'absorption : probabilité d'absorption par unité de longueur."
+
+msgid "0.01 to 1 :math:`\\text{cm}^{-1}`"
+msgstr "0,01 à 1 :math:`\\text{cm}^{-1}`"
+
+msgid ":math:`\\mu_s`"
+msgstr ""
+
+msgid "Scattering coefficient: probability of scattering per unit length."
+msgstr "Coefficient de diffusion : probabilité de diffusion par unité de longueur."
+
+msgid "50 to 500 :math:`\\text{cm}^{-1}`"
+msgstr "50 à 500 :math:`\\text{cm}^{-1}`"
+
+msgid ":math:`g`"
+msgstr ""
+
+msgid "Anisotropy: mean cosine of the scattering angle."
+msgstr "Anisotropie : cosinus moyen de l'angle de diffusion."
+
+msgid "0.8 to 0.95"
+msgstr "0,8 à 0,95"
+
+msgid ":math:`\\mu_s' = \\mu_s(1-g)`"
+msgstr ""
+
+msgid "Reduced scattering coefficient."
+msgstr "Coefficient de diffusion réduit."
+
+msgid "5 to 30 :math:`\\text{cm}^{-1}`"
+msgstr "5 à 30 :math:`\\text{cm}^{-1}`"
+
+msgid ":math:`\\mu_t = \\mu_a + \\mu_s`"
+msgstr ""
+
+msgid "Total attenuation (extinction) coefficient."
+msgstr "Coefficient d'atténuation totale (d'extinction)."
+
+msgid ":math:`a = \\mu_s / \\mu_t`"
+msgstr ""
+
+msgid "Single-scattering albedo."
+msgstr "Albédo de diffusion simple."
+
+msgid "> 0.99"
+msgstr "> 0,99"
+
+msgid ":math:`n`"
+msgstr ""
+
+msgid "Refractive index."
+msgstr "Indice de réfraction."
+
+msgid "1.33 to 1.45"
+msgstr "1,33 à 1,45"
+
+msgid "Each coefficient defines a characteristic length:"
+msgstr "Chaque coefficient définit une longueur caractéristique :"
+
+msgid "the **scattering mean free path** :math:`\\ell_s = 1/\\mu_s \\approx 0.02` to :math:`0.2` mm, the mean distance between two scattering events;"
+msgstr "le **libre parcours moyen de diffusion** :math:`\\ell_s = 1/\\mu_s \\approx 0.02` à :math:`0.2` mm, distance moyenne entre deux diffusions ;"
+
+msgid "the **transport mean free path** :math:`\\ell^* = 1/(\\mu_a + \\mu_s') \\approx 1` mm, the distance after which the photon has \"forgotten\" its initial direction;"
+msgstr "le **libre parcours moyen de transport** :math:`\\ell^* = 1/(\\mu_a + \\mu_s') \\approx 1` mm, distance au-delà de laquelle le photon a « oublié » sa direction initiale ;"
+
+msgid "the **absorption length** :math:`\\ell_a = 1/\\mu_a \\approx 1` to :math:`100` cm in the near infrared."
+msgstr "la **longueur d'absorption** :math:`\\ell_a = 1/\\mu_a \\approx 1` à :math:`100` cm dans le proche infrarouge."
+
+msgid "Since :math:`\\ell_s \\ll \\ell^* \\ll \\ell_a`, a photon is scattered many times before being absorbed: tissue is a **highly scattering, weakly absorbing** medium in the near infrared."
+msgstr "Comme :math:`\\ell_s \\ll \\ell^* \\ll \\ell_a`, un photon est diffusé de nombreuses fois avant d'être absorbé : dans le proche infrarouge, le tissu est un milieu **très diffusant et peu absorbant**."
+
+msgid "Ballistic and diffuse regimes"
+msgstr "Régimes balistique et diffusif"
+
+msgid "The intensity of photons that have **never been scattered nor absorbed** (ballistic photons) decreases as"
+msgstr "L'intensité des photons qui n'ont **jamais été ni diffusés ni absorbés** (photons balistiques) décroît comme"
+
+msgid "I_\\text{ball}(z) = I_0\\, e^{-\\mu_t z}."
+msgstr ""
+
+msgid "With :math:`\\mu_t \\approx 100\\ \\text{cm}^{-1}`, only :math:`e^{-10} \\approx 5\\times 10^{-5}` of the photons are still ballistic after 1 mm. Deeper, light is **diffuse**: it has been scattered many times and its direction is random. Its fluence decreases more slowly, with the effective attenuation coefficient introduced in :doc:`04_rte_diffusion`:"
+msgstr "Avec :math:`\\mu_t \\approx 100\\ \\text{cm}^{-1}`, seule une fraction :math:`e^{-10} \\approx 5\\times 10^{-5}` des photons est encore balistique après 1 mm. Plus profondément, la lumière est **diffuse** : elle a été diffusée de nombreuses fois et sa direction est aléatoire. Sa fluence décroît plus lentement, avec le coefficient d'atténuation effectif introduit au :doc:`04_rte_diffusion` :"
+
+msgid ""
+"\\Phi(z) \\propto e^{-\\mu_\\text{eff} z}, \\qquad\n"
+"\\mu_\\text{eff} = \\sqrt{3 \\mu_a (\\mu_a + \\mu_s')}."
+msgstr ""
+
+msgid "Attenuation of ballistic light (blue) and diffuse light (orange) in a typical soft tissue, compared with absorption alone (dashed). Ballistic photons are lost after about 1 mm, diffuse light reaches several centimetres."
+msgstr "Atténuation de la lumière balistique (bleu) et de la lumière diffuse (orange) dans un tissu mou typique, comparée à l'absorption seule (tirets). Les photons balistiques sont perdus après environ 1 mm ; la lumière diffuse atteint plusieurs centimètres."
+
+msgid "These two regimes define two families of techniques:"
+msgstr "Ces deux régimes définissent deux familles de techniques :"
+
+msgid "**Ballistic / quasi-ballistic regime** (depth below about 1 mm): high resolution imaging, using photons that keep their direction. Examples: confocal and multiphoton microscopy, OCT, dermoscopy."
+msgstr "**Régime balistique / quasi balistique** (profondeur inférieure à 1 mm environ) : imagerie à haute résolution, avec les photons qui gardent leur direction. Exemples : microscopie confocale et multiphotonique, OCT, dermoscopie."
+
+msgid "**Diffuse regime** (depth from a few millimetres to a few centimetres): low resolution, but sensitivity to deep absorption. Examples: pulse oximetry, near-infrared spectroscopy (NIRS), diffuse optical tomography (DOT), photodynamic therapy dosimetry."
+msgstr "**Régime diffusif** (profondeur de quelques millimètres à quelques centimètres) : faible résolution, mais sensibilité à l'absorption en profondeur. Exemples : oxymétrie de pouls, spectroscopie proche infrarouge (NIRS), tomographie optique diffuse (DOT), dosimétrie de la thérapie photodynamique."
+
+msgid "Between the two, the **mesoscopic regime** (photoacoustics, spatial frequency domain imaging) uses specific strategies to get good resolution at a few millimetres depth."
+msgstr "Entre les deux, le **régime mésoscopique** (photoacoustique, imagerie dans le domaine des fréquences spatiales) utilise des stratégies spécifiques pour obtenir une bonne résolution à quelques millimètres de profondeur."
+
+msgid "The therapeutic window"
+msgstr "La fenêtre thérapeutique"
+
+msgid "The depth reached by light depends strongly on wavelength, because the main absorbers of tissue have very different spectra:"
+msgstr "La profondeur atteinte par la lumière dépend fortement de la longueur d'onde, car les principaux absorbeurs des tissus ont des spectres très différents :"
+
+msgid "**hemoglobin** absorbs strongly below about 600 nm (Soret band around 415 nm, Q bands around 540 and 576 nm);"
+msgstr "l'**hémoglobine** absorbe fortement en dessous de 600 nm environ (bande de Soret vers 415 nm, bandes Q vers 540 et 576 nm) ;"
+
+msgid "**water** absorbs strongly above about 950 nm (peaks at 970, 1450 and 1940 nm);"
+msgstr "l'**eau** absorbe fortement au-dessus de 950 nm environ (pics à 970, 1450 et 1940 nm) ;"
+
+msgid "**melanin** absorbs in the whole visible range, decreasing with wavelength;"
+msgstr "la **mélanine** absorbe dans tout le visible, de moins en moins quand la longueur d'onde augmente ;"
+
+msgid "**scattering** also decreases with wavelength."
+msgstr "la **diffusion** diminue elle aussi avec la longueur d'onde."
+
+msgid "Between about **650 and 950 nm**, all these absorptions are low: this is the **therapeutic window**, or **optical window**, of tissue. Light can travel several centimetres there, which is why pulse oximeters, NIRS systems and photodynamic therapy use red or near-infrared light. A second window (NIR-II, 1000 to 1350 nm) is used in fluorescence imaging, where scattering is lower."
+msgstr "Entre **650 et 950 nm** environ, toutes ces absorptions sont faibles : c'est la **fenêtre thérapeutique**, ou **fenêtre optique**, des tissus. La lumière peut y parcourir plusieurs centimètres ; c'est pourquoi les oxymètres de pouls, les systèmes de NIRS et la thérapie photodynamique utilisent de la lumière rouge ou proche infrarouge. Une deuxième fenêtre (NIR-II, 1000 à 1350 nm) est utilisée en imagerie de fluorescence, où la diffusion est plus faible."
+
+msgid "Top: absorption coefficients of the main tissue chromophores (whole blood with 150 g/L of hemoglobin, data compiled by S. Prahl; pure water, Hale and Querry; interior of a melanosome, power law from Jacques 2013). Bottom: penetration depth :math:`\\delta = 1/\\mu_\\text{eff}` of diffuse light in a generic soft tissue. It is largest between 650 and 950 nm (green band), where it reaches several millimetres."
+msgstr "En haut : coefficients d'absorption des principaux chromophores des tissus (sang total à 150 g/L d'hémoglobine, données compilées par S. Prahl ; eau pure, Hale et Querry ; intérieur d'un mélanosome, loi de puissance de Jacques 2013). En bas : profondeur de pénétration :math:`\\delta = 1/\\mu_\\text{eff}` de la lumière diffuse dans un tissu mou générique. Elle est maximale entre 650 et 950 nm (bande verte), où elle atteint plusieurs millimètres."
+
+msgid "Applications"
+msgstr ""
+
+msgid "Application"
+msgstr "Application"
+
+msgid "Principle"
+msgstr "Principe"
+
+msgid "Lecture"
+msgstr "Cours"
+
+msgid "Pulse oximetry"
+msgstr "Oxymétrie de pouls"
+
+msgid "Absorption of blood at two wavelengths, pulsatile signal"
+msgstr "Absorption du sang à deux longueurs d'onde, signal pulsatile"
+
+msgid "CM2, TD1"
+msgstr ""
+
+msgid "Near-infrared spectroscopy (NIRS, fNIRS)"
+msgstr "Spectroscopie proche infrarouge (NIRS, fNIRS)"
+
+msgid "Changes in diffuse light attenuation due to hemoglobin"
+msgstr "Variations de l'atténuation de la lumière diffuse dues à l'hémoglobine"
+
+msgid "CM7"
+msgstr ""
+
+msgid "Diffuse optical tomography"
+msgstr "Tomographie optique diffuse"
+
+msgid "Reconstruction of :math:`\\mu_a` and :math:`\\mu_s'` maps"
+msgstr "Reconstruction de cartes de :math:`\\mu_a` et de :math:`\\mu_s'`"
+
+msgid "Diffuse reflectance spectroscopy"
+msgstr "Spectroscopie de réflectance diffuse"
+
+msgid "Measurement of :math:`\\mu_a(\\lambda)` and :math:`\\mu_s'(\\lambda)`"
+msgstr "Mesure de :math:`\\mu_a(\\lambda)` et de :math:`\\mu_s'(\\lambda)`"
+
+msgid "CM6"
+msgstr ""
+
+msgid "Laser speckle contrast imaging"
+msgstr "Imagerie de contraste de speckle laser"
+
+msgid "Blurring of speckle by moving red blood cells"
+msgstr "Flou du speckle dû au mouvement des globules rouges"
+
+msgid "CM8, TP4"
+msgstr ""
+
+msgid "Optical coherence tomography"
+msgstr "Tomographie par cohérence optique"
+
+msgid "Low-coherence interferometry, depth-resolved reflectivity"
+msgstr "Interférométrie à faible cohérence, réflectivité résolue en profondeur"
+
+msgid "CM9, TP4"
+msgstr ""
+
+msgid "Photoacoustic imaging"
+msgstr "Imagerie photoacoustique"
+
+msgid "Ultrasound emitted by absorbed light pulses"
+msgstr "Ultrasons émis par des impulsions lumineuses absorbées"
+
+msgid "CM10"
+msgstr ""
+
+msgid "Photodynamic therapy, laser surgery"
+msgstr "Thérapie photodynamique, chirurgie laser"
+
+msgid "Light dose delivered to a target volume"
+msgstr "Dose de lumière délivrée à un volume cible"
+
+msgid "CM5, CM10"
+msgstr ""
+
+msgid "Course roadmap"
+msgstr "Plan du cours"
+
+msgid "**Optical properties** (CM2, CM3): what are :math:`\\mu_a`, :math:`\\mu_s` and :math:`g`, and where do they come from?"
+msgstr "**Propriétés optiques** (CM2, CM3) : que sont :math:`\\mu_a`, :math:`\\mu_s` et :math:`g`, et d'où viennent-ils ?"
+
+msgid "**Propagation models** (CM4, CM5, CM6): how does light travel in tissue, and how do we measure optical properties?"
+msgstr "**Modèles de propagation** (CM4, CM5, CM6) : comment la lumière se propage-t-elle dans les tissus, et comment mesure-t-on les propriétés optiques ?"
+
+msgid "**Imaging** (CM7 to CM10): how do we form images in the incoherent and coherent cases, and what limits their resolution?"
+msgstr "**Imagerie** (CM7 à CM10) : comment forme-t-on des images dans les cas incohérent et cohérent, et qu'est-ce qui limite leur résolution ?"
+
+msgid "Self-assessment questions"
+msgstr "Questions d'autoévaluation"
+
+msgid "Why is X-ray imaging possible through the whole body while visible light does not cross a hand?"
+msgstr "Pourquoi l'imagerie X est-elle possible à travers tout le corps alors que la lumière visible ne traverse pas une main ?"
+
+msgid "Give the order of magnitude of :math:`\\ell_s`, :math:`\\ell^*` and :math:`\\ell_a` in soft tissue at 800 nm. What does their ratio tell you?"
+msgstr "Donner l'ordre de grandeur de :math:`\\ell_s`, :math:`\\ell^*` et :math:`\\ell_a` dans un tissu mou à 800 nm. Que nous apprend leur rapport ?"
+
+msgid "Why do pulse oximeters use red and infrared light rather than green light, although hemoglobin absorbs much more in the green?"
+msgstr "Pourquoi les oxymètres de pouls utilisent-ils de la lumière rouge et infrarouge plutôt que verte, alors que l'hémoglobine absorbe beaucoup plus dans le vert ?"
+
+msgid "X-ray photons interact weakly with soft tissue (attenuation coefficient of the order of :math:`0.2\\ \\text{cm}^{-1}` at 60 keV) and are mostly not scattered over short distances. Visible light is scattered with :math:`\\mu_s \\approx 100\\ \\text{cm}^{-1}` and strongly absorbed by blood: no ballistic photon crosses a few centimetres."
+msgstr "Les photons X interagissent faiblement avec les tissus mous (coefficient d'atténuation de l'ordre de :math:`0.2\\ \\text{cm}^{-1}` à 60 keV) et sont pour la plupart non diffusés sur de courtes distances. La lumière visible est diffusée avec :math:`\\mu_s \\approx 100\\ \\text{cm}^{-1}` et fortement absorbée par le sang : aucun photon balistique ne traverse quelques centimètres."
+
+msgid ":math:`\\ell_s \\approx 0.1` mm, :math:`\\ell^* \\approx 1` mm, :math:`\\ell_a \\approx 10` cm. A photon is scattered of the order of :math:`\\ell_a/\\ell_s \\approx 1000` times before being absorbed: light in tissue is diffuse."
+msgstr ":math:`\\ell_s \\approx 0.1` mm, :math:`\\ell^* \\approx 1` mm, :math:`\\ell_a \\approx 10` cm. Un photon est diffusé de l'ordre de :math:`\\ell_a/\\ell_s \\approx 1000` fois avant d'être absorbé : dans les tissus, la lumière est diffuse."
+
+msgid "In the green, hemoglobin absorbs so much that light does not reach the pulsating arteries and does not come back to the detector through a finger. Red and near-infrared light cross several centimetres of tissue, and the difference between oxy- and deoxyhemoglobin is large in the red."
+msgstr "Dans le vert, l'hémoglobine absorbe tellement que la lumière n'atteint pas les artères pulsatiles et ne revient pas au détecteur à travers un doigt. La lumière rouge et proche infrarouge traverse plusieurs centimètres de tissu, et la différence entre oxy- et désoxyhémoglobine est grande dans le rouge."

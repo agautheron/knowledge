@@ -1,0 +1,65 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TD4 · PSF, OTF and OCT resolution"
+msgstr "TD4 · PSF, OTF et résolution de l'OCT"
+
+msgid "**Status: outline.** The detailed content of this session has not been written yet. The outline below is the plan to follow."
+msgstr "**Statut : plan.** Le contenu détaillé de cette séance n'est pas encore rédigé. Le plan ci-dessous est celui à suivre."
+
+msgid "Learning objectives"
+msgstr "Objectifs de la séance"
+
+msgid "Compute the PSF, OTF and MTF of a coherent and an incoherent system."
+msgstr "Calculer la PSF, l'OTF et la MTF d'un système cohérent et d'un système incohérent."
+
+msgid "Compare the cut-off frequencies under coherent and incoherent illumination."
+msgstr "Comparer les fréquences de coupure en éclairage cohérent et incohérent."
+
+msgid "Compute the axial and lateral resolutions of an OCT system."
+msgstr "Calculer les résolutions axiale et latérale d'un OCT."
+
+msgid "Planned outline"
+msgstr "Plan prévu"
+
+msgid "**Exercise 1 · 1D slit pupil**"
+msgstr "**Exercice 1 · Pupille fente 1D**"
+
+msgid "Coherent transfer function and OTF of a 1D pupil; cut-off frequencies :math:`\\text{NA}/\\lambda` and :math:`2\\,\\text{NA}/\\lambda`."
+msgstr "Fonction de transfert cohérente et OTF d'une pupille 1D ; fréquences de coupure :math:`\\text{NA}/\\lambda` et :math:`2\\,\\text{NA}/\\lambda`."
+
+msgid "**Exercise 2 · Circular pupil**"
+msgstr "**Exercice 2 · Pupille circulaire**"
+
+msgid "Airy pattern, Rayleigh criterion, MTF of a microscope objective."
+msgstr "Tache d'Airy, critère de Rayleigh, MTF d'un objectif de microscope."
+
+msgid "**Exercise 3 · Imaging a two-point object**"
+msgstr "**Exercice 3 · Image d'un objet à deux points**"
+
+msgid "Coherent versus incoherent resolution; effect of the relative phase."
+msgstr "Résolution cohérente et incohérente ; effet de la phase relative."
+
+msgid "**Exercise 4 · OCT**"
+msgstr "**Exercice 4 · OCT**"
+
+msgid "Axial resolution for an 840 nm SLD (50 nm bandwidth) and a 1310 nm swept source (100 nm); lateral resolution and depth of field for a given objective."
+msgstr "Résolution axiale pour une SLD à 840 nm (largeur 50 nm) et une source balayée à 1310 nm (100 nm) ; résolution latérale et profondeur de champ pour un objectif donné."
+
+msgid "Resources"
+msgstr "Ressources"
+
+msgid "CM7, CM8 and CM9."
+msgstr "CM7, CM8 et CM9."
+
+msgid "arXiv:1802.07161, solved examples."
+msgstr "arXiv:1802.07161, exemples corrigés."
+
+msgid "MIT OCW 2.71."
+msgstr ""

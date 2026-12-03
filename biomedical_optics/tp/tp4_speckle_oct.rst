@@ -6,11 +6,13 @@ TP4 · Speckle contrast or OCT simulation (3 h)
    **Status: outline.** The detailed content of this session has not been
    written yet. The outline below is the plan to follow.
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Simuler un champ de speckle et mesurer ses statistiques.
-   - Calculer un contraste de speckle spatial et temporel et le relier à un écoulement.
-   - Ou bien : simuler un signal d'OCT fréquentielle et mesurer la résolution axiale.
+   - Simulate a speckle field and measure its statistics.
+   - Compute a spatial and temporal speckle contrast and relate it to a flow.
+   - Alternatively: simulate a Fourier-domain OCT signal and measure the axial
+     resolution.
 
 Planned outline
 ---------------

@@ -1,0 +1,149 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "8 · DA 2D — Méthode de Kienle sans Fluorescence (Fréquences Spatiales)"
+msgstr "8 · DA 2D — Kienle Method without Fluorescence (Spatial Frequencies)"
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "La méthode de Kienle (Kienle & Patterson, 1997) résout l'équation de diffusion dans un milieu semi-infini en décomposant le problème en **ondes planes** par une transformée de Fourier 2D sur les coordonnées transverses $(x,y)$. Cette approche réduit l'EDP 3D à une famille d'EDO 1D en $z$, résolues analytiquement. Elle est **rigoureusement équivalente** à la méthode des dipôles (voir :doc:`06_da_2d_dipoles_sans_fluo`) pour un milieu semi-infini homogène, mais se généralise naturellement aux milieux multicouches et à la mesure dans l'espace de Fourier (SFDI)."
+msgstr "The Kienle method (Kienle & Patterson, 1997) solves the diffusion equation in a semi-infinite medium by decomposing the problem into **plane waves** through a 2D Fourier transform over the transverse coordinates $(x,y)$. This approach reduces the 3D PDE to a family of 1D ODEs in $z$, solved analytically. It is **strictly equivalent** to the dipole method (see :doc:`06_da_2d_dipoles_sans_fluo`) for a homogeneous semi-infinite medium, but generalises naturally to multilayer media and to measurements in Fourier space (SFDI)."
+
+msgid "Terme Source et Transformée de Fourier 2D Transverse"
+msgstr "Source Term and Transverse 2D Fourier Transform"
+
+msgid "La source est un faisceau pencil beam $F_0\\,e^{-\\mu_t' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$. On définit la transformée de Fourier 2D sur $(x,y)$ avec la fréquence spatiale radiale $s_r = \\sqrt{s_x^2+s_y^2}$ (rad mm$^{-1}$) :"
+msgstr "The source is a pencil beam $F_0\\,e^{-\\mu_t' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$. We define the 2D Fourier transform over $(x,y)$ with the radial spatial frequency $s_r = \\sqrt{s_x^2+s_y^2}$ (rad mm$^{-1}$):"
+
+msgid "$$\\tilde f(s_r, z) = \\int\\!\\!\\int f(x,y,z)\\,e^{-j(s_x x+s_y y)}\\,dx\\,dy$$"
+msgstr ""
+
+msgid "La transformée du terme source est :"
+msgstr "The transform of the source term is:"
+
+msgid "$$\\widetilde{F_0\\,\\mu_s'\\,e^{-\\mu_t' z}\\,\\delta^{(2)}} = F_0\\,\\mu_s'\\,e^{-\\mu_t' z}$$"
+msgstr ""
+
+msgid "Comme $\\nabla_\\perp^2 f \\xrightarrow{\\mathcal{F}} -s_r^2\\,\\tilde f$, l'équation de diffusion devient une **EDO 1D en $z$** :"
+msgstr "Since $\\nabla_\\perp^2 f \\xrightarrow{\\mathcal{F}} -s_r^2\\,\\tilde f$, the diffusion equation becomes a **1D ODE in $z$**:"
+
+msgid "$$\\frac{d^2\\tilde\\Phi}{dz^2} - \\alpha^2(s_r)\\,\\tilde\\Phi = -\\frac{F_0\\,\\mu_s'}{D}\\,e^{-\\mu_t' z}$$"
+msgstr ""
+
+msgid "avec le **coefficient d'atténuation axial** :"
+msgstr "with the **axial attenuation coefficient**:"
+
+msgid "$$\\boxed{\\alpha(s_r) = \\sqrt{s_r^2 + \\frac{\\mu_a}{D}} = \\sqrt{s_r^2 + \\frac{1}{\\delta^2}}}$$"
+msgstr ""
+
+msgid "Résolution de l'EDO 1D"
+msgstr "Solving the 1D ODE"
+
+msgid "**Solution particulière.** On cherche $\\tilde\\Phi^\\text{part} = P\\,e^{-\\mu_t' z}$ :"
+msgstr "**Particular solution.** We look for $\\tilde\\Phi^\\text{part} = P\\,e^{-\\mu_t' z}$:"
+
+msgid "$$P(\\mu_t'^2 - \\alpha^2)\\,e^{-\\mu_t' z} = -\\frac{F_0\\,\\mu_s'}{D}\\,e^{-\\mu_t' z} \\implies P = \\frac{F_0\\,\\mu_s'}{D(\\alpha^2-\\mu_t'^2)}$$"
+msgstr ""
+
+msgid "**Solution homogène.** La condition de bornitude ($z\\to+\\infty$) impose $e^{-\\alpha z}$. La condition aux limites extrapolée $\\tilde\\Phi(-z_b) = 0$ fixe la constante $B$ :"
+msgstr "**Homogeneous solution.** Boundedness ($z\\to+\\infty$) imposes $e^{-\\alpha z}$. The extrapolated boundary condition $\\tilde\\Phi(-z_b) = 0$ sets the constant $B$:"
+
+msgid "$$\\tilde\\Phi^\\text{hom}(z) = B\\,e^{-\\alpha z}$$"
+msgstr ""
+
+msgid "$$B = -\\tilde\\Phi^\\text{part}(-z_b)\\,e^{-\\alpha z_b} = -\\frac{F_0\\,\\mu_s'}{D(\\alpha^2-\\mu_t'^2)}\\,e^{\\mu_t' z_b}\\,e^{-\\alpha z_b}$$"
+msgstr ""
+
+msgid "**Solution complète :**"
+msgstr "**Complete solution:**"
+
+msgid "$$\\tilde\\Phi(s_r,z) = \\frac{F_0\\,\\mu_s'}{D(\\alpha^2-\\mu_t'^2)} \\left[e^{-\\mu_t' z} - e^{\\mu_t' z_b-\\alpha(z+z_b)}\\right]$$"
+msgstr ""
+
+msgid "On retrouve la **structure dipôle** en espace de Fourier par l'approximation $\\mu_t' e^{-\\mu_t' z'} \\approx \\delta(z' - z_0)$ avec $z_0 = 1/\\mu_t'$ :"
+msgstr "The **dipole structure** is recovered in Fourier space with the approximation $\\mu_t' e^{-\\mu_t' z'} \\approx \\delta(z' - z_0)$, $z_0 = 1/\\mu_t'$:"
+
+msgid "$$\\tilde\\Phi(s_r,z) \\approx \\frac{F_0\\,\\mu_s'}{2\\alpha D\\,\\mu_t'} \\left[e^{-\\alpha|z-z_0|} - e^{-\\alpha(z+z_0+2z_b)}\\right]$$"
+msgstr ""
+
+msgid "Réflectance dans l'Espace de Fourier"
+msgstr "Reflectance in Fourier Space"
+
+msgid "La réflectance transformée $\\tilde R(s_r) = -D\\,\\partial_z\\tilde\\Phi|_{z=0}$ :"
+msgstr "The transformed reflectance $\\tilde R(s_r) = -D\\,\\partial_z\\tilde\\Phi|_{z=0}$:"
+
+msgid "$$\\boxed{ \\tilde R(s_r) = \\frac{F_0\\,\\mu_s'}{2\\mu_t'}\\, \\frac{e^{-\\alpha z_0} + e^{-\\alpha(z_0+2z_b)}}{1+2AD\\alpha} }$$"
+msgstr ""
+
+msgid "Solution"
+msgstr ""
+
+msgid "En dérivant la solution complète exacte et en évaluant en $z=0$ :"
+msgstr "Differentiating the exact complete solution and evaluating it at $z=0$:"
+
+msgid "$$\\tilde R = -D\\,\\frac{d\\tilde\\Phi}{dz}\\bigg|_{z=0} = \\frac{F_0\\,\\mu_s'}{D(\\alpha^2-\\mu_t'^2)}\\, \\left[-(-\\mu_t') + \\alpha\\,e^{\\mu_t' z_b - \\alpha z_b}\\right]\\,(-D)$$"
+msgstr ""
+
+msgid "Ce qui, après l'approximation dipôlaire, donne la forme factorisée ci-dessus. Le dénominateur $1+2AD\\alpha$ provient de la condition aux limites extrapolée $z_b = 2AD$."
+msgstr "which, after the dipole approximation, gives the factorised form above. The denominator $1+2AD\\alpha$ comes from the extrapolated boundary condition $z_b = 2AD$."
+
+msgid "Cette expression analytique explicite est directement utilisable pour l'ajustement des mesures SFDI (Spatial Frequency Domain Imaging)."
+msgstr "This explicit analytical expression can be used directly to fit SFDI (Spatial Frequency Domain Imaging) measurements."
+
+msgid "Retour dans l'Espace Réel — Transformée de Hankel"
+msgstr "Back to Real Space — Hankel Transform"
+
+msgid "Par symétrie cylindrique, la transformée de Fourier inverse 2D se réduit à la **transformée de Hankel d'ordre 0** :"
+msgstr "By cylindrical symmetry, the 2D inverse Fourier transform reduces to the **zero-order Hankel transform**:"
+
+msgid "$$R(\\rho) = \\frac{1}{2\\pi}\\int_0^\\infty \\tilde R(s_r)\\,J_0(s_r\\,\\rho)\\,s_r\\,ds_r$$"
+msgstr ""
+
+msgid "L'évaluation analytique de cette intégrale (via les résidus) redonne exactement la formule des dipôles :"
+msgstr "The analytical evaluation of this integral (with residues) gives back exactly the dipole formula:"
+
+msgid "$$\\frac{1}{2\\pi}\\int_0^\\infty \\frac{F_0\\,\\mu_s'}{2\\mu_t'}\\, \\frac{e^{-\\alpha z_+}}{2\\alpha D}\\,J_0(s_r \\rho)\\,s_r\\,ds_r = \\frac{F_0\\,\\mu_s'}{4\\pi D\\,\\mu_t'}\\,\\frac{e^{-\\rho_+/\\delta}}{\\rho_+}$$"
+msgstr ""
+
+msgid "L'équivalence entre les deux méthodes est donc exacte terme à terme."
+msgstr "The equivalence between the two methods is therefore exact, term by term."
+
+msgid "Régime Fréquentiel et Temporel"
+msgstr "Frequency and Time Domains"
+
+msgid "En régime fréquentiel ($\\omega$), on substitue $\\mu_a \\leftarrow \\mu_a+j\\omega/c$, ce qui rend $\\alpha$ complexe :"
+msgstr "In the frequency domain ($\\omega$), we substitute $\\mu_a \\leftarrow \\mu_a+j\\omega/c$, which makes $\\alpha$ complex:"
+
+msgid "$$\\alpha(\\omega,s_r) = \\sqrt{s_r^2 + \\frac{\\mu_a+j\\omega/c}{D}}$$"
+msgstr ""
+
+msgid "$\\tilde R(s_r,\\omega)$ est alors complexe (amplitude + phase mesurables). La réponse temporelle (TPSF) s'obtient par transformée de Laplace inverse de $\\tilde R(s_r,s)$ avec $s = j\\omega$."
+msgstr "$\\tilde R(s_r,\\omega)$ is then complex (measurable amplitude + phase). The time response (TPSF) is obtained by inverse Laplace transform of $\\tilde R(s_r,s)$ with $s = j\\omega$."
+
+msgid "Application à la SFDI"
+msgstr "Application to SFDI"
+
+msgid "En **SFDI**, on illumine le milieu avec un patron sinusoïdal $I_0[1+M\\cos(s_r x+\\varphi)]$. La réflectance mesurée AC est $M_\\text{AC}(s_r) = M\\,|\\tilde R(s_r)|$. En faisant varier $s_r$, on obtient le spectre $\\tilde R(s_r)$ qu'on ajuste sur la formule analytique pour extraire simultanément $\\mu_a$ et $\\mu_s'$."
+msgstr "In **SFDI**, the medium is illuminated with a sinusoidal pattern $I_0[1+M\\cos(s_r x+\\varphi)]$. The measured AC reflectance is $M_\\text{AC}(s_r) = M\\,|\\tilde R(s_r)|$. By varying $s_r$, one obtains the spectrum $\\tilde R(s_r)$, which is fitted with the analytical formula to extract $\\mu_a$ and $\\mu_s'$ simultaneously."
+
+msgid "La sensibilité aux paramètres optiques dépend de la fréquence : aux basses fréquences ($s_r \\to 0$), $\\tilde R$ est surtout sensible à $\\mu_a$ ; aux hautes fréquences ($s_r \\gg 1/\\delta$), à $\\mu_s'$ (signal superficiel)."
+msgstr "The sensitivity to the optical parameters depends on the frequency: at low frequencies ($s_r \\to 0$), $\\tilde R$ is mostly sensitive to $\\mu_a$; at high frequencies ($s_r \\gg 1/\\delta$), to $\\mu_s'$ (superficial signal)."
+
+msgid "Extension aux Milieux Multicouches"
+msgstr "Extension to Multilayer Media"
+
+msgid "Pour $N$ couches d'épaisseurs $L_i$ et paramètres $(\\mu_{a,i}, \\mu_{s,i}')$, chaque couche $i$ a sa propre EDO avec $\\alpha_i = \\sqrt{s_r^2+\\mu_{a,i}/D_i}$. La solution dans chaque couche est $A_i e^{+\\alpha_i z}+B_i e^{-\\alpha_i z}$. Les coefficients sont fixés par les conditions de raccordement (continuité de $\\tilde\\Phi$ et $D_i\\partial_z\\tilde\\Phi$) aux interfaces — système linéaire résolu pour chaque $s_r$."
+msgstr "For $N$ layers of thicknesses $L_i$ and parameters $(\\mu_{a,i}, \\mu_{s,i}')$, each layer $i$ has its own ODE with $\\alpha_i = \\sqrt{s_r^2+\\mu_{a,i}/D_i}$. The solution in each layer is $A_i e^{+\\alpha_i z}+B_i e^{-\\alpha_i z}$. The coefficients are set by the matching conditions (continuity of $\\tilde\\Phi$ and $D_i\\partial_z\\tilde\\Phi$) at the interfaces — a linear system solved for each $s_r$."
+
+msgid ":doc:`06_da_2d_dipoles_sans_fluo` — résolution équivalente dans l'espace réel."
+msgstr ":doc:`06_da_2d_dipoles_sans_fluo` — equivalent solution in real space."
+
+msgid ":doc:`09_da_2d_kienle_avec_fluo` — extension de cette méthode à la fluorescence."
+msgstr ":doc:`09_da_2d_kienle_avec_fluo` — extension of this method to fluorescence."

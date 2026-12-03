@@ -1,0 +1,287 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Notations"
+msgstr ""
+
+msgid "Cette page rassemble les notations communes à tous les chapitres du cours. Elles suivent l'usage de l'optique biomédicale (coefficients notés $\\mu$), le même que dans le cours :doc:`/biomedical_optics/index`."
+msgstr "This page gathers the notations common to all the chapters of the course. They follow the usage of biomedical optics (coefficients written $\\mu$), the same as in the course :doc:`/biomedical_optics/index`."
+
+msgid "Le rayonnement est supposé **monochromatique** : l'indice de fréquence $\\nu$ n'apparaît qu'au début du :doc:`base/01_etablissement_etr`, puis il est omis. L'**émission thermique** (fonction de Planck $B_\\nu(T)$) n'est écrite qu'au chapitre 1 ; elle est négligeable en optique tissulaire et omise ensuite."
+msgstr "The radiation is assumed **monochromatic**: the frequency index $\\nu$ only appears at the beginning of :doc:`base/01_etablissement_etr`, and is omitted afterwards. **Thermal emission** (Planck function $B_\\nu(T)$) is only written in chapter 1; it is negligible in tissue optics and omitted afterwards."
+
+msgid "Grandeurs radiométriques"
+msgstr "Radiometric quantities"
+
+msgid "Symbole"
+msgstr "Symbol"
+
+msgid "Grandeur"
+msgstr "Quantity"
+
+msgid "Unité usuelle"
+msgstr "Usual unit"
+
+msgid "$I(\\mathbf{r},\\hat{\\mathbf{n}},t)$"
+msgstr ""
+
+msgid "Luminance (énergie par unité de temps, d'aire perpendiculaire et d'angle solide)"
+msgstr "Radiance (energy per unit time, per unit perpendicular area and per unit solid angle)"
+
+msgid "W cm$^{-2}$ sr$^{-1}$"
+msgstr ""
+
+msgid "$\\Phi = \\int_{4\\pi} I\\,d\\Omega$"
+msgstr ""
+
+msgid "Fluence (taux de fluence)"
+msgstr "Fluence (fluence rate)"
+
+msgid "W cm$^{-2}$"
+msgstr ""
+
+msgid "$\\mathbf{J} = \\int_{4\\pi} I\\,\\hat{\\mathbf{n}}\\,d\\Omega$"
+msgstr ""
+
+msgid "Vecteur flux (densité de courant de photons)"
+msgstr "Flux vector (photon current density)"
+
+msgid "$u = \\Phi/c$, $\\mathbf{P}$"
+msgstr ""
+
+msgid "Densité d'énergie, tenseur de pression radiative"
+msgstr "Energy density, radiative pressure tensor"
+
+msgid "J cm$^{-3}$"
+msgstr ""
+
+msgid "$F_0$"
+msgstr ""
+
+msgid "Irradiance du faisceau collimaté incident"
+msgstr "Irradiance of the incident collimated beam"
+
+msgid "$R$, $T$"
+msgstr ""
+
+msgid "Réflectance et transmittance diffuses"
+msgstr "Diffuse reflectance and transmittance"
+
+msgid "W cm$^{-2}$ (ou sans unité si normalisées)"
+msgstr "W cm$^{-2}$ (or dimensionless if normalised)"
+
+msgid "$c = c_0/n$"
+msgstr ""
+
+msgid "Vitesse de la lumière dans le milieu d'indice $n$"
+msgstr "Speed of light in the medium of index $n$"
+
+msgid "cm s$^{-1}$"
+msgstr ""
+
+msgid "Propriétés optiques"
+msgstr "Optical properties"
+
+msgid "Définition"
+msgstr "Definition"
+
+msgid "$\\mu_a$"
+msgstr ""
+
+msgid "Coefficient d'absorption (cm$^{-1}$ ou mm$^{-1}$)"
+msgstr "Absorption coefficient (cm$^{-1}$ or mm$^{-1}$)"
+
+msgid "$\\mu_s$"
+msgstr ""
+
+msgid "Coefficient de diffusion"
+msgstr "Scattering coefficient"
+
+msgid "$\\mu_t = \\mu_a + \\mu_s$"
+msgstr ""
+
+msgid "Coefficient d'atténuation totale (extinction)"
+msgstr "Total attenuation (extinction) coefficient"
+
+msgid "$\\varpi = \\mu_s/\\mu_t$"
+msgstr ""
+
+msgid "Albédo de diffusion simple"
+msgstr "Single-scattering albedo"
+
+msgid "$p(\\hat{\\mathbf{n}}',\\hat{\\mathbf{n}})$"
+msgstr ""
+
+msgid "Fonction de phase, normalisée par $\\int_{4\\pi} p\\,d\\Omega'/(4\\pi) = 1$"
+msgstr "Phase function, normalised by $\\int_{4\\pi} p\\,d\\Omega'/(4\\pi) = 1$"
+
+msgid "$g = \\langle\\cos\\theta\\rangle$"
+msgstr ""
+
+msgid "Facteur d'anisotropie"
+msgstr "Anisotropy factor"
+
+msgid "$\\mu_s' = \\mu_s(1-g)$"
+msgstr ""
+
+msgid "Coefficient de diffusion réduit"
+msgstr "Reduced scattering coefficient"
+
+msgid "$\\mu_t' = \\mu_a + \\mu_s'$"
+msgstr ""
+
+msgid "Coefficient d'atténuation réduit"
+msgstr "Reduced attenuation coefficient"
+
+msgid "$\\ell^* = 1/\\mu_t'$"
+msgstr ""
+
+msgid "Libre parcours moyen de transport"
+msgstr "Transport mean free path"
+
+msgid "$\\tau$, $d\\tau = \\mu_t\\,ds$"
+msgstr ""
+
+msgid "Profondeur optique"
+msgstr "Optical depth"
+
+msgid "$q$"
+msgstr ""
+
+msgid "Source externe dans l'ETR (par unité de volume et d'angle solide)"
+msgstr "External source in the RTE (per unit volume and solid angle)"
+
+msgid "$\\mu_t$ (non réduit) et $\\mu_t'$ (réduit) sont deux grandeurs différentes. Les chapitres de diffusion (3 à 9) n'utilisent que $\\mu_t'$, qui fixe la profondeur $z_0 = 1/\\mu_t'$ de la source isotrope équivalente. Les chapitres DOM (10 et 11) utilisent $\\mu_t$, qui définit la profondeur optique."
+msgstr "$\\mu_t$ (not reduced) and $\\mu_t'$ (reduced) are two different quantities. The diffusion chapters (3 to 9) only use $\\mu_t'$, which sets the depth $z_0 = 1/\\mu_t'$ of the equivalent isotropic source. The DOM chapters (10 and 11) use $\\mu_t$, which defines the optical depth."
+
+msgid "Approximation de la diffusion"
+msgstr "Diffusion approximation"
+
+msgid "$D = 1/(3\\mu_t')$"
+msgstr ""
+
+msgid "Coefficient de diffusion (cm)"
+msgstr "Diffusion coefficient (cm)"
+
+msgid "$\\delta = \\sqrt{D/\\mu_a}$"
+msgstr ""
+
+msgid "Longueur de pénétration diffuse ; $\\mu_\\text{eff} = 1/\\delta$"
+msgstr "Diffuse penetration length; $\\mu_\\text{eff} = 1/\\delta$"
+
+msgid "$S$"
+msgstr ""
+
+msgid "Terme source isotrope de l'équation de diffusion"
+msgstr "Isotropic source term of the diffusion equation"
+
+msgid "$z_0 = 1/\\mu_t'$"
+msgstr ""
+
+msgid "Profondeur de la source isotrope équivalente (méthode des dipôles)"
+msgstr "Depth of the equivalent isotropic source (dipole method)"
+
+msgid "$z_b = 2AD$"
+msgstr ""
+
+msgid "Distance extrapolée ; $A$ coefficient de désaccord d'indice"
+msgstr "Extrapolated distance; $A$ index-mismatch coefficient"
+
+msgid "$r_\\pm$, $\\rho_\\pm$"
+msgstr ""
+
+msgid "Distances aux sources réelle et image"
+msgstr "Distances to the real and image sources"
+
+msgid "$\\boldsymbol{\\rho}$, $\\rho$"
+msgstr ""
+
+msgid "Position et distance transverses (coordonnées cylindriques $\\rho, \\phi, z$)"
+msgstr "Transverse position and distance (cylindrical coordinates $\\rho, \\phi, z$)"
+
+msgid "$s_r$, $\\alpha = \\sqrt{s_r^2 + 1/\\delta^2}$"
+msgstr ""
+
+msgid "Fréquence spatiale radiale (transformée de Hankel) et constante d'atténuation associée"
+msgstr "Radial spatial frequency (Hankel transform) and associated attenuation constant"
+
+msgid "$\\omega$"
+msgstr ""
+
+msgid "Pulsation de modulation (domaine fréquentiel) ; les grandeurs modulées portent un tilde"
+msgstr "Modulation angular frequency (frequency domain); modulated quantities carry a tilde"
+
+msgid "Fluorescence"
+msgstr "Fluorescence"
+
+msgid "indices $x$, $m$"
+msgstr "subscripts $x$, $m$"
+
+msgid "Excitation ($\\lambda_x$) et émission ($\\lambda_m$) : $I_x$, $\\Phi_x$, $\\mu_{ax}$, $\\mu_{sx}'$, $D_x$, $\\delta_x$, $z_{0x}$…"
+msgstr "Excitation ($\\lambda_x$) and emission ($\\lambda_m$): $I_x$, $\\Phi_x$, $\\mu_{ax}$, $\\mu_{sx}'$, $D_x$, $\\delta_x$, $z_{0x}$…"
+
+msgid "$\\mu_{af}$"
+msgstr ""
+
+msgid "Coefficient d'absorption du fluorophore à $\\lambda_x$"
+msgstr "Absorption coefficient of the fluorophore at $\\lambda_x$"
+
+msgid "$\\mu_{ax}^\\text{tot} = \\mu_{ax} + \\mu_{af}$"
+msgstr ""
+
+msgid "Absorption totale à l'excitation"
+msgstr "Total absorption at excitation"
+
+msgid "$\\mu_{tx}' = \\mu_{ax}^\\text{tot} + \\mu_{sx}'$, $\\mu_{tm}' = \\mu_{am} + \\mu_{sm}'$"
+msgstr ""
+
+msgid "Coefficients d'atténuation réduits"
+msgstr "Reduced attenuation coefficients"
+
+msgid "$\\eta$, $\\tau_f$"
+msgstr ""
+
+msgid "Rendement quantique et temps de vie de fluorescence"
+msgstr "Quantum yield and fluorescence lifetime"
+
+msgid "$q_m$"
+msgstr ""
+
+msgid "Source de fluorescence dans l'ETR d'émission"
+msgstr "Fluorescence source in the emission RTE"
+
+msgid "Méthode des ordonnées discrètes"
+msgstr "Discrete ordinates method"
+
+msgid "$\\mu = \\cos\\theta$"
+msgstr ""
+
+msgid "Cosinus directeur (**sans indice** ; à distinguer des coefficients $\\mu_a, \\mu_s, \\mu_t$)"
+msgstr "Direction cosine (**no subscript**; not to be confused with the coefficients $\\mu_a, \\mu_s, \\mu_t$)"
+
+msgid "$\\mu_i$, $w_i$"
+msgstr ""
+
+msgid "Nœuds et poids de la quadrature de Gauss-Legendre à $N$ points"
+msgstr "Nodes and weights of the $N$-point Gauss-Legendre quadrature"
+
+msgid "$I_i(\\tau) = I(\\tau,\\mu_i)$"
+msgstr ""
+
+msgid "Luminance dans la direction discrète $i$"
+msgstr "Radiance in the discrete direction $i$"
+
+msgid "$\\mathbf{M}$, $\\mathbf{P}$, $\\mathbf{A}$"
+msgstr ""
+
+msgid "Matrices diagonale des $\\mu_i$, de diffusion, et du système $d\\mathbf{I}/d\\tau = \\mathbf{A}\\,\\mathbf{I}$"
+msgstr "Diagonal matrix of the $\\mu_i$, scattering matrix, and matrix of the system $d\\mathbf{I}/d\\tau = \\mathbf{A}\\,\\mathbf{I}$"
+
+msgid "Fonction source de l'ETR 1D"
+msgstr "Source function of the 1D RTE"

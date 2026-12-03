@@ -45,13 +45,11 @@ Lyon 1. Shared by three M2 tracks: *Conception et optimisation des produits de
 santé*, *Medical device engineering* and *Medical imaging, signals and
 systems*.
 
-.. fr::
-
-   Ce cours est **bilingue** : le texte principal est en anglais, la langue
-   des documents techniques et de la littérature du domaine. Les encadrés
-   rouges comme celui-ci résument ou expliquent en français les points
-   importants. Le public est mixte (santé et ingénierie) : les rappels de
-   physique sont faits au fil des séances.
+The main text is written in English, the language of the technical
+documents and of the literature of the field; a French version is available
+with the language button at the top of the page. The audience is mixed
+(health and engineering): the physics background is recalled along the
+sessions.
 
 Overview
 --------
@@ -154,15 +152,15 @@ Organisation
      - :doc:`cm/10_outlook`
      -
 
-.. fr:: Organisation
+.. admonition:: Organisation
 
-   La fiche officielle prévoit 20 h de CM. Les 8 h de TD et 12 h de TP
-   s'y ajoutent, soit environ 40 h : la fiche de l'UE devra être mise à jour.
-   Le découpage ci-dessus est une proposition à confronter à la maquette du
-   master.
+   The official course description plans 20 h of lectures. The 8 h of
+   tutorials and 12 h of lab sessions come on top of them, about 40 h in
+   total: the course description will have to be updated. The schedule above
+   is a proposal to be checked against the master's programme.
 
-   **Évaluation envisagée** : comptes rendus de TP en contrôle continu et un
-   examen écrit portant sur les CM et les TD.
+   **Planned assessment**: lab reports (continuous assessment) and a written
+   exam on the lectures and tutorials.
 
 Prerequisites
 -------------

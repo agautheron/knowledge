@@ -1,0 +1,188 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Resources"
+msgstr "Ressources"
+
+msgid "Resources selected while building the course (December 2026). The links and the code licences (GPL for MCX and Toast++, MIT for miepython) should be checked again before distribution to the students."
+msgstr "Ressources retenues lors de la construction de l'UE (décembre 2026). Les liens et les licences des codes (GPL pour MCX et Toast++, MIT pour miepython) sont à revérifier avant diffusion aux étudiants."
+
+msgid "Textbooks"
+msgstr "Ouvrages"
+
+msgid "Reference"
+msgstr "Référence"
+
+msgid "Use in the course"
+msgstr "Utilisation dans le cours"
+
+msgid "L. V. Wang, H.-I. Wu, *Biomedical Optics: Principles and Imaging*, Wiley, 2007 (ISBN 978-0-471-74304-0)"
+msgstr ""
+
+msgid "Main textbook: photon transport, Mie, Monte Carlo, diffusion, OCT, diffuse imaging. End-of-chapter problems for the TD."
+msgstr "Manuel principal : transport de photons, Mie, Monte Carlo, diffusion, OCT, imagerie diffuse. Exercices de fin de chapitre pour les TD."
+
+msgid "I. J. Bigio, S. Fantini, *Quantitative Biomedical Optics*, Cambridge, 2016 (ISBN 978-0-521-87656-8)"
+msgstr ""
+
+msgid "Alternative textbook, strong on spectroscopy."
+msgstr "Manuel alternatif, très complet en spectroscopie."
+
+msgid "A. J. Welch, M. J. C. van Gemert (eds.), *Optical-Thermal Response of Laser-Irradiated Tissue*"
+msgstr "A. J. Welch, M. J. C. van Gemert (dir.), *Optical-Thermal Response of Laser-Irradiated Tissue*"
+
+msgid "Reference chapter on Monte Carlo by S. Jacques (`OMLC <https://omlc.org/software/mc/>`__)."
+msgstr "Chapitre de référence sur le Monte Carlo par S. Jacques (`OMLC <https://omlc.org/software/mc/>`__)."
+
+msgid "Articles and data"
+msgstr "Articles et données"
+
+msgid "S. L. Jacques, \"Optical properties of biological tissues: a review\", *Phys. Med. Biol.* 58, R37 (2013), `PubMed <https://pubmed.ncbi.nlm.nih.gov/23666068/>`__; `associated data <https://omlc.org/news/dec14/Jacques_PMB2013/index.html>`__."
+msgstr "S. L. Jacques, « Optical properties of biological tissues: a review », *Phys. Med. Biol.* 58, R37 (2013), `PubMed <https://pubmed.ncbi.nlm.nih.gov/23666068/>`__ ; `données associées <https://omlc.org/news/dec14/Jacques_PMB2013/index.html>`__."
+
+msgid "S. Prahl, tabulated molar extinction coefficients of hemoglobin, `OMLC <https://omlc.org/spectra/hemoglobin/>`__."
+msgstr "S. Prahl, coefficients d'extinction molaire tabulés de l'hémoglobine, `OMLC <https://omlc.org/spectra/hemoglobin/>`__."
+
+msgid "G. M. Hale, M. R. Querry, \"Optical constants of water in the 200-nm to 200-µm wavelength region\", *Appl. Opt.* 12, 555 (1973), `OMLC <https://omlc.org/spectra/water/abs/index.html>`__. The hemoglobin and water spectra used in the figures are in ``biomedical_optics/figures/data/``, transcribed from the ``GetExtinctions.m`` function of Homer3 (BSD licence)."
+msgstr "G. M. Hale, M. R. Querry, « Optical constants of water in the 200-nm to 200-µm wavelength region », *Appl. Opt.* 12, 555 (1973), `OMLC <https://omlc.org/spectra/water/abs/index.html>`__. Les spectres de l'hémoglobine et de l'eau utilisés dans les figures sont dans ``biomedical_optics/figures/data/``, transcrits de la fonction ``GetExtinctions.m`` de Homer3 (licence BSD)."
+
+msgid "Measurement of tissue optical properties in a wide spectral range, *Biomed. Opt. Express* (2023), `PMC9841994 <https://pmc.ncbi.nlm.nih.gov/articles/PMC9841994>`__."
+msgstr ""
+
+msgid "In vivo optical properties and fluence in photodynamic therapy, `PMC3321368 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3321368>`__."
+msgstr ""
+
+msgid "L. Wang, S. L. Jacques, *Monte Carlo Modeling of Light Transport in Multi-layered Tissues in Standard C* (MCML manual), `PDF <https://www.its.caltech.edu/~coil/mcr5/Mcman.pdf>`__."
+msgstr "L. Wang, S. L. Jacques, *Monte Carlo Modeling of Light Transport in Multi-layered Tissues in Standard C* (manuel de MCML), `PDF <https://www.its.caltech.edu/~coil/mcr5/Mcman.pdf>`__."
+
+msgid "Clinical applications of laser speckle contrast imaging: a review, *J. Biomed. Opt.* (2019), `PMC6983474 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6983474>`__."
+msgstr ""
+
+msgid "Fourier optics"
+msgstr "Optique de Fourier"
+
+msgid "Fourier optics: basic concepts, `arXiv:1802.07161 <https://arxiv.org/pdf/1802.07161>`__."
+msgstr ""
+
+msgid "MIT OCW 2.71 *Optics*, lecture on coherence, `PDF <https://www.ocw.mit.edu/courses/2-71-optics-spring-2009/478453f8383413aa710193f750a85ec0_W-7gI87IG1A.pdf>`__."
+msgstr "MIT OCW 2.71 *Optics*, cours sur la cohérence, `PDF <https://www.ocw.mit.edu/courses/2-71-optics-spring-2009/478453f8383413aa710193f750a85ec0_W-7gI87IG1A.pdf>`__."
+
+msgid "Zheng, *Fourier Ptychographic Imaging: A MATLAB tutorial*, chapter 1."
+msgstr "Zheng, *Fourier Ptychographic Imaging: A MATLAB tutorial*, chapitre 1."
+
+msgid "Voelz, *Computational Fourier Optics: a MATLAB tutorial*, SPIE."
+msgstr ""
+
+msgid "Software"
+msgstr "Logiciels"
+
+msgid "Tool"
+msgstr "Outil"
+
+msgid "Content"
+msgstr "Contenu"
+
+msgid "Used in"
+msgstr "Utilisé dans"
+
+msgid "`miepython <https://miepython.readthedocs.io/>`__"
+msgstr ""
+
+msgid "Pure Python Mie solver (efficiencies, anisotropy, phase functions)."
+msgstr "Solveur de Mie en Python pur (efficacités, anisotropie, fonctions de phase)."
+
+msgid "TP1, CM3"
+msgstr ""
+
+msgid "`mc321.c <https://omlc.org/news/dec98/mc321/intro.html>`__, `tiny_mc.c, mcxyz.c <https://omlc.org/software/mc/>`__"
+msgstr ""
+
+msgid "Minimal Monte Carlo codes (Jacques, Prahl)."
+msgstr "Codes de Monte Carlo minimaux (Jacques, Prahl)."
+
+msgid "TP2"
+msgstr ""
+
+msgid "`MCX Cloud <https://mcx.space/cloud>`__"
+msgstr ""
+
+msgid "MCX in a web browser, on cloud GPUs: no installation and no local GPU needed. Inputs are JSON files, outputs JNIfTI files."
+msgstr "MCX dans un navigateur web, sur des GPU dans le cloud : aucune installation ni GPU local nécessaire. Les entrées sont des fichiers JSON, les sorties des fichiers JNIfTI."
+
+msgid "TP3"
+msgstr ""
+
+msgid "`MCX / pmcx <https://github.com/fangq/mcx>`__"
+msgstr ""
+
+msgid "GPU Monte Carlo (local use requires an NVIDIA GPU); Python (pmcx) and MATLAB (MCXLAB) interfaces."
+msgstr "Monte Carlo sur GPU (l'utilisation locale demande un GPU NVIDIA) ; interfaces Python (pmcx) et MATLAB (MCXLAB)."
+
+msgid "TP3 (via MCX Cloud)"
+msgstr "TP3 (via MCX Cloud)"
+
+msgid "`MCmatlab <https://gitlab.gbar.dtu.dk/biophotonics/MCmatlab>`__"
+msgstr ""
+
+msgid "3D Monte Carlo solver integrated in MATLAB."
+msgstr "Solveur de Monte Carlo 3D intégré à MATLAB."
+
+msgid "Alternative to MCX"
+msgstr "Alternative à MCX"
+
+msgid "`jdata <https://pypi.org/project/jdata/>`__, `JSONLab <https://neurojson.org/download/jsonlab>`__"
+msgstr ""
+
+msgid "Readers for the JNIfTI files produced by MCX (Python, MATLAB)."
+msgstr "Lecteurs des fichiers JNIfTI produits par MCX (Python, MATLAB)."
+
+msgid "`Toast++ <https://sourceforge.net/projects/toastpp/>`__"
+msgstr ""
+
+msgid "Finite-element diffuse optical tomography."
+msgstr "Tomographie optique diffuse par éléments finis."
+
+msgid "CM7"
+msgstr ""
+
+msgid "`Homer3 <https://github.com/BUNPC/Homer3>`__"
+msgstr ""
+
+msgid "fNIRS data analysis (MATLAB)."
+msgstr "Analyse de données de fNIRS (MATLAB)."
+
+msgid "`PyLSCI <https://github.com/pkeilbach/pylsci>`__"
+msgstr ""
+
+msgid "Laser speckle contrast imaging in Python."
+msgstr "Imagerie de contraste de speckle laser en Python."
+
+msgid "TP4"
+msgstr ""
+
+msgid "`softOCT <https://arxiv.org/pdf/2501.04522>`__"
+msgstr ""
+
+msgid "OCT tutorial and Python package."
+msgstr "Tutoriel et module Python d'OCT."
+
+msgid "Comparable courses"
+msgstr "Cours comparables"
+
+msgid "Université de Strasbourg, *Optique biomédicale* (Master Photonique)."
+msgstr ""
+
+msgid "Université de Lorraine, UE 833 *Imageries biophotoniques et interactions lumière-tissus* and UE 835 *Lumière sur le vivant*."
+msgstr "Université de Lorraine, UE 833 *Imageries biophotoniques et interactions lumière-tissus* et UE 835 *Lumière sur le vivant*."
+
+msgid "EPFL BIOENG-445 *Biomedical optics*."
+msgstr ""
+
+msgid "Boston University BE/EC 555, Caltech MedE/EE/BE 168, UBC PHYS 543, Vanderbilt BME 4100."
+msgstr ""

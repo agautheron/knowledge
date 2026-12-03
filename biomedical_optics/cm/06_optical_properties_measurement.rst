@@ -6,11 +6,13 @@ CM6 · Measuring optical properties
    **Status: outline.** The detailed content of this session has not been
    written yet. The outline below is the plan to follow.
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Connaître les méthodes de mesure des propriétés optiques ex vivo et in vivo.
-   - Comprendre le principe de la réflectance diffuse résolue spatialement, temporellement et en fréquence.
-   - Savoir fabriquer et utiliser des fantômes optiques.
+   - Know the methods for measuring optical properties ex vivo and in vivo.
+   - Understand the principle of spatially, time- and frequency-resolved
+     diffuse reflectance.
+   - Make and use optical phantoms.
 
 Planned outline
 ---------------

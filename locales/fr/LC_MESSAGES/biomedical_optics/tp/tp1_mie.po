@@ -1,0 +1,65 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TP1 · Mie scattering and optical properties of a suspension (2 h)"
+msgstr "TP1 · Diffusion de Mie et propriétés optiques d'une suspension (2 h)"
+
+msgid "**Status: outline.** The detailed content of this session has not been written yet. The outline below is the plan to follow."
+msgstr "**Statut : plan.** Le contenu détaillé de cette séance n'est pas encore rédigé. Le plan ci-dessous est celui à suivre."
+
+msgid "Learning objectives"
+msgstr "Objectifs de la séance"
+
+msgid "Use the miepython module to compute efficiencies, anisotropy and the phase function."
+msgstr "Utiliser le module miepython pour calculer efficacités, anisotropie et fonction de phase."
+
+msgid "Compute the optical properties of a suspension of microspheres (phantom)."
+msgstr "Calculer les propriétés optiques d'une suspension de microsphères (fantôme)."
+
+msgid "Compare the Mie phase function with the Henyey-Greenstein one."
+msgstr "Comparer la fonction de phase de Mie à celle de Henyey-Greenstein."
+
+msgid "Planned outline"
+msgstr "Plan prévu"
+
+msgid "**Getting started**"
+msgstr "**Prise en main**"
+
+msgid "Install miepython; compute :math:`Q_\\text{sca}` and :math:`g` for a polystyrene sphere in water."
+msgstr "Installer miepython ; calculer :math:`Q_\\text{sca}` et :math:`g` pour une sphère de polystyrène dans l'eau."
+
+msgid "**Size dependence**"
+msgstr "**Dépendance en taille**"
+
+msgid "Reproduce the figure of CM3 (efficiency and anisotropy versus diameter); identify the Rayleigh and Mie regimes."
+msgstr "Reproduire la figure du CM3 (efficacité et anisotropie en fonction du diamètre) ; identifier les régimes de Rayleigh et de Mie."
+
+msgid "**Phase function**"
+msgstr "**Fonction de phase**"
+
+msgid "Compute and plot the Mie phase function; fit an HG function with the same :math:`g` and discuss the differences (backscattering)."
+msgstr "Calculer et tracer la fonction de phase de Mie ; ajuster une fonction HG de même :math:`g` et discuter les différences (rétrodiffusion)."
+
+msgid "**Phantom design**"
+msgstr "**Conception d'un fantôme**"
+
+msgid "Compute the volume fraction of 1 µm microspheres needed to obtain :math:`\\mu_s' = 10\\ \\text{cm}^{-1}` at 800 nm; spectral dependence of :math:`\\mu_s'`."
+msgstr "Calculer la fraction volumique de microsphères de 1 µm nécessaire pour obtenir :math:`\\mu_s' = 10\\ \\text{cm}^{-1}` à 800 nm ; dépendance spectrale de :math:`\\mu_s'`."
+
+msgid "The lab can be done in Python or in MATLAB, as you prefer. The solutions will be provided in both languages (tabs)."
+msgstr "Le TP se fait en Python ou en MATLAB, au choix. Les corrigés seront fournis dans les deux langages (onglets)."
+
+msgid "Resources"
+msgstr "Ressources"
+
+msgid "miepython documentation."
+msgstr "Documentation de miepython."
+
+msgid "CM3 :doc:`../cm/03_scattering`; figure scripts in ``biomedical_optics/figures/cm03_figures.py``."
+msgstr "CM3 :doc:`../cm/03_scattering` ; scripts des figures dans ``biomedical_optics/figures/cm03_figures.py``."

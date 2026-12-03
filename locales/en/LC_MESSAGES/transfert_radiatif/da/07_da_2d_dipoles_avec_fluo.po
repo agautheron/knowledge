@@ -1,0 +1,295 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "7 · DA 2D — Méthode des Dipôles avec Fluorescence"
+msgstr "7 · DA 2D — Dipole Method with Fluorescence"
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "On étend ici la résolution 2D par dipôles (voir :doc:`06_da_2d_dipoles_sans_fluo`) au cas **fluorescent**. La source d'excitation est un faisceau collimaté ponctuel $F_0\\,e^{-\\mu_{tx}' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$. Le terme source d'émission comprend **deux contributions** : les photons diffus $\\Phi_x$ et les photons balistiques $F_0 e^{-\\mu_{tx}'z}$ qui peuvent tous deux exciter les fluorophores."
+msgstr "We extend here the 2D dipole solution (see :doc:`06_da_2d_dipoles_sans_fluo`) to the **fluorescent** case. The excitation source is a collimated point beam $F_0\\,e^{-\\mu_{tx}' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$. The emission source term has **two contributions**: the diffuse photons $\\Phi_x$ and the ballistic photons $F_0 e^{-\\mu_{tx}'z}$, which can both excite the fluorophores."
+
+msgid "Système d'Équations de Diffusion 2D"
+msgstr "System of 2D Diffusion Equations"
+
+msgid "**Excitation :**"
+msgstr "**Excitation:**"
+
+msgid "$$-D_x\\,\\nabla^2\\Phi_x + \\mu_{ax}^\\text{tot}\\,\\Phi_x = F_0\\,\\mu_{sx}'\\,e^{-\\mu_{tx}' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$$"
+msgstr ""
+
+msgid "avec $\\mu_{ax}^\\text{tot} = \\mu_{ax}+\\mu_{af}$, $D_x = 1/[3\\,\\mu_{tx}']$, $\\delta_x = \\sqrt{D_x/\\mu_{ax}^\\text{tot}}$, $z_{0x} = 1/\\mu_{tx}'$."
+msgstr "with $\\mu_{ax}^\\text{tot} = \\mu_{ax}+\\mu_{af}$, $D_x = 1/[3\\,\\mu_{tx}']$, $\\delta_x = \\sqrt{D_x/\\mu_{ax}^\\text{tot}}$, $z_{0x} = 1/\\mu_{tx}'$."
+
+msgid "**Émission (CW) :**"
+msgstr "**Emission (CW):**"
+
+msgid "$$-D_m\\,\\nabla^2\\Phi_m + \\mu_{am}\\,\\Phi_m = \\eta\\,\\mu_{af}\\!\\left[\\Phi_x(\\rho,z) + F_0\\,e^{-\\mu_{tx}' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})\\right]$$"
+msgstr ""
+
+msgid "avec $D_m = 1/[3(\\mu_{am}+\\mu_{sm}')]$, $\\delta_m = \\sqrt{D_m/\\mu_{am}}$."
+msgstr "with $D_m = 1/[3(\\mu_{am}+\\mu_{sm}')]$, $\\delta_m = \\sqrt{D_m/\\mu_{am}}$."
+
+msgid "Le terme source comprend deux contributions :"
+msgstr "The source term has two contributions:"
+
+msgid "$\\eta\\,\\mu_{af}\\,\\Phi_x(\\rho,z)$ — excitation par les photons **diffus**"
+msgstr "$\\eta\\,\\mu_{af}\\,\\Phi_x(\\rho,z)$ — excitation by the **diffuse** photons"
+
+msgid "$\\eta\\,\\mu_{af}\\,F_0\\,e^{-\\mu_{tx}' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$ — excitation par les photons **balistiques**"
+msgstr "$\\eta\\,\\mu_{af}\\,F_0\\,e^{-\\mu_{tx}' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$ — excitation by the **ballistic** photons"
+
+msgid "Résolution — Champ d'Excitation"
+msgstr "Solution — Excitation Field"
+
+msgid "Par l'approximation dipôlaire $\\mu_{tx}'\\,e^{-\\mu_{tx}' z'} \\approx \\delta(z'-z_{0x})$ (voir :doc:`06_da_2d_dipoles_sans_fluo`), la solution est :"
+msgstr "With the dipole approximation $\\mu_{tx}'\\,e^{-\\mu_{tx}' z'} \\approx \\delta(z'-z_{0x})$ (see :doc:`06_da_2d_dipoles_sans_fluo`), the solution is:"
+
+msgid ""
+"\\Phi_x(\\rho,z) = \\frac{F_0\\,\\mu_{sx}'}{4\\pi D_x\\,\\mu_{tx}'}\\left[\n"
+"\\frac{e^{-\\rho_{x+}/\\delta_x}}{\\rho_{x+}} - \\frac{e^{-\\rho_{x-}/\\delta_x}}{\\rho_{x-}}\n"
+"\\right]"
+msgstr ""
+
+msgid "avec $\\rho_{x+} = \\sqrt{\\rho^2+(z-z_{0x})^2}$ et $\\rho_{x-} = \\sqrt{\\rho^2+(z+z_{0x}+2z_{bx})^2}$."
+msgstr "with $\\rho_{x+} = \\sqrt{\\rho^2+(z-z_{0x})^2}$ and $\\rho_{x-} = \\sqrt{\\rho^2+(z+z_{0x}+2z_{bx})^2}$."
+
+msgid "Résolution — Champ d'Émission"
+msgstr "Solution — Emission Field"
+
+msgid "Par linéarité, on décompose $\\Phi_m = \\Phi_m^\\text{balist} + \\Phi_m^\\text{diff}$."
+msgstr "By linearity, we decompose $\\Phi_m = \\Phi_m^\\text{balist} + \\Phi_m^\\text{diff}$."
+
+msgid "**Contribution balistique** $\\Phi_m^\\text{balist}$"
+msgstr "**Ballistic contribution** $\\Phi_m^\\text{balist}$"
+
+msgid "Le terme source $\\eta\\,\\mu_{af}\\,F_0\\,e^{-\\mu_{tx}' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$ est une source axiale exponentielle. Par l'approximation dipôlaire en $z_{0x}$, propagée dans le milieu d'émission ($\\delta_m$, $z_{bm}$) :"
+msgstr "The source term $\\eta\\,\\mu_{af}\\,F_0\\,e^{-\\mu_{tx}' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$ is an exponential axial source. With the dipole approximation at $z_{0x}$, propagated in the emission medium ($\\delta_m$, $z_{bm}$):"
+
+msgid ""
+"\\Phi_m^\\text{balist}(\\rho,z) = \\frac{\\eta\\,\\mu_{af}\\,F_0}{4\\pi D_m\\,\\mu_{tx}'}\\left[\n"
+"\\frac{e^{-\\rho_{m+}/\\delta_m}}{\\rho_{m+}} - \\frac{e^{-\\rho_{m-}/\\delta_m}}{\\rho_{m-}}\n"
+"\\right]"
+msgstr ""
+
+msgid "avec $\\rho_{m+} = \\sqrt{\\rho^2+(z-z_{0x})^2}$ et $\\rho_{m-} = \\sqrt{\\rho^2+(z+z_{0x}+2z_{bm})^2}$."
+msgstr "with $\\rho_{m+} = \\sqrt{\\rho^2+(z-z_{0x})^2}$ and $\\rho_{m-} = \\sqrt{\\rho^2+(z+z_{0x}+2z_{bm})^2}$."
+
+msgid "$\\Phi_m^\\text{balist}$ et $\\Phi_x$ ont la même source géométrique ($z_{0x}$), mais se propagent avec les propriétés optiques du milieu d'**émission** ($\\delta_m$, $z_{bm}$) et non d'excitation."
+msgstr "$\\Phi_m^\\text{balist}$ and $\\Phi_x$ have the same geometric source ($z_{0x}$), but propagate with the optical properties of the **emission** medium ($\\delta_m$, $z_{bm}$), not those of the excitation."
+
+msgid "**Contribution diffuse** $\\Phi_m^\\text{diff}$"
+msgstr "**Diffuse contribution** $\\Phi_m^\\text{diff}$"
+
+msgid "L'émission de fluorescence étant **isotrope**, chaque point source $(\\rho',z')$ rayonne de façon égale dans toutes les directions : le terme source de l'équation d'émission est un **scalaire** sans dépendance angulaire. Combiné à la symétrie cylindrique de la géométrie, cela permet d'écrire directement la Green en coordonnées cylindriques $(\\rho,z)$."
+msgstr "Since fluorescence emission is **isotropic**, each source point $(\\rho',z')$ radiates equally in all directions: the source term of the emission equation is a **scalar** without angular dependence. Combined with the cylindrical symmetry of the geometry, this makes it possible to write the Green's function directly in cylindrical coordinates $(\\rho,z)$."
+
+msgid "Fonction de Green cylindrique $\\mathcal{G}_m$"
+msgstr "Cylindrical Green's function $\\mathcal{G}_m$"
+
+msgid "La Green cylindrique $\\mathcal{G}_m(\\rho,z;\\rho',z')$ est la solution de l'équation de diffusion azimutalement symétrique avec source annulaire unitaire en $(\\rho',z')$ :"
+msgstr "The cylindrical Green's function $\\mathcal{G}_m(\\rho,z;\\rho',z')$ is the solution of the azimuthally symmetric diffusion equation with a unit ring source at $(\\rho',z')$:"
+
+msgid ""
+"-D_m\\left[\\frac{1}{\\rho}\\frac{\\partial}{\\partial\\rho}\n"
+"\\left(\\rho\\frac{\\partial\\mathcal{G}_m}{\\partial\\rho}\\right)\n"
+"+\\frac{\\partial^2\\mathcal{G}_m}{\\partial z^2}\\right]\n"
+"+\\mu_{am}\\,\\mathcal{G}_m\n"
+"= \\frac{\\delta(\\rho-\\rho')\\,\\delta(z-z')}{\\rho'}"
+msgstr ""
+
+msgid "avec la condition aux limites extrapolée $\\mathcal{G}_m(\\rho,-z_{bm};\\rho',z')=0$."
+msgstr "with the extrapolated boundary condition $\\mathcal{G}_m(\\rho,-z_{bm};\\rho',z')=0$."
+
+msgid "Le facteur $1/\\rho'$ au membre de droite provient de la forme de la mesure en coordonnées cylindriques : une source annulaire de puissance unitaire en $(\\rho',z')$ s'écrit $\\delta(\\rho-\\rho')\\delta(z-z')/(2\\pi\\rho')$ intégrée sur $2\\pi$ en $\\phi$."
+msgstr "The factor $1/\\rho'$ on the right-hand side comes from the form of the measure in cylindrical coordinates: a ring source of unit power at $(\\rho',z')$ reads $\\delta(\\rho-\\rho')\\delta(z-z')/(2\\pi\\rho')$ integrated over $2\\pi$ in $\\phi$."
+
+msgid "Par la transformée de Hankel d'ordre 0 en $\\rho$ (qui diagonalise l'opérateur $\\frac{1}{\\rho}\\partial_\\rho(\\rho\\partial_\\rho)$), $\\mathcal{G}_m$ admet la représentation :"
+msgstr "With the zero-order Hankel transform in $\\rho$ (which diagonalises the operator $\\frac{1}{\\rho}\\partial_\\rho(\\rho\\partial_\\rho)$), $\\mathcal{G}_m$ has the representation:"
+
+msgid ""
+"\\mathcal{G}_m(\\rho,z;\\rho',z')\n"
+"= \\int_0^\\infty \\tilde{G}_m(s_r,z;z')\\,\n"
+"  J_0(s_r\\rho)\\,J_0(s_r\\rho')\\,s_r\\,ds_r"
+msgstr ""
+
+msgid "$$\\tilde{G}_m(s_r,z;z') = \\frac{e^{-\\alpha_m\\lvert z-z'\\rvert}-e^{-\\alpha_m(z+z'+2z_{bm})}}{2\\alpha_m D_m}, \\qquad \\alpha_m = \\sqrt{s_r^2+\\frac{1}{\\delta_m^2}}$$"
+msgstr ""
+
+msgid "Intégrale de convolution cylindrique"
+msgstr "Cylindrical convolution integral"
+
+msgid "La solution s'écrit alors comme une convolution dans le demi-plan $(\\rho,z)$ :"
+msgstr "The solution is then written as a convolution in the half-plane $(\\rho,z)$:"
+
+msgid ""
+"\\Phi_m^\\text{diff}(\\rho,z) = \\eta\\,\\mu_{af}\n"
+"\\int_0^\\infty\\!\\!\\int_0^\\infty\n"
+"\\mathcal{G}_m(\\rho,z;\\rho',z')\\,\\Phi_x(\\rho',z')\\,\\rho'\\,d\\rho'\\,dz'"
+msgstr ""
+
+msgid "Solution"
+msgstr ""
+
+msgid "En substituant la représentation de Hankel de $\\mathcal{G}_m$ et en intervertissant les intégrations (Fubini) :"
+msgstr "Substituting the Hankel representation of $\\mathcal{G}_m$ and swapping the integrations (Fubini):"
+
+msgid "$$\\Phi_m^\\text{diff}(\\rho,z) = \\eta\\,\\mu_{af} \\int_0^\\infty \\left[ \\int_0^\\infty \\tilde{G}_m(s_r,z;z') \\underbrace{\\int_0^\\infty \\Phi_x(\\rho',z')\\,J_0(s_r\\rho')\\,\\rho'\\,d\\rho'}_{=\\;\\tilde{\\Phi}_x(s_r,z')} dz'\\right] J_0(s_r\\rho)\\,s_r\\,ds_r$$"
+msgstr ""
+
+msgid "On reconnaît la transformée de Hankel inverse de $\\tilde{\\Phi}_m^\\text{diff}$."
+msgstr "This is the inverse Hankel transform of $\\tilde{\\Phi}_m^\\text{diff}$."
+
+msgid "**Résultat dans l'espace de Fourier–Hankel :**"
+msgstr "**Result in Fourier–Hankel space:**"
+
+msgid ""
+"\\boxed{\n"
+"\\tilde{\\Phi}_m^\\text{diff}(s_r,z)\n"
+"= \\frac{\\eta\\,\\mu_{af}}{D_m}\\int_0^\\infty\n"
+"  \\tilde{G}_m(s_r,z;z')\\,\\tilde{\\Phi}_x(s_r,z')\\,dz'\n"
+"}"
+msgstr ""
+
+msgid "$\\tilde{\\Phi}_x(s_r,z')$ est la transformée de Hankel de $\\Phi_x(\\cdot,z')$, donnée par :doc:`08_da_2d_kienle_sans_fluo`. Cette intégrale 1D en $z'$ est calculée **analytiquement** dans la méthode de Kienle (:doc:`09_da_2d_kienle_avec_fluo`). Le retour en espace réel s'effectue par transformée de Hankel inverse :"
+msgstr "$\\tilde{\\Phi}_x(s_r,z')$ is the Hankel transform of $\\Phi_x(\\cdot,z')$, given by :doc:`08_da_2d_kienle_sans_fluo`. This 1D integral in $z'$ is computed **analytically** in the Kienle method (:doc:`09_da_2d_kienle_avec_fluo`). The return to real space is done by inverse Hankel transform:"
+
+msgid "$$\\Phi_m^\\text{diff}(\\rho,z) = \\int_0^\\infty \\tilde{\\Phi}_m^\\text{diff}(s_r,z)\\,J_0(s_r\\rho)\\,s_r\\,ds_r$$"
+msgstr ""
+
+msgid "Solution Totale"
+msgstr "Total Solution"
+
+msgid "\\boxed{\\Phi_m(\\rho,z) = \\Phi_m^\\text{balist}(\\rho,z) + \\Phi_m^\\text{diff}(\\rho,z)}"
+msgstr ""
+
+msgid "Réflectance de Fluorescence en $z = 0$"
+msgstr "Fluorescence Reflectance at $z = 0$"
+
+msgid "La réflectance (flux sortant en $-z$) est :"
+msgstr "The reflectance (outgoing flux along $-z$) is:"
+
+msgid "$$R_m(\\rho) = D_m\\,\\frac{\\partial\\Phi_m}{\\partial z}\\bigg|_{z=0} = R_m^\\text{balist}(\\rho) + R_m^\\text{diff}(\\rho)$$"
+msgstr ""
+
+msgid "car $\\partial_z\\Phi_m|_{z=0} > 0$ (la fluence croît de la surface vers la source)."
+msgstr "since $\\partial_z\\Phi_m|_{z=0} > 0$ (the fluence increases from the surface towards the source)."
+
+msgid "Noyau de réflectance cylindrique $\\mathcal{K}_m$"
+msgstr "Cylindrical reflectance kernel $\\mathcal{K}_m$"
+
+msgid "En passant la dérivée sous l'intégrale de convolution :"
+msgstr "Moving the derivative inside the convolution integral:"
+
+msgid "$$R_m^\\text{diff}(\\rho) = \\eta\\,\\mu_{af} \\int_0^\\infty\\!\\!\\int_0^\\infty \\underbrace{D_m\\frac{\\partial\\mathcal{G}_m}{\\partial z}\\bigg|_{z=0}}_{\\mathcal{K}_m(\\rho\\,;\\rho',z')} \\Phi_x(\\rho',z')\\,\\rho'\\,d\\rho'\\,dz'$$"
+msgstr ""
+
+msgid "Le noyau $\\mathcal{K}_m$ est la dérivée en $z=0$ de la Green cylindrique. En dérivant terme à terme l'intégrale azimutale de $\\mathcal{G}_m$, avec"
+msgstr "The kernel $\\mathcal{K}_m$ is the derivative at $z=0$ of the cylindrical Green's function. Differentiating the azimuthal integral of $\\mathcal{G}_m$ term by term, with"
+
+msgid ""
+"\\frac{\\partial R_+}{\\partial z}\\bigg|_{z=0}\n"
+"= \\frac{z - z'}{R_+}\\bigg|_{z=0} = \\frac{-z'}{R_+}, \\qquad\n"
+"\\frac{\\partial R_-}{\\partial z}\\bigg|_{z=0}\n"
+"= \\frac{z + z' + 2z_{bm}}{R_-}\\bigg|_{z=0} = \\frac{z'+2z_{bm}}{R_-}"
+msgstr ""
+
+msgid "et $\\dfrac{\\partial}{\\partial z}\\dfrac{e^{-R/\\delta}}{R} = \\dfrac{\\partial R}{\\partial z}\\left(-\\dfrac{1}{\\delta R}-\\dfrac{1}{R^2}\\right)e^{-R/\\delta}$, on obtient :"
+msgstr "and $\\dfrac{\\partial}{\\partial z}\\dfrac{e^{-R/\\delta}}{R} = \\dfrac{\\partial R}{\\partial z}\\left(-\\dfrac{1}{\\delta R}-\\dfrac{1}{R^2}\\right)e^{-R/\\delta}$, we obtain:"
+
+msgid ""
+"\\mathcal{K}_m(\\rho\\,;\\rho',z')\n"
+"= \\frac{1}{4\\pi}\\int_0^{2\\pi}\n"
+"\\left[\n"
+"  \\frac{z'\\left(1+R_+/\\delta_m\\right)}{R_+^3}\\,e^{-R_+/\\delta_m}\n"
+"+ \\frac{(z'+2z_{bm})\\left(1+R_-/\\delta_m\\right)}{R_-^3}\\,e^{-R_-/\\delta_m}\n"
+"\\right]d\\phi'"
+msgstr ""
+
+msgid "avec les distances source–observation en $z=0$ :"
+msgstr "with the source–observation distances at $z=0$:"
+
+msgid "$$R_+ = \\sqrt{\\rho^2+\\rho'^2-2\\rho\\rho'\\cos\\phi'+z'^2}$$ $$R_- = \\sqrt{\\rho^2+\\rho'^2-2\\rho\\rho'\\cos\\phi'+(z'+2z_{bm})^2}$$"
+msgstr ""
+
+msgid "L'intégrale azimutale sur $\\phi'$ ne se simplifie pas en général (intégrales elliptiques pour $\\rho'\\neq 0$) ; elle est évaluée numériquement."
+msgstr "The azimuthal integral over $\\phi'$ does not simplify in general (elliptic integrals for $\\rho'\\neq 0$); it is evaluated numerically."
+
+msgid "Pour $\\rho'=0$ (source sur l'axe), $R_\\pm$ est indépendant de $\\phi'$ et l'intégrale donne $2\\pi$, ce qui redonne exactement le noyau de $R_m^\\text{balist}$ ci-dessous."
+msgstr "For $\\rho'=0$ (source on the axis), $R_\\pm$ is independent of $\\phi'$ and the integral gives $2\\pi$, which gives back exactly the kernel of $R_m^\\text{balist}$ below."
+
+msgid "Réflectance balistique"
+msgstr "Ballistic reflectance"
+
+msgid "La source balistique est sur l'axe ($\\rho'=0$, $z'=z_{0x}$), l'intégrale azimutale vaut $2\\pi$ et on applique l'approximation $\\mu_{tx}'\\,e^{-\\mu_{tx}'z'}\\approx\\delta(z'-z_{0x})$ :"
+msgstr "The ballistic source is on the axis ($\\rho'=0$, $z'=z_{0x}$), the azimuthal integral equals $2\\pi$ and we apply the approximation $\\mu_{tx}'\\,e^{-\\mu_{tx}'z'}\\approx\\delta(z'-z_{0x})$:"
+
+msgid ""
+"\\boxed{R_m^\\text{balist}(\\rho)\n"
+"= \\frac{\\eta\\,\\mu_{af}\\,F_0}{4\\pi\\,\\mu_{tx}'}\n"
+"\\left[\n"
+"  \\frac{z_{0x}\\left(1+\\rho_{m+}/\\delta_m\\right)}{\\rho_{m+}^3}\\,e^{-\\rho_{m+}/\\delta_m}\n"
+"+ \\frac{(z_{0x}+2z_{bm})\\left(1+\\rho_{m-}/\\delta_m\\right)}{\\rho_{m-}^3}\\,e^{-\\rho_{m-}/\\delta_m}\n"
+"\\right]}"
+msgstr ""
+
+msgid "avec $\\rho_{m+} = \\sqrt{\\rho^2+z_{0x}^2}$, $\\rho_{m-} = \\sqrt{\\rho^2+(z_{0x}+2z_{bm})^2}$."
+msgstr "with $\\rho_{m+} = \\sqrt{\\rho^2+z_{0x}^2}$, $\\rho_{m-} = \\sqrt{\\rho^2+(z_{0x}+2z_{bm})^2}$."
+
+msgid "Réflectance diffuse"
+msgstr "Diffuse reflectance"
+
+msgid "La réflectance diffuse complète est une **double intégrale en espace réel** :"
+msgstr "The complete diffuse reflectance is a **double integral in real space**:"
+
+msgid ""
+"\\boxed{\n"
+"R_m^\\text{diff}(\\rho)\n"
+"= \\frac{\\eta\\,\\mu_{af}}{4\\pi}\n"
+"\\int_0^\\infty\\!\\!\\int_0^\\infty\n"
+"\\Phi_x(\\rho',z')\n"
+"\\int_0^{2\\pi}\\!\\!\n"
+"\\left[\n"
+"  \\frac{z'(1+R_+/\\delta_m)}{R_+^3}e^{-R_+/\\delta_m}\n"
+"+ \\frac{(z'+2z_{bm})(1+R_-/\\delta_m)}{R_-^3}e^{-R_-/\\delta_m}\n"
+"\\right]\n"
+"d\\phi'\\;\\rho'\\,d\\rho'\\,dz'\n"
+"}"
+msgstr ""
+
+msgid "$\\Phi_x(\\rho',z')$ est donné par :eq:`phi_x`. La réflectance totale est :"
+msgstr "$\\Phi_x(\\rho',z')$ is given by :eq:`phi_x`. The total reflectance is:"
+
+msgid "R_m(\\rho) = R_m^\\text{balist}(\\rho) + R_m^\\text{diff}(\\rho)"
+msgstr ""
+
+msgid "C'est la grandeur inversée en FDOT pour reconstruire $\\mu_{af}(\\rho',z')$."
+msgstr "This is the quantity inverted in FDOT to reconstruct $\\mu_{af}(\\rho',z')$."
+
+msgid "Extension Temporelle"
+msgstr "Time Domain Extension"
+
+msgid "En régime temporel, l'équation d'émission devient :"
+msgstr "In the time domain, the emission equation becomes:"
+
+msgid "$$\\frac{1}{c}\\partial_t\\Phi_m - D_m\\nabla^2\\Phi_m + \\mu_{am}\\Phi_m = \\frac{\\eta\\,\\mu_{af}}{\\tau_f}\\int_{-\\infty}^{t}e^{-(t-t')/\\tau_f} \\!\\left[\\Phi_x(\\rho,z,t') + F_0\\,e^{-\\mu_{tx}' z}\\,\\delta(t')\\,\\delta^{(2)}(\\boldsymbol{\\rho})\\right]dt'$$"
+msgstr ""
+
+msgid "En domaine de Laplace ($s = j\\omega$), le terme source devient $\\frac{\\eta\\,\\mu_{af}}{1+s\\tau_f}\\!\\left[\\tilde\\Phi_x + F_0\\,e^{-\\mu_{tx}'z}\\,\\delta^{(2)}\\right]$, et l'on remplace $\\mu_a \\leftarrow \\mu_a + s/c$ dans chaque équation."
+msgstr "In the Laplace domain ($s = j\\omega$), the source term becomes $\\frac{\\eta\\,\\mu_{af}}{1+s\\tau_f}\\!\\left[\\tilde\\Phi_x + F_0\\,e^{-\\mu_{tx}'z}\\,\\delta^{(2)}\\right]$, and $\\mu_a \\leftarrow \\mu_a + s/c$ is substituted in each equation."
+
+msgid ":doc:`05_da_1d_dipoles_avec_fluo` — cas 1D fluorescent plus simple."
+msgstr ":doc:`05_da_1d_dipoles_avec_fluo` — simpler 1D fluorescent case."
+
+msgid ":doc:`06_da_2d_dipoles_sans_fluo` — cas 2D sans fluorescence."
+msgstr ":doc:`06_da_2d_dipoles_sans_fluo` — 2D case without fluorescence."
+
+msgid ":doc:`09_da_2d_kienle_avec_fluo` — résolution analytique fermée via fréquences spatiales."
+msgstr ":doc:`09_da_2d_kienle_avec_fluo` — closed-form analytical solution with spatial frequencies."

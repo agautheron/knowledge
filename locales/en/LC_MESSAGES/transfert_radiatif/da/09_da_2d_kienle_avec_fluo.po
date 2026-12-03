@@ -1,0 +1,188 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "9 · DA 2D — Méthode de Kienle avec Fluorescence (Fréquences Spatiales)"
+msgstr "9 · DA 2D — Kienle Method with Fluorescence (Spatial Frequencies)"
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "On étend ici la méthode de Kienle (voir :doc:`08_da_2d_kienle_sans_fluo`) au cas **fluorescent**. La source d'excitation est un faisceau pencil beam $F_0\\,e^{-\\mu_{tx}' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$. Le terme source d'émission inclut les deux contributions : photons diffus $\\Phi_x$ et photons balistiques $F_0 e^{-\\mu_{tx}'z}$. La transformée de Fourier 2D transverse donne deux EDO 1D couplées résolues séquentiellement."
+msgstr "We extend here the Kienle method (see :doc:`08_da_2d_kienle_sans_fluo`) to the **fluorescent** case. The excitation source is a pencil beam $F_0\\,e^{-\\mu_{tx}' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})$. The emission source term includes both contributions: diffuse photons $\\Phi_x$ and ballistic photons $F_0 e^{-\\mu_{tx}'z}$. The transverse 2D Fourier transform gives two coupled 1D ODEs solved sequentially."
+
+msgid "Système d'EDO Couplées dans l'Espace de Fourier"
+msgstr "System of Coupled ODEs in Fourier Space"
+
+msgid "Après transformation de Fourier 2D transverse :"
+msgstr "After the transverse 2D Fourier transform:"
+
+msgid "**Excitation :**"
+msgstr "**Excitation:**"
+
+msgid "$$\\frac{d^2\\tilde\\Phi_x}{dz^2} - \\alpha_x^2\\,\\tilde\\Phi_x = -\\frac{F_0\\,\\mu_{sx}'}{D_x}\\,e^{-\\mu_{tx}' z}$$"
+msgstr ""
+
+msgid "$$\\alpha_x = \\sqrt{s_r^2 + \\frac{\\mu_{ax}^\\text{tot}}{D_x}}, \\quad z_{0x} = \\frac{1}{\\mu_{tx}'}, \\quad \\delta_x = \\sqrt{\\frac{D_x}{\\mu_{ax}^\\text{tot}}}$$"
+msgstr ""
+
+msgid "**Émission :**"
+msgstr "**Emission:**"
+
+msgid "La transformée de Fourier du terme source d'émission $\\eta\\,\\mu_{af}\\!\\left[\\Phi_x(\\mathbf{r}) + F_0\\,e^{-\\mu_{tx}' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})\\right]$ donne, en espace de Fourier ($\\tilde\\delta^{(2)} = 1$) :"
+msgstr "The Fourier transform of the emission source term $\\eta\\,\\mu_{af}\\!\\left[\\Phi_x(\\mathbf{r}) + F_0\\,e^{-\\mu_{tx}' z}\\,\\delta^{(2)}(\\boldsymbol{\\rho})\\right]$ gives, in Fourier space ($\\tilde\\delta^{(2)} = 1$):"
+
+msgid "$$\\frac{d^2\\tilde\\Phi_m}{dz^2} - \\alpha_m^2\\,\\tilde\\Phi_m = -\\frac{\\eta\\,\\mu_{af}}{D_m}\\!\\left[\\tilde\\Phi_x(s_r,z) + F_0\\,e^{-\\mu_{tx}' z}\\right]$$"
+msgstr ""
+
+msgid "$$\\alpha_m = \\sqrt{s_r^2 + \\frac{\\mu_{am}}{D_m}}, \\quad \\delta_m = \\sqrt{\\frac{D_m}{\\mu_{am}}}$$"
+msgstr ""
+
+msgid "Le membre de droite est donc la somme de **trois termes exponentiels** en $z$ : deux issus de $\\tilde\\Phi_x$ (terme balistique amorti + terme diffus image) et un terme balistique direct $F_0\\,e^{-\\mu_{tx}'z}$."
+msgstr "The right-hand side is therefore the sum of **three exponential terms** in $z$: two coming from $\\tilde\\Phi_x$ (damped ballistic term + diffuse image term) and a direct ballistic term $F_0\\,e^{-\\mu_{tx}'z}$."
+
+msgid "Résolution — Champ d'Excitation"
+msgstr "Solution — Excitation Field"
+
+msgid "La solution complète de l'EDO d'excitation est (voir :doc:`08_da_2d_kienle_sans_fluo`) :"
+msgstr "The complete solution of the excitation ODE is (see :doc:`08_da_2d_kienle_sans_fluo`):"
+
+msgid "$$\\tilde\\Phi_x(s_r,z) = \\frac{F_0\\,\\mu_{sx}'}{D_x(\\alpha_x^2-\\mu_{tx}'^2)} \\left[e^{-\\mu_{tx}' z} - e^{\\mu_{tx}' z_{bx}-\\alpha_x(z+z_{bx})}\\right]$$"
+msgstr ""
+
+msgid "Résolution — Champ d'Émission"
+msgstr "Solution — Emission Field"
+
+msgid "Le membre de droite de l'EDO d'émission est :"
+msgstr "The right-hand side of the emission ODE is:"
+
+msgid "$$f_m(z) = -\\frac{\\eta\\,\\mu_{af}}{D_m}\\!\\left[\\tilde\\Phi_x(s_r,z) + F_0\\,e^{-\\mu_{tx}'z}\\right]$$"
+msgstr ""
+
+msgid "En substituant $\\tilde\\Phi_x$ :"
+msgstr "Substituting $\\tilde\\Phi_x$:"
+
+msgid "$$f_m(z) = -\\frac{\\eta\\,\\mu_{af}\\,F_0}{D_m}\\left[ \\underbrace{\\left(\\frac{\\mu_{sx}'}{D_x(\\alpha_x^2-\\mu_{tx}'^2)} + 1\\right)}_{\\displaystyle\\equiv\\,K_0}\\,e^{-\\mu_{tx}' z} - \\frac{\\mu_{sx}'}{D_x(\\alpha_x^2-\\mu_{tx}'^2)}\\,e^{\\mu_{tx}' z_{bx}-\\alpha_x(z+z_{bx})} \\right]$$"
+msgstr ""
+
+msgid "On a donc deux types de termes sources à traiter :"
+msgstr "There are therefore two types of source terms to deal with:"
+
+msgid "**Type A** : $C_A\\,e^{-\\mu_{tx}' z}$ — solution particulière ($\\alpha_m \\neq \\mu_{tx}'$) :"
+msgstr "**Type A**: $C_A\\,e^{-\\mu_{tx}' z}$ — particular solution ($\\alpha_m \\neq \\mu_{tx}'$):"
+
+msgid "$$\\tilde\\Phi_{m,A}^\\text{part}(z) = \\frac{C_A}{\\alpha_m^2-\\mu_{tx}'^2}\\,e^{-\\mu_{tx}' z}$$"
+msgstr ""
+
+msgid "avec $C_A = \\frac{\\eta\\,\\mu_{af}\\,F_0}{D_m}\\,K_0 = \\frac{\\eta\\,\\mu_{af}\\,F_0}{D_m}\\!\\left(\\frac{\\mu_{sx}'}{D_x(\\alpha_x^2-\\mu_{tx}'^2)}+1\\right)$."
+msgstr "with $C_A = \\frac{\\eta\\,\\mu_{af}\\,F_0}{D_m}\\,K_0 = \\frac{\\eta\\,\\mu_{af}\\,F_0}{D_m}\\!\\left(\\frac{\\mu_{sx}'}{D_x(\\alpha_x^2-\\mu_{tx}'^2)}+1\\right)$."
+
+msgid "**Type B** : $C_B\\,e^{-\\alpha_x(z+z_{bx})}$ — solution particulière ($\\alpha_m \\neq \\alpha_x$) :"
+msgstr "**Type B**: $C_B\\,e^{-\\alpha_x(z+z_{bx})}$ — particular solution ($\\alpha_m \\neq \\alpha_x$):"
+
+msgid "$$\\tilde\\Phi_{m,B}^\\text{part}(z) = \\frac{C_B}{\\alpha_m^2-\\alpha_x^2}\\,e^{-\\alpha_x(z+z_{bx})}$$"
+msgstr ""
+
+msgid "avec $C_B = -\\frac{\\eta\\,\\mu_{af}\\,F_0\\,\\mu_{sx}'}{D_m D_x(\\alpha_x^2-\\mu_{tx}'^2)}\\,e^{\\mu_{tx}' z_{bx}}$."
+msgstr "with $C_B = -\\frac{\\eta\\,\\mu_{af}\\,F_0\\,\\mu_{sx}'}{D_m D_x(\\alpha_x^2-\\mu_{tx}'^2)}\\,e^{\\mu_{tx}' z_{bx}}$."
+
+msgid "Solution"
+msgstr ""
+
+msgid "Pour le type A, on injecte $P\\,e^{-\\mu_{tx}'z}$ :"
+msgstr "For type A, we insert $P\\,e^{-\\mu_{tx}'z}$:"
+
+msgid "$$P\\mu_{tx}'^2\\,e^{-\\mu_{tx}'z} - \\alpha_m^2 P\\,e^{-\\mu_{tx}'z} = C_A\\,e^{-\\mu_{tx}'z} \\implies P = \\frac{-C_A}{\\alpha_m^2-\\mu_{tx}'^2}$$"
+msgstr ""
+
+msgid "soit $\\tilde\\Phi_{m,A}^\\text{part} = C_A/(\\alpha_m^2-\\mu_{tx}'^2)\\,e^{-\\mu_{tx}'z}$ (avec $C_A$ déjà affecté d'un signe $-$ dans la définition de $f_m$)."
+msgstr "i.e. $\\tilde\\Phi_{m,A}^\\text{part} = C_A/(\\alpha_m^2-\\mu_{tx}'^2)\\,e^{-\\mu_{tx}'z}$ (with $C_A$ already carrying a $-$ sign in the definition of $f_m$)."
+
+msgid "Pour le type B, identique avec $\\alpha_x$ à la place de $\\mu_{tx}'$."
+msgstr "For type B, identical with $\\alpha_x$ instead of $\\mu_{tx}'$."
+
+msgid "Le facteur $K_0 = \\mu_{sx}'/(D_x(\\alpha_x^2-\\mu_{tx}'^2))+1$ regroupe la contribution de $\\tilde\\Phi_x$ **et** celle du terme balistique direct. À $s_r = 0$ et dans l'espace réel ($\\alpha_x = 1/\\delta_x$), on retrouve le préfacteur du cas 1D."
+msgstr "The factor $K_0 = \\mu_{sx}'/(D_x(\\alpha_x^2-\\mu_{tx}'^2))+1$ gathers the contribution of $\\tilde\\Phi_x$ **and** that of the direct ballistic term. At $s_r = 0$ and in real space ($\\alpha_x = 1/\\delta_x$), the prefactor of the 1D case is recovered."
+
+msgid "La solution générale ajoute la solution homogène bornée $B_m\\,e^{-\\alpha_m z}$, dont la constante est fixée par $\\tilde\\Phi_m(-z_{bm}) = 0$ :"
+msgstr "The general solution adds the bounded homogeneous solution $B_m\\,e^{-\\alpha_m z}$, whose constant is set by $\\tilde\\Phi_m(-z_{bm}) = 0$:"
+
+msgid "$$\\boxed{ \\tilde\\Phi_m(s_r,z) = \\tilde\\Phi_{m,A}^\\text{part}(z) + \\tilde\\Phi_{m,B}^\\text{part}(z) + B_m\\,e^{-\\alpha_m z} }$$"
+msgstr ""
+
+msgid "$$B_m = -\\left[\\tilde\\Phi_{m,A}^\\text{part}(-z_{bm}) + \\tilde\\Phi_{m,B}^\\text{part}(-z_{bm})\\right]e^{-\\alpha_m z_{bm}}$$"
+msgstr ""
+
+msgid "Réflectances dans l'Espace de Fourier"
+msgstr "Reflectances in Fourier Space"
+
+msgid "**Réflectance d'excitation** :"
+msgstr "**Excitation reflectance**:"
+
+msgid "$$\\tilde R_x(s_r) = -D_x\\,\\frac{d\\tilde\\Phi_x}{dz}\\bigg|_{z=0} = \\frac{F_0\\,\\mu_{sx}'}{D_x(\\alpha_x^2-\\mu_{tx}'^2)}\\!\\left[-\\mu_{tx}' + \\alpha_x\\,e^{\\mu_{tx}'z_{bx}-\\alpha_x z_{bx}}\\right](-D_x)$$"
+msgstr ""
+
+msgid "**Réflectance d'émission** :"
+msgstr "**Emission reflectance**:"
+
+msgid "$$\\tilde R_m(s_r) = -D_m\\,\\frac{d\\tilde\\Phi_m}{dz}\\bigg|_{z=0}$$"
+msgstr ""
+
+msgid "En développant :"
+msgstr "Expanding:"
+
+msgid "$$\\tilde R_m(s_r) = -D_m\\left[ -\\frac{\\mu_{tx}'\\,C_A}{\\alpha_m^2-\\mu_{tx}'^2} - \\frac{\\alpha_x\\,C_B\\,e^{-\\alpha_x z_{bx}}}{\\alpha_m^2-\\alpha_x^2} + B_m(-\\alpha_m) \\right]$$"
+msgstr ""
+
+msgid "Ces deux quantités sont les données directement mesurables en SFDI fluorescente."
+msgstr "These two quantities are the data directly measurable in fluorescence SFDI."
+
+msgid "Retour dans l'Espace Réel"
+msgstr "Back to Real Space"
+
+msgid "Par transformée de Hankel inverse :"
+msgstr "By inverse Hankel transform:"
+
+msgid "$$R_m(\\rho) = \\frac{1}{2\\pi}\\int_0^\\infty \\tilde R_m(s_r)\\,J_0(s_r\\,\\rho)\\,s_r\\,ds_r$$"
+msgstr ""
+
+msgid "Cette intégrale est calculée numériquement (algorithme de Hankel rapide). Elle redonne la même réflectance que la méthode des dipôles 2D (voir :doc:`07_da_2d_dipoles_avec_fluo`)."
+msgstr "This integral is computed numerically (fast Hankel algorithm). It gives back the same reflectance as the 2D dipole method (see :doc:`07_da_2d_dipoles_avec_fluo`)."
+
+msgid "Régime Fréquentiel et Temporel"
+msgstr "Frequency and Time Domains"
+
+msgid "En régime fréquentiel ($\\omega$), on substitue $\\mu_{a\\lambda} \\leftarrow \\mu_{a\\lambda}+j\\omega/c$ dans les deux équations, et le terme de couplage fluorescent devient :"
+msgstr "In the frequency domain ($\\omega$), we substitute $\\mu_{a\\lambda} \\leftarrow \\mu_{a\\lambda}+j\\omega/c$ in both equations, and the fluorescence coupling term becomes:"
+
+msgid "$$\\frac{\\eta\\,\\mu_{af}}{1+j\\omega\\tau_f}\\!\\left[\\tilde\\Phi_x(s_r,z,\\omega) + F_0\\,e^{-\\mu_{tx}'z}\\right]$$"
+msgstr ""
+
+msgid "$\\tilde R_m(s_r,\\omega)$ est alors complexe. Sa phase encode le temps de vie $\\tau_f$, indépendamment de la géométrie."
+msgstr "$\\tilde R_m(s_r,\\omega)$ is then complex. Its phase encodes the lifetime $\\tau_f$, independently of the geometry."
+
+msgid "Avantages par Rapport aux Dipôles 2D"
+msgstr "Advantages over the 2D Dipoles"
+
+msgid "**Terme source exact** : l'EDO en $z$ préserve le terme $e^{-\\mu_{tx}'z}$ exact et la contribution balistique directe au terme source d'émission, sans approximation dipôlaire supplémentaire."
+msgstr "**Exact source term**: the ODE in $z$ keeps the exact $e^{-\\mu_{tx}'z}$ term and the direct ballistic contribution to the emission source term, with no additional dipole approximation."
+
+msgid "**Multicouches** : le passage en fréquences spatiales se généralise naturellement à $N$ couches par raccordement des solutions à chaque interface."
+msgstr "**Multilayer media**: going to spatial frequencies generalises naturally to $N$ layers by matching the solutions at each interface."
+
+msgid "**SFDI** : $\\tilde R_m(s_r)$ est directement l'observable expérimental en SFDI fluorescente, sans transformée inverse intermédiaire."
+msgstr "**SFDI**: $\\tilde R_m(s_r)$ is directly the experimental observable in fluorescence SFDI, with no intermediate inverse transform."
+
+msgid ":doc:`07_da_2d_dipoles_avec_fluo` — résolution équivalente dans l'espace réel."
+msgstr ":doc:`07_da_2d_dipoles_avec_fluo` — equivalent solution in real space."
+
+msgid ":doc:`08_da_2d_kienle_sans_fluo` — même méthode sans fluorescence."
+msgstr ":doc:`08_da_2d_kienle_sans_fluo` — same method without fluorescence."
+
+msgid ":doc:`../base/02_fluorescence_etr` — système d'ETR couplées dont est issu ce système de DA."
+msgstr ":doc:`../base/02_fluorescence_etr` — system of coupled RTEs from which this DA system is derived."

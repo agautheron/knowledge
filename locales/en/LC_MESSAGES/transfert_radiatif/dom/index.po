@@ -1,0 +1,26 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "III. Résolution exacte : méthode des ordonnées discrètes"
+msgstr "III. Exact solution: discrete ordinates method"
+
+msgid "La méthode des ordonnées discrètes (DOM), introduite par Chandrasekhar, résout l'ETR **sans l'approximation de la diffusion** : la direction de propagation est discrétisée par une quadrature de Gauss, et l'ETR devient un système différentiel linéaire résolu par décomposition en valeurs propres. Elle est traitée ici dans un milieu plan-parallèle (1D)."
+msgstr "The discrete ordinates method (DOM), introduced by Chandrasekhar, solves the RTE **without the diffusion approximation**: the direction of propagation is discretised with a Gauss quadrature, and the RTE becomes a linear differential system solved by eigenvalue decomposition. It is treated here in a plane-parallel (1D) medium."
+
+msgid ":doc:`10_dom_1d_sans_fluo` : discrétisation angulaire, formulation matricielle, conditions aux limites, réflectance et transmittance, convergence."
+msgstr ":doc:`10_dom_1d_sans_fluo`: angular discretisation, matrix formulation, boundary conditions, reflectance and transmittance, convergence."
+
+msgid ":doc:`11_dom_1d_avec_fluo` : extension aux deux ETR couplées de la fluorescence, et comparaison détaillée avec l'approximation de la diffusion."
+msgstr ":doc:`11_dom_1d_avec_fluo`: extension to the two coupled RTEs of fluorescence, and detailed comparison with the diffusion approximation."
+
+msgid "La DOM reste valable près des sources, aux interfaces et pour des absorptions élevées, là où l'approximation de la diffusion (:doc:`../da/03_approximation_diffusion`) échoue. Elle sert aussi de référence pour évaluer la précision des solutions des chapitres 4 à 9."
+msgstr "The DOM remains valid near sources, at interfaces and for high absorption, where the diffusion approximation (:doc:`../da/03_approximation_diffusion`) fails. It also serves as a reference to assess the accuracy of the solutions of chapters 4 to 9."
+
+msgid ":doc:`../notations` — symboles et conventions communs à tous les chapitres."
+msgstr ":doc:`../notations` — symbols and conventions common to all chapters."

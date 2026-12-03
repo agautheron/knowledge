@@ -1,0 +1,186 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "1 · Établissement de l'Équation du Transfert Radiatif"
+msgstr "1 · Derivation of the Radiative Transfer Equation"
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "L'équation du transfert radiatif (ETR) est l'équation de bilan qui gouverne l'évolution de la **luminance** :math:`I_\\nu(\\mathbf{r}, \\hat{\\mathbf{n}}, t)` d'un rayonnement se propageant dans un milieu pouvant l'absorber, l'émettre et le diffuser. Son établissement repose sur un bilan de photons dans un volume élémentaire de l'espace des phases (position × direction × fréquence)."
+msgstr "The radiative transfer equation (RTE) is the balance equation that governs the evolution of the **radiance** :math:`I_\\nu(\\mathbf{r}, \\hat{\\mathbf{n}}, t)` of radiation propagating in a medium that can absorb, emit and scatter it. Its derivation relies on a photon balance in an elementary volume of phase space (position × direction × frequency)."
+
+msgid "La grandeur :math:`I_\\nu` représente l'énergie rayonnante transportée par unité de temps, d'aire perpendiculaire, d'angle solide et d'intervalle de fréquence, dans la direction :math:`\\hat{\\mathbf{n}}` au point :math:`\\mathbf{r}` à l'instant :math:`t` :"
+msgstr "The quantity :math:`I_\\nu` is the radiant energy transported per unit time, per unit perpendicular area, per unit solid angle and per unit frequency interval, in the direction :math:`\\hat{\\mathbf{n}}` at point :math:`\\mathbf{r}` at time :math:`t`:"
+
+msgid "dE = I_\\nu(\\mathbf{r}, \\hat{\\mathbf{n}}, t)\\;\\cos\\theta\\;dA\\;d\\Omega\\;d\\nu\\;dt"
+msgstr ""
+
+msgid "En optique tissulaire, la source est le plus souvent monochromatique (laser) et la diffusion est élastique : chaque longueur d'onde se traite séparément. **Dans la suite du cours, on omet l'indice** :math:`\\nu` et on note simplement :math:`I`, :math:`\\Phi`, :math:`\\mu_a`, etc. Les notations communes à tous les chapitres sont rassemblées dans la page :doc:`../notations`."
+msgstr "In tissue optics, the source is most often monochromatic (laser) and scattering is elastic: each wavelength is treated separately. **In the rest of the course, the subscript** :math:`\\nu` is omitted and we simply write :math:`I`, :math:`\\Phi`, :math:`\\mu_a`, etc. The notations common to all chapters are gathered on the :doc:`../notations` page."
+
+msgid "Grandeurs dérivées"
+msgstr "Derived quantities"
+
+msgid "L'intégration angulaire de :math:`I` donne les moments fondamentaux :"
+msgstr "The angular integration of :math:`I` gives the fundamental moments:"
+
+msgid "**Fluence** :math:`\\Phi = \\int_{4\\pi} I\\,d\\Omega` (W cm$^{-2}$)"
+msgstr "**Fluence** :math:`\\Phi = \\int_{4\\pi} I\\,d\\Omega` (W cm$^{-2}$)"
+
+msgid "**Densité d'énergie** :math:`u = \\Phi / c` (J cm$^{-3}$)"
+msgstr "**Energy density** :math:`u = \\Phi / c` (J cm$^{-3}$)"
+
+msgid "**Vecteur flux** :math:`\\mathbf{J} = \\int_{4\\pi} I\\,\\hat{\\mathbf{n}}\\,d\\Omega` (W cm$^{-2}$)"
+msgstr "**Flux vector** :math:`\\mathbf{J} = \\int_{4\\pi} I\\,\\hat{\\mathbf{n}}\\,d\\Omega` (W cm$^{-2}$)"
+
+msgid "**Tenseur de pression** :math:`\\mathbf{P} = \\frac{1}{c}\\int_{4\\pi} I\\,\\hat{\\mathbf{n}}\\otimes\\hat{\\mathbf{n}}\\,d\\Omega`"
+msgstr "**Pressure tensor** :math:`\\mathbf{P} = \\frac{1}{c}\\int_{4\\pi} I\\,\\hat{\\mathbf{n}}\\otimes\\hat{\\mathbf{n}}\\,d\\Omega`"
+
+msgid "Ici :math:`c` est la vitesse de la lumière **dans le milieu** (:math:`c = c_0/n`)."
+msgstr "Here :math:`c` is the speed of light **in the medium** (:math:`c = c_0/n`)."
+
+msgid "Bilan dans un Volume Élémentaire"
+msgstr "Balance in an Elementary Volume"
+
+msgid "On considère un cylindre élémentaire de section :math:`dA`, de longueur :math:`ds = c\\,dt`, orienté selon $\\hat{\\mathbf{n}}$. Quatre processus contribuent au bilan d'énergie."
+msgstr "Consider an elementary cylinder of cross-section :math:`dA` and length :math:`ds = c\\,dt`, oriented along $\\hat{\\mathbf{n}}$. Four processes contribute to the energy balance."
+
+msgid "**Transport.** La propagation libre le long de :math:`\\hat{\\mathbf{n}}` contribue :"
+msgstr "**Transport.** Free propagation along :math:`\\hat{\\mathbf{n}}` contributes:"
+
+msgid ""
+"\\left.\\frac{\\partial I}{\\partial t}\\right|_\\text{transp} = -c\\,\\hat{\\mathbf{n}}\\cdot\\nabla I\n"
+"\n"
+msgstr ""
+
+msgid "**Absorption.** Le milieu absorbe une fraction proportionnelle au coefficient d'absorption :math:`\\mu_a` (cm$^{-1}$) :"
+msgstr "**Absorption.** The medium absorbs a fraction proportional to the absorption coefficient :math:`\\mu_a` (cm$^{-1}$):"
+
+msgid "\\left.\\frac{\\partial I}{\\partial t}\\right|_\\text{abs} = -c\\,\\mu_a\\,I"
+msgstr ""
+
+msgid "**Émission thermique.** En équilibre thermodynamique local (ETL), la loi de Kirchhoff donne une émissivité égale à l'absorptivité, d'où :"
+msgstr "**Thermal emission.** In local thermodynamic equilibrium (LTE), Kirchhoff's law gives an emissivity equal to the absorptivity, hence:"
+
+msgid "\\left.\\frac{\\partial I}{\\partial t}\\right|_\\text{ém} = c\\,\\mu_a\\,B_\\nu(T)"
+msgstr ""
+
+msgid "où :math:`B_\\nu(T) = \\frac{2h\\nu^3}{c^2}\\frac{1}{e^{h\\nu/k_BT}-1}` est la **fonction de Planck**."
+msgstr "where :math:`B_\\nu(T) = \\frac{2h\\nu^3}{c^2}\\frac{1}{e^{h\\nu/k_BT}-1}` is the **Planck function**."
+
+msgid "À la température du corps (310 K), l'émission thermique est centrée vers 10 µm et totalement négligeable dans le visible et le proche infrarouge. Ce terme est conservé ici pour donner la forme générale de l'ETR, mais **il est omis dans tous les chapitres suivants**, où la lumière provient uniquement de sources externes."
+msgstr "At body temperature (310 K), thermal emission is centred around 10 µm and completely negligible in the visible and near infrared. This term is kept here to give the general form of the RTE, but **it is omitted in all the following chapters**, where light only comes from external sources."
+
+msgid "**Diffusion élastique.** Le milieu dévie les photons sans changer leur fréquence. Deux contributions s'opposent : la *perte* hors de la direction :math:`\\hat{\\mathbf{n}}` (coefficient de diffusion :math:`\\mu_s`) et le *gain* par rediffusion depuis toutes les directions :math:`\\hat{\\mathbf{n}}'`, pondéré par la **fonction de phase** :math:`p(\\hat{\\mathbf{n}}',\\hat{\\mathbf{n}})` :"
+msgstr "**Elastic scattering.** The medium deflects photons without changing their frequency. Two contributions compete: the *loss* out of the direction :math:`\\hat{\\mathbf{n}}` (scattering coefficient :math:`\\mu_s`) and the *gain* by scattering from all directions :math:`\\hat{\\mathbf{n}}'`, weighted by the **phase function** :math:`p(\\hat{\\mathbf{n}}',\\hat{\\mathbf{n}})`:"
+
+msgid ""
+"\\left.\\frac{\\partial I}{\\partial t}\\right|_\\text{diff}\n"
+"= c\\,\\mu_s\\left[ -I(\\hat{\\mathbf{n}}) + \\int_{4\\pi} p(\\hat{\\mathbf{n}}',\\hat{\\mathbf{n}})\\,I(\\hat{\\mathbf{n}}')\\,\\frac{d\\Omega'}{4\\pi}\n"
+"\\right]"
+msgstr ""
+
+msgid "La fonction de phase est normalisée : :math:`\\int_{4\\pi} p\\,d\\Omega'/(4\\pi) = 1`."
+msgstr "The phase function is normalised: :math:`\\int_{4\\pi} p\\,d\\Omega'/(4\\pi) = 1`."
+
+msgid "L'Équation du Transfert Radiatif"
+msgstr "The Radiative Transfer Equation"
+
+msgid "En regroupant les quatre contributions, on obtient l'ETR :"
+msgstr "Gathering the four contributions gives the RTE:"
+
+msgid ""
+"\\boxed{\n"
+"\\frac{1}{c}\\frac{\\partial I}{\\partial t}\n"
+"+ \\hat{\\mathbf{n}} \\cdot \\nabla I\n"
+"= -\\mu_t\\,I\n"
+"  + \\mu_a\\,B_\\nu(T)\n"
+"  + \\mu_s \\int_{4\\pi} p(\\hat{\\mathbf{n}}',\\hat{\\mathbf{n}})\\,I(\\hat{\\mathbf{n}}')\\,\\frac{d\\Omega'}{4\\pi}\n"
+"  + q\n"
+"}"
+msgstr ""
+
+msgid "avec le **coefficient d'atténuation totale** (ou d'extinction) :math:`\\mu_t = \\mu_a + \\mu_s`, l'**albédo de diffusion simple** :math:`\\varpi = \\mu_s/\\mu_t \\in [0,1]`, et :math:`q` un terme de source externe (laser, etc.)."
+msgstr "with the **total attenuation coefficient** (or extinction coefficient) :math:`\\mu_t = \\mu_a + \\mu_s`, the **single-scattering albedo** :math:`\\varpi = \\mu_s/\\mu_t \\in [0,1]`, and :math:`q` an external source term (laser, etc.)."
+
+msgid "Profondeur Optique et Solution Formelle"
+msgstr "Optical Depth and Formal Solution"
+
+msgid "La **profondeur optique** le long du rayon est :math:`d\\tau = \\mu_t\\,ds`. Un milieu est *optiquement mince* si :math:`\\tau \\ll 1` (photons libres) et *optiquement épais* si :math:`\\tau \\gg 1` (nombreuses interactions)."
+msgstr "The **optical depth** along the ray is :math:`d\\tau = \\mu_t\\,ds`. A medium is *optically thin* if :math:`\\tau \\ll 1` (free photons) and *optically thick* if :math:`\\tau \\gg 1` (many interactions)."
+
+msgid "La solution formelle intégrée le long du rayon (en régime stationnaire) est :"
+msgstr "The formal solution integrated along the ray (in steady state) is:"
+
+msgid ""
+"I(\\tau) = I(0)\\,e^{-\\tau}\n"
+"+ \\int_0^{\\tau} S(\\tau')\\,e^{-(\\tau-\\tau')}\\,d\\tau'"
+msgstr ""
+
+msgid "avec la **fonction source**"
+msgstr "with the **source function**"
+
+msgid ""
+"S = \\frac{1}{\\mu_t}\\left[\\mu_a\\,B_\\nu(T)\n"
+"+ \\mu_s \\int_{4\\pi} p(\\hat{\\mathbf{n}}',\\hat{\\mathbf{n}})\\,I(\\hat{\\mathbf{n}}')\\,\\frac{d\\Omega'}{4\\pi}\n"
+"+ q\\right]."
+msgstr ""
+
+msgid "Pour une diffusion isotrope (:math:`p = 1`), le terme de diffusion devient :math:`\\varpi\\,\\Phi/(4\\pi)`."
+msgstr "For isotropic scattering (:math:`p = 1`), the scattering term becomes :math:`\\varpi\\,\\Phi/(4\\pi)`."
+
+msgid "Fonctions de Phase"
+msgstr "Phase Functions"
+
+msgid "**Diffusion isotrope** : :math:`p = 1`. Bonne approximation pour les très petites particules (:math:`x = 2\\pi a/\\lambda \\ll 1`), dont la diffusion est symétrique avant-arrière."
+msgstr "**Isotropic scattering**: :math:`p = 1`. A good approximation for very small particles (:math:`x = 2\\pi a/\\lambda \\ll 1`), whose scattering is symmetric forward-backward."
+
+msgid "**Henyey–Greenstein (1941)** : modèle analytique très utilisé en milieux biologiques et nuageux,"
+msgstr "**Henyey–Greenstein (1941)**: an analytical model widely used for biological media and clouds,"
+
+msgid "p_\\text{HG}(\\cos\\theta) = \\frac{1-g^2}{\\left(1+g^2-2g\\cos\\theta\\right)^{3/2}}"
+msgstr ""
+
+msgid "où :math:`g = \\langle\\cos\\theta\\rangle \\in [-1,1]` est le **facteur d'anisotropie**. Pour les tissus biologiques, :math:`g \\approx 0{,}9` (diffusion fortement vers l'avant)."
+msgstr "where :math:`g = \\langle\\cos\\theta\\rangle \\in [-1,1]` is the **anisotropy factor**. For biological tissues, :math:`g \\approx 0.9` (strongly forward scattering)."
+
+msgid "Coefficients Réduits"
+msgstr "Reduced Coefficients"
+
+msgid "En diffusion anisotrope, on définit le **coefficient de diffusion réduit** :math:`\\mu_s' = \\mu_s(1-g)` et le **coefficient d'atténuation réduit** :math:`\\mu_t' = \\mu_a + \\mu_s'`. Le **libre parcours moyen de transport** :math:`\\ell^* = 1/\\mu_t'` est l'échelle au-delà de laquelle le rayonnement perd la mémoire de sa direction initiale — c'est la condition de validité de l'approximation de diffusion (voir :doc:`../da/03_approximation_diffusion`)."
+msgstr "For anisotropic scattering, we define the **reduced scattering coefficient** :math:`\\mu_s' = \\mu_s(1-g)` and the **reduced attenuation coefficient** :math:`\\mu_t' = \\mu_a + \\mu_s'`. The **transport mean free path** :math:`\\ell^* = 1/\\mu_t'` is the scale beyond which the radiation loses the memory of its initial direction — this is the condition of validity of the diffusion approximation (see :doc:`../da/03_approximation_diffusion`)."
+
+msgid "Équations de Moments"
+msgstr "Moment Equations"
+
+msgid "L'intégration angulaire de l'ETR génère une hiérarchie. Les deux premiers moments sont :"
+msgstr "The angular integration of the RTE generates a hierarchy. The first two moments are:"
+
+msgid ""
+"\\frac{\\partial u}{\\partial t} + \\nabla\\cdot\\mathbf{J}\n"
+"= c\\,\\mu_a(4\\pi B_\\nu - c\\,u) + c\\int_{4\\pi} q\\,d\\Omega"
+msgstr ""
+
+msgid ""
+"\\frac{1}{c^2}\\frac{\\partial \\mathbf{J}}{\\partial t} + \\nabla\\cdot\\mathbf{P}\n"
+"= -\\mu_t'\\,\\frac{\\mathbf{J}}{c}"
+msgstr ""
+
+msgid "La seconde équation suppose une source :math:`q` isotrope ; le coefficient :math:`\\mu_t' = \\mu_a + \\mu_s(1-g)` y apparaît parce que la diffusion ne redistribue qu'une fraction :math:`g` du flux dans sa direction initiale."
+msgstr "The second equation assumes an isotropic source :math:`q`; the coefficient :math:`\\mu_t' = \\mu_a + \\mu_s(1-g)` appears because scattering only redistributes a fraction :math:`g` of the flux into its initial direction."
+
+msgid "Ces équations sont exactes mais **non fermées** : :math:`\\mathbf{P}` dépend de :math:`I`. La fermeture d'Eddington (approximation de diffusion) est présentée dans :doc:`../da/03_approximation_diffusion`."
+msgstr "These equations are exact but **not closed**: :math:`\\mathbf{P}` depends on :math:`I`. The Eddington closure (diffusion approximation) is presented in :doc:`../da/03_approximation_diffusion`."
+
+msgid ":doc:`02_fluorescence_etr` — extension à la fluorescence (couple d'ETR)."
+msgstr ":doc:`02_fluorescence_etr` — extension to fluorescence (pair of RTEs)."
+
+msgid ":doc:`../da/03_approximation_diffusion` — réduction de l'ETR à une équation de diffusion."
+msgstr ":doc:`../da/03_approximation_diffusion` — reduction of the RTE to a diffusion equation."

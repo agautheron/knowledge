@@ -6,11 +6,13 @@ TD2 · Mie scattering and anisotropy
    **Status: outline.** The detailed content of this session has not been
    written yet. The outline below is the plan to follow.
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Relier la taille des diffuseurs à :math:`g` et à la dépendance spectrale de la diffusion.
-   - Passer de :math:`\mu_s` à :math:`\mu_s'`.
-   - Exploiter des valeurs réalistes de la revue de Jacques (2013).
+   - Relate the size of the scatterers to :math:`g` and to the spectral
+     dependence of scattering.
+   - Go from :math:`\mu_s` to :math:`\mu_s'`.
+   - Use realistic values from the review by Jacques (2013).
 
 Planned outline
 ---------------

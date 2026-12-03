@@ -1,0 +1,136 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "2 · Extension à la Fluorescence — Couple d'ETR"
+msgstr "2 · Extension to Fluorescence — Pair of RTEs"
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "La **fluorescence** est le phénomène par lequel un fluorophore absorbe un photon à la longueur d'onde d'**excitation** $\\lambda_x$ et réémet un photon à la longueur d'onde d'**émission** $\\lambda_m > \\lambda_x$ (décalage de Stokes), après un temps de vie moyen $\\tau_f$. En imagerie optique diffuse fluorescente (FDOT), on cherche à reconstruire la distribution spatiale de fluorophores à partir des mesures de surface."
+msgstr "**Fluorescence** is the phenomenon by which a fluorophore absorbs a photon at the **excitation** wavelength $\\lambda_x$ and re-emits a photon at the **emission** wavelength $\\lambda_m > \\lambda_x$ (Stokes shift), after a mean lifetime $\\tau_f$. In fluorescence diffuse optical tomography (FDOT), the aim is to reconstruct the spatial distribution of fluorophores from surface measurements."
+
+msgid "Ce phénomène couple deux champs radiatifs — excitation et émission — via un terme source fluorescent. Il faut donc résoudre un **système de deux ETR couplées**."
+msgstr "This phenomenon couples two radiation fields — excitation and emission — through a fluorescence source term. A **system of two coupled RTEs** must therefore be solved."
+
+msgid "Notations"
+msgstr "Notations"
+
+msgid "On note $I_x$ et $I_m$ les luminances aux longueurs d'onde d'excitation et d'émission, $\\mu_{ax}, \\mu_{sx}$ et $\\mu_{am}, \\mu_{sm}$ les coefficients d'absorption et de diffusion du milieu (hors fluorophore) à chaque longueur d'onde, $\\mu_{af}(\\mathbf{r})$ le coefficient d'absorption du fluorophore à $\\lambda_x$, $\\eta \\in [0,1]$ le rendement quantique et $\\tau_f$ le temps de vie de fluorescence. Les indices $x$ et $m$ s'appliquent de la même façon à toutes les grandeurs ($\\mu_{sx}'$, $\\mu_{tx}'$, $D_x$, $\\Phi_x$…) ; voir :doc:`../notations`. L'émission thermique (terme en $B_\\nu(T)$ du chapitre 1) est négligée."
+msgstr "We write $I_x$ and $I_m$ for the radiances at the excitation and emission wavelengths, $\\mu_{ax}, \\mu_{sx}$ and $\\mu_{am}, \\mu_{sm}$ for the absorption and scattering coefficients of the medium (without the fluorophore) at each wavelength, $\\mu_{af}(\\mathbf{r})$ for the absorption coefficient of the fluorophore at $\\lambda_x$, $\\eta \\in [0,1]$ for the quantum yield and $\\tau_f$ for the fluorescence lifetime. The subscripts $x$ and $m$ apply in the same way to all quantities ($\\mu_{sx}'$, $\\mu_{tx}'$, $D_x$, $\\Phi_x$…); see :doc:`../notations`. Thermal emission (the $B_\\nu(T)$ term of chapter 1) is neglected."
+
+msgid "Physique du Fluorophore"
+msgstr "Physics of the Fluorophore"
+
+msgid "Le processus se déroule en trois étapes : **(1)** absorption d'un photon d'excitation (transition $S_0 \\to S_1^*$), **(2)** relaxation vibrationnelle non radiative (picosecondes) vers le bas de $S_1$, **(3)** émission spontanée d'un photon de fluorescence à $\\lambda_m > \\lambda_x$ avec un taux radiatif $\\eta/\\tau_f$."
+msgstr "The process takes place in three steps: **(1)** absorption of an excitation photon (transition $S_0 \\to S_1^*$), **(2)** non-radiative vibrational relaxation (picoseconds) to the bottom of $S_1$, **(3)** spontaneous emission of a fluorescence photon at $\\lambda_m > \\lambda_x$ with a radiative rate $\\eta/\\tau_f$."
+
+msgid "Le terme source de fluorescence émis par unité de volume, de temps et d'angle solide est :"
+msgstr "The fluorescence source term emitted per unit volume, time and solid angle is:"
+
+msgid "$$q_m(\\mathbf{r},\\hat{\\mathbf{n}},t) = \\frac{\\eta\\,\\mu_{af}(\\mathbf{r})}{4\\pi} \\int_{-\\infty}^{t} \\frac{e^{-(t-t')/\\tau_f}}{\\tau_f}\\,\\Phi_x(\\mathbf{r},t')\\,dt'$$"
+msgstr ""
+
+msgid "où $\\Phi_x = \\int I_x\\,d\\Omega$ est la fluence d'excitation. La convolution temporelle avec $e^{-t/\\tau_f}/\\tau_f$ traduit l'émission exponentielle du fluorophore. En régime continu (CW), elle se simplifie en $q_m^\\text{CW} = \\frac{\\eta\\,\\mu_{af}}{4\\pi}\\Phi_x$."
+msgstr "where $\\Phi_x = \\int I_x\\,d\\Omega$ is the excitation fluence. The time convolution with $e^{-t/\\tau_f}/\\tau_f$ expresses the exponential emission of the fluorophore. In the continuous-wave (CW) regime, it simplifies to $q_m^\\text{CW} = \\frac{\\eta\\,\\mu_{af}}{4\\pi}\\Phi_x$."
+
+msgid "Le Système de Deux ETR Couplées"
+msgstr "The System of Two Coupled RTEs"
+
+msgid "**ETR d'excitation.** Le fluorophore contribue à l'absorption totale : $\\mu_{ax}^\\text{tot} = \\mu_{ax} + \\mu_{af}$, d'où l'atténuation totale $\\mu_{tx} = \\mu_{ax}^\\text{tot} + \\mu_{sx}$. L'ETR d'excitation est donc :"
+msgstr "**Excitation RTE.** The fluorophore contributes to the total absorption: $\\mu_{ax}^\\text{tot} = \\mu_{ax} + \\mu_{af}$, hence the total attenuation $\\mu_{tx} = \\mu_{ax}^\\text{tot} + \\mu_{sx}$. The excitation RTE is therefore:"
+
+msgid ""
+"\\frac{1}{c}\\frac{\\partial I_x}{\\partial t}\n"
+"+ \\hat{\\mathbf{n}}\\cdot\\nabla I_x\n"
+"= -\\mu_{tx}\\,I_x\n"
+"+ \\mu_{sx}\\int_{4\\pi} p_x\\,I_x'\\,\\frac{d\\Omega'}{4\\pi}\n"
+"+ q_x(\\mathbf{r},\\hat{\\mathbf{n}},t)"
+msgstr ""
+
+msgid "où $q_x$ est la source externe (laser) et $I_x' = I_x(\\mathbf{r},\\hat{\\mathbf{n}}',t)$."
+msgstr "where $q_x$ is the external source (laser) and $I_x' = I_x(\\mathbf{r},\\hat{\\mathbf{n}}',t)$."
+
+msgid "**ETR d'émission.** Elle est pilotée par le terme source fluorescent $q_m$ :"
+msgstr "**Emission RTE.** It is driven by the fluorescence source term $q_m$:"
+
+msgid "$$\\frac{1}{c}\\frac{\\partial I_m}{\\partial t} + \\hat{\\mathbf{n}}\\cdot\\nabla I_m = -\\mu_{tm}\\,I_m + \\mu_{sm}\\int_{4\\pi} p_m\\,I_m'\\,\\frac{d\\Omega'}{4\\pi} + \\frac{\\eta\\,\\mu_{af}(\\mathbf{r})}{4\\pi} \\int_{-\\infty}^{t}\\frac{e^{-(t-t')/\\tau_f}}{\\tau_f}\\,\\Phi_x(\\mathbf{r},t')\\,dt'$$"
+msgstr ""
+
+msgid "Le couplage est **unidirectionnel** : l'excitation pilote l'émission, mais l'émission ne rétroagit pas sur l'excitation (hypothèse de faible conversion). Les deux ETR se résolvent donc **séquentiellement** — d'abord $I_x$, puis $I_m$."
+msgstr "The coupling is **one-way**: the excitation drives the emission, but the emission does not act back on the excitation (low conversion assumption). The two RTEs are therefore solved **sequentially** — first $I_x$, then $I_m$."
+
+msgid "Approximation de Diffusion Appliquée"
+msgstr "Applied Diffusion Approximation"
+
+msgid "Dans le régime diffusif ($\\mu_s' \\gg \\mu_a$, $r \\gg \\ell^*$), chaque ETR se réduit à une équation de diffusion (voir :doc:`../da/03_approximation_diffusion`). Le système devient :"
+msgstr "In the diffusive regime ($\\mu_s' \\gg \\mu_a$, $r \\gg \\ell^*$), each RTE reduces to a diffusion equation (see :doc:`../da/03_approximation_diffusion`). The system becomes:"
+
+msgid "**Équation de diffusion d'excitation :**"
+msgstr "**Excitation diffusion equation:**"
+
+msgid "$$\\boxed{-\\nabla\\cdot(D_x\\,\\nabla\\Phi_x) + \\mu_{ax}^\\text{tot}\\,\\Phi_x = S_x(\\mathbf{r})}$$"
+msgstr ""
+
+msgid "avec $D_x = 1/(3\\mu_{tx}')$, $\\mu_{tx}' = \\mu_{ax}^\\text{tot}+\\mu_{sx}'$, et $S_x$ le terme source isotrope de l'équation de diffusion (intégrale angulaire de $q_x$). De même, $D_m = 1/(3\\mu_{tm}')$ avec $\\mu_{tm}' = \\mu_{am}+\\mu_{sm}'$."
+msgstr "with $D_x = 1/(3\\mu_{tx}')$, $\\mu_{tx}' = \\mu_{ax}^\\text{tot}+\\mu_{sx}'$, and $S_x$ the isotropic source term of the diffusion equation (angular integral of $q_x$). Likewise, $D_m = 1/(3\\mu_{tm}')$ with $\\mu_{tm}' = \\mu_{am}+\\mu_{sm}'$."
+
+msgid "**Équation de diffusion d'émission (CW) :**"
+msgstr "**Emission diffusion equation (CW):**"
+
+msgid "$$\\boxed{-\\nabla\\cdot(D_m\\,\\nabla\\Phi_m) + \\mu_{am}\\,\\Phi_m = \\eta\\,\\mu_{af}(\\mathbf{r})\\,\\Phi_x(\\mathbf{r})}$$"
+msgstr ""
+
+msgid "**Équation de diffusion d'émission (temporel) :**"
+msgstr "**Emission diffusion equation (time domain):**"
+
+msgid "$$\\frac{1}{c}\\frac{\\partial\\Phi_m}{\\partial t} - \\nabla\\cdot(D_m\\,\\nabla\\Phi_m) + \\mu_{am}\\,\\Phi_m = \\frac{\\eta\\,\\mu_{af}}{\\tau_f}\\int_{-\\infty}^{t} e^{-(t-t')/\\tau_f}\\,\\Phi_x(\\mathbf{r},t')\\,dt'$$"
+msgstr ""
+
+msgid "Domaine Fréquentiel"
+msgstr "Frequency Domain"
+
+msgid "Pour une source modulée à la pulsation $\\omega$, les composantes modulées $\\tilde\\Phi_x$ et $\\tilde\\Phi_m$ vérifient :"
+msgstr "For a source modulated at the angular frequency $\\omega$, the modulated components $\\tilde\\Phi_x$ and $\\tilde\\Phi_m$ satisfy:"
+
+msgid "$$-\\nabla\\cdot(D_x\\nabla\\tilde\\Phi_x) + \\left(\\mu_{ax}^\\text{tot}+\\frac{j\\omega}{c}\\right)\\tilde\\Phi_x = \\tilde S_x$$"
+msgstr ""
+
+msgid "$$-\\nabla\\cdot(D_m\\nabla\\tilde\\Phi_m) + \\left(\\mu_{am}+\\frac{j\\omega}{c}\\right)\\tilde\\Phi_m = \\frac{\\eta\\,\\mu_{af}}{1+j\\omega\\tau_f}\\,\\tilde\\Phi_x$$"
+msgstr ""
+
+msgid "Le facteur $(1+j\\omega\\tau_f)^{-1}$ encode le **déphasage** introduit par le temps de vie, exploitable pour discriminer des fluorophores de durées de vie différentes."
+msgstr "The factor $(1+j\\omega\\tau_f)^{-1}$ encodes the **phase shift** introduced by the lifetime, which can be used to discriminate fluorophores with different lifetimes."
+
+msgid "Paramètres Mesurables et Problème Inverse"
+msgstr "Measurable Parameters and Inverse Problem"
+
+msgid "En FDOT, on mesure en surface le flux d'émission $\\Phi_m|_{\\partial\\Omega}$ pour différentes configurations source/détecteur. Selon la modalité :"
+msgstr "In FDOT, the emission flux $\\Phi_m|_{\\partial\\Omega}$ is measured at the surface for different source/detector configurations. Depending on the modality:"
+
+msgid "**CW** : on reconstruit $\\eta\\,\\mu_{af}(\\mathbf{r})$ (produit non séparable)."
+msgstr "**CW**: $\\eta\\,\\mu_{af}(\\mathbf{r})$ is reconstructed (a non-separable product)."
+
+msgid "**FD** : l'amplitude et la phase de $\\tilde\\Phi_m$ permettent de séparer $\\mu_{af}(\\mathbf{r})$ et $\\tau_f(\\mathbf{r})$."
+msgstr "**FD**: the amplitude and phase of $\\tilde\\Phi_m$ make it possible to separate $\\mu_{af}(\\mathbf{r})$ and $\\tau_f(\\mathbf{r})$."
+
+msgid "**TD** : la TPSF de fluorescence donne accès à $\\mu_{af}(\\mathbf{r})$, $\\eta$ et $\\tau_f(\\mathbf{r})$ séparément."
+msgstr "**TD**: the fluorescence TPSF gives access to $\\mu_{af}(\\mathbf{r})$, $\\eta$ and $\\tau_f(\\mathbf{r})$ separately."
+
+msgid ":doc:`01_etablissement_etr` — forme générale de l'ETR dont ce système est dérivé."
+msgstr ":doc:`01_etablissement_etr` — general form of the RTE from which this system is derived."
+
+msgid ":doc:`../da/05_da_1d_dipoles_avec_fluo` — résolution 1D de ce système par méthode des dipôles."
+msgstr ":doc:`../da/05_da_1d_dipoles_avec_fluo` — 1D solution of this system with the dipole method."
+
+msgid ":doc:`../da/07_da_2d_dipoles_avec_fluo` — résolution 2D par méthode des dipôles."
+msgstr ":doc:`../da/07_da_2d_dipoles_avec_fluo` — 2D solution with the dipole method."
+
+msgid ":doc:`../da/09_da_2d_kienle_avec_fluo` — résolution 2D par passage en fréquences spatiales."
+msgstr ":doc:`../da/09_da_2d_kienle_avec_fluo` — 2D solution by going to spatial frequencies."

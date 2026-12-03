@@ -6,12 +6,15 @@ CM8 · Coherent imaging and speckle
    **Status: outline.** The detailed content of this session has not been
    written yet. The outline below is the plan to follow.
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Comprendre la différence entre imagerie cohérente (linéaire en amplitude) et incohérente (linéaire en intensité).
-   - Connaître les bases de l'optique de Fourier : propagation, transformée de Fourier par une lentille, fonction de transfert cohérente.
-   - Expliquer l'origine du speckle et ses statistiques.
-   - Comprendre le principe de l'imagerie de contraste de speckle (LSCI).
+   - Understand the difference between coherent imaging (linear in amplitude)
+     and incoherent imaging (linear in intensity).
+   - Know the basics of Fourier optics: propagation, Fourier transform by a
+     lens, coherent transfer function.
+   - Explain the origin of speckle and its statistics.
+   - Understand the principle of laser speckle contrast imaging (LSCI).
 
 Planned outline
 ---------------

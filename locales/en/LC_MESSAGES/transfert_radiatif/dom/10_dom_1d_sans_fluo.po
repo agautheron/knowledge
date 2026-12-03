@@ -1,0 +1,179 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "10 · Méthode DOM 1D (Chandrasekhar) sans Fluorescence"
+msgstr "10 · 1D DOM (Chandrasekhar) without Fluorescence"
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "La **méthode des ordonnées discrètes** (DOM, Discrete Ordinates Method), développée par Chandrasekhar (1950) pour le transfert radiatif stellaire, résout l'ETR **complète** sans recourir à l'approximation de diffusion. Elle constitue donc une **résolution exacte** dans le cadre du modèle ETR choisi (fonction de phase, paramètres optiques), limitée ici au cas **1D** (milieu plan-parallèle, invariance transverse)."
+msgstr "The **discrete ordinates method** (DOM), developed by Chandrasekhar (1950) for stellar radiative transfer, solves the **full** RTE without resorting to the diffusion approximation. It is therefore an **exact solution** within the chosen RTE model (phase function, optical parameters), restricted here to the **1D** case (plane-parallel medium, transverse invariance)."
+
+msgid "La luminance ne dépend que de $z$ et de l'angle polaire $\\mu = \\cos\\theta$ par rapport à l'axe $z$."
+msgstr "The radiance only depends on $z$ and on the polar angle $\\mu = \\cos\\theta$ with respect to the $z$ axis."
+
+msgid "Dans les chapitres DOM, $\\mu$ **sans indice** désigne le cosinus directeur $\\cos\\theta$, selon l'usage de Chandrasekhar. Il ne faut pas le confondre avec les coefficients $\\mu_a$, $\\mu_s$, $\\mu_t$, qui portent toujours un indice (voir :doc:`../notations`)."
+msgstr "In the DOM chapters, $\\mu$ **without subscript** denotes the direction cosine $\\cos\\theta$, following Chandrasekhar's usage. It must not be confused with the coefficients $\\mu_a$, $\\mu_s$, $\\mu_t$, which always carry a subscript (see :doc:`../notations`)."
+
+msgid "Formulation 1D de l'ETR"
+msgstr "1D Formulation of the RTE"
+
+msgid "En géométrie 1D plan-parallèle, l'ETR stationnaire s'écrit :"
+msgstr "In 1D plane-parallel geometry, the steady-state RTE reads:"
+
+msgid "$$\\mu\\,\\frac{dI(\\tau,\\mu)}{d\\tau} = -I(\\tau,\\mu) + S(\\tau,\\mu)$$"
+msgstr ""
+
+msgid "avec la profondeur optique $d\\tau = \\mu_t\\,dz$ (positive vers le bas), $\\mu \\in [-1,1]$ et la fonction source :"
+msgstr "with the optical depth $d\\tau = \\mu_t\\,dz$ (positive downwards), $\\mu \\in [-1,1]$ and the source function:"
+
+msgid "$$S(\\tau,\\mu) = \\frac{\\varpi}{2}\\int_{-1}^{1}p(\\mu',\\mu)\\,I(\\tau,\\mu')\\,d\\mu'$$"
+msgstr ""
+
+msgid "où $\\varpi = \\mu_s/\\mu_t$ est l'albédo de diffusion simple. L'émission thermique est négligée (voir :doc:`../base/01_etablissement_etr`) et la lumière entre dans le milieu par les conditions aux limites : la fonction source se réduit donc au terme de diffusion. Pour un milieu purement diffusant, $\\varpi = 1$."
+msgstr "where $\\varpi = \\mu_s/\\mu_t$ is the single-scattering albedo. Thermal emission is neglected (see :doc:`../base/01_etablissement_etr`) and light enters the medium through the boundary conditions: the source function therefore reduces to the scattering term. For a purely scattering medium, $\\varpi = 1$."
+
+msgid "Discrétisation Angulaire — Quadrature de Gauss"
+msgstr "Angular Discretisation — Gauss Quadrature"
+
+msgid "On remplace l'intégrale angulaire par une **quadrature de Gauss-Legendre** à $N$ points dans $[-1,1]$ :"
+msgstr "The angular integral is replaced by an $N$-point **Gauss-Legendre quadrature** on $[-1,1]$:"
+
+msgid "$$\\int_{-1}^{1} f(\\mu')\\,d\\mu' \\approx \\sum_{j=1}^{N} w_j\\,f(\\mu_j)$$"
+msgstr ""
+
+msgid "où les $\\mu_j$ sont les racines du polynôme de Legendre $P_N$ et $w_j$ les poids associés. On utilise typiquement $N$ pair (symétrie $\\mu_{N+1-j} = -\\mu_j$, $w_{N+1-j} = w_j$) pour traiter séparément les directions montantes et descendantes."
+msgstr "where the $\\mu_j$ are the roots of the Legendre polynomial $P_N$ and $w_j$ the associated weights. An even $N$ is typically used (symmetry $\\mu_{N+1-j} = -\\mu_j$, $w_{N+1-j} = w_j$) to treat the upward and downward directions separately."
+
+msgid "L'ETR continue devient le **système de $N$ EDO couplées** :"
+msgstr "The continuous RTE becomes the **system of $N$ coupled ODEs**:"
+
+msgid "$$\\mu_i\\,\\frac{dI_i(\\tau)}{d\\tau} = -I_i(\\tau) + \\frac{\\varpi}{2}\\sum_{j=1}^{N} w_j\\,p(\\mu_j,\\mu_i)\\,I_j(\\tau), \\quad i = 1,\\ldots,N$$"
+msgstr ""
+
+msgid "avec $I_i(\\tau) = I(\\tau,\\mu_i)$."
+msgstr "with $I_i(\\tau) = I(\\tau,\\mu_i)$."
+
+msgid "Formulation Matricielle"
+msgstr "Matrix Formulation"
+
+msgid "En posant $\\mathbf{I} = (I_1,\\ldots,I_N)^\\top$, le système s'écrit :"
+msgstr "Writing $\\mathbf{I} = (I_1,\\ldots,I_N)^\\top$, the system reads:"
+
+msgid "$$\\mathbf{M}\\,\\frac{d\\mathbf{I}}{d\\tau} = -\\mathbf{I} + \\mathbf{P}\\,\\mathbf{I} = (\\mathbf{P}-\\mathbf{I}_N)\\,\\mathbf{I}$$"
+msgstr ""
+
+msgid "$$\\frac{d\\mathbf{I}}{d\\tau} = \\mathbf{M}^{-1}(\\mathbf{P}-\\mathbf{I}_N)\\,\\mathbf{I} = \\mathbf{A}\\,\\mathbf{I}$$"
+msgstr ""
+
+msgid "où $\\mathbf{M} = \\text{diag}(\\mu_1,\\ldots,\\mu_N)$ et la matrice de diffusion est $P_{ij} = (\\varpi/2)\\,w_j\\,p(\\mu_j,\\mu_i)$."
+msgstr "where $\\mathbf{M} = \\text{diag}(\\mu_1,\\ldots,\\mu_N)$ and the scattering matrix is $P_{ij} = (\\varpi/2)\\,w_j\\,p(\\mu_j,\\mu_i)$."
+
+msgid "Résolution par Décomposition en Valeurs Propres"
+msgstr "Solution by Eigenvalue Decomposition"
+
+msgid "La solution homogène du système $d\\mathbf{I}/d\\tau = \\mathbf{A}\\,\\mathbf{I}$ est :"
+msgstr "The homogeneous solution of the system $d\\mathbf{I}/d\\tau = \\mathbf{A}\\,\\mathbf{I}$ is:"
+
+msgid "$$\\mathbf{I}_\\text{hom}(\\tau) = \\sum_{k=1}^{N} c_k\\,\\mathbf{v}_k\\,e^{\\lambda_k\\tau}$$"
+msgstr ""
+
+msgid "où $(\\lambda_k, \\mathbf{v}_k)$ sont les couples valeurs propres / vecteurs propres de $\\mathbf{A}$."
+msgstr "where $(\\lambda_k, \\mathbf{v}_k)$ are the eigenvalue / eigenvector pairs of $\\mathbf{A}$."
+
+msgid "Propriétés spectrales :"
+msgstr "Spectral properties:"
+
+msgid "Les valeurs propres sont **réelles** et viennent par paires $(\\lambda_k, -\\lambda_k)$, avec $\\text{Re}(\\lambda_k) > 0$ pour $k \\le N/2$."
+msgstr "The eigenvalues are **real** and come in pairs $(\\lambda_k, -\\lambda_k)$, with $\\text{Re}(\\lambda_k) > 0$ for $k \\le N/2$."
+
+msgid "Pour un milieu conservatif ($\\varpi = 1$), deux valeurs propres nulles $\\lambda = 0$ apparaissent (modes diffusifs à longue portée)."
+msgstr "For a conservative medium ($\\varpi = 1$), two zero eigenvalues $\\lambda = 0$ appear (long-range diffusive modes)."
+
+msgid "Conditions aux Limites"
+msgstr "Boundary Conditions"
+
+msgid "Pour un milieu semi-infini éclairé en $\\tau = 0$ par une source $I^+(\\mu_i)$ (directions montantes, $\\mu_i > 0$) :"
+msgstr "For a semi-infinite medium illuminated at $\\tau = 0$ by a source $I^+(\\mu_i)$ (upward directions, $\\mu_i > 0$):"
+
+msgid "**Condition en surface** ($\\tau = 0$) : $I_i(0) = I^+(\\mu_i)$ pour $\\mu_i > 0$."
+msgstr "**Surface condition** ($\\tau = 0$): $I_i(0) = I^+(\\mu_i)$ for $\\mu_i > 0$."
+
+msgid "**Condition à l'infini** : les termes croissants ($e^{+\\lambda_k\\tau}$ avec $\\lambda_k > 0$) sont exclus."
+msgstr "**Condition at infinity**: the growing terms ($e^{+\\lambda_k\\tau}$ with $\\lambda_k > 0$) are excluded."
+
+msgid "Pour un **slab** d'épaisseur $\\tau_L$ :"
+msgstr "For a **slab** of thickness $\\tau_L$:"
+
+msgid "Conditions en $\\tau = 0$ : $I_i(0) = I^+(\\mu_i)$ pour $\\mu_i > 0$."
+msgstr "Conditions at $\\tau = 0$: $I_i(0) = I^+(\\mu_i)$ for $\\mu_i > 0$."
+
+msgid "Conditions en $\\tau = \\tau_L$ : $I_i(\\tau_L) = I^-(\\mu_i)$ pour $\\mu_i < 0$."
+msgstr "Conditions at $\\tau = \\tau_L$: $I_i(\\tau_L) = I^-(\\mu_i)$ for $\\mu_i < 0$."
+
+msgid "Les constantes $c_k$ sont déterminées par un système linéaire $N \\times N$."
+msgstr "The constants $c_k$ are determined by an $N \\times N$ linear system."
+
+msgid "Réflectance et Transmittance"
+msgstr "Reflectance and Transmittance"
+
+msgid "La **réflectance diffuse** (flux remonté en $\\tau = 0$) est :"
+msgstr "The **diffuse reflectance** (flux going back up at $\\tau = 0$) is:"
+
+msgid "$$R = \\sum_{\\mu_i < 0} w_i\\,|\\mu_i|\\,I_i(0)$$"
+msgstr ""
+
+msgid "La **transmittance diffuse** (flux sorti en $\\tau = \\tau_L$) est :"
+msgstr "The **diffuse transmittance** (flux exiting at $\\tau = \\tau_L$) is:"
+
+msgid "$$T = \\sum_{\\mu_i > 0} w_i\\,|\\mu_i|\\,I_i(\\tau_L)$$"
+msgstr ""
+
+msgid "Convergence et Choix de $N$"
+msgstr "Convergence and Choice of $N$"
+
+msgid "La précision croît avec $N$ (ordre de la quadrature). En pratique :"
+msgstr "The accuracy increases with $N$ (order of the quadrature). In practice:"
+
+msgid "$N = 2$ (approximation $S_2$) ≈ approximation de diffusion $P_1$."
+msgstr "$N = 2$ ($S_2$ approximation) ≈ $P_1$ diffusion approximation."
+
+msgid "$N = 4$ à $N = 8$ : précision suffisante pour la plupart des applications."
+msgstr "$N = 4$ to $N = 8$: sufficient accuracy for most applications."
+
+msgid "$N \\ge 16$ : nécessaire pour les milieux à faible albédo ou anisotropie forte."
+msgstr "$N \\ge 16$: needed for media with low albedo or strong anisotropy."
+
+msgid "La DOM $S_N$ avec $N \\to \\infty$ converge vers la solution exacte de l'ETR."
+msgstr "The $S_N$ DOM with $N \\to \\infty$ converges to the exact solution of the RTE."
+
+msgid "Avantages et Limitations"
+msgstr "Advantages and Limitations"
+
+msgid "**Exact** (dans le cadre de l'ETR et du choix de $p$) : pas d'hypothèse sur $\\mu_s'/\\mu_a$."
+msgstr "**Exact** (within the RTE and the choice of $p$): no assumption on $\\mu_s'/\\mu_a$."
+
+msgid "**Valide près des sources et interfaces** : contrairement à la DA."
+msgstr "**Valid near sources and interfaces**: unlike the DA."
+
+msgid "Résolution : $O(N^2)$ par couche, scalable."
+msgstr "Solution: $O(N^2)$ per layer, scalable."
+
+msgid "**Limité au 1D** plan-parallèle dans cette formulation ; l'extension 2D/3D nécessite des approches supplémentaires (DOM multidimensionnel, méthode Monte Carlo)."
+msgstr "**Limited to 1D** plane-parallel geometry in this formulation; the 2D/3D extension requires additional approaches (multidimensional DOM, Monte Carlo method)."
+
+msgid ":doc:`../base/01_etablissement_etr` — ETR complète que la DOM résout sans approximation."
+msgstr ":doc:`../base/01_etablissement_etr` — full RTE that the DOM solves without approximation."
+
+msgid ":doc:`11_dom_1d_avec_fluo` — extension de la DOM à la fluorescence."
+msgstr ":doc:`11_dom_1d_avec_fluo` — extension of the DOM to fluorescence."
+
+msgid ":doc:`../da/03_approximation_diffusion` — approximation de diffusion, cas limite $N=2$."
+msgstr ":doc:`../da/03_approximation_diffusion` — diffusion approximation, limiting case $N=2$."

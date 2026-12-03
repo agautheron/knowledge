@@ -1,0 +1,83 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "CM8 · Coherent imaging and speckle"
+msgstr "CM8 · Imagerie cohérente et speckle"
+
+msgid "**Status: outline.** The detailed content of this session has not been written yet. The outline below is the plan to follow."
+msgstr "**Statut : plan.** Le contenu détaillé de cette séance n'est pas encore rédigé. Le plan ci-dessous est celui à suivre."
+
+msgid "Learning objectives"
+msgstr "Objectifs de la séance"
+
+msgid "Understand the difference between coherent imaging (linear in amplitude) and incoherent imaging (linear in intensity)."
+msgstr "Comprendre la différence entre imagerie cohérente (linéaire en amplitude) et incohérente (linéaire en intensité)."
+
+msgid "Know the basics of Fourier optics: propagation, Fourier transform by a lens, coherent transfer function."
+msgstr "Connaître les bases de l'optique de Fourier : propagation, transformée de Fourier par une lentille, fonction de transfert cohérente."
+
+msgid "Explain the origin of speckle and its statistics."
+msgstr "Expliquer l'origine du speckle et ses statistiques."
+
+msgid "Understand the principle of laser speckle contrast imaging (LSCI)."
+msgstr "Comprendre le principe de l'imagerie de contraste de speckle laser (LSCI)."
+
+msgid "Planned outline"
+msgstr "Plan prévu"
+
+msgid "**Coherence**"
+msgstr "**Cohérence**"
+
+msgid "Temporal and spatial coherence; coherence length :math:`\\ell_c \\approx \\lambda^2/\\Delta\\lambda`."
+msgstr "Cohérence temporelle et spatiale ; longueur de cohérence :math:`\\ell_c \\approx \\lambda^2/\\Delta\\lambda`."
+
+msgid "**Fourier optics**"
+msgstr "**Optique de Fourier**"
+
+msgid "Angular spectrum, Fresnel and Fraunhofer propagation; the lens as a Fourier transformer."
+msgstr "Spectre angulaire, propagation de Fresnel et de Fraunhofer ; la lentille comme opérateur de transformée de Fourier."
+
+msgid "Coherent transfer function (pupil) versus OTF (pupil autocorrelation); comparison of cut-off frequencies."
+msgstr "Fonction de transfert cohérente (pupille) et OTF (autocorrélation de la pupille) ; comparaison des fréquences de coupure."
+
+msgid "**Speckle**"
+msgstr "**Speckle**"
+
+msgid "Random phasor sum; exponential intensity statistics; contrast :math:`K = \\sigma_I/\\langle I\\rangle = 1` for fully developed speckle."
+msgstr "Somme de phaseurs aléatoires ; statistique exponentielle de l'intensité ; contraste :math:`K = \\sigma_I/\\langle I\\rangle = 1` pour un speckle pleinement développé."
+
+msgid "Speckle grain size."
+msgstr "Taille des grains de speckle."
+
+msgid "**Laser speckle contrast imaging**"
+msgstr "**Imagerie de contraste de speckle laser**"
+
+msgid "Blurring by moving scatterers; relation between contrast, exposure time and decorrelation time."
+msgstr "Flou dû aux diffuseurs en mouvement ; relation entre contraste, temps d'exposition et temps de décorrélation."
+
+msgid "Spatial and temporal contrast (7 × 7 pixel window); clinical applications (skin perfusion, neurosurgery, burns)."
+msgstr "Contraste spatial et temporel (fenêtre de 7 × 7 pixels) ; applications cliniques (perfusion cutanée, neurochirurgie, brûlures)."
+
+msgid "Resources"
+msgstr "Ressources"
+
+msgid "Zheng, Fourier Ptychographic Imaging, chapter 1."
+msgstr "Zheng, Fourier Ptychographic Imaging, chapitre 1."
+
+msgid "Voelz, Computational Fourier Optics (MATLAB)."
+msgstr "Voelz, Computational Fourier Optics (MATLAB)."
+
+msgid "Clinical applications of LSCI: a review, J. Biomed. Opt. (2019), PMC6983474."
+msgstr "Clinical applications of LSCI: a review, J. Biomed. Opt. (2019), PMC6983474."
+
+msgid "BU Neurophotonics Center, LSCI page."
+msgstr "BU Neurophotonics Center, page sur la LSCI."
+
+msgid "Lab session :doc:`../tp/tp4_speckle_oct`."
+msgstr "TP :doc:`../tp/tp4_speckle_oct`."

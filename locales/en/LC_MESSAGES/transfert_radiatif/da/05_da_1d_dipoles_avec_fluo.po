@@ -1,0 +1,158 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "5 · DA 1D — Méthode des Dipôles avec Fluorescence"
+msgstr "5 · DA 1D — Dipole Method with Fluorescence"
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "On étend ici la résolution 1D par dipôles au cas **fluorescent**. Le système couplé (voir :doc:`../base/02_fluorescence_etr`) se réduit, dans l'approximation de diffusion 1D, à deux EDO en $z$ reliées par un terme source. Le couplage est unidirectionnel : on résout d'abord le champ d'excitation $\\Phi_x(z)$, dont la solution sert de terme source pour le champ d'émission $\\Phi_m(z)$."
+msgstr "We extend here the 1D dipole solution to the **fluorescent** case. In the 1D diffusion approximation, the coupled system (see :doc:`../base/02_fluorescence_etr`) reduces to two ODEs in $z$ linked by a source term. The coupling is one-way: we first solve the excitation field $\\Phi_x(z)$, whose solution serves as the source term for the emission field $\\Phi_m(z)$."
+
+msgid "Terme Source et Système d'Équations 1D"
+msgstr "Source Term and 1D System of Equations"
+
+msgid "La source d'excitation est un faisceau collimaté d'irradiance $F_0$ s'atténuant selon la loi de Beer-Lambert :"
+msgstr "The excitation source is a collimated beam of irradiance $F_0$ attenuated according to the Beer-Lambert law:"
+
+msgid "$$S_x(z) = F_0\\,\\mu_{sx}'\\,e^{-\\mu_{tx}' z}$$"
+msgstr ""
+
+msgid "avec $\\mu_{tx}' = \\mu_{ax}^\\text{tot} + \\mu_{sx}'$ le coefficient d'atténuation réduit à $\\lambda_x$, et $\\mu_{ax}^\\text{tot} = \\mu_{ax} + \\mu_{af}$."
+msgstr "with $\\mu_{tx}' = \\mu_{ax}^\\text{tot} + \\mu_{sx}'$ the reduced attenuation coefficient at $\\lambda_x$, and $\\mu_{ax}^\\text{tot} = \\mu_{ax} + \\mu_{af}$."
+
+msgid "**Excitation :**"
+msgstr "**Excitation:**"
+
+msgid "$$-D_x\\,\\frac{d^2\\Phi_x}{dz^2} + \\mu_{ax}^\\text{tot}\\,\\Phi_x = F_0\\,\\mu_{sx}'\\,e^{-\\mu_{tx}' z}$$"
+msgstr ""
+
+msgid "avec $D_x = 1/[3\\,\\mu_{tx}']$."
+msgstr "with $D_x = 1/[3\\,\\mu_{tx}']$."
+
+msgid "**Émission (CW) :**"
+msgstr "**Emission (CW):**"
+
+msgid "$$-D_m\\,\\frac{d^2\\Phi_m}{dz^2} + \\mu_{am}\\,\\Phi_m = \\eta\\,\\mu_{af}\\!\\left[\\Phi_x(z) + F_0\\,e^{-\\mu_{tx}' z}\\right]$$"
+msgstr ""
+
+msgid "avec $D_m = 1/[3(\\mu_{am}+\\mu_{sm}')]$ et les conditions aux limites extrapolées $\\Phi_x(-z_{bx}) = 0$ et $\\Phi_m(-z_{bm}) = 0$."
+msgstr "with $D_m = 1/[3(\\mu_{am}+\\mu_{sm}')]$ and the extrapolated boundary conditions $\\Phi_x(-z_{bx}) = 0$ and $\\Phi_m(-z_{bm}) = 0$."
+
+msgid "Le terme $F_0\\,e^{-\\mu_{tx}' z}$ représente la contribution **balistique directe** : les photons non encore diffusés sont absorbés par le fluorophore et contribuent à l'émission. Le terme $\\Phi_x(z)$ est la contribution des photons diffus."
+msgstr "The term $F_0\\,e^{-\\mu_{tx}' z}$ is the **direct ballistic** contribution: photons not yet scattered are absorbed by the fluorophore and contribute to the emission. The term $\\Phi_x(z)$ is the contribution of the diffuse photons."
+
+msgid "Résolution — Champ d'Excitation"
+msgstr "Solution — Excitation Field"
+
+msgid "La solution pour $\\Phi_x$ est celle de l'équation de diffusion avec terme source exponentiel (voir :doc:`04_da_1d_dipoles_sans_fluo`) :"
+msgstr "The solution for $\\Phi_x$ is that of the diffusion equation with an exponential source term (see :doc:`04_da_1d_dipoles_sans_fluo`):"
+
+msgid ""
+"\\Phi_x(z) = \\underbrace{\\frac{F_0\\,\\mu_{sx}'}{\\mu_{ax}^\\text{tot} - D_x\\mu_{tx}'^2}\\,e^{-\\mu_{tx}' z}}_{\\text{terme balistique amorti}}\n"
+"+ \\underbrace{\\frac{\\delta_x}{2D_x}\\left[C_{x+}\\,e^{-|z-z_{0x}|/\\delta_x}\n"
+"- C_{x-}\\,e^{-|z+z_{0x}+2z_{bx}|/\\delta_x}\\right]}_{\\text{dipôle diffus + image}}"
+msgstr ""
+"\\Phi_x(z) = \\underbrace{\\frac{F_0\\,\\mu_{sx}'}{\\mu_{ax}^\\text{tot} - D_x\\mu_{tx}'^2}\\,e^{-\\mu_{tx}' z}}_{\\text{damped ballistic term}}\n"
+"+ \\underbrace{\\frac{\\delta_x}{2D_x}\\left[C_{x+}\\,e^{-|z-z_{0x}|/\\delta_x}\n"
+"- C_{x-}\\,e^{-|z+z_{0x}+2z_{bx}|/\\delta_x}\\right]}_{\\text{diffuse dipole + image}}"
+
+msgid "avec $z_{0x} = 1/\\mu_{tx}'$, $\\delta_x = \\sqrt{D_x/\\mu_{ax}^\\text{tot}}$ et les constantes $C_{x\\pm}$ fixées par $\\Phi_x(-z_{bx}) = 0$."
+msgstr "with $z_{0x} = 1/\\mu_{tx}'$, $\\delta_x = \\sqrt{D_x/\\mu_{ax}^\\text{tot}}$ and the constants $C_{x\\pm}$ set by $\\Phi_x(-z_{bx}) = 0$."
+
+msgid "Résolution — Champ d'Émission"
+msgstr "Solution — Emission Field"
+
+msgid "Le membre de droite de l'équation d'émission $\\eta\\,\\mu_{af}\\!\\left[\\Phi_x(z) + F_0\\,e^{-\\mu_{tx}' z}\\right]$ est une combinaison de trois types de termes exponentiels : $e^{-\\mu_{tx}' z}$ (terme balistique direct + contribution balistique de $\\Phi_x$) et $e^{-\\lvert z-z_s\\rvert/\\delta_x}$ (termes diffus de $\\Phi_x$). On cherche la solution particulière pour chaque exponentielle par la **méthode de Green 1D**."
+msgstr "The right-hand side of the emission equation $\\eta\\,\\mu_{af}\\!\\left[\\Phi_x(z) + F_0\\,e^{-\\mu_{tx}' z}\\right]$ is a combination of three types of exponential terms: $e^{-\\mu_{tx}' z}$ (direct ballistic term + ballistic contribution of $\\Phi_x$) and $e^{-\\lvert z-z_s\\rvert/\\delta_x}$ (diffuse terms of $\\Phi_x$). The particular solution for each exponential is found with the **1D Green's function method**."
+
+msgid "**Solution particulière pour le terme balistique total** $\\eta\\,\\mu_{af}(A_0 + F_0)\\,e^{-\\mu_{tx}' z}$ où $A_0 = F_0\\,\\mu_{sx}'/(\\mu_{ax}^\\text{tot} - D_x\\mu_{tx}'^2)$ est le coefficient du terme $e^{-\\mu_{tx}'z}$ dans $\\Phi_x$ :"
+msgstr "**Particular solution for the total ballistic term** $\\eta\\,\\mu_{af}(A_0 + F_0)\\,e^{-\\mu_{tx}' z}$ where $A_0 = F_0\\,\\mu_{sx}'/(\\mu_{ax}^\\text{tot} - D_x\\mu_{tx}'^2)$ is the coefficient of the $e^{-\\mu_{tx}'z}$ term in $\\Phi_x$:"
+
+msgid "$$\\Phi_{m,\\text{balist}}^\\text{part}(z) = \\frac{\\eta\\,\\mu_{af}\\,(A_0 + F_0)}{\\mu_{am} - D_m\\mu_{tx}'^2}\\,e^{-\\mu_{tx}' z}$$"
+msgstr ""
+
+msgid "**Solution particulière pour un terme diffus** $A_s\\,e^{-\\lvert z-z_s\\rvert/\\delta_x}$ ($\\delta_x \\neq \\delta_m$) :"
+msgstr "**Particular solution for a diffuse term** $A_s\\,e^{-\\lvert z-z_s\\rvert/\\delta_x}$ ($\\delta_x \\neq \\delta_m$):"
+
+msgid "\\Phi_{m,\\text{diff}}^\\text{part}(z) = \\frac{\\eta\\,\\mu_{af}\\,A_s\\,\\delta_m^2/D_m}{1-(\\delta_m/\\delta_x)^2}\\,e^{-|z-z_s|/\\delta_x}"
+msgstr ""
+
+msgid "Solution"
+msgstr ""
+
+msgid "On injecte $\\Phi^\\text{part} = B\\,e^{-\\lvert z-z_s\\rvert/\\delta_x}$ dans l'EDO d'émission :"
+msgstr "Inserting $\\Phi^\\text{part} = B\\,e^{-\\lvert z-z_s\\rvert/\\delta_x}$ into the emission ODE:"
+
+msgid "$$-D_m\\,\\frac{d^2}{dz^2}\\left(B\\,e^{-z/\\delta_x}\\right) + \\mu_{am}\\,B\\,e^{-z/\\delta_x} = B\\left(-\\frac{D_m}{\\delta_x^2} + \\mu_{am}\\right)e^{-z/\\delta_x} = B\\,\\frac{\\mu_{am}\\delta_x^2 - D_m}{\\delta_x^2}\\,e^{-z/\\delta_x}$$"
+msgstr ""
+
+msgid "En égalisant au terme source $\\eta\\,\\mu_{af}\\,A_s\\,e^{-z/\\delta_x}$ :"
+msgstr "Equating with the source term $\\eta\\,\\mu_{af}\\,A_s\\,e^{-z/\\delta_x}$:"
+
+msgid "$$B = \\frac{\\eta\\,\\mu_{af}\\,A_s\\,\\delta_x^2}{\\mu_{am}\\delta_x^2 - D_m} = \\frac{\\eta\\,\\mu_{af}\\,A_s\\,\\delta_m^2/D_m}{1-(\\delta_m/\\delta_x)^2}$$"
+msgstr ""
+
+msgid "car $D_m/\\delta_m^2 = \\mu_{am}$."
+msgstr "since $D_m/\\delta_m^2 = \\mu_{am}$."
+
+msgid "La solution complète est la somme des solutions particulières plus la solution homogène de l'EDO d'émission :"
+msgstr "The complete solution is the sum of the particular solutions plus the homogeneous solution of the emission ODE:"
+
+msgid "\\boxed{\\Phi_m(z) = \\Phi_m^\\text{part}(z) + C_m\\,e^{-z/\\delta_m}}"
+msgstr ""
+
+msgid "$$C_m = -\\Phi_m^\\text{part}(-z_{bm})\\,e^{z_{bm}/\\delta_m}$$"
+msgstr ""
+
+msgid "Cas Particulier $\\delta_x = \\delta_m$"
+msgstr "Special Case $\\delta_x = \\delta_m$"
+
+msgid "Quand les longueurs de diffusion d'excitation et d'émission coïncident, la solution particulière devient résonnante et prend la forme $z\\,e^{-z/\\delta}$ :"
+msgstr "When the excitation and emission diffusion lengths coincide, the particular solution becomes resonant and takes the form $z\\,e^{-z/\\delta}$:"
+
+msgid "\\Phi_m^\\text{part}(z) = \\frac{\\eta\\,\\mu_{af}}{2D_m}\\,\\frac{z}{\\delta}\\,e^{-|z-z_0|/\\delta}"
+msgstr ""
+
+msgid "Cette situation est rare en pratique ($\\lambda_x \\neq \\lambda_m$ implique généralement $\\mu_a(\\lambda_x) \\neq \\mu_a(\\lambda_m)$)."
+msgstr "This situation is rare in practice ($\\lambda_x \\neq \\lambda_m$ generally implies $\\mu_a(\\lambda_x) \\neq \\mu_a(\\lambda_m)$)."
+
+msgid "Flux d'Émission en Surface"
+msgstr "Emission Flux at the Surface"
+
+msgid "Le flux d'émission détecté en $z = 0$ est :"
+msgstr "The emission flux detected at $z = 0$ is:"
+
+msgid "$$J_m(0) = -D_m\\,\\frac{d\\Phi_m}{dz}\\bigg|_{z=0}$$"
+msgstr ""
+
+msgid "Il dépend de $\\mu_{af}$, $\\eta$, $F_0$, ainsi que des propriétés optiques à chaque longueur d'onde. C'est la grandeur mesurée en FDOT."
+msgstr "It depends on $\\mu_{af}$, $\\eta$, $F_0$, and on the optical properties at each wavelength. This is the quantity measured in FDOT."
+
+msgid "Extension Temporelle"
+msgstr "Time Domain Extension"
+
+msgid "En régime temporel, la convolution avec le temps de vie ajoute un terme :"
+msgstr "In the time domain, the convolution with the lifetime adds a term:"
+
+msgid "$$\\frac{1}{c}\\frac{\\partial\\Phi_m}{\\partial t} - D_m\\,\\frac{\\partial^2\\Phi_m}{\\partial z^2} + \\mu_{am}\\,\\Phi_m = \\frac{\\eta\\,\\mu_{af}}{\\tau_f}\\int_{-\\infty}^{t}e^{-(t-t')/\\tau_f} \\!\\left[\\Phi_x(z,t') + F_0\\,e^{-\\mu_{tx}'z}\\,\\delta(t')\\right]dt'$$"
+msgstr ""
+
+msgid "Le terme $F_0\\,e^{-\\mu_{tx}'z}\\,\\delta(t')$ représente l'impulsion balistique à $t=0$. En domaine fréquentiel ($\\omega$), le facteur de déphasage $(1+j\\omega\\tau_f)^{-1}$ modifie l'amplitude et la phase du terme source, permettant de séparer les contributions de fluorophores de durées de vie différentes."
+msgstr "The term $F_0\\,e^{-\\mu_{tx}'z}\\,\\delta(t')$ is the ballistic pulse at $t=0$. In the frequency domain ($\\omega$), the phase-shift factor $(1+j\\omega\\tau_f)^{-1}$ modifies the amplitude and the phase of the source term, which makes it possible to separate the contributions of fluorophores with different lifetimes."
+
+msgid ":doc:`04_da_1d_dipoles_sans_fluo` — cas sans fluorescence dont ce fichier est l'extension."
+msgstr ":doc:`04_da_1d_dipoles_sans_fluo` — case without fluorescence, of which this file is the extension."
+
+msgid ":doc:`../base/02_fluorescence_etr` — système d'ETR couplées dont est issu le système de DA."
+msgstr ":doc:`../base/02_fluorescence_etr` — system of coupled RTEs from which the DA system is derived."
+
+msgid ":doc:`07_da_2d_dipoles_avec_fluo` — extension au cas 2D."
+msgstr ":doc:`07_da_2d_dipoles_avec_fluo` — extension to the 2D case."

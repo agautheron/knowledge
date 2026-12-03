@@ -1,0 +1,143 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "3 · Approximation de la Diffusion"
+msgstr "3 · Diffusion Approximation"
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "Dans un milieu **optiquement épais et fortement diffusant** ($\\mu_s' \\gg \\mu_a$, $\\tau \\gg 1$), les photons subissent un très grand nombre de diffusions avant de s'échapper. Le champ devient presque **isotrope** et la dépendance angulaire de $I(\\mathbf{r},\\hat{\\mathbf{n}},t)$ peut être réduite à ses deux premiers moments. L'ETR se simplifie alors en une **équation de diffusion** scalaire pour la fluence $\\Phi(\\mathbf{r},t)$."
+msgstr "In an **optically thick and strongly scattering** medium ($\\mu_s' \\gg \\mu_a$, $\\tau \\gg 1$), photons undergo a very large number of scattering events before escaping. The field becomes nearly **isotropic** and the angular dependence of $I(\\mathbf{r},\\hat{\\mathbf{n}},t)$ can be reduced to its first two moments. The RTE then simplifies into a scalar **diffusion equation** for the fluence $\\Phi(\\mathbf{r},t)$."
+
+msgid "Développement $P_1$ — Fermeture d'Eddington"
+msgstr "$P_1$ Expansion — Eddington Closure"
+
+msgid "À l'ordre 1 en harmoniques sphériques, la luminance s'écrit :"
+msgstr "To first order in spherical harmonics, the radiance reads:"
+
+msgid "$$I(\\mathbf{r},\\hat{\\mathbf{n}},t) \\approx \\frac{1}{4\\pi}\\left[\\Phi(\\mathbf{r},t) + 3\\,\\mathbf{J}(\\mathbf{r},t)\\cdot\\hat{\\mathbf{n}}\\right]$$"
+msgstr ""
+
+msgid "La fonction de phase de Henyey–Greenstein tronquée à l'ordre 1 donne $p \\approx 1 + 3g(\\hat{\\mathbf{n}}'\\cdot\\hat{\\mathbf{n}})$. La **fermeture d'Eddington** associée est :"
+msgstr "The Henyey–Greenstein phase function truncated to first order gives $p \\approx 1 + 3g(\\hat{\\mathbf{n}}'\\cdot\\hat{\\mathbf{n}})$. The associated **Eddington closure** is:"
+
+msgid "$$P_{ij} = \\frac{\\Phi}{3}\\,\\delta_{ij}$$"
+msgstr ""
+
+msgid "exacte pour un champ isotrope, avec une erreur d'ordre $O\\!\\left(\\sqrt{\\mu_a/\\mu_s'}\\right)$."
+msgstr "exact for an isotropic field, with an error of order $O\\!\\left(\\sqrt{\\mu_a/\\mu_s'}\\right)$."
+
+msgid "En injectant dans les équations de moments (voir :doc:`../base/01_etablissement_etr`) :"
+msgstr "Inserting into the moment equations (see :doc:`../base/01_etablissement_etr`):"
+
+msgid "$$\\frac{1}{c}\\frac{\\partial\\Phi}{\\partial t} + \\nabla\\cdot\\mathbf{J} + \\mu_a\\,\\Phi = S$$"
+msgstr ""
+
+msgid "$$\\frac{1}{c}\\frac{\\partial\\mathbf{J}}{\\partial t} + \\frac{1}{3}\\nabla\\Phi + \\mu_t'\\,\\mathbf{J} = \\mathbf{0}$$"
+msgstr ""
+
+msgid "Loi de Fick et Équation de Diffusion"
+msgstr "Fick's Law and Diffusion Equation"
+
+msgid "Dans le régime quasi-statique ($\\frac{1}{c}\\partial_t\\mathbf{J} \\ll \\mu_t'\\mathbf{J}$), la deuxième équation donne la **loi de Fick** :"
+msgstr "In the quasi-static regime ($\\frac{1}{c}\\partial_t\\mathbf{J} \\ll \\mu_t'\\mathbf{J}$), the second equation gives **Fick's law**:"
+
+msgid "$$\\mathbf{J}(\\mathbf{r},t) = -D\\,\\nabla\\Phi(\\mathbf{r},t)$$"
+msgstr ""
+
+msgid "avec le **coefficient de diffusion** :"
+msgstr "with the **diffusion coefficient**:"
+
+msgid "$$\\boxed{D = \\frac{1}{3(\\mu_a+\\mu_s')} = \\frac{1}{3\\,\\mu_t'}}$$"
+msgstr ""
+
+msgid "En substituant dans l'équation d'énergie, on obtient l'**équation de diffusion** :"
+msgstr "Substituting into the energy equation gives the **diffusion equation**:"
+
+msgid "$$\\boxed{\\frac{1}{c}\\frac{\\partial\\Phi}{\\partial t} - \\nabla\\cdot(D\\,\\nabla\\Phi) + \\mu_a\\,\\Phi = S(\\mathbf{r},t)}$$"
+msgstr ""
+
+msgid "En milieu homogène et en régime stationnaire, elle se réduit à l'équation de Helmholtz modifiée $-D\\,\\nabla^2\\Phi + \\mu_a\\,\\Phi = S$, avec $k^2 = \\mu_a/D$."
+msgstr "In a homogeneous medium and in steady state, it reduces to the modified Helmholtz equation $-D\\,\\nabla^2\\Phi + \\mu_a\\,\\Phi = S$, with $k^2 = \\mu_a/D$."
+
+msgid "La **longueur de diffusion** est :"
+msgstr "The **diffusion length** is:"
+
+msgid "$$\\delta = \\sqrt{\\frac{D}{\\mu_a}} = \\frac{1}{\\sqrt{3\\,\\mu_a\\,\\mu_t'}}$$"
+msgstr ""
+
+msgid "Elle représente l'échelle de décroissance exponentielle de la fluence en l'absence de source. Pour un tissu typique ($\\mu_a = 0{,}1$ cm$^{-1}$, $\\mu_s' = 10$ cm$^{-1}$) : $\\delta \\approx 0{,}58$ cm."
+msgstr "It is the scale of the exponential decrease of the fluence in the absence of sources. For a typical tissue ($\\mu_a = 0.1$ cm$^{-1}$, $\\mu_s' = 10$ cm$^{-1}$): $\\delta \\approx 0.58$ cm."
+
+msgid "Conditions aux Limites"
+msgstr "Boundary Conditions"
+
+msgid "L'approximation de diffusion ne peut pas imposer exactement la nullité du flux entrant à l'interface. On la remplace par une **condition de Dirichlet extrapolée** au plan $z = -z_b$ situé à l'extérieur du milieu :"
+msgstr "The diffusion approximation cannot exactly impose a zero incoming flux at the interface. It is replaced by an **extrapolated Dirichlet condition** on the plane $z = -z_b$ located outside the medium:"
+
+msgid "$$\\Phi\\big|_{z=-z_b} = 0, \\qquad z_b = 2\\,A\\,D$$"
+msgstr ""
+
+msgid "Le coefficient $A$ tient compte de la réflexion interne de Fresnel à l'interface d'indice $n$ :"
+msgstr "The coefficient $A$ accounts for the internal Fresnel reflection at the interface of index $n$:"
+
+msgid ""
+"A = \\frac{1+R_\\phi}{1-R_J}, \\quad\n"
+"R_\\phi = \\int_0^{\\pi/2}2\\sin\\theta\\cos\\theta\\,R_F(\\theta)\\,d\\theta, \\quad\n"
+"R_J    = \\int_0^{\\pi/2}3\\sin\\theta\\cos^2\\!\\theta\\,R_F(\\theta)\\,d\\theta"
+msgstr ""
+
+msgid "Pour $n = 1{,}4$ (tissu) : $A \\approx 3{,}84$, soit $z_b \\approx 2{,}56\\,D$. Pour $n = 1$ (pas de désaccord d'indice) : $A = 1$, $z_b = 2D$."
+msgstr "For $n = 1.4$ (tissue): $A \\approx 3.84$, i.e. $z_b \\approx 2.56\\,D$. For $n = 1$ (no index mismatch): $A = 1$, $z_b = 2D$."
+
+msgid "Extension au Régime Fréquentiel"
+msgstr "Extension to the Frequency Domain"
+
+msgid "Pour une source modulée à la pulsation $\\omega$, la fluence s'écrit $\\Phi(\\mathbf{r},t) = \\tilde\\Phi(\\mathbf{r})\\,e^{-j\\omega t}$ et l'équation devient :"
+msgstr "For a source modulated at the angular frequency $\\omega$, the fluence reads $\\Phi(\\mathbf{r},t) = \\tilde\\Phi(\\mathbf{r})\\,e^{-j\\omega t}$ and the equation becomes:"
+
+msgid "$$-D\\,\\nabla^2\\tilde\\Phi + \\left(\\mu_a+\\frac{j\\omega}{c}\\right)\\tilde\\Phi = S_0(\\mathbf{r})$$"
+msgstr ""
+
+msgid "avec le **coefficient d'atténuation effectif complexe** :"
+msgstr "with the **complex effective attenuation coefficient**:"
+
+msgid "$$k(\\omega) = \\sqrt{\\frac{\\mu_a+j\\omega/c}{D}}$$"
+msgstr ""
+
+msgid "dont la partie réelle donne l'atténuation spatiale et la partie imaginaire le déphasage. En régime continu ($\\omega = 0$) : $k_0 = 1/\\delta$."
+msgstr "whose real part gives the spatial attenuation and imaginary part the phase shift. In the continuous-wave regime ($\\omega = 0$): $k_0 = 1/\\delta$."
+
+msgid "Domaine de Validité"
+msgstr "Domain of Validity"
+
+msgid "L'approximation de diffusion est valide si :"
+msgstr "The diffusion approximation is valid if:"
+
+msgid "$\\mu_s' \\gg \\mu_a$ (typiquement un facteur 10)"
+msgstr "$\\mu_s' \\gg \\mu_a$ (typically a factor of 10)"
+
+msgid "$r \\gtrsim 3\\,\\ell^* = 3/\\mu_t'$ (loin des sources et surfaces)"
+msgstr "$r \\gtrsim 3\\,\\ell^* = 3/\\mu_t'$ (far from sources and surfaces)"
+
+msgid "$\\omega \\ll c\\,\\mu_t'$ (variation temporelle lente)"
+msgstr "$\\omega \\ll c\\,\\mu_t'$ (slow time variation)"
+
+msgid "Elle est **invalide** au voisinage des sources ponctuelles ($r \\lesssim \\ell^*$), des interfaces, des régions à forte absorption ($\\mu_a \\gtrsim \\mu_s'$) et des vides optiques. La méthode DOM (voir :doc:`../dom/10_dom_1d_sans_fluo`) ne requiert pas ces hypothèses."
+msgstr "It is **invalid** near point sources ($r \\lesssim \\ell^*$), interfaces, strongly absorbing regions ($\\mu_a \\gtrsim \\mu_s'$) and optical voids. The DOM (see :doc:`../dom/10_dom_1d_sans_fluo`) does not require these assumptions."
+
+msgid ":doc:`04_da_1d_dipoles_sans_fluo` — résolution 1D par méthode des dipôles."
+msgstr ":doc:`04_da_1d_dipoles_sans_fluo` — 1D solution with the dipole method."
+
+msgid ":doc:`06_da_2d_dipoles_sans_fluo` — résolution 2D par méthode des dipôles."
+msgstr ":doc:`06_da_2d_dipoles_sans_fluo` — 2D solution with the dipole method."
+
+msgid ":doc:`08_da_2d_kienle_sans_fluo` — résolution 2D par fréquences spatiales."
+msgstr ":doc:`08_da_2d_kienle_sans_fluo` — 2D solution with spatial frequencies."

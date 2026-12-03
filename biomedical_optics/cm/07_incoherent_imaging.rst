@@ -6,11 +6,14 @@ CM7 · Incoherent imaging and diffuse optical imaging
    **Status: outline.** The detailed content of this session has not been
    written yet. The outline below is the plan to follow.
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Décrire un système d'imagerie incohérent par sa PSF et sa fonction de transfert optique (OTF, MTF).
-   - Relier résolution, ouverture numérique et longueur d'onde.
-   - Comprendre le principe de la NIRS et de la tomographie optique diffuse, et leurs limites de résolution.
+   - Describe an incoherent imaging system by its PSF and its optical transfer
+     function (OTF, MTF).
+   - Relate resolution, numerical aperture and wavelength.
+   - Understand the principle of NIRS and diffuse optical tomography, and their
+     resolution limits.
 
 Planned outline
 ---------------

@@ -1,0 +1,26 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "I. Fondements"
+msgstr "I. Foundations"
+
+msgid "Cette partie établit les équations sur lesquelles repose tout le cours."
+msgstr "This part derives the equations on which the whole course is built."
+
+msgid ":doc:`01_etablissement_etr` : grandeurs radiométriques, bilan de photons dans un volume élémentaire, équation du transfert radiatif, profondeur optique, fonctions de phase, coefficients réduits et équations de moments."
+msgstr ":doc:`01_etablissement_etr`: radiometric quantities, photon balance in an elementary volume, radiative transfer equation, optical depth, phase functions, reduced coefficients and moment equations."
+
+msgid ":doc:`02_fluorescence_etr` : physique du fluorophore et système de deux ETR couplées (excitation et émission), en régimes continu et fréquentiel, et formulation du problème inverse en tomographie de fluorescence."
+msgstr ":doc:`02_fluorescence_etr`: physics of the fluorophore and system of two coupled RTEs (excitation and emission), in the continuous-wave and frequency domains, and formulation of the inverse problem in fluorescence tomography."
+
+msgid "La suite du cours propose deux façons de résoudre ces équations : l'approximation de la diffusion (:doc:`../da/index`) et la méthode des ordonnées discrètes (:doc:`../dom/index`)."
+msgstr "The rest of the course offers two ways of solving these equations: the diffusion approximation (:doc:`../da/index`) and the discrete ordinates method (:doc:`../dom/index`)."
+
+msgid ":doc:`../notations` — symboles et conventions communs à tous les chapitres."
+msgstr ":doc:`../notations` — symbols and conventions common to all chapters."

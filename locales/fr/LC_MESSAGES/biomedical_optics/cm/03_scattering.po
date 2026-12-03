@@ -1,0 +1,330 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "CM3 · Scattering"
+msgstr "CM3 · Diffusion"
+
+msgid "Learning objectives"
+msgstr "Objectifs de la séance"
+
+msgid "Define the scattering coefficient, the phase function and the anisotropy factor :math:`g`."
+msgstr "Définir le coefficient de diffusion, la fonction de phase et le facteur d'anisotropie :math:`g`."
+
+msgid "Understand why the reduced scattering coefficient :math:`\\mu_s' = \\mu_s(1-g)` is the relevant quantity at large depths."
+msgstr "Comprendre pourquoi le coefficient de diffusion réduit :math:`\\mu_s' = \\mu_s(1-g)` est la grandeur pertinente aux grandes profondeurs."
+
+msgid "Know the Rayleigh and Mie regimes and the link between scatterer size, anisotropy and spectral dependence."
+msgstr "Connaître les régimes de Rayleigh et de Mie et le lien entre taille des diffuseurs, anisotropie et dépendance spectrale."
+
+msgid "Use the power law :math:`\\mu_s' = a(\\lambda/500\\,\\text{nm})^{-b}` describing tissues."
+msgstr "Savoir utiliser la loi de puissance :math:`\\mu_s' = a(\\lambda/500\\,\\text{nm})^{-b}` décrivant les tissus."
+
+msgid "Origin of scattering in tissue"
+msgstr "Origine de la diffusion dans les tissus"
+
+msgid "Scattering is caused by **spatial fluctuations of the refractive index**. In tissue, the background (cytoplasm, interstitial fluid) has :math:`n \\approx 1.35`, while cell components have higher indices:"
+msgstr "La diffusion est causée par les **fluctuations spatiales de l'indice de réfraction**. Dans les tissus, le milieu de fond (cytoplasme, liquide interstitiel) a un indice :math:`n \\approx 1.35`, tandis que les constituants cellulaires ont des indices plus élevés :"
+
+msgid "Structure"
+msgstr "Structure"
+
+msgid "Typical size"
+msgstr "Taille typique"
+
+msgid "Refractive index"
+msgstr "Indice de réfraction"
+
+msgid "Membranes, collagen fibrils"
+msgstr "Membranes, fibrilles de collagène"
+
+msgid "10 to 100 nm (thickness, diameter)"
+msgstr "10 à 100 nm (épaisseur, diamètre)"
+
+msgid "1.43 to 1.48"
+msgstr "1,43 à 1,48"
+
+msgid "Mitochondria, lysosomes"
+msgstr "Mitochondries, lysosomes"
+
+msgid "0.5 to 2 µm"
+msgstr "0,5 à 2 µm"
+
+msgid "1.38 to 1.41"
+msgstr "1,38 à 1,41"
+
+msgid "Nuclei"
+msgstr "Noyaux"
+
+msgid "5 to 10 µm"
+msgstr "5 à 10 µm"
+
+msgid "1.38 to 1.40"
+msgstr "1,38 à 1,40"
+
+msgid "Collagen fibres"
+msgstr "Fibres de collagène"
+
+msgid "1 to 10 µm (diameter)"
+msgstr "1 à 10 µm (diamètre)"
+
+msgid "1.43 to 1.47"
+msgstr "1,43 à 1,47"
+
+msgid "Lipid droplets, adipocytes"
+msgstr "Gouttelettes lipidiques, adipocytes"
+
+msgid "1 to 100 µm"
+msgstr "1 à 100 µm"
+
+msgid "1.46 to 1.48"
+msgstr "1,46 à 1,48"
+
+msgid "Since the index contrast is small (:math:`m = n_\\text{sphere}/n_\\text{medium} \\approx 1.02` to :math:`1.1`) and structures exist at all scales, scattering in tissue is **strong, mostly forward, and slowly varying with wavelength**."
+msgstr "Comme le contraste d'indice est faible (:math:`m = n_\\text{sphere}/n_\\text{medium} \\approx 1.02` à :math:`1.1`) et que des structures existent à toutes les échelles, la diffusion dans les tissus est **forte, principalement vers l'avant, et lentement variable avec la longueur d'onde**."
+
+msgid "Scattering regimes as a function of the size parameter :math:`x = \\pi d\\, n_\\text{med}/\\lambda` at 800 nm, and size ranges of the main tissue structures. Most cell components are in the Mie regime; only the smallest structures (membranes, collagen fibrils) approach the Rayleigh regime."
+msgstr "Régimes de diffusion en fonction du paramètre de taille :math:`x = \\pi d\\, n_\\text{med}/\\lambda` à 800 nm, et gammes de taille des principales structures des tissus. La plupart des constituants cellulaires sont dans le régime de Mie ; seules les plus petites structures (membranes, fibrilles de collagène) approchent le régime de Rayleigh."
+
+msgid "The scattering coefficient"
+msgstr "Le coefficient de diffusion"
+
+msgid "As for absorption, a population of scatterers of number density :math:`\\rho` and **scattering cross-section** :math:`\\sigma_s` defines"
+msgstr "Comme pour l'absorption, une population de diffuseurs de densité numérique :math:`\\rho` et de **section efficace de diffusion** :math:`\\sigma_s` définit"
+
+msgid "\\mu_s = \\rho\\, \\sigma_s \\quad (\\text{cm}^{-1}),"
+msgstr ""
+
+msgid "the **probability of scattering per unit length**. Its inverse :math:`\\ell_s = 1/\\mu_s` is the **scattering mean free path**."
+msgstr "la **probabilité de diffusion par unité de longueur**. Son inverse :math:`\\ell_s = 1/\\mu_s` est le **libre parcours moyen de diffusion**."
+
+msgid "The **total attenuation coefficient** and the **single-scattering albedo** are"
+msgstr "Le **coefficient d'atténuation totale** et l'**albédo de diffusion simple** valent"
+
+msgid "\\mu_t = \\mu_a + \\mu_s, \\qquad a = \\frac{\\mu_s}{\\mu_t}."
+msgstr ""
+
+msgid "The path length :math:`s` of a photon between two interactions follows an exponential distribution:"
+msgstr "La longueur :math:`s` parcourue par un photon entre deux interactions suit une loi exponentielle :"
+
+msgid "p(s) = \\mu_t\\, e^{-\\mu_t s}, \\qquad \\langle s \\rangle = \\frac{1}{\\mu_t}."
+msgstr ""
+
+msgid "This distribution is the starting point of Monte Carlo simulation (:doc:`05_monte_carlo`). The intensity of unscattered (ballistic) light follows the Beer-Lambert law with :math:`\\mu_t`: :math:`I_\\text{ball}(z) = I_0 e^{-\\mu_t z}`."
+msgstr "Cette loi est le point de départ de la simulation de Monte Carlo (:doc:`05_monte_carlo`). L'intensité de la lumière non diffusée (balistique) suit la loi de Beer-Lambert avec :math:`\\mu_t` : :math:`I_\\text{ball}(z) = I_0 e^{-\\mu_t z}`."
+
+msgid "The phase function and the anisotropy"
+msgstr "La fonction de phase et l'anisotropie"
+
+msgid "The **phase function** :math:`p(\\hat{s}, \\hat{s}')` is the probability density that a photon travelling in direction :math:`\\hat{s}` is scattered into direction :math:`\\hat{s}'`. In an isotropic medium it depends only on the scattering angle :math:`\\theta`, with :math:`\\cos\\theta = \\hat{s}\\cdot \\hat{s}'`. It is normalised over the sphere:"
+msgstr "La **fonction de phase** :math:`p(\\hat{s}, \\hat{s}')` est la densité de probabilité qu'un photon se propageant dans la direction :math:`\\hat{s}` soit diffusé dans la direction :math:`\\hat{s}'`. Dans un milieu isotrope, elle ne dépend que de l'angle de diffusion :math:`\\theta`, avec :math:`\\cos\\theta = \\hat{s}\\cdot \\hat{s}'`. Elle est normalisée sur la sphère :"
+
+msgid ""
+"\\int_{4\\pi} p(\\cos\\theta)\\, \\mathrm{d}\\Omega = 2\\pi \\int_{-1}^{1}\n"
+"p(\\cos\\theta)\\, \\mathrm{d}(\\cos\\theta) = 1."
+msgstr ""
+
+msgid "The **anisotropy factor** is the mean cosine of the scattering angle:"
+msgstr "Le **facteur d'anisotropie** est le cosinus moyen de l'angle de diffusion :"
+
+msgid ""
+"g = \\langle \\cos\\theta \\rangle = 2\\pi \\int_{-1}^{1} \\cos\\theta\\,\n"
+"p(\\cos\\theta)\\, \\mathrm{d}(\\cos\\theta)."
+msgstr ""
+
+msgid ":math:`g = 0`: isotropic scattering (or symmetric between forward and backward);"
+msgstr ":math:`g = 0` : diffusion isotrope (ou symétrique entre l'avant et l'arrière) ;"
+
+msgid ":math:`g \\to 1`: strongly forward scattering;"
+msgstr ":math:`g \\to 1` : diffusion fortement orientée vers l'avant ;"
+
+msgid ":math:`g < 0`: mostly backward scattering (rare in tissue)."
+msgstr ":math:`g < 0` : diffusion principalement vers l'arrière (rare dans les tissus)."
+
+msgid "In soft tissue, :math:`g \\approx 0.8` to :math:`0.95`: most scattering events deviate the photon by only a few tens of degrees."
+msgstr "Dans les tissus mous, :math:`g \\approx 0.8` à :math:`0.95` : la plupart des diffusions ne dévient le photon que de quelques dizaines de degrés."
+
+msgid "The Henyey-Greenstein phase function"
+msgstr "La fonction de phase de Henyey-Greenstein"
+
+msgid "The phase function of tissue is usually approximated by the **Henyey-Greenstein** (HG) function, originally introduced for interstellar dust:"
+msgstr "La fonction de phase des tissus est en général approchée par la fonction de **Henyey-Greenstein** (HG), introduite à l'origine pour la poussière interstellaire :"
+
+msgid ""
+"p_\\text{HG}(\\cos\\theta) = \\frac{1}{4\\pi}\\,\n"
+"\\frac{1 - g^2}{\\left(1 + g^2 - 2g\\cos\\theta\\right)^{3/2}}."
+msgstr ""
+
+msgid "It has a single parameter, :math:`g`, and its mean cosine is exactly :math:`g`. It also allows an analytical sampling of the scattering angle, which is used in Monte Carlo codes."
+msgstr "Elle n'a qu'un seul paramètre, :math:`g`, et son cosinus moyen vaut exactement :math:`g`. Elle permet aussi un tirage analytique de l'angle de diffusion, utilisé dans les codes de Monte Carlo."
+
+msgid "Henyey-Greenstein phase function for several anisotropy factors. Each curve is normalised to its maximum. For :math:`g = 0.9`, almost all the light is scattered within a few tens of degrees of the forward direction."
+msgstr "Fonction de phase de Henyey-Greenstein pour plusieurs facteurs d'anisotropie. Chaque courbe est normalisée à son maximum. Pour :math:`g = 0.9`, presque toute la lumière est diffusée à moins de quelques dizaines de degrés de la direction incidente."
+
+msgid "Reduced scattering coefficient"
+msgstr "Coefficient de diffusion réduit"
+
+msgid "With :math:`g = 0.9`, a photon needs about :math:`1/(1-g) = 10` scattering events to lose the memory of its initial direction. After many events, a medium with :math:`(\\mu_s, g)` behaves like a medium with **isotropic** scattering and a smaller coefficient, the **reduced scattering coefficient**:"
+msgstr "Avec :math:`g = 0.9`, un photon a besoin d'environ :math:`1/(1-g) = 10` diffusions pour perdre la mémoire de sa direction initiale. Après de nombreuses diffusions, un milieu de paramètres :math:`(\\mu_s, g)` se comporte comme un milieu à diffusion **isotrope** de coefficient plus petit, le **coefficient de diffusion réduit** :"
+
+msgid "\\mu_s' = \\mu_s (1 - g)."
+msgstr ""
+
+msgid "This is the **similarity relation**: two media with the same :math:`\\mu_a` and the same :math:`\\mu_s'` give the same diffuse light distribution, far from sources and boundaries. The **transport mean free path**"
+msgstr "C'est la **relation de similitude** : deux milieux de même :math:`\\mu_a` et de même :math:`\\mu_s'` donnent la même distribution de lumière diffuse, loin des sources et des frontières. Le **libre parcours moyen de transport**"
+
+msgid "\\ell^* = \\frac{1}{\\mu_a + \\mu_s'} \\approx \\frac{1}{\\mu_s'}"
+msgstr ""
+
+msgid "is the distance after which the direction of propagation is randomised. It is of the order of 1 mm in soft tissue."
+msgstr "est la distance au-delà de laquelle la direction de propagation est aléatoire. Il est de l'ordre de 1 mm dans les tissus mous."
+
+msgid "After :math:`n` scattering events, the mean cosine between the current and the initial direction is :math:`g^n`. The direction is forgotten after about :math:`1/(1-g)` events (ticks), that is after a distance :math:`1/[\\mu_s(1-g)] = 1/\\mu_s'`."
+msgstr "Après :math:`n` diffusions, le cosinus moyen entre la direction courante et la direction initiale vaut :math:`g^n`. La direction est oubliée après environ :math:`1/(1-g)` diffusions (graduations), c'est-à-dire après une distance :math:`1/[\\mu_s(1-g)] = 1/\\mu_s'`."
+
+msgid "Consequences:"
+msgstr "Conséquences :"
+
+msgid "**deep** in tissue (diffuse regime), only :math:`\\mu_a` and :math:`\\mu_s'` matter, and :math:`\\mu_s` and :math:`g` cannot be measured separately;"
+msgstr "**en profondeur** dans les tissus (régime diffusif), seuls :math:`\\mu_a` et :math:`\\mu_s'` comptent, et :math:`\\mu_s` et :math:`g` ne peuvent pas être mesurés séparément ;"
+
+msgid "**close** to the source (distances below :math:`\\ell^*`), and for ballistic imaging (OCT, microscopy), :math:`\\mu_s` and the shape of the phase function matter."
+msgstr "**près** de la source (distances inférieures à :math:`\\ell^*`), et en imagerie balistique (OCT, microscopie), :math:`\\mu_s` et la forme de la fonction de phase comptent."
+
+msgid "Rayleigh scattering"
+msgstr "Diffusion de Rayleigh"
+
+msgid "When the scatterer is much smaller than the wavelength, the incident field is uniform over the particle, which behaves as an oscillating dipole. For a sphere of radius :math:`r`, the size parameter is"
+msgstr "Lorsque le diffuseur est beaucoup plus petit que la longueur d'onde, le champ incident est uniforme sur la particule, qui se comporte comme un dipôle oscillant. Pour une sphère de rayon :math:`r`, le paramètre de taille vaut"
+
+msgid "x = \\frac{2\\pi n_\\text{med}\\, r}{\\lambda} \\ll 1,"
+msgstr ""
+
+msgid "and the scattering cross-section is"
+msgstr "et la section efficace de diffusion vaut"
+
+msgid ""
+"\\sigma_s = \\frac{8\\pi}{3}\\, k^4 r^6\n"
+"\\left( \\frac{m^2 - 1}{m^2 + 2} \\right)^2,\n"
+"\\qquad k = \\frac{2\\pi n_\\text{med}}{\\lambda},\n"
+"\\quad m = \\frac{n_\\text{sphere}}{n_\\text{med}}."
+msgstr ""
+
+msgid "Key features:"
+msgstr "Points clés :"
+
+msgid ":math:`\\sigma_s \\propto \\lambda^{-4}`: blue light is scattered much more than red (blue sky, bluish veins);"
+msgstr ":math:`\\sigma_s \\propto \\lambda^{-4}` : la lumière bleue est beaucoup plus diffusée que la rouge (ciel bleu, veines bleutées) ;"
+
+msgid ":math:`\\sigma_s \\propto r^6`: very small structures scatter very little individually, but they are very numerous;"
+msgstr ":math:`\\sigma_s \\propto r^6` : les très petites structures diffusent très peu individuellement, mais elles sont très nombreuses ;"
+
+msgid "the phase function for unpolarised light is :math:`p(\\theta) = \\frac{3}{16\\pi}(1 + \\cos^2\\theta)`, symmetric between forward and backward, hence :math:`g = 0`."
+msgstr "la fonction de phase en lumière non polarisée vaut :math:`p(\\theta) = \\frac{3}{16\\pi}(1 + \\cos^2\\theta)`, symétrique entre l'avant et l'arrière, d'où :math:`g = 0`."
+
+msgid "Mie scattering"
+msgstr "Diffusion de Mie"
+
+msgid "For particles of size comparable to the wavelength (:math:`x \\sim 1` to :math:`100`), the exact solution of Maxwell's equations for a homogeneous sphere is given by **Mie theory** (1908). The scattered field is expanded on vector spherical harmonics, with coefficients :math:`a_n` and :math:`b_n` computed from Bessel functions. The results are expressed by the **scattering efficiency**"
+msgstr "Pour des particules de taille comparable à la longueur d'onde (:math:`x \\sim 1` à :math:`100`), la solution exacte des équations de Maxwell pour une sphère homogène est donnée par la **théorie de Mie** (1908). Le champ diffusé est développé sur les harmoniques sphériques vectorielles, avec des coefficients :math:`a_n` et :math:`b_n` calculés à partir de fonctions de Bessel. Les résultats s'expriment par l'**efficacité de diffusion**"
+
+msgid "Q_\\text{sca} = \\frac{\\sigma_s}{\\pi r^2}"
+msgstr ""
+
+msgid "and the anisotropy :math:`g`. Numerical codes are freely available, for instance the Python package `miepython <https://miepython.readthedocs.io/>`__ used in :doc:`../tp/tp1_mie`."
+msgstr "et l'anisotropie :math:`g`. Des codes numériques sont librement disponibles, par exemple le module Python `miepython <https://miepython.readthedocs.io/>`__ utilisé dans le :doc:`../tp/tp1_mie`."
+
+msgid "Phase functions computed with Mie theory for spheres of three diameters (logarithmic radial scale). The small sphere scatters almost isotropically (Rayleigh regime). As the size increases, scattering becomes strongly forward and the phase function shows lobes due to interference between waves scattered by different parts of the sphere."
+msgstr "Fonctions de phase calculées par la théorie de Mie pour des sphères de trois diamètres (échelle radiale logarithmique). La petite sphère diffuse de façon presque isotrope (régime de Rayleigh). Quand la taille augmente, la diffusion devient fortement orientée vers l'avant et la fonction de phase présente des lobes dus aux interférences entre les ondes diffusées par les différentes parties de la sphère."
+
+msgid "Scattering efficiency and anisotropy of a sphere (:math:`n = 1.45`) in a medium of index 1.35, at 800 nm, computed with miepython. Small spheres (grey, Rayleigh regime) scatter isotropically and very weakly. Spheres larger than the wavelength scatter strongly forward (:math:`g > 0.9`)."
+msgstr "Efficacité de diffusion et anisotropie d'une sphère (:math:`n = 1.45`) dans un milieu d'indice 1,35, à 800 nm, calculées avec miepython. Les petites sphères (gris, régime de Rayleigh) diffusent de façon isotrope et très faiblement. Les sphères plus grandes que la longueur d'onde diffusent fortement vers l'avant (:math:`g > 0.9`)."
+
+msgid "**small spheres** (:math:`d \\lesssim \\lambda/10`): Rayleigh regime, :math:`Q_\\text{sca} \\propto x^4`, :math:`g \\approx 0`;"
+msgstr "**petites sphères** (:math:`d \\lesssim \\lambda/10`) : régime de Rayleigh, :math:`Q_\\text{sca} \\propto x^4`, :math:`g \\approx 0` ;"
+
+msgid "**intermediate spheres** (:math:`d \\sim \\lambda`): :math:`g` increases quickly with size;"
+msgstr "**sphères intermédiaires** (:math:`d \\sim \\lambda`) : :math:`g` augmente rapidement avec la taille ;"
+
+msgid "**large spheres** (:math:`d \\gg \\lambda`): :math:`g \\to 0.9` to :math:`0.99`, :math:`Q_\\text{sca}` oscillates and tends to 2 (extinction paradox: the sphere removes twice its geometrical cross-section from the beam, half by diffraction)."
+msgstr "**grandes sphères** (:math:`d \\gg \\lambda`) : :math:`g \\to 0.9` à :math:`0.99`, :math:`Q_\\text{sca}` oscille et tend vers 2 (paradoxe de l'extinction : la sphère retire du faisceau deux fois sa section géométrique, dont la moitié par diffraction)."
+
+msgid "The spectral dependence of scattering also depends on size: from :math:`\\lambda^{-4}` for small particles to almost flat for large ones."
+msgstr "La dépendance spectrale de la diffusion dépend elle aussi de la taille : de :math:`\\lambda^{-4}` pour les petites particules à une quasi-indépendance pour les grandes."
+
+msgid "Spectral dependence of :math:`\\mu_s'` for monodisperse spheres of different diameters, normalised at 450 nm."
+msgstr "Dépendance spectrale de :math:`\\mu_s'` pour des sphères monodisperses de différents diamètres, normalisée à 450 nm."
+
+msgid "Scattering spectra of tissue"
+msgstr "Spectres de diffusion des tissus"
+
+msgid "Tissue contains scatterers of all sizes. Its reduced scattering coefficient is well described by a **power law**:"
+msgstr "Les tissus contiennent des diffuseurs de toutes tailles. Leur coefficient de diffusion réduit est bien décrit par une **loi de puissance** :"
+
+msgid "\\mu_s'(\\lambda) = a \\left( \\frac{\\lambda}{500\\ \\text{nm}} \\right)^{-b},"
+msgstr ""
+
+msgid "where :math:`a` is the value of :math:`\\mu_s'` at 500 nm and :math:`b` the **scattering power**. The exponent :math:`b` is related to the mean size of the scatterers: :math:`b \\to 4` for very small scatterers (Rayleigh), and :math:`b \\to 0` for very large ones. In soft tissues, :math:`b` is typically between 1 and 2, and :math:`\\mu_s'` at 800 nm is of the order of 10 to :math:`20\\ \\text{cm}^{-1}`."
+msgstr "où :math:`a` est la valeur de :math:`\\mu_s'` à 500 nm et :math:`b` la **puissance de diffusion**. L'exposant :math:`b` est lié à la taille moyenne des diffuseurs : :math:`b \\to 4` pour de très petits diffuseurs (Rayleigh), et :math:`b \\to 0` pour de très grands. Dans les tissus mous, :math:`b` est typiquement compris entre 1 et 2, et :math:`\\mu_s'` à 800 nm est de l'ordre de 10 à :math:`20\\ \\text{cm}^{-1}`. Cet exposant est un marqueur utilisé, par exemple, pour détecter les modifications des noyaux cellulaires dans les lésions précancéreuses."
+
+msgid "A more detailed model (Jacques 2013) separates the two contributions:"
+msgstr "Un modèle plus détaillé (Jacques 2013) sépare les deux contributions :"
+
+msgid ""
+"\\mu_s'(\\lambda) = a' \\left[ f_\\text{Ray} \\left(\\frac{\\lambda}{500\\\n"
+"\\text{nm}}\\right)^{-4} + (1 - f_\\text{Ray})\n"
+"\\left(\\frac{\\lambda}{500\\ \\text{nm}}\\right)^{-b_\\text{Mie}} \\right]."
+msgstr ""
+
+msgid "Average values of :math:`a'`, :math:`f_\\text{Ray}` and :math:`b_\\text{Mie}` for many tissue types are given in tables 1 and 2 of Jacques' review; they are used in :doc:`../td/td2_mie_anisotropy`."
+msgstr "Des valeurs moyennes de :math:`a'`, :math:`f_\\text{Ray}` et :math:`b_\\text{Mie}` pour de nombreux types de tissus sont données dans les tableaux 1 et 2 de la revue de Jacques ; elles sont utilisées dans le :doc:`../td/td2_mie_anisotropy`."
+
+msgid "Power law for the reduced scattering coefficient, for several scattering powers :math:`b` (illustrative value :math:`a = 20\\ \\text{cm}^{-1}`)."
+msgstr "Loi de puissance du coefficient de diffusion réduit, pour plusieurs puissances de diffusion :math:`b` (valeur illustrative :math:`a = 20\\ \\text{cm}^{-1}`)."
+
+msgid "Other aspects"
+msgstr "Autres aspects"
+
+msgid "**Polarisation.** Single scattering by small particles polarises light; multiple scattering depolarises it after a few transport mean free paths. Polarisation gating (cross-polarised imaging) is used in dermatology to remove specular reflection and select light from the superficial layers."
+msgstr "**Polarisation.** La diffusion simple par de petites particules polarise la lumière ; la diffusion multiple la dépolarise après quelques libres parcours moyens de transport. Le filtrage en polarisation (imagerie en polarisations croisées) est utilisé en dermatologie pour éliminer la réflexion spéculaire et sélectionner la lumière des couches superficielles."
+
+msgid "**Dependent scattering.** In dense media such as packed red blood cells, particles are not independent and :math:`\\mu_s` is not simply proportional to the density."
+msgstr "**Diffusion dépendante.** Dans les milieux denses comme les culots de globules rouges, les particules ne sont pas indépendantes et :math:`\\mu_s` n'est pas simplement proportionnel à la densité."
+
+msgid "**Fibrous tissues** (muscle, tendon, dentin) scatter anisotropically depending on the fibre orientation."
+msgstr "Les **tissus fibreux** (muscle, tendon, dentine) diffusent de façon anisotrope selon l'orientation des fibres."
+
+msgid "Summary"
+msgstr "Résumé"
+
+msgid ":math:`\\mu_s = \\rho\\,\\sigma_s`; path lengths between events follow an exponential law of mean :math:`1/\\mu_t`."
+msgstr ":math:`\\mu_s = \\rho\\,\\sigma_s` ; les longueurs parcourues entre deux événements suivent une loi exponentielle de moyenne :math:`1/\\mu_t`."
+
+msgid "The phase function describes the angular distribution of scattering; its mean cosine is :math:`g \\approx 0.9` in tissue. The Henyey-Greenstein function is the standard model."
+msgstr "La fonction de phase décrit la distribution angulaire de la diffusion ; son cosinus moyen vaut :math:`g \\approx 0.9` dans les tissus. La fonction de Henyey-Greenstein est le modèle standard."
+
+msgid "In the diffuse regime, only :math:`\\mu_s' = \\mu_s(1-g)` matters."
+msgstr "En régime diffusif, seul :math:`\\mu_s' = \\mu_s(1-g)` compte."
+
+msgid "Small particles: Rayleigh, :math:`\\lambda^{-4}`, :math:`g = 0`. Large particles: Mie, weak spectral dependence, :math:`g \\to 1`."
+msgstr "Petites particules : Rayleigh, :math:`\\lambda^{-4}`, :math:`g = 0`. Grosses particules : Mie, faible dépendance spectrale, :math:`g \\to 1`."
+
+msgid "Tissue: :math:`\\mu_s' = a(\\lambda/500\\ \\text{nm})^{-b}`, with :math:`b \\approx 1` to :math:`2`."
+msgstr "Tissus : :math:`\\mu_s' = a(\\lambda/500\\ \\text{nm})^{-b}`, avec :math:`b \\approx 1` à :math:`2`."
+
+msgid "Further reading"
+msgstr "Pour aller plus loin"
+
+msgid "Wang & Wu, chapters 2 (Rayleigh) and 3 (Mie)."
+msgstr "Wang & Wu, chapitres 2 (Rayleigh) et 3 (Mie)."
+
+msgid "C. F. Bohren and D. R. Huffman, *Absorption and Scattering of Light by Small Particles*, Wiley, 1983, the reference on Mie theory."
+msgstr "C. F. Bohren et D. R. Huffman, *Absorption and Scattering of Light by Small Particles*, Wiley, 1983, la référence sur la théorie de Mie."
+
+msgid "S. L. Jacques, \"Optical properties of biological tissues: a review\", *Phys. Med. Biol.* 58, R37 (2013), section on scattering."
+msgstr "S. L. Jacques, « Optical properties of biological tissues: a review », *Phys. Med. Biol.* 58, R37 (2013), section sur la diffusion."

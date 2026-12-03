@@ -61,14 +61,24 @@ p { text-align: justify; }
 
 .back-to-top { visibility: hidden; }
 
-/* Encadrés « En français » des cours bilingues (directive .. fr::) */
-.admonition.fr {
-    border-left-color: var(--bo-accent, #b8243d);
+/* Bouton de langue (voir _static/js/lang-switch.js) */
+.lang-switch {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2rem;
+    height: 1.5rem;
+    margin-right: 0.5rem;
+    padding: 0 0.35rem;
+    border: 1px solid var(--color-foreground-border);
+    border-radius: 0.3rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    color: var(--color-foreground-secondary);
 }
-.admonition.fr > .admonition-title {
-    background-color: var(--bo-bg, #fbeef0);
-    color: var(--bo-accent-dark, #8a1b2e);
-}
-.admonition.fr > .admonition-title::before {
-    background-color: var(--bo-accent, #b8243d);
+.lang-switch:hover {
+    color: var(--color-brand-content);
+    border-color: var(--color-brand-content);
 }

@@ -6,11 +6,13 @@ TD4 · PSF, OTF and OCT resolution
    **Status: outline.** The detailed content of this session has not been
    written yet. The outline below is the plan to follow.
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Calculer PSF, OTF et MTF d'un système cohérent et incohérent.
-   - Comparer les fréquences de coupure en éclairage cohérent et incohérent.
-   - Calculer les résolutions axiale et latérale d'un OCT.
+   - Compute the PSF, OTF and MTF of a coherent and an incoherent system.
+   - Compare the cut-off frequencies under coherent and incoherent
+     illumination.
+   - Compute the axial and lateral resolutions of an OCT system.
 
 Planned outline
 ---------------

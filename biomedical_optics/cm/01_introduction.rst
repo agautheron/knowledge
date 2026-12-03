@@ -1,15 +1,16 @@
 CM1 · Light-tissue interaction: an introduction
 ===============================================
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Situer l'optique biomédicale parmi les modalités d'imagerie médicale.
-   - Connaître les phénomènes d'interaction lumière-tissu : réflexion,
-     absorption, diffusion, fluorescence, effets thermiques.
-   - Définir les grandeurs de base (:math:`\mu_a`, :math:`\mu_s`,
-     :math:`g`, :math:`\mu_s'`) et retenir leurs ordres de grandeur.
-   - Comprendre l'origine de la « fenêtre thérapeutique » et les régimes
-     balistique et diffusif.
+   - Place biomedical optics among the medical imaging modalities.
+   - Know the light-tissue interaction phenomena: reflection, absorption,
+     scattering, fluorescence, thermal effects.
+   - Define the basic quantities (:math:`\mu_a`, :math:`\mu_s`, :math:`g`,
+     :math:`\mu_s'`) and remember their orders of magnitude.
+   - Understand the origin of the "therapeutic window" and the ballistic and
+     diffusive regimes.
 
 Why use light in medicine?
 --------------------------
@@ -140,14 +141,6 @@ Depending on irradiance and exposure time, the effect is photochemical
 (photodynamic therapy), thermal (coagulation, laser-induced thermotherapy),
 photoablative or plasma-induced (ophthalmic surgery).
 
-.. fr::
-
-   Retenir les quatre phénomènes : **réflexion** à la surface,
-   **absorption** (énergie cédée aux molécules, convertie en chaleur ou en
-   fluorescence), **diffusion** élastique (changement de direction sans perte
-   d'énergie) et, à forte puissance, **effets thérapeutiques**
-   (photochimiques, thermiques, ablatifs).
-
 Optical properties: definitions
 -------------------------------
 
@@ -197,14 +190,6 @@ Each coefficient defines a characteristic length:
 Since :math:`\ell_s \ll \ell^* \ll \ell_a`, a photon is scattered many times
 before being absorbed: tissue is a **highly scattering, weakly absorbing**
 medium in the near infrared.
-
-.. fr:: Ordres de grandeur à retenir
-
-   Dans le proche infrarouge, pour un tissu mou : :math:`\mu_a \approx 0.1`
-   :math:`\text{cm}^{-1}`, :math:`\mu_s \approx 100` :math:`\text{cm}^{-1}`,
-   :math:`g \approx 0.9`, donc :math:`\mu_s' \approx 10`
-   :math:`\text{cm}^{-1}`. Un photon est diffusé environ **1000 fois** avant
-   d'être absorbé.
 
 Ballistic and diffuse regimes
 -----------------------------
@@ -279,13 +264,6 @@ lower.
    penetration depth :math:`\delta = 1/\mu_\text{eff}` of diffuse light in
    a generic soft tissue. It is largest between 650 and 950 nm (green band),
    where it reaches several millimetres.
-
-.. fr::
-
-   La **fenêtre thérapeutique** (650 à 950 nm environ) se situe entre la
-   forte absorption de l'hémoglobine aux courtes longueurs d'onde et celle
-   de l'eau aux grandes longueurs d'onde. C'est là que la lumière pénètre le
-   plus profondément dans les tissus.
 
 Applications
 ------------

@@ -6,11 +6,13 @@ CM10 · Outlook: photoacoustics, clinical applications, review
    **Status: outline.** The detailed content of this session has not been
    written yet. The outline below is the plan to follow.
 
-.. fr:: Objectifs de la séance
+.. admonition:: Learning objectives
+   :class: objectives
 
-   - Découvrir l'imagerie photoacoustique, qui combine contraste optique et résolution ultrasonore.
-   - Faire le point sur les applications cliniques et thérapeutiques de l'optique.
-   - Réviser l'ensemble du cours.
+   - Discover photoacoustic imaging, which combines optical contrast and
+     ultrasound resolution.
+   - Review the clinical and therapeutic applications of optics.
+   - Review the whole course.
 
 Planned outline
 ---------------
