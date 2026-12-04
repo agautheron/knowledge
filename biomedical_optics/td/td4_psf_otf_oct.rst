@@ -39,6 +39,6 @@ Planned outline
 Resources
 ---------
 
-- CM7, CM8 and CM9.
+- CM7 and CM8.
 - arXiv:1802.07161, solved examples.
 - MIT OCW 2.71.

@@ -97,9 +97,6 @@ msgstr ""
 msgid "Pure Python Mie solver (efficiencies, anisotropy, phase functions)."
 msgstr "Solveur de Mie en Python pur (efficacités, anisotropie, fonctions de phase)."
 
-msgid "TP1, CM3"
-msgstr ""
-
 msgid "`mc321.c <https://omlc.org/news/dec98/mc321/intro.html>`__, `tiny_mc.c, mcxyz.c <https://omlc.org/software/mc/>`__"
 msgstr ""
 
@@ -115,17 +112,11 @@ msgstr ""
 msgid "MCX in a web browser, on cloud GPUs: no installation and no local GPU needed. Inputs are JSON files, outputs JNIfTI files."
 msgstr "MCX dans un navigateur web, sur des GPU dans le cloud : aucune installation ni GPU local nécessaire. Les entrées sont des fichiers JSON, les sorties des fichiers JNIfTI."
 
-msgid "TP3"
-msgstr ""
-
 msgid "`MCX / pmcx <https://github.com/fangq/mcx>`__"
 msgstr ""
 
 msgid "GPU Monte Carlo (local use requires an NVIDIA GPU); Python (pmcx) and MATLAB (MCXLAB) interfaces."
 msgstr "Monte Carlo sur GPU (l'utilisation locale demande un GPU NVIDIA) ; interfaces Python (pmcx) et MATLAB (MCXLAB)."
-
-msgid "TP3 (via MCX Cloud)"
-msgstr "TP3 (via MCX Cloud)"
 
 msgid "`MCmatlab <https://gitlab.gbar.dtu.dk/biophotonics/MCmatlab>`__"
 msgstr ""
@@ -163,9 +154,6 @@ msgstr ""
 msgid "Laser speckle contrast imaging in Python."
 msgstr "Imagerie de contraste de speckle laser en Python."
 
-msgid "TP4"
-msgstr ""
-
 msgid "`softOCT <https://arxiv.org/pdf/2501.04522>`__"
 msgstr ""
 
@@ -185,4 +173,19 @@ msgid "EPFL BIOENG-445 *Biomedical optics*."
 msgstr ""
 
 msgid "Boston University BE/EC 555, Caltech MedE/EE/BE 168, UBC PHYS 543, Vanderbilt BME 4100."
+msgstr ""
+
+msgid "TD2, CM3"
+msgstr ""
+
+msgid "TP1"
+msgstr ""
+
+msgid "TP2 (via MCX Cloud)"
+msgstr ""
+
+msgid "CM6"
+msgstr ""
+
+msgid "CM8"
 msgstr ""

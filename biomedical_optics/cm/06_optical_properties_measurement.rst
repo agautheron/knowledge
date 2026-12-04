@@ -1,5 +1,5 @@
-CM6 · Measuring optical properties
-==================================
+CM6 · Measuring optical properties and diffuse optical imaging
+==============================================================
 
 .. note::
 
@@ -13,6 +13,8 @@ CM6 · Measuring optical properties
    - Understand the principle of spatially, time- and frequency-resolved
      diffuse reflectance.
    - Make and use optical phantoms.
+   - Understand the principle of NIRS and diffuse optical tomography, and their
+     resolution limits.
 
 Planned outline
 ---------------
@@ -40,6 +42,19 @@ Planned outline
      dyes); liquid, gel, silicone and polyurethane phantoms.
    - Calibration and reproducibility.
 
+5. **Near-infrared spectroscopy**
+
+   - Continuous-wave fNIRS and the modified Beer-Lambert law (CM2); DPF;
+     hemodynamic response.
+   - Spatially resolved spectroscopy for absolute StO2.
+
+6. **Diffuse optical tomography**
+
+   - Forward model (diffusion), sensitivity matrix, ill-posed inverse
+     problem, regularisation; resolution of the order of 5 to 10 mm.
+   - Clinical applications: breast, neonatal brain, functional brain
+     imaging.
+
 Resources
 ---------
 
@@ -47,3 +62,5 @@ Resources
   Opt. Express (2023), PMC9841994.
 - Moffitt, thesis (OHSU), chapter on polyurethane phantoms.
 - Bigio & Fantini, chapters on diffuse reflectance.
+- Wang & Wu, chapter 11 (diffuse optical tomography).
+- Toast++ and Homer3 (see :doc:`../resources`).

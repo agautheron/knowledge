@@ -55,11 +55,11 @@ msgstr "Résolution axiale pour une SLD à 840 nm (largeur 50 nm) et une source 
 msgid "Resources"
 msgstr "Ressources"
 
-msgid "CM7, CM8 and CM9."
-msgstr "CM7, CM8 et CM9."
-
 msgid "arXiv:1802.07161, solved examples."
 msgstr "arXiv:1802.07161, exemples corrigés."
 
 msgid "MIT OCW 2.71."
 msgstr ""
+
+msgid "CM7 and CM8."
+msgstr "CM7 et CM8."

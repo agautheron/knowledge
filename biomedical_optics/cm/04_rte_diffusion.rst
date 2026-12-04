@@ -106,7 +106,7 @@ tissue (:math:`c = c_0/n \approx 0.21\ \text{mm/ps}` for :math:`n = 1.4`).
 This is the **radiative transfer equation**, also called the Boltzmann
 transport equation. It neglects wave effects (interference, polarisation),
 which is justified for the incoherent, multiply scattered light of
-interest here. Coherent effects come back in CM8 and CM9.
+interest here. Coherent effects come back in CM7 and CM8.
 
 Three forms are used, depending on the source:
 
@@ -323,6 +323,8 @@ in :doc:`../td/td3_diffusion_reflectance` and in CM6.
 Time-resolved reflectance
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
+*Going further: this section is not covered in class.*
+
 For a short pulse, the same dipole model applied to the time-dependent
 equation :eq:`diffusion` gives the **temporal point spread function**
 (TPSF) measured at distance :math:`\rho` (Patterson, Chance and Wilson,
@@ -350,6 +352,8 @@ phase shift of a modulated signal.
 
 Comparison with Monte Carlo
 ---------------------------
+
+*Going further: this section is not covered in class.*
 
 The diffusion approximation fails where the radiance is not isotropic. The
 figure compares :eq:`farrell` with a Monte Carlo simulation of the full RTE

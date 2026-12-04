@@ -11,10 +11,8 @@ Biomedical Optics
    cm/04_rte_diffusion
    cm/05_monte_carlo
    cm/06_optical_properties_measurement
-   cm/07_incoherent_imaging
-   cm/08_coherent_imaging
-   cm/09_oct
-   cm/10_outlook
+   cm/07_imaging_speckle
+   cm/08_oct_outlook
 
 .. toctree::
    :hidden:
@@ -29,10 +27,8 @@ Biomedical Optics
    :hidden:
    :caption: Lab sessions (TP)
 
-   tp/tp1_mie
-   tp/tp2_monte_carlo
-   tp/tp3_monte_carlo_3d
-   tp/tp4_speckle_oct
+   tp/tp1_monte_carlo
+   tp/tp2_monte_carlo_3d
 
 .. toctree::
    :hidden:
@@ -104,15 +100,15 @@ Organisation
      - Volume
      - Content
    * - Lectures (CM)
-     - 10 × 2 h
+     - 8 × 1.5 h
      - Physics of light-tissue interaction and imaging principles.
    * - Tutorials (TD)
-     - 4 × 2 h
+     - 4 × 1.5 h
      - Pen-and-paper problems with realistic tissue values.
    * - Lab sessions (TP)
-     - 12 h
-     - Numerical simulations in Python or MATLAB (Mie, Monte Carlo,
-       speckle / OCT).
+     - 2 × 3 h
+     - Monte Carlo simulations, with your own code in Python or MATLAB, then
+       in 3D with MCX Cloud.
 
 .. list-table:: Schedule
    :header-rows: 1
@@ -129,35 +125,30 @@ Organisation
      - :doc:`td/td1_beer_lambert_oximetry`
    * - 3
      - :doc:`cm/03_scattering`
-     - :doc:`td/td2_mie_anisotropy`, :doc:`tp/tp1_mie`
+     - :doc:`td/td2_mie_anisotropy`
    * - 4
      - :doc:`cm/04_rte_diffusion`
      - :doc:`td/td3_diffusion_reflectance`
    * - 5
      - :doc:`cm/05_monte_carlo`
-     - :doc:`tp/tp2_monte_carlo`, :doc:`tp/tp3_monte_carlo_3d`
+     - :doc:`tp/tp1_monte_carlo`
    * - 6
      - :doc:`cm/06_optical_properties_measurement`
-     -
+     - :doc:`tp/tp2_monte_carlo_3d`
    * - 7
-     - :doc:`cm/07_incoherent_imaging`
+     - :doc:`cm/07_imaging_speckle`
      - :doc:`td/td4_psf_otf_oct`
    * - 8
-     - :doc:`cm/08_coherent_imaging`
-     - :doc:`tp/tp4_speckle_oct`
-   * - 9
-     - :doc:`cm/09_oct`
-     - :doc:`td/td4_psf_otf_oct`, :doc:`tp/tp4_speckle_oct`
-   * - 10
-     - :doc:`cm/10_outlook`
-     -
+     - :doc:`cm/08_oct_outlook`
+     - :doc:`td/td4_psf_otf_oct`
 
 .. admonition:: Organisation
 
-   The official course description plans 20 h of lectures. The 8 h of
-   tutorials and 12 h of lab sessions come on top of them, about 40 h in
-   total: the course description will have to be updated. The schedule above
-   is a proposal to be checked against the master's programme.
+   Sessions last 1.5 h. The course amounts to 24 h of contact time, that is
+   30 h ETD (French teaching-hour equivalent, one lecture hour counting for
+   1.5 h ETD): 18 h ETD of lectures, 6 h of tutorials and 6 h of lab
+   sessions. The lecture notes go further than the sessions: the parts
+   marked *Going further* are not covered in class.
 
    **Planned assessment**: lab reports (continuous assessment) and a written
    exam on the lectures and tutorials.
@@ -168,7 +159,7 @@ Prerequisites
 - Geometrical optics and the wave description of light (wavelength,
   refractive index, intensity).
 - Calculus: exponentials, integrals, first-order differential equations.
-- Basic Fourier analysis (for lectures 7 to 9).
+- Basic Fourier analysis (for lectures 7 and 8).
 - Basic programming in Python or MATLAB (for the lab sessions).
 
 Textbooks

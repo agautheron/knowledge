@@ -1,4 +1,4 @@
-TP3 · 3D Monte Carlo simulations with MCX Cloud (3 h)
+TP2 · 3D Monte Carlo simulations with MCX Cloud (3 h)
 =====================================================
 
 .. admonition:: Learning objectives
@@ -22,7 +22,7 @@ Introduction
 `MCX <https://mcx.space>`__ (Monte Carlo eXtreme, Q. Fang) is a GPU-accelerated
 Monte Carlo code for photon transport in 3D voxelised media. It implements the
 algorithm of :doc:`../cm/05_monte_carlo` (and of your own code in
-:doc:`tp2_monte_carlo`) with a Henyey-Greenstein phase function, Fresnel
+:doc:`tp1_monte_carlo`) with a Henyey-Greenstein phase function, Fresnel
 reflection at boundaries and Russian roulette.
 
 `MCX Cloud <https://mcx.space/cloud>`__ runs MCX in a web browser: the
@@ -394,4 +394,4 @@ Resources
   turbid media accelerated by graphics processing units", *Opt. Express* 17,
   20178 (2009).
 - CM3 :doc:`../cm/03_scattering`, CM4 :doc:`../cm/04_rte_diffusion`, CM5
-  :doc:`../cm/05_monte_carlo`, CM7 :doc:`../cm/07_incoherent_imaging`.
+  :doc:`../cm/05_monte_carlo`, CM6 :doc:`../cm/06_optical_properties_measurement`.

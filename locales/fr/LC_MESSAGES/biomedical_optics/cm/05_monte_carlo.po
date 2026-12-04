@@ -25,9 +25,6 @@ msgstr "Connaître la technique des poids de photon et la roulette russe."
 msgid "Know the reference codes (MCML, mcxyz, MCmatlab, MCX)."
 msgstr "Connaître les codes de référence (MCML, mcxyz, MCmatlab, MCX)."
 
-msgid "The diffusion approximation of :doc:`04_rte_diffusion` gives fast, analytical results, but it fails close to sources, at high absorption and in complex geometries. The **Monte Carlo method** solves the radiative transfer equation without approximation, by simulating the random walks of a large number of photons. It is the reference method of tissue optics: it is used to validate the other models, to design instruments and to plan light-based treatments. This session presents the algorithm used by most codes, from MCML (Wang and Jacques, 1995) to the GPU code MCX used in :doc:`../tp/tp3_monte_carlo_3d`."
-msgstr "L'approximation de la diffusion du :doc:`04_rte_diffusion` donne des résultats rapides et analytiques, mais elle échoue près des sources, à forte absorption et dans les géométries complexes. La **méthode de Monte Carlo** résout l'équation du transfert radiatif sans approximation, en simulant les marches aléatoires d'un grand nombre de photons. C'est la méthode de référence de l'optique des tissus : elle sert à valider les autres modèles, à concevoir des instruments et à planifier les traitements par la lumière. Cette séance présente l'algorithme utilisé par la plupart des codes, de MCML (Wang et Jacques, 1995) au code sur GPU MCX utilisé dans le :doc:`../tp/tp3_monte_carlo_3d`."
-
 msgid "Principle"
 msgstr "Principe"
 
@@ -190,9 +187,6 @@ msgstr "Le coût dépend du nombre d'interactions par paquet, environ :math:`\\m
 msgid "Two approaches reduce this time:"
 msgstr "Deux approches réduisent ce temps :"
 
-msgid "**Parallel computing**: packets are independent, so the method is perfectly parallel. On a graphics card, **MCX** (Fang and Boas, 2009) propagates thousands of packets at once and is 100 to 1000 times faster than a CPU code. **MCX Cloud** runs MCX on remote GPUs from a web browser, with no installation (:doc:`../tp/tp3_monte_carlo_3d`)."
-msgstr "**Calcul parallèle** : les paquets sont indépendants, la méthode est donc parfaitement parallèle. Sur une carte graphique, **MCX** (Fang et Boas, 2009) propage des milliers de paquets à la fois et est 100 à 1000 fois plus rapide qu'un code sur CPU. **MCX Cloud** exécute MCX sur des GPU distants depuis un navigateur web, sans installation (:doc:`../tp/tp3_monte_carlo_3d`)."
-
 msgid "**Variance reduction** and **scaling**: photon weights, roulette, and \"white\" Monte Carlo, where one simulation without absorption is rescaled for any :math:`\\mu_a` using the path length of each packet (:math:`W = e^{-\\mu_a \\ell}`)."
 msgstr "**Réduction de variance** et **mise à l'échelle** : poids des photons, roulette, et Monte Carlo « blanc », où une seule simulation sans absorption est remise à l'échelle pour n'importe quel :math:`\\mu_a` grâce à la longueur de trajet de chaque paquet (:math:`W = e^{-\\mu_a \\ell}`)."
 
@@ -262,9 +256,6 @@ msgstr "Voxels 3D, résolu en temps, très rapide sur GPU ; interfaces Python (p
 msgid "CUDA / OpenCL"
 msgstr ""
 
-msgid "You will write a simple code in :doc:`../tp/tp2_monte_carlo` and use MCX Cloud in :doc:`../tp/tp3_monte_carlo_3d`."
-msgstr "Vous écrirez un code simple dans le :doc:`../tp/tp2_monte_carlo` et utiliserez MCX Cloud dans le :doc:`../tp/tp3_monte_carlo_3d`."
-
 msgid "Summary"
 msgstr "Résumé"
 
@@ -325,5 +316,17 @@ msgstr ""
 msgid "mc321.c and tiny_mc.c on the OMLC website."
 msgstr "mc321.c et tiny_mc.c sur le site de l'OMLC."
 
-msgid "Lab sessions :doc:`../tp/tp2_monte_carlo` and :doc:`../tp/tp3_monte_carlo_3d`."
-msgstr "TP :doc:`../tp/tp2_monte_carlo` et :doc:`../tp/tp3_monte_carlo_3d`."
+msgid "The diffusion approximation of :doc:`04_rte_diffusion` gives fast, analytical results, but it fails close to sources, at high absorption and in complex geometries. The **Monte Carlo method** solves the radiative transfer equation without approximation, by simulating the random walks of a large number of photons. It is the reference method of tissue optics: it is used to validate the other models, to design instruments and to plan light-based treatments. This session presents the algorithm used by most codes, from MCML (Wang and Jacques, 1995) to the GPU code MCX used in :doc:`../tp/tp2_monte_carlo_3d`."
+msgstr "L'approximation de la diffusion du :doc:`04_rte_diffusion` donne des résultats rapides et analytiques, mais elle échoue près des sources, à forte absorption et dans les géométries complexes. La **méthode de Monte Carlo** résout l'équation du transfert radiatif sans approximation, en simulant les marches aléatoires d'un grand nombre de photons. C'est la méthode de référence de l'optique des tissus : elle sert à valider les autres modèles, à concevoir des instruments et à planifier les traitements par la lumière. Cette séance présente l'algorithme utilisé par la plupart des codes, de MCML (Wang et Jacques, 1995) au code sur GPU MCX utilisé dans le :doc:`../tp/tp2_monte_carlo_3d`."
+
+msgid "**Parallel computing**: packets are independent, so the method is perfectly parallel. On a graphics card, **MCX** (Fang and Boas, 2009) propagates thousands of packets at once and is 100 to 1000 times faster than a CPU code. **MCX Cloud** runs MCX on remote GPUs from a web browser, with no installation (:doc:`../tp/tp2_monte_carlo_3d`)."
+msgstr "**Calcul parallèle** : les paquets sont indépendants, la méthode est donc parfaitement parallèle. Sur une carte graphique, **MCX** (Fang et Boas, 2009) propage des milliers de paquets à la fois et est 100 à 1000 fois plus rapide qu'un code sur CPU. **MCX Cloud** exécute MCX sur des GPU distants depuis un navigateur web, sans installation (:doc:`../tp/tp2_monte_carlo_3d`)."
+
+msgid "*Going further: this section is not covered in class.*"
+msgstr "*Pour aller plus loin : cette partie n'est pas traitée en séance.*"
+
+msgid "You will write a simple code in :doc:`../tp/tp1_monte_carlo` and use MCX Cloud in :doc:`../tp/tp2_monte_carlo_3d`."
+msgstr "Vous écrirez un code simple dans le :doc:`../tp/tp1_monte_carlo` et utiliserez MCX Cloud dans le :doc:`../tp/tp2_monte_carlo_3d`."
+
+msgid "Lab sessions :doc:`../tp/tp1_monte_carlo` and :doc:`../tp/tp2_monte_carlo_3d`."
+msgstr "TP :doc:`../tp/tp1_monte_carlo` et :doc:`../tp/tp2_monte_carlo_3d`."

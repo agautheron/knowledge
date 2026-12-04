@@ -77,7 +77,7 @@ msgid "explain the principle, resolution and limits of OCT, laser speckle contra
 msgstr "expliquer le principe, la résolution et les limites de l'OCT, de l'imagerie de contraste de speckle laser et de l'imagerie optique diffuse."
 
 msgid "Organisation"
-msgstr ""
+msgstr "Organisation"
 
 msgid "Format"
 msgstr "Format"
@@ -88,23 +88,11 @@ msgstr "Volume"
 msgid "Content"
 msgstr "Contenu"
 
-msgid "10 × 2 h"
-msgstr "10 × 2 h"
-
 msgid "Physics of light-tissue interaction and imaging principles."
 msgstr "Physique de l'interaction lumière-tissu et principes d'imagerie."
 
-msgid "4 × 2 h"
-msgstr "4 × 2 h"
-
 msgid "Pen-and-paper problems with realistic tissue values."
 msgstr "Exercices sur papier avec des valeurs réalistes pour les tissus."
-
-msgid "12 h"
-msgstr "12 h"
-
-msgid "Numerical simulations in Python or MATLAB (Mie, Monte Carlo, speckle / OCT)."
-msgstr "Simulations numériques en Python ou en MATLAB (Mie, Monte Carlo, speckle / OCT)."
 
 msgid "Schedule"
 msgstr "Calendrier"
@@ -139,9 +127,6 @@ msgstr ""
 msgid ":doc:`cm/03_scattering`"
 msgstr ""
 
-msgid ":doc:`td/td2_mie_anisotropy`, :doc:`tp/tp1_mie`"
-msgstr ""
-
 msgid "4"
 msgstr ""
 
@@ -157,9 +142,6 @@ msgstr ""
 msgid ":doc:`cm/05_monte_carlo`"
 msgstr ""
 
-msgid ":doc:`tp/tp2_monte_carlo`, :doc:`tp/tp3_monte_carlo_3d`"
-msgstr ""
-
 msgid "6"
 msgstr ""
 
@@ -169,38 +151,11 @@ msgstr ""
 msgid "7"
 msgstr ""
 
-msgid ":doc:`cm/07_incoherent_imaging`"
-msgstr ""
-
 msgid ":doc:`td/td4_psf_otf_oct`"
 msgstr ""
 
 msgid "8"
 msgstr ""
-
-msgid ":doc:`cm/08_coherent_imaging`"
-msgstr ""
-
-msgid ":doc:`tp/tp4_speckle_oct`"
-msgstr ""
-
-msgid "9"
-msgstr ""
-
-msgid ":doc:`cm/09_oct`"
-msgstr ""
-
-msgid ":doc:`td/td4_psf_otf_oct`, :doc:`tp/tp4_speckle_oct`"
-msgstr ""
-
-msgid "10"
-msgstr ""
-
-msgid ":doc:`cm/10_outlook`"
-msgstr ""
-
-msgid "The official course description plans 20 h of lectures. The 8 h of tutorials and 12 h of lab sessions come on top of them, about 40 h in total: the course description will have to be updated. The schedule above is a proposal to be checked against the master's programme."
-msgstr "La fiche officielle prévoit 20 h de CM. Les 8 h de TD et 12 h de TP s'y ajoutent, soit environ 40 h : la fiche de l'UE devra être mise à jour. Le découpage ci-dessus est une proposition à confronter à la maquette du master."
 
 msgid "**Planned assessment**: lab reports (continuous assessment) and a written exam on the lectures and tutorials."
 msgstr "**Évaluation envisagée** : comptes rendus de TP en contrôle continu et un examen écrit portant sur les CM et les TD."
@@ -213,9 +168,6 @@ msgstr "Optique géométrique et description ondulatoire de la lumière (longueu
 
 msgid "Calculus: exponentials, integrals, first-order differential equations."
 msgstr "Analyse : exponentielles, intégrales, équations différentielles du premier ordre."
-
-msgid "Basic Fourier analysis (for lectures 7 to 9)."
-msgstr "Bases de l'analyse de Fourier (pour les CM 7 à 9)."
 
 msgid "Basic programming in Python or MATLAB (for the lab sessions)."
 msgstr "Bases de programmation en Python ou en MATLAB (pour les TP)."
@@ -237,3 +189,36 @@ msgstr "S. L. Jacques, « Optical properties of biological tissues: a review »,
 
 msgid "The full list of resources (software, data, articles) is on the :doc:`resources` page."
 msgstr "La liste complète des ressources (logiciels, données, articles) se trouve sur la page :doc:`resources`."
+
+msgid "8 × 1.5 h"
+msgstr "8 × 1,5 h"
+
+msgid "4 × 1.5 h"
+msgstr "4 × 1,5 h"
+
+msgid "2 × 3 h"
+msgstr ""
+
+msgid "Monte Carlo simulations, with your own code in Python or MATLAB, then in 3D with MCX Cloud."
+msgstr "Simulations de Monte Carlo, avec votre propre code en Python ou en MATLAB, puis en 3D avec MCX Cloud."
+
+msgid ":doc:`td/td2_mie_anisotropy`"
+msgstr ""
+
+msgid ":doc:`tp/tp1_monte_carlo`"
+msgstr ""
+
+msgid ":doc:`tp/tp2_monte_carlo_3d`"
+msgstr ""
+
+msgid ":doc:`cm/07_imaging_speckle`"
+msgstr ""
+
+msgid ":doc:`cm/08_oct_outlook`"
+msgstr ""
+
+msgid "Sessions last 1.5 h. The course amounts to 24 h of contact time, that is 30 h ETD (French teaching-hour equivalent, one lecture hour counting for 1.5 h ETD): 18 h ETD of lectures, 6 h of tutorials and 6 h of lab sessions. The lecture notes go further than the sessions: the parts marked *Going further* are not covered in class."
+msgstr "Les séances durent 1 h 30. Le cours représente 24 h en présentiel, soit 30 h ETD (1 h de CM comptant pour 1,5 h ETD) : 18 h ETD de CM, 6 h de TD et 6 h de TP. Les notes de cours vont plus loin que les séances : les parties marquées *Pour aller plus loin* ne sont pas traitées en séance."
+
+msgid "Basic Fourier analysis (for lectures 7 and 8)."
+msgstr "Bases de l'analyse de Fourier (pour les CM 7 et 8)."

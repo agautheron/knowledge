@@ -359,17 +359,11 @@ msgstr "Imagerie de contraste de speckle laser"
 msgid "Blurring of speckle by moving red blood cells"
 msgstr "Flou du speckle dû au mouvement des globules rouges"
 
-msgid "CM8, TP4"
-msgstr ""
-
 msgid "Optical coherence tomography"
 msgstr "Tomographie par cohérence optique"
 
 msgid "Low-coherence interferometry, depth-resolved reflectivity"
 msgstr "Interférométrie à faible cohérence, réflectivité résolue en profondeur"
-
-msgid "CM9, TP4"
-msgstr ""
 
 msgid "Photoacoustic imaging"
 msgstr "Imagerie photoacoustique"
@@ -377,29 +371,17 @@ msgstr "Imagerie photoacoustique"
 msgid "Ultrasound emitted by absorbed light pulses"
 msgstr "Ultrasons émis par des impulsions lumineuses absorbées"
 
-msgid "CM10"
-msgstr ""
-
 msgid "Photodynamic therapy, laser surgery"
 msgstr "Thérapie photodynamique, chirurgie laser"
 
 msgid "Light dose delivered to a target volume"
 msgstr "Dose de lumière délivrée à un volume cible"
 
-msgid "CM5, CM10"
-msgstr ""
-
 msgid "Course roadmap"
 msgstr "Plan du cours"
 
 msgid "**Optical properties** (CM2, CM3): what are :math:`\\mu_a`, :math:`\\mu_s` and :math:`g`, and where do they come from?"
 msgstr "**Propriétés optiques** (CM2, CM3) : que sont :math:`\\mu_a`, :math:`\\mu_s` et :math:`g`, et d'où viennent-ils ?"
-
-msgid "**Propagation models** (CM4, CM5, CM6): how does light travel in tissue, and how do we measure optical properties?"
-msgstr "**Modèles de propagation** (CM4, CM5, CM6) : comment la lumière se propage-t-elle dans les tissus, et comment mesure-t-on les propriétés optiques ?"
-
-msgid "**Imaging** (CM7 to CM10): how do we form images in the incoherent and coherent cases, and what limits their resolution?"
-msgstr "**Imagerie** (CM7 à CM10) : comment forme-t-on des images dans les cas incohérent et cohérent, et qu'est-ce qui limite leur résolution ?"
 
 msgid "Self-assessment questions"
 msgstr "Questions d'autoévaluation"
@@ -421,3 +403,18 @@ msgstr ":math:`\\ell_s \\approx 0.1` mm, :math:`\\ell^* \\approx 1` mm, :math:`\
 
 msgid "In the green, hemoglobin absorbs so much that light does not reach the pulsating arteries and does not come back to the detector through a finger. Red and near-infrared light cross several centimetres of tissue, and the difference between oxy- and deoxyhemoglobin is large in the red."
 msgstr "Dans le vert, l'hémoglobine absorbe tellement que la lumière n'atteint pas les artères pulsatiles et ne revient pas au détecteur à travers un doigt. La lumière rouge et proche infrarouge traverse plusieurs centimètres de tissu, et la différence entre oxy- et désoxyhémoglobine est grande dans le rouge."
+
+msgid "CM8, TD4"
+msgstr ""
+
+msgid "CM8"
+msgstr ""
+
+msgid "CM5, CM8"
+msgstr ""
+
+msgid "**Propagation models** (CM4, CM5, CM6): how does light travel in tissue, how do we measure optical properties, and how do we image with diffuse light?"
+msgstr "**Modèles de propagation** (CM4, CM5, CM6) : comment la lumière se propage-t-elle dans les tissus, comment mesure-t-on les propriétés optiques, et comment forme-t-on des images avec la lumière diffuse ?"
+
+msgid "**Imaging** (CM7, CM8): how do we form images in the incoherent and coherent cases, and what limits their resolution?"
+msgstr "**Imagerie** (CM7, CM8) : comment forme-t-on des images dans les cas incohérent et cohérent, et qu'est-ce qui limite leur résolution ?"

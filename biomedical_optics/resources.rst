@@ -77,38 +77,38 @@ Software
      - Used in
    * - `miepython <https://miepython.readthedocs.io/>`__
      - Pure Python Mie solver (efficiencies, anisotropy, phase functions).
-     - TP1, CM3
+     - TD2, CM3
    * - `mc321.c <https://omlc.org/news/dec98/mc321/intro.html>`__,
        `tiny_mc.c, mcxyz.c <https://omlc.org/software/mc/>`__
      - Minimal Monte Carlo codes (Jacques, Prahl).
-     - TP2
+     - TP1
    * - `MCX Cloud <https://mcx.space/cloud>`__
      - MCX in a web browser, on cloud GPUs: no installation and no local GPU
        needed. Inputs are JSON files, outputs JNIfTI files.
-     - TP3
+     - TP2
    * - `MCX / pmcx <https://github.com/fangq/mcx>`__
      - GPU Monte Carlo (local use requires an NVIDIA GPU); Python (pmcx) and
        MATLAB (MCXLAB) interfaces.
-     - TP3 (via MCX Cloud)
+     - TP2 (via MCX Cloud)
    * - `MCmatlab <https://gitlab.gbar.dtu.dk/biophotonics/MCmatlab>`__
      - 3D Monte Carlo solver integrated in MATLAB.
      - Alternative to MCX
    * - `jdata <https://pypi.org/project/jdata/>`__,
        `JSONLab <https://neurojson.org/download/jsonlab>`__
      - Readers for the JNIfTI files produced by MCX (Python, MATLAB).
-     - TP3
+     - TP2
    * - `Toast++ <https://sourceforge.net/projects/toastpp/>`__
      - Finite-element diffuse optical tomography.
-     - CM7
+     - CM6
    * - `Homer3 <https://github.com/BUNPC/Homer3>`__
      - fNIRS data analysis (MATLAB).
-     - CM7
+     - CM6
    * - `PyLSCI <https://github.com/pkeilbach/pylsci>`__
      - Laser speckle contrast imaging in Python.
-     - TP4
+     - CM7
    * - `softOCT <https://arxiv.org/pdf/2501.04522>`__
      - OCT tutorial and Python package.
-     - TP4
+     - CM8
 
 Comparable courses
 ------------------
