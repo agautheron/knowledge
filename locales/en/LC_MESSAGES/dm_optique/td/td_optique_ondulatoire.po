@@ -7,9 +7,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "TD · Optique ondulatoire"
-msgstr "Tutorial · Wave optics"
-
 msgid "*Interférences et diffraction appliquées à l'imagerie biomédicale.*"
 msgstr "*Interference and diffraction applied to biomedical imaging.*"
 
@@ -456,3 +453,6 @@ msgstr "**B.4** Another method: compute the Brewster angle for the stratum corne
 
 msgid "Les exercices 2 et 5 utilisent les spectres cannelés : relire le :ref:`complément sur les spectres cannelés <dmo-spectres-canneles>` (origine, position et espacement des cannelures, mesure d'une épaisseur, conditions d'observation, ouverture vers l'OCT spectrale)."
 msgstr "Exercises 2 and 5 use channelled spectra: reread the :ref:`complement on channelled spectra <dmo-spectres-canneles>` (origin, position and spacing of the channels, thickness measurement, observation conditions, opening towards spectral-domain OCT)."
+
+msgid "TD 2 · Optique ondulatoire"
+msgstr "Tutorial 2 · Wave optics"

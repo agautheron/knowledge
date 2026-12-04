@@ -16,6 +16,7 @@ DM Optique
    :hidden:
    :caption: Travaux dirigés (TD)
 
+   td/td1_optique_geometrique
    td/td_optique_ondulatoire
 
 Module d'optique du **Master 2 Génie biomédical** (Lyon 1 Université,
@@ -85,6 +86,9 @@ Organisation
      - Émission stimulée, inversion de population, cavité, faisceau
        gaussien, modes, lasers déclenchés et à modes verrouillés, types de
        lasers.
+   * - :doc:`td/td1_optique_geometrique`
+     - Prisme, appareil photo, miroir plan, constructions géométriques,
+       loupe, relations de conjugaison, microscope, endoscope.
    * - :doc:`td/td_optique_ondulatoire`
      - TD de 3 h : interférences et diffraction appliquées à l'imagerie
        biomédicale (résolution, film lacrymal, OCT, fibre musculaire,

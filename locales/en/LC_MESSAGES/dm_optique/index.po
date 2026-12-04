@@ -105,3 +105,9 @@ msgstr "Prerequisites"
 
 msgid "Trigonométrie, nombres complexes, notions d'électromagnétisme (champ électrique, onde plane)."
 msgstr "Trigonometry, complex numbers, basics of electromagnetism (electric field, plane wave)."
+
+msgid ":doc:`td/td1_optique_geometrique`"
+msgstr ""
+
+msgid "Prisme, appareil photo, miroir plan, constructions géométriques, loupe, relations de conjugaison, microscope, endoscope."
+msgstr "Prism, camera, plane mirror, ray-tracing constructions, magnifier, conjugation relations, microscope, endoscope."

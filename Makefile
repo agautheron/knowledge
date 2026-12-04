@@ -177,7 +177,8 @@ DM_OPTIQUE_IMAGES = $(addprefix $(DMO_FIG)/, \
 	dmo_polarisation.png dmo_fresnel.png dmo_young.png dmo_n_fentes.png \
 	dmo_coherence.png dmo_spectre_cannele.png dmo_diffraction.png \
 	dmo_rayleigh.png dmo_niveaux.png dmo_modes_laser.png \
-	dmo_verrouillage.png dmo_gaussien.png dmo_michelson.png)
+	dmo_verrouillage.png dmo_gaussien.png dmo_michelson.png \
+	dmo_td1_prisme.png dmo_td1_lentilles.png)
 $(DM_OPTIQUE_IMAGES) &: $(DMO_FIG)/figures.py style.py
 	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
 

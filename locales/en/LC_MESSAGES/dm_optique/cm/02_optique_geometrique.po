@@ -251,26 +251,8 @@ msgstr "The ray from I meets face AC at point J. What is the angle of incidence 
 msgid "On place en I une goutte de liquide d'indice :math:`N`. Quelle doit être la valeur minimale de :math:`N` pour que le rayon sorte par la face AB ?"
 msgstr "A drop of liquid of index :math:`N` is placed at I. What is the minimum value of :math:`N` for the ray to exit through face AB?"
 
-msgid "Problème 2 : le microscope optique"
-msgstr "Problem 2: the optical microscope"
-
-msgid "Un microscope porte les indications ×40 sur l'objectif et ×10 sur l'oculaire ; l'intervalle optique vaut :math:`\\Delta = 16` cm. On le modélise par deux lentilles minces convergentes. Il est réglé pour donner une image à l'infini d'un objet réel AB perpendiculaire à l'axe, A étant placé sur l'axe légèrement avant le foyer de l'objectif. L'image est observée par un œil emmétrope placé au voisinage du foyer image de l'oculaire, qui voit net entre :math:`d_m = 25` cm et l'infini."
-msgstr "A microscope is marked ×40 on the objective and ×10 on the eyepiece; the optical tube length is :math:`\\Delta = 16` cm. It is modelled by two thin converging lenses. It is adjusted to give an image at infinity of a real object AB perpendicular to the axis, A lying on the axis slightly in front of the focal point of the objective. The image is observed by an emmetropic eye placed near the image focal point of the eyepiece, which sees sharply between :math:`d_m = 25` cm and infinity."
-
-msgid "Faire un schéma du dispositif (sans respecter l'échelle) et tracer la marche de deux rayons issus de B."
-msgstr "Draw a diagram of the set-up (not to scale) and trace the path of two rays from B."
-
-msgid "L'indication ×10 est le grossissement commercial de l'oculaire. En déduire sa distance focale :math:`f'_2`."
-msgstr "The ×10 marking is the commercial magnification of the eyepiece. Deduce its focal length :math:`f'_2`."
-
-msgid "Le grandissement de l'objectif vaut :math:`|\\gamma_1| = 40`. Calculer sa distance focale :math:`f'_1` puis la distance :math:`\\overline{O_1A}`."
-msgstr "The magnification of the objective is :math:`|\\gamma_1| = 40`. Compute its focal length :math:`f'_1` and then the distance :math:`\\overline{O_1A}`."
-
-msgid "Déterminer la latitude de mise au point (expression littérale en fonction de :math:`f'_1`, :math:`f'_2`, :math:`d_m` et :math:`\\Delta`, puis application numérique). Interpréter."
-msgstr "Determine the focusing range (literal expression in terms of :math:`f'_1`, :math:`f'_2`, :math:`d_m` and :math:`\\Delta`, then numerical value). Interpret."
-
-msgid "Calculer le grossissement commercial du microscope pour une image finale à l'infini."
-msgstr "Compute the commercial magnification of the microscope for a final image at infinity."
-
 msgid "Chapitre II · Optique géométrique"
 msgstr "Chapter II · Geometrical optics"
+
+msgid "D'autres exercices (appareil photo, miroir plan, constructions géométriques, loupe, microscope, endoscope) sont proposés dans le :doc:`TD 1 <../td/td1_optique_geometrique>`."
+msgstr "Further exercises (camera, plane mirror, ray-tracing constructions, magnifier, microscope, endoscope) are given in :doc:`Tutorial 1 <../td/td1_optique_geometrique>`."

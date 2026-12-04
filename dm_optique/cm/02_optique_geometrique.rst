@@ -272,24 +272,6 @@ d'incidence :math:`i = 60^\circ`.
 3. On place en I une goutte de liquide d'indice :math:`N`. Quelle doit être
    la valeur minimale de :math:`N` pour que le rayon sorte par la face AB ?
 
-.. rubric:: Problème 2 : le microscope optique
-
-Un microscope porte les indications ×40 sur l'objectif et ×10 sur
-l'oculaire ; l'intervalle optique vaut :math:`\Delta = 16` cm. On le modélise
-par deux lentilles minces convergentes. Il est réglé pour donner une image
-à l'infini d'un objet réel AB perpendiculaire à l'axe, A étant placé sur
-l'axe légèrement avant le foyer de l'objectif. L'image est observée par un
-œil emmétrope placé au voisinage du foyer image de l'oculaire, qui voit net
-entre :math:`d_m = 25` cm et l'infini.
-
-1. Faire un schéma du dispositif (sans respecter l'échelle) et tracer la
-   marche de deux rayons issus de B.
-2. L'indication ×10 est le grossissement commercial de l'oculaire. En
-   déduire sa distance focale :math:`f'_2`.
-3. Le grandissement de l'objectif vaut :math:`|\gamma_1| = 40`. Calculer sa
-   distance focale :math:`f'_1` puis la distance :math:`\overline{O_1A}`.
-4. Déterminer la latitude de mise au point (expression littérale en
-   fonction de :math:`f'_1`, :math:`f'_2`, :math:`d_m` et :math:`\Delta`,
-   puis application numérique). Interpréter.
-5. Calculer le grossissement commercial du microscope pour une image
-   finale à l'infini.
+D'autres exercices (appareil photo, miroir plan, constructions
+géométriques, loupe, microscope, endoscope) sont proposés dans le
+:doc:`TD 1 <../td/td1_optique_geometrique>`.

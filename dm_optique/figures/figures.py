@@ -441,6 +441,67 @@ def michelson():
     save(fig, "dmo_michelson.png")
 
 
+# --- TD 1 : optique géométrique -----------------------------------------------
+
+def td1_prisme():
+    fig, ax = plt.subplots(figsize=(3.6, 1.5))
+    h = 1.0
+    L = h / np.tan(np.radians(30))
+    ax.fill([0, 0, L], [0, h, 0], color="0.75", lw=0.8, ec="k")
+    ax.plot([-1.3, 0], [0.62, 0.62], color="k", lw=0.8)
+    _arrow(ax, (-1.3, 0.62), (-0.7, 0.62))
+    ax.text(-1.3, 0.7, "$S$", fontsize=7)
+    ax.text(0.05, 0.67, "$I$", fontsize=7)
+    ax.add_patch(Rectangle((0, 0), 0.07, 0.07, fill=False, lw=0.5))
+    ax.add_patch(Rectangle((0, 0.62), 0.07, -0.07, fill=False, lw=0.5))
+    ax.text(L - 0.45, 0.04, r"$30^\circ$", fontsize=6)
+    ax.text(0.5, 0.25, "$n$", fontsize=7)
+    ax.set_xlim(-1.4, L + 0.1)
+    ax.set_ylim(-0.1, 1.1)
+    ax.set_aspect("equal")
+    ax.axis("off")
+    save(fig, "dmo_td1_prisme.png")
+
+
+def _lens_blank(ax, xa, foc, conv=True):
+    ax.axhline(0, color="k", lw=0.6)
+    if conv:
+        _arrow(ax, (0, -1.4), (0, 1.4))
+        _arrow(ax, (0, 1.4), (0, -1.4))
+    else:
+        ax.plot([0, 0], [-1.4, 1.4], color="k", lw=0.8)
+        for y, d in ((1.4, 1), (-1.4, -1)):
+            ax.plot([-0.12, 0, 0.12], [y + 0.15 * d, y, y + 0.15 * d],
+                    color="k", lw=0.8)
+    _arrow(ax, (xa, 0), (xa, 0.7), color=BLUE)
+    obj, img = ("F", "F'") if conv else ("F'", "F")
+    for x, lab in ((-foc, obj), (foc, img)):
+        ax.plot([x, x], [-0.06, 0.06], color="k", lw=0.6)
+    ax.text(-foc - 0.1, -0.35, f"${obj}$", fontsize=6)
+    ax.text(foc - 0.1, -0.35, f"${img}$", fontsize=6)
+    ax.text(0.05, -0.35, "$O$", fontsize=6)
+    dy = -0.65 if abs(xa + foc) < 1e-6 else -0.35
+    ax.text(xa - 0.1, dy, "$A$", fontsize=6, color=BLUE)
+    ax.text(xa - 0.1, 0.8, "$B$", fontsize=6, color=BLUE)
+    _arrow(ax, (-3.8, 1.3), (-3.1, 1.3))
+    ax.text(-3.55, 1.42, "$+$", fontsize=6)
+    ax.set_xlim(-4, 6)
+    ax.set_ylim(-1.6, 1.6)
+    ax.set_aspect("equal")
+    ax.axis("off")
+
+
+def td1_lentilles():
+    cases = [(-3.0, True, "(a)"), (-0.8, True, "(b)"), (-1.5, True, "(c)"),
+             (-2.0, False, "(d)"), (-0.8, False, "(e)")]
+    fig, axs = plt.subplots(5, 1, figsize=(4.2, 7.2))
+    for ax, (xa, conv, lab) in zip(axs, cases):
+        _lens_blank(ax, xa, 1.5, conv)
+        ax.text(-4, -1.3, lab, fontsize=7)
+    fig.tight_layout()
+    save(fig, "dmo_td1_lentilles.png")
+
+
 if __name__ == "__main__":
     corps_noir()
     refraction()
@@ -458,3 +519,5 @@ if __name__ == "__main__":
     verrouillage()
     gaussien()
     michelson()
+    td1_prisme()
+    td1_lentilles()

@@ -1,5 +1,5 @@
-TD · Optique ondulatoire
-========================
+TD 2 · Optique ondulatoire
+==========================
 
 *Interférences et diffraction appliquées à l'imagerie biomédicale.*
 
