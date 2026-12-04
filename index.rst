@@ -112,6 +112,7 @@ Knowledge Hub
         <a class="course-card" href="signaux_aleatoires/index.html">
           <div class="course-card__header course-card__header--sa">
             <span class="course-card__badge">Signal</span>
+            <span class="course-card__badge course-card__badge--program" title="Tronc commun des filières PSM et ETI">PSM/ETI</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Signaux aléatoires</h2>
@@ -130,6 +131,7 @@ Knowledge Hub
         <a class="course-card" href="synthese_filtres/index.html">
           <div class="course-card__header course-card__header--sf">
             <span class="course-card__badge">Signal</span>
+            <span class="course-card__badge course-card__badge--program" title="Filière PSM">PSM</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Filtrage numérique avancé</h2>
@@ -148,6 +150,7 @@ Knowledge Hub
         <a class="course-card" href="opto_electronique/index.html">
           <div class="course-card__header course-card__header--oe">
             <span class="course-card__badge">Optique</span>
+            <span class="course-card__badge course-card__badge--program" title="Filière PSM">PSM</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Opto-électronique</h2>
@@ -166,6 +169,7 @@ Knowledge Hub
         <a class="course-card" href="python_avance/index.html">
           <div class="course-card__header course-card__header--py">
             <span class="course-card__badge">Programmation</span>
+            <span class="course-card__badge course-card__badge--program" title="Filière PSM">PSM</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Python avancé</h2>
@@ -184,6 +188,7 @@ Knowledge Hub
         <a class="course-card" href="detection_contours/index.html">
           <div class="course-card__header course-card__header--dc">
             <span class="course-card__badge">Image</span>
+            <span class="course-card__badge course-card__badge--program" title="Filière ETI, majeure IMI">IMI</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Détection d'éléments géométriques</h2>
@@ -202,6 +207,7 @@ Knowledge Hub
         <a class="course-card" href="reconstruction_3d/index.html">
           <div class="course-card__header course-card__header--r3d">
             <span class="course-card__badge">Vision</span>
+            <span class="course-card__badge course-card__badge--program" title="Filière ETI, majeure IMI">IMI</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Reconstruction 3D</h2>
@@ -415,6 +421,7 @@ Knowledge Hub
         <a class="course-card" href="signaux_aleatoires/index.html">
           <div class="course-card__header course-card__header--sa">
             <span class="course-card__badge">Signal</span>
+            <span class="course-card__badge course-card__badge--program" title="Common core of the PSM and ETI programmes">PSM/ETI</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Random Signals</h2>
@@ -433,6 +440,7 @@ Knowledge Hub
         <a class="course-card" href="synthese_filtres/index.html">
           <div class="course-card__header course-card__header--sf">
             <span class="course-card__badge">Signal</span>
+            <span class="course-card__badge course-card__badge--program" title="PSM programme">PSM</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Advanced Digital Filtering</h2>
@@ -451,6 +459,7 @@ Knowledge Hub
         <a class="course-card" href="opto_electronique/index.html">
           <div class="course-card__header course-card__header--oe">
             <span class="course-card__badge">Optics</span>
+            <span class="course-card__badge course-card__badge--program" title="PSM programme">PSM</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Optoelectronics</h2>
@@ -469,6 +478,7 @@ Knowledge Hub
         <a class="course-card" href="python_avance/index.html">
           <div class="course-card__header course-card__header--py">
             <span class="course-card__badge">Programming</span>
+            <span class="course-card__badge course-card__badge--program" title="PSM programme">PSM</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Advanced Python</h2>
@@ -487,6 +497,7 @@ Knowledge Hub
         <a class="course-card" href="detection_contours/index.html">
           <div class="course-card__header course-card__header--dc">
             <span class="course-card__badge">Image</span>
+            <span class="course-card__badge course-card__badge--program" title="ETI programme, IMI major">IMI</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Geometric Feature Detection</h2>
@@ -505,6 +516,7 @@ Knowledge Hub
         <a class="course-card" href="reconstruction_3d/index.html">
           <div class="course-card__header course-card__header--r3d">
             <span class="course-card__badge">Vision</span>
+            <span class="course-card__badge course-card__badge--program" title="ETI programme, IMI major">IMI</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">3D Reconstruction</h2>
