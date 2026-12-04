@@ -1,0 +1,74 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Cours magistraux (CM)"
+msgstr "Lectures (CM)"
+
+msgid "Opto-électronique"
+msgstr "Optoelectronics"
+
+msgid "Module *Opto-électronique* de CPE Lyon, en 4\\ :sup:`e` année PSM (semestre S7)."
+msgstr "*Optoelectronics* module at CPE Lyon, in the 4\\ :sup:`th` year of PSM (semester S7)."
+
+msgid "Présentation"
+msgstr "Overview"
+
+msgid "Le module propose une approche « technologique » de différents composants optoélectroniques, avec des compléments d'optique (radiométrie, optique géométrique, polarisation). Il traite des **sources** (LED, afficheurs) et des **détecteurs** (photomultiplicateurs, photoconducteurs, photodiodes, photodiodes à avalanche, cellules solaires). La transmission optique, traitée l'année précédente, n'est pas abordée."
+msgstr "The module takes a \"technological\" approach to various optoelectronic components, with additional optics (radiometry, geometrical optics, polarisation). It covers **sources** (LEDs, displays) and **detectors** (photomultipliers, photoconductors, photodiodes, avalanche photodiodes, solar cells). Optical transmission, covered the previous year, is not addressed."
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "À l'issue du module, vous saurez :"
+msgstr "By the end of the module, you will be able to:"
+
+msgid "expliquer le fonctionnement d'une LED et le lien entre bande interdite et couleur ;"
+msgstr "explain how an LED works and the link between band gap and colour;"
+
+msgid "manipuler les grandeurs radiométriques et photométriques, et calculer le flux collecté par un système optique à l'aide de l'étendue géométrique ;"
+msgstr "handle radiometric and photometric quantities, and compute the flux collected by an optical system using the geometrical étendue;"
+
+msgid "comparer des sources d'éclairage (efficacité, rendu des couleurs, durée de vie) ;"
+msgstr "compare lighting sources (efficacy, colour rendering, lifetime);"
+
+msgid "choisir un détecteur adapté à une application (domaine spectral, sensibilité, bande passante, bruit) ;"
+msgstr "choose a detector suited to an application (spectral range, sensitivity, bandwidth, noise);"
+
+msgid "évaluer les performances d'un détecteur (NEP, détectivité spécifique) et d'une cellule solaire."
+msgstr "assess the performance of a detector (NEP, specific detectivity) and of a solar cell."
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "Séance"
+msgstr "Session"
+
+msgid "Contenu"
+msgstr "Content"
+
+msgid ":doc:`cm/01_led_radiometrie`"
+msgstr ":doc:`cm/01_led_radiometrie`"
+
+msgid "Principe et matériaux des LED, radiométrie (angle solide, étendue, flux, intensité, luminance), sources d'éclairage et LED blanches."
+msgstr "LED principle and materials, radiometry (solid angle, étendue, flux, intensity, radiance), lighting sources and white LEDs."
+
+msgid ":doc:`cm/02_detection`"
+msgstr ":doc:`cm/02_detection`"
+
+msgid "Détecteurs thermiques et quantiques, photodiodes, bruit et critères de performance, cellule solaire."
+msgstr "Thermal and quantum detectors, photodiodes, noise and figures of merit, solar cell."
+
+msgid "**Évaluation** : 40 % examen écrit (2 h), 60 % projet en groupe avec une soutenance de 30 minutes."
+msgstr "**Assessment**: 40 % written exam (2 h), 60 % group project with a 30-minute presentation."
+
+msgid "Prérequis"
+msgstr "Prerequisites"
+
+msgid "Optique géométrique, physique des semi-conducteurs (jonction PN)."
+msgstr "Geometrical optics, semiconductor physics (PN junction)."

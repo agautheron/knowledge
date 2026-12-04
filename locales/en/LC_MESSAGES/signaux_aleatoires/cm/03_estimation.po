@@ -1,0 +1,450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Chapitre 3 · Estimation"
+msgstr "Chapter 3 · Estimation"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Définir un estimateur et évaluer ses performances : biais, variance, erreur quadratique moyenne, précision, résolution fréquentielle."
+msgstr "Define an estimator and evaluate its performance: bias, variance, mean square error, precision, frequency resolution."
+
+msgid "Estimer la DDP, la moyenne et l'autocorrélation d'un signal aléatoire à partir d'une seule réalisation."
+msgstr "Estimate the PDF, the mean and the autocorrelation of a random signal from a single realisation."
+
+msgid "Comparer les estimateurs spectraux simple, moyenné et de Welch, et choisir leurs paramètres."
+msgstr "Compare the simple, averaged and Welch spectral estimators, and choose their parameters."
+
+msgid "Pourquoi estimer ?"
+msgstr "Why estimate?"
+
+msgid "Les outils du chapitre précédent supposent connues les lois de probabilité du signal. En pratique, on n'a accès qu'à des **réalisations**, souvent une seule, et en nombre fini d'échantillons. Quand on ne sait pas calculer, on estime."
+msgstr "The tools of the previous chapter assume that the probability distributions of the signal are known. In practice, we only have access to **realisations**, often a single one, with a finite number of samples. When we cannot compute, we estimate."
+
+msgid "Estimateur et estimation"
+msgstr "Estimator and estimate"
+
+msgid "Un **estimateur** :math:`\\hat{\\theta}` de :math:`\\theta` est une transformation :math:`T` portant sur les observations disponibles de :math:`X(t)`. Il fournit en sortie une **estimation** :math:`\\hat{\\theta}` de la caractéristique inconnue :math:`\\theta`."
+msgstr "An **estimator** :math:`\\hat{\\theta}` of :math:`\\theta` is a transformation :math:`T` applied to the available observations of :math:`X(t)`. Its output is an **estimate** :math:`\\hat{\\theta}` of the unknown characteristic :math:`\\theta`."
+
+msgid "Par exemple, pour estimer la moyenne statistique :math:`\\theta = \\mathbb{E}\\big(X(t_0)\\big)`, on peut moyenner les valeurs de :math:`K` réalisations à l'instant :math:`t_0` :"
+msgstr "For example, to estimate the statistical mean :math:`\\theta = \\mathbb{E}\\big(X(t_0)\\big)`, the values of :math:`K` realisations at instant :math:`t_0` can be averaged:"
+
+msgid "\\hat{\\theta} = \\frac{1}{K}\\sum_{k=0}^{K-1} x_k(t_0)."
+msgstr ""
+
+msgid "Si l'on ne dispose que d'une réalisation et que le signal est stationnaire et ergodique, on moyenne plutôt dans le temps : :math:`\\hat{m}_X = \\frac{1}{N}\\sum_{n=0}^{N-1} x_k[n]`. Le résultat dépend alors de la réalisation utilisée."
+msgstr "If only one realisation is available and the signal is stationary and ergodic, we average over time instead: :math:`\\hat{m}_X = \\frac{1}{N}\\sum_{n=0}^{N-1} x_k[n]`. The result then depends on the realisation used."
+
+msgid "Hypothèses d'estimation"
+msgstr "Estimation assumptions"
+
+msgid "On suppose que :math:`X` est **réel, stationnaire et ergodique**."
+msgstr ":math:`X` is assumed to be **real, stationary and ergodic**."
+
+msgid "L'estimation :math:`\\hat{\\theta}` est une **variable aléatoire**, puisqu'elle dépend des réalisations utilisées pour l'obtenir."
+msgstr "The estimate :math:`\\hat{\\theta}` is a **random variable**, since it depends on the realisations used to obtain it."
+
+msgid "On écrit donc les estimateurs directement à partir du signal aléatoire :math:`X[n]`, plutôt qu'à partir d'une de ses réalisations :math:`x_k[n]`. Par exemple, :math:`\\hat{m}_X = \\frac{1}{N}\\sum_{n=0}^{N-1} X[n]`."
+msgstr "Estimators are therefore written directly in terms of the random signal :math:`X[n]`, rather than one of its realisations :math:`x_k[n]`. For example, :math:`\\hat{m}_X = \\frac{1}{N}\\sum_{n=0}^{N-1} X[n]`."
+
+msgid "Mesures de performance d'un estimateur"
+msgstr "Performance measures of an estimator"
+
+msgid "On veut une estimation aussi proche que possible de la vraie valeur. Comme :math:`\\hat{\\theta}` est une variable aléatoire, on compare les estimateurs à l'aide de critères statistiques."
+msgstr "We want an estimate as close as possible to the true value. Since :math:`\\hat{\\theta}` is a random variable, estimators are compared using statistical criteria."
+
+msgid "Biais"
+msgstr "Bias"
+
+msgid "Le **biais** est l'écart entre l'estimation moyenne et la vraie valeur :"
+msgstr "The **bias** is the difference between the mean estimate and the true value:"
+
+msgid "\\mathrm{Biais}(\\hat{\\theta}) = \\mathbb{E}(\\hat{\\theta}) - \\theta."
+msgstr "\\mathrm{Bias}(\\hat{\\theta}) = \\mathbb{E}(\\hat{\\theta}) - \\theta."
+
+msgid "Un estimateur est **non biaisé** si son biais est nul, et **asymptotiquement non biaisé** si son biais tend vers 0 quand le nombre d'échantillons :math:`N` tend vers l'infini."
+msgstr "An estimator is **unbiased** if its bias is zero, and **asymptotically unbiased** if its bias tends to 0 as the number of samples :math:`N` tends to infinity."
+
+msgid "Erreur quadratique moyenne (MSE)"
+msgstr "Mean square error (MSE)"
+
+msgid "La MSE mesure la dispersion des estimations autour de la vraie valeur :"
+msgstr "The MSE measures the spread of the estimates around the true value:"
+
+msgid "\\mathrm{MSE}(\\hat{\\theta}) = \\mathbb{E}\\big((\\hat{\\theta} - \\theta)^2\\big)."
+msgstr ""
+
+msgid "Variance d'estimation"
+msgstr "Estimation variance"
+
+msgid "La variance mesure la dispersion des estimations autour de leur moyenne :"
+msgstr "The variance measures the spread of the estimates around their mean:"
+
+msgid ""
+"V(\\hat{\\theta}) = \\mathbb{E}\\Big(\\big(\\hat{\\theta} - \\mathbb{E}(\\hat{\\theta})\\big)^2\\Big)\n"
+"= \\mathbb{E}(\\hat{\\theta}^2) - \\mathbb{E}(\\hat{\\theta})^2."
+msgstr ""
+
+msgid "Un estimateur est **à variance minimale** si sa variance est inférieure ou égale à celle de tout autre estimateur de la même classe. Si l'estimateur est non biaisé, :math:`\\mathrm{MSE}(\\hat{\\theta}) = V(\\hat{\\theta})`."
+msgstr "An estimator is **minimum-variance** if its variance is lower than or equal to that of any other estimator of the same class. If the estimator is unbiased, :math:`\\mathrm{MSE}(\\hat{\\theta}) = V(\\hat{\\theta})`."
+
+msgid "DDP de deux estimateurs d'un même paramètre :math:`\\theta` : :math:`\\hat{\\theta}_1` est légèrement biaisé mais peu dispersé, :math:`\\hat{\\theta}_2` est sans biais mais très dispersé."
+msgstr "PDFs of two estimators of the same parameter :math:`\\theta`: :math:`\\hat{\\theta}_1` is slightly biased but has little spread, :math:`\\hat{\\theta}_2` is unbiased but widely spread."
+
+msgid "Un estimateur peu biaisé mais de variance très faible peut être préféré à un estimateur sans biais mais de grande variance."
+msgstr "A slightly biased estimator with very low variance may be preferred to an unbiased estimator with high variance."
+
+msgid "Exercice 3.1"
+msgstr "Exercise 3.1"
+
+msgid "Montrer que :math:`\\mathrm{MSE}(\\hat{\\theta}) = \\mathrm{Biais}(\\hat{\\theta})^2 + V(\\hat{\\theta})`."
+msgstr "Show that :math:`\\mathrm{MSE}(\\hat{\\theta}) = \\mathrm{Bias}(\\hat{\\theta})^2 + V(\\hat{\\theta})`."
+
+msgid "Précision d'estimation"
+msgstr "Estimation precision"
+
+msgid "Pour résumer biais et variance en un seul score, on définit la **précision d'estimation** :"
+msgstr "To summarise bias and variance in a single score, the **estimation precision** is defined as:"
+
+msgid "\\varepsilon_{\\hat{\\theta}} = \\frac{V(\\hat{\\theta})}{\\mathbb{E}(\\hat{\\theta})^2}."
+msgstr ""
+
+msgid "Plus :math:`\\varepsilon_{\\hat{\\theta}}` est petit, plus l'estimation est précise."
+msgstr "The smaller :math:`\\varepsilon_{\\hat{\\theta}}`, the more precise the estimate."
+
+msgid "Résolution fréquentielle"
+msgstr "Frequency resolution"
+
+msgid "Pour les estimateurs spectraux uniquement, la **résolution fréquentielle** :math:`\\Delta f` est l'aptitude à séparer deux composantes fréquentielles proches. Pour un signal de durée :math:`D` (limité par une fenêtre rectangulaire), elle est de l'ordre de :math:`1/D`."
+msgstr "For spectral estimators only, the **frequency resolution** :math:`\\Delta f` is the ability to separate two close frequency components. For a signal of duration :math:`D` (limited by a rectangular window), it is of the order of :math:`1/D`."
+
+msgid "Un « bon » estimateur est donc (asymptotiquement) non biaisé, de variance faible, de précision grande (:math:`\\varepsilon_{\\hat{\\theta}}` petit) et, s'il s'agit d'un estimateur spectral, de résolution fréquentielle fine."
+msgstr "A \"good\" estimator is therefore (asymptotically) unbiased, with low variance, high precision (small :math:`\\varepsilon_{\\hat{\\theta}}`) and, for a spectral estimator, fine frequency resolution."
+
+msgid "Estimation des caractéristiques temporelles"
+msgstr "Estimation of time-domain characteristics"
+
+msgid "Estimateur de la DDP"
+msgstr "PDF estimator"
+
+msgid "Histogramme normalisé"
+msgstr "Normalised histogram"
+
+msgid "Soit :math:`X` dont on possède :math:`n` échantillons, et :math:`\\Delta` la largeur des classes :math:`\\{c_i\\}`. Si :math:`N_i` est le nombre d'échantillons tombant dans la classe :math:`c_i`, l'**histogramme normalisé**"
+msgstr "Let :math:`X` have :math:`n` available samples, and let :math:`\\Delta` be the width of the bins :math:`\\{c_i\\}`. If :math:`N_i` is the number of samples falling into bin :math:`c_i`, the **normalised histogram**"
+
+msgid "H_i = \\frac{N_i}{n\\Delta}"
+msgstr ""
+
+msgid "est un estimateur de la DDP :math:`f_X(c_i)`."
+msgstr "is an estimator of the PDF :math:`f_X(c_i)`."
+
+msgid "Quand :math:`\\Delta \\to 0`, cet estimateur est non biaisé. Sa variance"
+msgstr "As :math:`\\Delta \\to 0`, this estimator is unbiased. Its variance"
+
+msgid "V(H_i) = \\frac{f_X(c_i)}{n\\Delta}\\big(1 - \\Delta f_X(c_i)\\big)"
+msgstr ""
+
+msgid "tend vers 0 quand :math:`n` augmente. Ces deux résultats sont démontrés dans la première séance du projet."
+msgstr "tends to 0 as :math:`n` increases. Both results are proved in the first session of the project."
+
+msgid "Effet de la largeur des classes, à :math:`n` fixé"
+msgstr "Effect of the bin width, for a fixed :math:`n`"
+
+msgid "Variance"
+msgstr "Variance"
+
+msgid ":math:`\\Delta` petit"
+msgstr "small :math:`\\Delta`"
+
+msgid "diminue"
+msgstr "decreases"
+
+msgid "augmente"
+msgstr "increases"
+
+msgid ":math:`\\Delta` grand"
+msgstr "large :math:`\\Delta`"
+
+msgid "Il faut donc choisir :math:`\\Delta` pour trouver un **compromis entre biais et variance**."
+msgstr ":math:`\\Delta` must therefore be chosen to find a **trade-off between bias and variance**."
+
+msgid "Estimateur de la moyenne"
+msgstr "Mean estimator"
+
+msgid "\\hat{m}_X = \\frac{1}{N}\\sum_{n=0}^{N-1} X[n]."
+msgstr ""
+
+msgid "Il est **non biaisé** : par linéarité de l'espérance et stationnarité, :math:`\\mathbb{E}(\\hat{m}_X) = m_X`."
+msgstr "It is **unbiased**: by linearity of the expectation and stationarity, :math:`\\mathbb{E}(\\hat{m}_X) = m_X`."
+
+msgid "Si les :math:`X[n]` sont indépendants et identiquement distribués, sa **variance** :math:`V(\\hat{m}_X) = V(X)/N` tend vers 0."
+msgstr "If the :math:`X[n]` are independent and identically distributed, its **variance** :math:`V(\\hat{m}_X) = V(X)/N` tends to 0."
+
+msgid "Sa **précision** vaut :math:`\\varepsilon_{\\hat{m}_X} = \\dfrac{1}{N}\\dfrac{V(X)}{m_X^2}`, qui tend vers 0."
+msgstr "Its **precision** is :math:`\\varepsilon_{\\hat{m}_X} = \\dfrac{1}{N}\\dfrac{V(X)}{m_X^2}`, which tends to 0."
+
+msgid "Exercice 3.2"
+msgstr "Exercise 3.2"
+
+msgid "Démontrer l'expression de :math:`V(\\hat{m}_X)`, en précisant à quel endroit l'hypothèse d'indépendance est utilisée."
+msgstr "Prove the expression of :math:`V(\\hat{m}_X)`, stating where the independence assumption is used."
+
+msgid "Estimateurs de l'autocorrélation"
+msgstr "Autocorrelation estimators"
+
+msgid "Deux estimateurs de l'autocorrélation"
+msgstr "Two estimators of the autocorrelation"
+
+msgid "Pour :math:`0 \\le k \\le N - 1` (et par symétrie :math:`\\hat{\\gamma}[-k] = \\hat{\\gamma}[k]`) :"
+msgstr "For :math:`0 \\le k \\le N - 1` (and by symmetry :math:`\\hat{\\gamma}[-k] = \\hat{\\gamma}[k]`):"
+
+msgid ""
+"\\hat{\\gamma}_1[k] = \\frac{1}{N - k}\\sum_{l=k}^{N-1} X[l]\\,X[l-k],\n"
+"\\qquad\n"
+"\\hat{\\gamma}_2[k] = \\frac{1}{N}\\sum_{l=k}^{N-1} X[l]\\,X[l-k]."
+msgstr ""
+
+msgid "Comme :math:`\\mathbb{E}\\Big(\\sum_{l=k}^{N-1} X[l]\\,X[l-k]\\Big) = (N - k)\\gamma_X[k]`, on obtient, pour :math:`|k| \\le N - 1` :"
+msgstr "Since :math:`\\mathbb{E}\\Big(\\sum_{l=k}^{N-1} X[l]\\,X[l-k]\\Big) = (N - k)\\gamma_X[k]`, we obtain, for :math:`|k| \\le N - 1`:"
+
+msgid ""
+"\\mathbb{E}(\\hat{\\gamma}_1[k]) = \\gamma_X[k],\n"
+"\\qquad\n"
+"\\mathbb{E}(\\hat{\\gamma}_2[k]) = \\Big(1 - \\frac{|k|}{N}\\Big)\\gamma_X[k]."
+msgstr ""
+
+msgid "L'estimateur :math:`\\hat{\\gamma}_1` est **non biaisé**. L'estimateur :math:`\\hat{\\gamma}_2` est **biaisé**, de biais :math:`-\\frac{|k|}{N}\\gamma_X[k]`, mais ce biais est négligeable pour :math:`|k| \\ll N` et tend vers 0 quand :math:`N \\to \\infty`."
+msgstr "The estimator :math:`\\hat{\\gamma}_1` is **unbiased**. The estimator :math:`\\hat{\\gamma}_2` is **biased**, with bias :math:`-\\frac{|k|}{N}\\gamma_X[k]`, but this bias is negligible for :math:`|k| \\ll N` and tends to 0 as :math:`N \\to \\infty`."
+
+msgid "Pour la variance, on remarque que :math:`\\hat{\\gamma}_2[k] = \\frac{N - |k|}{N}\\hat{\\gamma}_1[k]`, donc :math:`V(\\hat{\\gamma}_2[k]) = \\big(\\frac{N - |k|}{N}\\big)^2 V(\\hat{\\gamma}_1[k])`."
+msgstr "For the variance, note that :math:`\\hat{\\gamma}_2[k] = \\frac{N - |k|}{N}\\hat{\\gamma}_1[k]`, hence :math:`V(\\hat{\\gamma}_2[k]) = \\big(\\frac{N - |k|}{N}\\big)^2 V(\\hat{\\gamma}_1[k])`."
+
+msgid "autour de :math:`k = 0`, les deux estimateurs moyennent beaucoup de termes : leur variance est petite ;"
+msgstr "around :math:`k = 0`, both estimators average many terms: their variance is small;"
+
+msgid "aux extrémités :math:`k \\approx \\pm(N - 1)`, :math:`\\hat{\\gamma}_1` moyenne très peu de termes et sa variance est grande, tandis que :math:`V(\\hat{\\gamma}_2[k]) \\approx V(\\hat{\\gamma}_1[k])/N^2` reste petite."
+msgstr "at the ends :math:`k \\approx \\pm(N - 1)`, :math:`\\hat{\\gamma}_1` averages very few terms and its variance is large, whereas :math:`V(\\hat{\\gamma}_2[k]) \\approx V(\\hat{\\gamma}_1[k])/N^2` stays small."
+
+msgid "C'est pourquoi on utilise le plus souvent :math:`\\hat{\\gamma}_2`."
+msgstr "This is why :math:`\\hat{\\gamma}_2` is most often used."
+
+msgid "Synthèse"
+msgstr "Summary"
+
+msgid "Moyenne :math:`\\hat{m}_X`"
+msgstr "Mean :math:`\\hat{m}_X`"
+
+msgid "Autocorrélation :math:`\\hat{\\gamma}_1`"
+msgstr "Autocorrelation :math:`\\hat{\\gamma}_1`"
+
+msgid "Autocorrélation :math:`\\hat{\\gamma}_2`"
+msgstr "Autocorrelation :math:`\\hat{\\gamma}_2`"
+
+msgid "0"
+msgstr ""
+
+msgid ":math:`-\\frac{|k|}{N}\\gamma_X[k]`"
+msgstr ""
+
+msgid "tend vers 0"
+msgstr "tends to 0"
+
+msgid "petite pour :math:`k \\approx 0`, grande pour :math:`k \\approx \\pm(N-1)`"
+msgstr "small for :math:`k \\approx 0`, large for :math:`k \\approx \\pm(N-1)`"
+
+msgid "petite"
+msgstr "small"
+
+msgid "Précision"
+msgstr "Precision"
+
+msgid "–"
+msgstr ""
+
+msgid "Estimation des caractéristiques spectrales"
+msgstr "Estimation of spectral characteristics"
+
+msgid "On travaille en **fréquence réduite** :math:`f`, avec :math:`|f| \\le 1/2`."
+msgstr "We work with the **normalised frequency** :math:`f`, with :math:`|f| \\le 1/2`."
+
+msgid "Estimateur spectral simple (périodogramme)"
+msgstr "Simple spectral estimator (periodogram)"
+
+msgid "Estimateur spectral simple"
+msgstr "Simple spectral estimator"
+
+msgid "Par Wiener-Khintchine, on peut estimer l'autocorrélation puis en calculer la TF : :math:`\\hat{\\Gamma}_1(f) = \\mathrm{TF}\\big(\\hat{\\gamma}[k]\\big)`. Cette démarche est coûteuse. Avec l'estimateur biaisé :math:`\\hat{\\gamma}_2`, on montre qu'elle revient à calculer la DSE d'une réalisation, divisée par :math:`N` :"
+msgstr "By Wiener-Khinchin, the autocorrelation can be estimated and then Fourier-transformed: :math:`\\hat{\\Gamma}_1(f) = \\mathrm{TF}\\big(\\hat{\\gamma}[k]\\big)`. This approach is costly. With the biased estimator :math:`\\hat{\\gamma}_2`, it can be shown to amount to computing the ESD of one realisation, divided by :math:`N`:"
+
+msgid ""
+"\\hat{\\Gamma}_1(f) = \\frac{1}{N}\\Big|\\sum_{n=0}^{N-1} X[n]\\,e^{-2i\\pi nf}\\Big|^2\n"
+"= \\frac{1}{N}\\big|\\mathrm{TF}(X[n])\\big|^2."
+msgstr ""
+
+msgid "En pratique, on calcule une TF sur :math:`N_{\\mathrm{fft}}` points, puis on prend le module au carré divisé par :math:`N`."
+msgstr "In practice, an FT is computed on :math:`N_{\\mathrm{fft}}` points, then its squared modulus is divided by :math:`N`."
+
+msgid "**Biais.** L'estimateur est biaisé, mais asymptotiquement non biaisé :"
+msgstr "**Bias.** The estimator is biased, but asymptotically unbiased:"
+
+msgid "\\mathrm{Biais}\\big(\\hat{\\Gamma}_1(f)\\big) = (W_B^N * \\Gamma_X)(f) - \\Gamma_X(f),"
+msgstr "\\mathrm{Bias}\\big(\\hat{\\Gamma}_1(f)\\big) = (W_B^N * \\Gamma_X)(f) - \\Gamma_X(f),"
+
+msgid "où :math:`W_B^N` est le spectre de la fenêtre de Bartlett (triangle) de longueur :math:`N`. Quand :math:`N \\to \\infty`, ce spectre devient très étroit, et :math:`\\mathbb{E}\\big(\\hat{\\Gamma}_1(f)\\big) \\to \\Gamma_X(f)`."
+msgstr "where :math:`W_B^N` is the spectrum of the Bartlett (triangular) window of length :math:`N`. As :math:`N \\to \\infty`, this spectrum becomes very narrow, and :math:`\\mathbb{E}\\big(\\hat{\\Gamma}_1(f)\\big) \\to \\Gamma_X(f)`."
+
+msgid "**Variance.** Si :math:`X` est gaussien, centré, et que sa DSP est à large bande devant :math:`W_B^N`, alors :math:`V\\big(\\hat{\\Gamma}_1(f)\\big) \\to \\Gamma_X^2(f)` : la variance **ne diminue pas** quand :math:`N` augmente."
+msgstr "**Variance.** If :math:`X` is Gaussian, zero-mean, and its PSD is wideband compared with :math:`W_B^N`, then :math:`V\\big(\\hat{\\Gamma}_1(f)\\big) \\to \\Gamma_X^2(f)`: the variance **does not decrease** when :math:`N` increases."
+
+msgid "**Précision.** :math:`\\varepsilon_{\\hat{\\Gamma}_1} \\to 1`."
+msgstr "**Precision.** :math:`\\varepsilon_{\\hat{\\Gamma}_1} \\to 1`."
+
+msgid "**Résolution.** :math:`\\Delta f \\propto 1/N`."
+msgstr "**Resolution.** :math:`\\Delta f \\propto 1/N`."
+
+msgid "L'estimateur spectral simple a une bonne résolution, mais c'est une estimation de **très mauvaise qualité** : allonger le signal n'en réduit pas la variance."
+msgstr "The simple spectral estimator has good resolution, but it is a **very poor-quality** estimate: lengthening the signal does not reduce its variance."
+
+msgid "Estimateur spectral moyenné (Bartlett)"
+msgstr "Averaged spectral estimator (Bartlett)"
+
+msgid "Pour diminuer la variance, on **moyenne plusieurs estimations indépendantes**, que l'on crée artificiellement à partir d'une seule réalisation."
+msgstr "To reduce the variance, we **average several independent estimates**, which are created artificially from a single realisation."
+
+msgid "Estimateur spectral moyenné"
+msgstr "Averaged spectral estimator"
+
+msgid "On découpe :math:`X` en :math:`L` tronçons consécutifs :math:`X_\\ell` de :math:`M` points."
+msgstr "Split :math:`X` into :math:`L` consecutive segments :math:`X_\\ell` of :math:`M` points."
+
+msgid "On calcule l'estimateur simple sur chaque tronçon."
+msgstr "Compute the simple estimator on each segment."
+
+msgid "On moyenne les :math:`L` estimations :"
+msgstr "Average the :math:`L` estimates:"
+
+msgid "\\hat{\\Gamma}_2(f) = \\frac{1}{L}\\sum_{\\ell=1}^{L}\\frac{1}{M}\\big|\\mathrm{TF}(X_\\ell)\\big|^2."
+msgstr ""
+
+msgid "**Biais.** :math:`\\mathrm{Biais}\\big(\\hat{\\Gamma}_2(f)\\big) = (W_B^M * \\Gamma_X)(f) - \\Gamma_X(f)`. Le spectre de la fenêtre de Bartlett sur :math:`M < N` points est plus large que sur :math:`N` points : à :math:`N` donné, le biais de :math:`\\hat{\\Gamma}_2` est plus important que celui de :math:`\\hat{\\Gamma}_1`."
+msgstr "**Bias.** :math:`\\mathrm{Bias}\\big(\\hat{\\Gamma}_2(f)\\big) = (W_B^M * \\Gamma_X)(f) - \\Gamma_X(f)`. The spectrum of the Bartlett window on :math:`M < N` points is wider than on :math:`N` points: for a given :math:`N`, the bias of :math:`\\hat{\\Gamma}_2` is larger than that of :math:`\\hat{\\Gamma}_1`."
+
+msgid "**Variance.** Si les tronçons sont non corrélés, :math:`V\\big(\\hat{\\Gamma}_2(f)\\big) \\approx \\frac{1}{L}V\\big(\\hat{\\Gamma}_1(f)\\big) \\to \\Gamma_X^2(f)/L`."
+msgstr "**Variance.** If the segments are uncorrelated, :math:`V\\big(\\hat{\\Gamma}_2(f)\\big) \\approx \\frac{1}{L}V\\big(\\hat{\\Gamma}_1(f)\\big) \\to \\Gamma_X^2(f)/L`."
+
+msgid "**Précision.** :math:`\\varepsilon_{\\hat{\\Gamma}_2} \\to 1/L`."
+msgstr "**Precision.** :math:`\\varepsilon_{\\hat{\\Gamma}_2} \\to 1/L`."
+
+msgid "**Résolution.** :math:`\\Delta f \\propto 1/M`."
+msgstr "**Resolution.** :math:`\\Delta f \\propto 1/M`."
+
+msgid "Effet du nombre de tronçons, à :math:`N = LM` fixé"
+msgstr "Effect of the number of segments, for a fixed :math:`N = LM`"
+
+msgid ":math:`L` grand"
+msgstr "large :math:`L`"
+
+msgid ":math:`L` petit"
+msgstr "small :math:`L`"
+
+msgid "Là encore, il faut choisir :math:`L` pour trouver un compromis entre biais et variance."
+msgstr "Here again, :math:`L` must be chosen to find a trade-off between bias and variance."
+
+msgid "Estimateur de Welch"
+msgstr "Welch estimator"
+
+msgid "Pour garder une variance faible tout en réduisant le biais, il faut augmenter la taille :math:`M` des tronçons et utiliser une fenêtre dont le spectre est naturellement concentré. L'estimateur de Welch apporte deux modifications à l'estimateur moyenné :"
+msgstr "To keep a low variance while reducing the bias, the segment size :math:`M` must be increased and a window with a naturally concentrated spectrum must be used. The Welch estimator makes two changes to the averaged estimator:"
+
+msgid "Estimateur spectral de Welch"
+msgstr "Welch spectral estimator"
+
+msgid "On découpe :math:`X` en :math:`L` tronçons de :math:`M` points **qui se recouvrent**."
+msgstr "Split :math:`X` into :math:`L` **overlapping** segments of :math:`M` points."
+
+msgid "On **pondère** chaque tronçon par une fenêtre :math:`h^M` de taille :math:`M` (Hann, Blackman…)."
+msgstr "**Weight** each segment by a window :math:`h^M` of size :math:`M` (Hann, Blackman…)."
+
+msgid "On moyenne les périodogrammes :"
+msgstr "Average the periodograms:"
+
+msgid ""
+"\\hat{\\Gamma}_3(f) = \\frac{1}{L}\\sum_{\\ell=1}^{L}\\frac{1}{Mu}\\big|\\mathrm{TF}(h^M \\times X_\\ell)\\big|^2,\n"
+"\\qquad\n"
+"u = \\frac{1}{M}\\sum_{m=0}^{M-1}\\big(h^M[m]\\big)^2,"
+msgstr ""
+
+msgid "où :math:`u` normalise la puissance de la fenêtre."
+msgstr "where :math:`u` normalises the power of the window."
+
+msgid "**Biais.** :math:`\\mathrm{Biais}\\big(\\hat{\\Gamma}_3(f)\\big) = (W^M * \\Gamma_X)(f) - \\Gamma_X(f)`, avec :math:`W^M = |H^M(f)|^2/(Mu)` le spectre de la fenêtre choisie. Une fenêtre à lobes secondaires faibles réduit les fuites spectrales."
+msgstr "**Bias.** :math:`\\mathrm{Bias}\\big(\\hat{\\Gamma}_3(f)\\big) = (W^M * \\Gamma_X)(f) - \\Gamma_X(f)`, with :math:`W^M = |H^M(f)|^2/(Mu)` the spectrum of the chosen window. A window with low side lobes reduces spectral leakage."
+
+msgid "**Variance.** Si :math:`X` est gaussien, centré, blanc et sans recouvrement, :math:`V\\big(\\hat{\\Gamma}_3(f)\\big) \\approx \\frac{1}{L}V\\big(\\hat{\\Gamma}_1(f)\\big) \\to \\Gamma_X^2(f)/L`."
+msgstr "**Variance.** If :math:`X` is Gaussian, zero-mean, white and without overlap, :math:`V\\big(\\hat{\\Gamma}_3(f)\\big) \\approx \\frac{1}{L}V\\big(\\hat{\\Gamma}_1(f)\\big) \\to \\Gamma_X^2(f)/L`."
+
+msgid "**Précision.** Si :math:`\\Gamma_X` est plat dans la bande de :math:`W^M`, :math:`\\varepsilon_{\\hat{\\Gamma}_3} \\to 1/L`."
+msgstr "**Precision.** If :math:`\\Gamma_X` is flat within the band of :math:`W^M`, :math:`\\varepsilon_{\\hat{\\Gamma}_3} \\to 1/L`."
+
+msgid "**Résolution.** Pour une fenêtre rectangulaire, :math:`\\Delta f \\propto 1/M`. Elle est un peu moins bonne pour les autres fenêtres, dont le lobe principal est plus large."
+msgstr "**Resolution.** For a rectangular window, :math:`\\Delta f \\propto 1/M`. It is slightly worse for other windows, whose main lobe is wider."
+
+msgid "Le recouvrement permet, à :math:`N` donné, d'utiliser à la fois des tronçons plus longs (:math:`M_3 > M_2`) et plus nombreux (:math:`L_3 > L_2`) qu'avec l'estimateur moyenné."
+msgstr "For a given :math:`N`, overlapping allows segments that are both longer (:math:`M_3 > M_2`) and more numerous (:math:`L_3 > L_2`) than with the averaged estimator."
+
+msgid "DSP d'un bruit coloré estimée par le périodogramme, l'estimateur moyenné et l'estimateur de Welch, comparée à la DSP théorique."
+msgstr "PSD of a coloured noise estimated by the periodogram, the averaged estimator and the Welch estimator, compared with the theoretical PSD."
+
+msgid "À retenir"
+msgstr "Key points"
+
+msgid "Simple :math:`\\hat{\\Gamma}_1`"
+msgstr "Simple :math:`\\hat{\\Gamma}_1`"
+
+msgid "Moyenné :math:`\\hat{\\Gamma}_2`"
+msgstr "Averaged :math:`\\hat{\\Gamma}_2`"
+
+msgid "Welch :math:`\\hat{\\Gamma}_3`"
+msgstr "Welch :math:`\\hat{\\Gamma}_3`"
+
+msgid "moyen"
+msgstr "medium"
+
+msgid "fort"
+msgstr "high"
+
+msgid "faible"
+msgstr "low"
+
+msgid "forte (:math:`\\Gamma_X^2`)"
+msgstr "high (:math:`\\Gamma_X^2`)"
+
+msgid "réduite (:math:`\\Gamma_X^2/L`)"
+msgstr "reduced (:math:`\\Gamma_X^2/L`)"
+
+msgid "réduite (:math:`\\Gamma_X^2/L_3`)"
+msgstr "reduced (:math:`\\Gamma_X^2/L_3`)"
+
+msgid "Résolution"
+msgstr "Resolution"
+
+msgid "fine (:math:`1/N`)"
+msgstr "fine (:math:`1/N`)"
+
+msgid "moyenne (:math:`1/M`)"
+msgstr "medium (:math:`1/M`)"
+
+msgid "assez fine (:math:`1/M_3`)"
+msgstr "fairly fine (:math:`1/M_3`)"
+
+msgid "En pratique, l'estimateur de Welch est le plus utilisé (``scipy.signal.welch`` en Python, ``pwelch`` en MATLAB)."
+msgstr "In practice, the Welch estimator is the most widely used (``scipy.signal.welch`` in Python, ``pwelch`` in MATLAB)."

@@ -1,0 +1,714 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Chapitre 2 · Caractérisation des signaux aléatoires"
+msgstr "Chapter 2 · Characterisation of random signals"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Décrire un signal aléatoire par ses moments statistiques : moyenne, puissance moyenne, autocorrélation."
+msgstr "Describe a random signal by its statistical moments: mean, mean power, autocorrelation."
+
+msgid "Vérifier la stationnarité et l'ergodicité d'un processus."
+msgstr "Check the stationarity and ergodicity of a process."
+
+msgid "Relier autocorrélation et densité spectrale de puissance (théorème de Wiener-Khintchine)."
+msgstr "Relate autocorrelation and power spectral density (Wiener-Khinchin theorem)."
+
+msgid "Caractériser un bruit (blanc, coloré) et mesurer la qualité d'un signal bruité par son rapport signal à bruit."
+msgstr "Characterise a noise (white, coloured) and measure the quality of a noisy signal by its signal-to-noise ratio."
+
+msgid "Prédire les caractéristiques d'un signal aléatoire en sortie d'un filtre linéaire invariant dans le temps."
+msgstr "Predict the characteristics of a random signal at the output of a linear time-invariant filter."
+
+msgid "Signal aléatoire et moments statistiques"
+msgstr "Random signal and statistical moments"
+
+msgid "Signal aléatoire"
+msgstr "Random signal"
+
+msgid "Un signal aléatoire :math:`X(t) = X(t, \\varepsilon)` est un **processus aléatoire dépendant du temps** :"
+msgstr "A random signal :math:`X(t) = X(t, \\varepsilon)` is a **time-dependent random process**:"
+
+msgid "à :math:`\\varepsilon_k` fixé, l'**observation** :math:`x_k(t) = X(t, \\varepsilon_k)` est une réalisation, c'est-à-dire un signal déterministe ;"
+msgstr "for a fixed :math:`\\varepsilon_k`, the **observation** :math:`x_k(t) = X(t, \\varepsilon_k)` is a realisation, that is, a deterministic signal;"
+
+msgid "à :math:`t_0` fixé, l'**amplitude** :math:`X(t_0) = X(t_0, \\varepsilon)` est une variable aléatoire."
+msgstr "for a fixed :math:`t_0`, the **amplitude** :math:`X(t_0) = X(t_0, \\varepsilon)` is a random variable."
+
+msgid "Plusieurs réalisations d'un même signal aléatoire. À un instant :math:`t_0` fixé, les valeurs prises par les réalisations forment l'échantillon d'une variable aléatoire, dont l'histogramme normalisé approche la DDP."
+msgstr "Several realisations of the same random signal. At a fixed instant :math:`t_0`, the values taken by the realisations form a sample of a random variable, whose normalised histogram approximates the PDF."
+
+msgid "En pratique, la DDP de :math:`X(t_0)` est estimée par l'**histogramme normalisé** des valeurs prises à :math:`t_0` par un grand nombre de réalisations."
+msgstr "In practice, the PDF of :math:`X(t_0)` is estimated by the **normalised histogram** of the values taken at :math:`t_0` by a large number of realisations."
+
+msgid "Moyenne statistique"
+msgstr "Statistical mean"
+
+msgid ""
+"m_X(t_0) = \\mathbb{E}\\big(X(t_0)\\big)\n"
+"= \\int_{\\mathbb{R}} x\\, f_{X(t_0)}(x)\\,\\mathrm{d}x."
+msgstr ""
+
+msgid "Le signal **centré** associé à :math:`X` est :math:`\\tilde{X}(t) = X(t) - m_X(t)`."
+msgstr "The **centred** signal associated with :math:`X` is :math:`\\tilde{X}(t) = X(t) - m_X(t)`."
+
+msgid "Puissance moyenne statistique et variance"
+msgstr "Statistical mean power and variance"
+
+msgid "Puissance moyenne statistique"
+msgstr "Statistical mean power"
+
+msgid "\\bar{P}_X(t_0) = \\mathbb{E}\\big(|X(t_0)|^2\\big)."
+msgstr ""
+
+msgid "La variance mesure la dispersion autour de la moyenne :"
+msgstr "The variance measures the spread around the mean:"
+
+msgid ""
+"\\sigma_X^2(t_0) = \\mathbb{E}\\big(|X(t_0) - m_X(t_0)|^2\\big)\n"
+"= \\bar{P}_X(t_0) - |m_X(t_0)|^2."
+msgstr ""
+
+msgid "Autocorrélation et intercorrélation statistiques"
+msgstr "Statistical autocorrelation and cross-correlation"
+
+msgid "Autocorrélation statistique"
+msgstr "Statistical autocorrelation"
+
+msgid "\\gamma_X(t_1, t_2) = \\mathbb{E}\\big(X(t_1)\\, X^*(t_2)\\big)."
+msgstr ""
+
+msgid "Elle mesure la ressemblance du signal avec lui-même entre deux instants. En particulier, :math:`\\bar{P}_X(t_0) = \\gamma_X(t_0, t_0)`."
+msgstr "It measures how similar the signal is to itself between two instants. In particular, :math:`\\bar{P}_X(t_0) = \\gamma_X(t_0, t_0)`."
+
+msgid "Intercorrélation statistique"
+msgstr "Statistical cross-correlation"
+
+msgid "Pour deux signaux aléatoires :math:`X` et :math:`Y` :"
+msgstr "For two random signals :math:`X` and :math:`Y`:"
+
+msgid "\\gamma_{XY}(t_1, t_2) = \\mathbb{E}\\big(X(t_1)\\, Y^*(t_2)\\big)."
+msgstr ""
+
+msgid "Attention : en général, :math:`\\gamma_{XY} \\neq \\gamma_{YX}`."
+msgstr "Beware: in general, :math:`\\gamma_{XY} \\neq \\gamma_{YX}`."
+
+msgid "Exemples"
+msgstr "Examples"
+
+msgid "On étudie quatre signaux de la forme :math:`X(t) = A \\sin(2\\pi\\nu_0 t + \\Phi)`, dans lesquels l'aléa porte sur un paramètre différent."
+msgstr "We study four signals of the form :math:`X(t) = A \\sin(2\\pi\\nu_0 t + \\Phi)`, in which a different parameter is random."
+
+msgid "Exemple 1 · Sinus à amplitude aléatoire"
+msgstr "Example 1 · Sine with random amplitude"
+
+msgid "On pose :math:`X(t) = A \\sin(2\\pi\\nu_0 t + \\varphi_0)` avec :math:`A \\sim \\mathcal{U}([0, B])` et :math:`\\varphi_0` fixé. À :math:`t_0` fixé, on note :math:`s_0 = \\sin(2\\pi\\nu_0 t_0 + \\varphi_0)`."
+msgstr "Let :math:`X(t) = A \\sin(2\\pi\\nu_0 t + \\varphi_0)` with :math:`A \\sim \\mathcal{U}([0, B])` and :math:`\\varphi_0` fixed. For a fixed :math:`t_0`, let :math:`s_0 = \\sin(2\\pi\\nu_0 t_0 + \\varphi_0)`."
+
+msgid ":math:`X(t_0) = s_0 A` suit une loi uniforme de densité :math:`1/(B|s_0|)` sur un intervalle de longueur :math:`B|s_0|` ;"
+msgstr ":math:`X(t_0) = s_0 A` follows a uniform distribution of density :math:`1/(B|s_0|)` over an interval of length :math:`B|s_0|`;"
+
+msgid ":math:`m_X(t_0) = \\dfrac{B}{2}\\, s_0` et :math:`\\bar{P}_X(t_0) = \\dfrac{B^2}{3}\\, s_0^2`."
+msgstr ":math:`m_X(t_0) = \\dfrac{B}{2}\\, s_0` and :math:`\\bar{P}_X(t_0) = \\dfrac{B^2}{3}\\, s_0^2`."
+
+msgid "La moyenne et la puissance dépendent de :math:`t_0` : le signal n'est pas stationnaire."
+msgstr "The mean and the power depend on :math:`t_0`: the signal is not stationary."
+
+msgid "Exemple 2 · Sinus bruité"
+msgstr "Example 2 · Noisy sine"
+
+msgid "On pose :math:`X(t) = A \\sin(2\\pi\\nu_0 t) + B(t)`, où :math:`B(t)` est un bruit centré. La moyenne :math:`m_X(t_0) = A\\sin(2\\pi\\nu_0 t_0)` dépend de l'instant : le signal n'est pas stationnaire."
+msgstr "Let :math:`X(t) = A \\sin(2\\pi\\nu_0 t) + B(t)`, where :math:`B(t)` is a zero-mean noise. The mean :math:`m_X(t_0) = A\\sin(2\\pi\\nu_0 t_0)` depends on the instant: the signal is not stationary."
+
+msgid "Exemple 3 · Phase aléatoire et amplitude croissante"
+msgstr "Example 3 · Random phase and increasing amplitude"
+
+msgid "Quand la phase est aléatoire mais que l'amplitude croît avec le temps, la moyenne reste constante tandis que la puissance moyenne augmente : le signal est stationnaire à l'ordre 1, mais pas à l'ordre 2."
+msgstr "When the phase is random but the amplitude grows over time, the mean stays constant while the mean power increases: the signal is stationary to order 1, but not to order 2."
+
+msgid "Exemple 4 · Sinus à phase aléatoire"
+msgstr "Example 4 · Sine with random phase"
+
+msgid "On pose :math:`X(t) = A \\sin(2\\pi\\nu_0 t + \\Phi)` avec :math:`\\Phi \\sim \\mathcal{U}([0, 2\\pi[)`. À :math:`t_0` fixé, :math:`X(t_0) = A \\sin(\\Phi + p_0) \\in [-A, A]` avec :math:`p_0 = 2\\pi\\nu_0 t_0`."
+msgstr "Let :math:`X(t) = A \\sin(2\\pi\\nu_0 t + \\Phi)` with :math:`\\Phi \\sim \\mathcal{U}([0, 2\\pi[)`. For a fixed :math:`t_0`, :math:`X(t_0) = A \\sin(\\Phi + p_0) \\in [-A, A]` with :math:`p_0 = 2\\pi\\nu_0 t_0`."
+
+msgid "Fonction de répartition : :math:`F_{X(t_0)}(x) = \\dfrac{1}{2} + \\dfrac{1}{\\pi}\\arcsin\\dfrac{x}{A}` pour :math:`x \\in [-A, A]` ;"
+msgstr "Cumulative distribution function: :math:`F_{X(t_0)}(x) = \\dfrac{1}{2} + \\dfrac{1}{\\pi}\\arcsin\\dfrac{x}{A}` for :math:`x \\in [-A, A]`;"
+
+msgid "DDP : :math:`f_{X(t_0)}(x) = \\dfrac{1}{\\pi\\sqrt{A^2 - x^2}}` sur :math:`]-A, A[` ;"
+msgstr "PDF: :math:`f_{X(t_0)}(x) = \\dfrac{1}{\\pi\\sqrt{A^2 - x^2}}` on :math:`]-A, A[`;"
+
+msgid "moyenne :math:`m_X(t_0) = 0` ;"
+msgstr "mean :math:`m_X(t_0) = 0`;"
+
+msgid "puissance moyenne : en utilisant :math:`\\sin^2 x = \\tfrac{1}{2}(1 - \\cos 2x)`,"
+msgstr "mean power: using :math:`\\sin^2 x = \\tfrac{1}{2}(1 - \\cos 2x)`,"
+
+msgid ""
+"\\mathbb{E}\\big(X(t_0)^2\\big)\n"
+"= \\frac{A^2}{2\\pi}\\int_0^{2\\pi}\\frac{1 - \\cos\\big(2(\\varphi + p_0)\\big)}{2}\\,\\mathrm{d}\\varphi\n"
+"= \\frac{A^2}{2}."
+msgstr ""
+
+msgid "Moyenne et puissance ne dépendent pas de :math:`t_0` : ce signal est stationnaire à l'ordre 2. Il est aussi ergodique : sa moyenne temporelle (nulle) et sa puissance temporelle (:math:`A^2/2`) coïncident avec les moments statistiques."
+msgstr "Mean and power do not depend on :math:`t_0`: this signal is stationary to order 2. It is also ergodic: its time mean (zero) and its time power (:math:`A^2/2`) coincide with the statistical moments."
+
+msgid "Réalisations d'un sinus à phase aléatoire. La moyenne statistique (en noir) est nulle à chaque instant."
+msgstr "Realisations of a sine with random phase. The statistical mean (in black) is zero at every instant."
+
+msgid "Stationnarité et ergodicité"
+msgstr "Stationarity and ergodicity"
+
+msgid "Stationnarité au sens strict"
+msgstr "Strict-sense stationarity"
+
+msgid "Un signal aléatoire est stationnaire au sens strict si **toutes** ses propriétés statistiques sont invariantes par translation dans le temps."
+msgstr "A random signal is strict-sense stationary if **all** its statistical properties are invariant under time shifts."
+
+msgid "Cette définition est difficile à vérifier en pratique. On utilise des notions plus faibles :"
+msgstr "This definition is hard to check in practice. Weaker notions are used:"
+
+msgid "Stationnarité au sens large"
+msgstr "Wide-sense stationarity"
+
+msgid "**à l'ordre 1** : la moyenne :math:`m_X(t) = m_X` ne dépend pas du temps ;"
+msgstr "**to order 1**: the mean :math:`m_X(t) = m_X` does not depend on time;"
+
+msgid "**à l'ordre 2** : le signal est stationnaire à l'ordre 1 et son autocorrélation ne dépend que du retard :math:`\\tau = t_1 - t_2` :"
+msgstr "**to order 2**: the signal is stationary to order 1 and its autocorrelation depends only on the lag :math:`\\tau = t_1 - t_2`:"
+
+msgid "\\gamma_X(t_1, t_2) = \\gamma_X(t_1 - t_2) = \\gamma_X(\\tau)."
+msgstr ""
+
+msgid "La puissance moyenne :math:`\\bar{P}_X = \\gamma_X(0)` est alors constante."
+msgstr "The mean power :math:`\\bar{P}_X = \\gamma_X(0)` is then constant."
+
+msgid "Ergodicité"
+msgstr "Ergodicity"
+
+msgid "Un signal aléatoire stationnaire est ergodique si ses **moments temporels**, calculés sur une seule réalisation, sont égaux à ses **moments statistiques**, calculés sur l'ensemble des réalisations (théorème de Birkhoff). Par exemple :"
+msgstr "A stationary random signal is ergodic if its **time moments**, computed on a single realisation, are equal to its **statistical moments**, computed over all realisations (Birkhoff's theorem). For example:"
+
+msgid ""
+"\\lim_{D\\to\\infty}\\frac{1}{2D}\\int_{-D}^{D} x_k(t)\\,\\mathrm{d}t\n"
+"= \\mathbb{E}\\big(X(t)\\big)."
+msgstr ""
+
+msgid "L'ergodicité justifie l'estimation des moments à partir d'**une seule** réalisation, qui est souvent tout ce dont on dispose. Dans la pratique, on la suppose le plus souvent."
+msgstr "Ergodicity justifies estimating the moments from **a single** realisation, which is often all that is available. In practice, it is usually assumed."
+
+msgid "Signaux stationnaires à l'ordre 2"
+msgstr "Signals stationary to order 2"
+
+msgid "Pour un signal stationnaire à l'ordre 2 de puissance moyenne finie, l'autocorrélation s'écrit :"
+msgstr "For a signal stationary to order 2 with finite mean power, the autocorrelation reads:"
+
+msgid "\\gamma_X(\\tau) = \\mathbb{E}\\big(X(t)\\, X^*(t - \\tau)\\big)."
+msgstr ""
+
+msgid "Propriétés de l'autocorrélation"
+msgstr "Properties of the autocorrelation"
+
+msgid "Rayon de corrélation"
+msgstr "Correlation radius"
+
+msgid "Le **rayon de corrélation** :math:`\\tau_c` est le premier zéro de :math:`\\gamma_{\\tilde{X}}`, ou de son enveloppe. Au-delà d'un retard :math:`\\tau > \\tau_c`, on peut considérer que :math:`\\tilde{X}(t)` et :math:`\\tilde{X}(t - \\tau)` ne sont pas corrélés."
+msgstr "The **correlation radius** :math:`\\tau_c` is the first zero of :math:`\\gamma_{\\tilde{X}}`, or of its envelope. Beyond a lag :math:`\\tau > \\tau_c`, :math:`\\tilde{X}(t)` and :math:`\\tilde{X}(t - \\tau)` can be considered uncorrelated."
+
+msgid "Maximum en zéro"
+msgstr "Maximum at zero"
+
+msgid "L'autocorrélation est maximale en zéro :"
+msgstr "The autocorrelation is maximum at zero:"
+
+msgid "|\\gamma_X(\\tau)| \\le \\gamma_X(0) = \\bar{P}_X = \\sigma_X^2 + m_X^2."
+msgstr ""
+
+msgid "De même, :math:`|\\gamma_{XY}(\\tau)| \\le \\sqrt{\\gamma_X(0)\\,\\gamma_Y(0)}`."
+msgstr "Likewise, :math:`|\\gamma_{XY}(\\tau)| \\le \\sqrt{\\gamma_X(0)\\,\\gamma_Y(0)}`."
+
+msgid "Symétrie"
+msgstr "Symmetry"
+
+msgid ":math:`X(t)` réel"
+msgstr ":math:`X(t)` real"
+
+msgid ":math:`X(t)` complexe"
+msgstr ":math:`X(t)` complex"
+
+msgid "Autocorrélation"
+msgstr "Autocorrelation"
+
+msgid ":math:`\\gamma_X(\\tau) = \\gamma_X(-\\tau)`"
+msgstr ""
+
+msgid ":math:`\\gamma_X(\\tau) = \\gamma_X^*(-\\tau)`"
+msgstr ""
+
+msgid "Intercorrélation"
+msgstr "Cross-correlation"
+
+msgid ":math:`\\gamma_{XY}(\\tau) = \\gamma_{YX}(-\\tau)`"
+msgstr ""
+
+msgid ":math:`\\gamma_{XY}(\\tau) = \\gamma_{YX}^*(-\\tau)`"
+msgstr ""
+
+msgid "Décorrélation"
+msgstr "Decorrelation"
+
+msgid "Deux signaux sont **décorrélés** si :math:`\\mathbb{E}\\big(\\tilde{X}(t)\\,\\tilde{Y}^*(t)\\big) = 0`. L'indépendance implique la décorrélation. La réciproque est fausse en général."
+msgstr "Two signals are **uncorrelated** if :math:`\\mathbb{E}\\big(\\tilde{X}(t)\\,\\tilde{Y}^*(t)\\big) = 0`. Independence implies decorrelation. The converse is false in general."
+
+msgid "Exercice 2.1"
+msgstr "Exercise 2.1"
+
+msgid "Montrer que l'autocorrélation du sinus à phase aléatoire de l'exemple 4 vaut :math:`\\gamma_X(\\tau) = \\dfrac{A^2}{2}\\cos(2\\pi\\nu_0\\tau)`."
+msgstr "Show that the autocorrelation of the random-phase sine of example 4 is :math:`\\gamma_X(\\tau) = \\dfrac{A^2}{2}\\cos(2\\pi\\nu_0\\tau)`."
+
+msgid "Densité spectrale de puissance"
+msgstr "Power spectral density"
+
+msgid "Une réalisation :math:`x_k(t)` est un signal déterministe : on sait calculer sa transformée de Fourier, donc sa densité spectrale. En revanche, :math:`X(t_0)` est une variable aléatoire, dont la TF n'a pas de sens direct. L'autocorrélation :math:`\\gamma_X(\\tau)`, elle, est une fonction **déterministe** du retard : on peut en prendre la TF."
+msgstr "A realisation :math:`x_k(t)` is a deterministic signal: its Fourier transform, hence its spectral density, can be computed. By contrast, :math:`X(t_0)` is a random variable, whose FT has no direct meaning. The autocorrelation :math:`\\gamma_X(\\tau)`, however, is a **deterministic** function of the lag: its FT can be taken."
+
+msgid "Théorème de Wiener-Khintchine"
+msgstr "Wiener-Khinchin theorem"
+
+msgid "La **densité spectrale de puissance moyenne** (DSP) d'un signal aléatoire stationnaire à l'ordre 2 est la transformée de Fourier de son autocorrélation statistique :"
+msgstr "The **mean power spectral density** (PSD) of a random signal stationary to order 2 is the Fourier transform of its statistical autocorrelation:"
+
+msgid ""
+"\\Gamma_X(\\nu) = \\mathrm{TF}\\big(\\gamma_X(\\tau)\\big)\n"
+"= \\int_{\\mathbb{R}} \\gamma_X(\\tau)\\, e^{-2i\\pi\\nu\\tau}\\,\\mathrm{d}\\tau,\n"
+"\\qquad\n"
+"\\gamma_X(\\tau) = \\int_{\\mathbb{R}} \\Gamma_X(\\nu)\\, e^{2i\\pi\\nu\\tau}\\,\\mathrm{d}\\nu."
+msgstr ""
+
+msgid "Cette définition est identique à celle de la DSP d'un signal déterministe de puissance finie. Ses propriétés :"
+msgstr "This definition is identical to that of the PSD of a deterministic finite-power signal. Its properties:"
+
+msgid ":math:`\\Gamma_X(\\nu)` est réelle et positive ; elle est paire si :math:`X` est réel ;"
+msgstr ":math:`\\Gamma_X(\\nu)` is real and non-negative; it is even if :math:`X` is real;"
+
+msgid "la puissance moyenne est l'intégrale de la DSP : :math:`\\bar{P}_X = \\gamma_X(0) = \\displaystyle\\int_{\\mathbb{R}}\\Gamma_X(\\nu)\\,\\mathrm{d}\\nu` ;"
+msgstr "the mean power is the integral of the PSD: :math:`\\bar{P}_X = \\gamma_X(0) = \\displaystyle\\int_{\\mathbb{R}}\\Gamma_X(\\nu)\\,\\mathrm{d}\\nu`;"
+
+msgid "la puissance contenue dans la bande :math:`[\\nu_1, \\nu_2]` vaut :math:`\\displaystyle\\int_{\\nu_1}^{\\nu_2}\\Gamma_X(\\nu)\\,\\mathrm{d}\\nu`."
+msgstr "the power contained in the band :math:`[\\nu_1, \\nu_2]` is :math:`\\displaystyle\\int_{\\nu_1}^{\\nu_2}\\Gamma_X(\\nu)\\,\\mathrm{d}\\nu`."
+
+msgid "De même, l'**interspectre** est la TF de l'intercorrélation : :math:`\\Gamma_{XY}(\\nu) = \\mathrm{TF}\\big(\\gamma_{XY}(\\tau)\\big)`."
+msgstr "Likewise, the **cross-spectrum** is the FT of the cross-correlation: :math:`\\Gamma_{XY}(\\nu) = \\mathrm{TF}\\big(\\gamma_{XY}(\\tau)\\big)`."
+
+msgid "Exemple · DSP du sinus à phase aléatoire"
+msgstr "Example · PSD of the random-phase sine"
+
+msgid "À partir du résultat de l'exercice 2.1 :"
+msgstr "From the result of exercise 2.1:"
+
+msgid ""
+"\\Gamma_X(\\nu) = \\frac{A^2}{4}\\big(\\delta(\\nu - \\nu_0) + \\delta(\\nu + \\nu_0)\\big),\n"
+"\\qquad\n"
+"\\bar{P}_X = \\int_{\\mathbb{R}}\\Gamma_X(\\nu)\\,\\mathrm{d}\\nu = \\frac{A^2}{2}."
+msgstr ""
+
+msgid "Synthèse : carte d'identité d'un signal aléatoire"
+msgstr "Summary: identity card of a random signal"
+
+msgid "Pour un signal aléatoire stationnaire (et ergodique) :"
+msgstr "For a stationary (and ergodic) random signal:"
+
+msgid "Grandeur"
+msgstr "Quantity"
+
+msgid "Expression"
+msgstr "Expression"
+
+msgid "Moyenne"
+msgstr "Mean"
+
+msgid ":math:`m_X = \\mathbb{E}\\big(X(t)\\big)`"
+msgstr ""
+
+msgid "Puissance moyenne"
+msgstr "Mean power"
+
+msgid ":math:`\\bar{P}_X = \\mathbb{E}\\big(|X(t)|^2\\big) = \\gamma_X(0) = \\displaystyle\\int_{\\mathbb{R}}\\Gamma_X(\\nu)\\,\\mathrm{d}\\nu`"
+msgstr ""
+
+msgid ":math:`\\gamma_X(\\tau) = \\mathbb{E}\\big(X(t)\\,X^*(t - \\tau)\\big)`"
+msgstr ""
+
+msgid "DSP"
+msgstr "PSD"
+
+msgid ":math:`\\Gamma_X(\\nu) = \\mathrm{TF}\\big(\\gamma_X(\\tau)\\big)` (Wiener-Khintchine)"
+msgstr ":math:`\\Gamma_X(\\nu) = \\mathrm{TF}\\big(\\gamma_X(\\tau)\\big)` (Wiener-Khinchin)"
+
+msgid "On complète ainsi la « carte d'identité » d'un signal déterministe (nature, énergie, puissance, densité spectrale) par une partie aléatoire : variable aléatoire, DDP, moyenne et puissance statistiques, stationnarité (et à quel ordre), ergodicité, DSP. Pour un bruit pur, seule la partie aléatoire a un sens."
+msgstr "The \"identity card\" of a deterministic signal (nature, energy, power, spectral density) is thus completed by a random part: random variable, PDF, statistical mean and power, stationarity (and to which order), ergodicity, PSD. For pure noise, only the random part is meaningful."
+
+msgid "Notions de bruit"
+msgstr "Noise concepts"
+
+msgid "Un **bruit** est un signal aléatoire, en général non désiré, qui se superpose au signal utile. On considère le plus souvent un bruit **additif** : le signal observé est :math:`X(t) = s(t) + B(t)`."
+msgstr "A **noise** is a random signal, usually unwanted, superimposed on the useful signal. Most often an **additive** noise is considered: the observed signal is :math:`X(t) = s(t) + B(t)`."
+
+msgid "La modélisation du bruit sert notamment à :"
+msgstr "Noise modelling is used in particular to:"
+
+msgid "concevoir un **filtrage optimal** qui atténue le bruit ;"
+msgstr "design an **optimal filter** that attenuates the noise;"
+
+msgid "**détecter** la présence d'un signal connu noyé dans le bruit ;"
+msgstr "**detect** the presence of a known signal buried in noise;"
+
+msgid "**prédire** l'évolution d'un signal (filtrage prédictif)."
+msgstr "**predict** the evolution of a signal (predictive filtering)."
+
+msgid "Bruit blanc"
+msgstr "White noise"
+
+msgid "Par analogie avec la lumière blanche, qui contient toutes les longueurs d'onde du visible en proportions équivalentes, un bruit blanc contient **toutes les fréquences** en proportions équivalentes."
+msgstr "By analogy with white light, which contains all visible wavelengths in equal proportions, a white noise contains **all frequencies** in equal proportions."
+
+msgid "Un bruit blanc :math:`B(t)` est un processus aléatoire dont la DSP est constante :"
+msgstr "A white noise :math:`B(t)` is a random process whose PSD is constant:"
+
+msgid ""
+"\\Gamma_B(\\nu) = \\Gamma_0,\n"
+"\\qquad\n"
+"\\gamma_B(\\tau) = \\Gamma_0\\,\\delta(\\tau)."
+msgstr ""
+
+msgid "Deux échantillons d'un bruit blanc pris à des instants différents sont donc décorrélés. Sa puissance moyenne :math:`\\gamma_B(0)` est infinie : le bruit blanc est un modèle idéal, non physique. Dans le cas **gaussien**, la décorrélation implique l'indépendance."
+msgstr "Two samples of a white noise taken at different instants are therefore uncorrelated. Its mean power :math:`\\gamma_B(0)` is infinite: white noise is an ideal, non-physical model. In the **Gaussian** case, decorrelation implies independence."
+
+msgid "Bruit blanc sur une bande limitée"
+msgstr "Band-limited white noise"
+
+msgid "Un processus blanc sur la bande :math:`[-B, B]` a pour DSP :"
+msgstr "A process that is white over the band :math:`[-B, B]` has the PSD:"
+
+msgid ""
+"\\Gamma_B(\\nu) =\n"
+"\\begin{cases}\n"
+"   \\Gamma_0 & \\text{si } |\\nu| < B,\\\\\n"
+"   0 & \\text{sinon,}\n"
+"\\end{cases}\n"
+"\\qquad\n"
+"\\gamma_B(\\tau) = 2B\\Gamma_0\\,\\mathrm{sinc}(2B\\tau),"
+msgstr ""
+"\\Gamma_B(\\nu) =\n"
+"\\begin{cases}\n"
+"   \\Gamma_0 & \\text{if } |\\nu| < B,\\\\\n"
+"   0 & \\text{otherwise,}\n"
+"\\end{cases}\n"
+"\\qquad\n"
+"\\gamma_B(\\tau) = 2B\\Gamma_0\\,\\mathrm{sinc}(2B\\tau),"
+
+msgid "avec :math:`\\mathrm{sinc}(x) = \\sin(\\pi x)/(\\pi x)`. Sa puissance moyenne :math:`2B\\Gamma_0` est finie, et son autocorrélation s'annule pour la première fois en :math:`\\tau = 1/(2B)`."
+msgstr "with :math:`\\mathrm{sinc}(x) = \\sin(\\pi x)/(\\pi x)`. Its mean power :math:`2B\\Gamma_0` is finite, and its autocorrelation first vanishes at :math:`\\tau = 1/(2B)`."
+
+msgid "La notion de bruit blanc est **indépendante de la loi de probabilité**. Un bruit blanc peut être gaussien, uniforme, géométrique, de Rayleigh… De même, un bruit gaussien n'est pas nécessairement blanc."
+msgstr "The notion of white noise is **independent of the probability distribution**. A white noise can be Gaussian, uniform, geometric, Rayleigh… Likewise, a Gaussian noise is not necessarily white."
+
+msgid "Bruits colorés"
+msgstr "Coloured noise"
+
+msgid "Bruit coloré"
+msgstr "Coloured noise"
+
+msgid "Processus aléatoire dont la DSP est proportionnelle à :math:`1/\\nu^{\\alpha}`, avec :math:`\\alpha \\in \\mathbb{R}`. Toutes les fréquences sont présentes, mais pas avec la même énergie."
+msgstr "Random process whose PSD is proportional to :math:`1/\\nu^{\\alpha}`, with :math:`\\alpha \\in \\mathbb{R}`. All frequencies are present, but not with the same energy."
+
+msgid "Bruit"
+msgstr "Noise"
+
+msgid ":math:`\\alpha`"
+msgstr ""
+
+msgid "Comportement"
+msgstr "Behaviour"
+
+msgid "violet"
+msgstr "violet"
+
+msgid ":math:`-2`"
+msgstr ""
+
+msgid "DSP en :math:`\\nu^2` : énergie concentrée dans les hautes fréquences"
+msgstr "PSD in :math:`\\nu^2`: energy concentrated at high frequencies"
+
+msgid "bleu"
+msgstr "blue"
+
+msgid ":math:`-1`"
+msgstr ""
+
+msgid "DSP en :math:`\\nu`"
+msgstr "PSD in :math:`\\nu`"
+
+msgid "blanc"
+msgstr "white"
+
+msgid ":math:`0`"
+msgstr ""
+
+msgid "DSP constante"
+msgstr "constant PSD"
+
+msgid "rose"
+msgstr "pink"
+
+msgid ":math:`1`"
+msgstr ""
+
+msgid "DSP en :math:`1/\\nu` (bruit en :math:`1/f`, ou de scintillation)"
+msgstr "PSD in :math:`1/\\nu` (:math:`1/f` noise, or flicker noise)"
+
+msgid "rouge (brownien)"
+msgstr "red (Brownian)"
+
+msgid ":math:`2`"
+msgstr ""
+
+msgid "DSP en :math:`1/\\nu^2` : variations lentes, de grande amplitude"
+msgstr "PSD in :math:`1/\\nu^2`: slow, large-amplitude variations"
+
+msgid "Réalisations et DSP (en échelle log-log) de bruits colorés. La pente de la DSP, en dB par décade, vaut :math:`-10\\alpha`."
+msgstr "Realisations and PSDs (log-log scale) of coloured noises. The slope of the PSD, in dB per decade, is :math:`-10\\alpha`."
+
+msgid "Rapport signal à bruit"
+msgstr "Signal-to-noise ratio"
+
+msgid "Rapport signal à bruit (SNR)"
+msgstr "Signal-to-noise ratio (SNR)"
+
+msgid "La qualité d'un signal bruité se mesure par le rapport entre la puissance moyenne du signal utile et celle du bruit :"
+msgstr "The quality of a noisy signal is measured by the ratio between the mean power of the useful signal and that of the noise:"
+
+msgid ""
+"\\mathrm{SNR} = \\frac{\\bar{P}_s}{\\bar{P}_b},\n"
+"\\qquad\n"
+"\\mathrm{SNR}_{\\mathrm{dB}} = 10\\log_{10}\\frac{\\bar{P}_s}{\\bar{P}_b}."
+msgstr ""
+
+msgid "Exemple 1 · Sinus dans un bruit blanc"
+msgstr "Example 1 · Sine in white noise"
+
+msgid "On observe :math:`X(t) = \\sin(2\\pi\\nu_0 t) + B(t)`, où :math:`B` est un bruit blanc gaussien centré de variance :math:`\\sigma_B^2 = 0{,}25`."
+msgstr "We observe :math:`X(t) = \\sin(2\\pi\\nu_0 t) + B(t)`, where :math:`B` is a zero-mean white Gaussian noise of variance :math:`\\sigma_B^2 = 0{,}25`."
+
+msgid "\\mathrm{SNR}_X = 10\\log_{10}\\frac{1/2}{\\sigma_B^2} \\approx 3~\\mathrm{dB}."
+msgstr ""
+
+msgid "Après un filtrage passe-bas de fréquence de coupure :math:`\\nu_c = 75~\\mathrm{Hz}`, juste au-dessus de :math:`\\nu_0`, la puissance du bruit est fortement réduite. On mesure alors :math:`\\mathrm{SNR}_Y \\approx 27{,}5~\\mathrm{dB}`."
+msgstr "After low-pass filtering with a cut-off frequency :math:`\\nu_c = 75~\\mathrm{Hz}`, just above :math:`\\nu_0`, the noise power is strongly reduced. We then measure :math:`\\mathrm{SNR}_Y \\approx 27{,}5~\\mathrm{dB}`."
+
+msgid "Exemple 2 · Bruit de quantification"
+msgstr "Example 2 · Quantisation noise"
+
+msgid "On quantifie sur :math:`R` bits un signal :math:`s(t) = \\sin(2\\pi\\nu_0 t)`, de puissance :math:`\\bar{P}_s = 1/2` :"
+msgstr "A signal :math:`s(t) = \\sin(2\\pi\\nu_0 t)`, of power :math:`\\bar{P}_s = 1/2`, is quantised on :math:`R` bits:"
+
+msgid "s_q(t) = kq \\quad\\text{si}\\quad q\\Big(k - \\frac{1}{2}\\Big) \\le s(t) < q\\Big(k + \\frac{1}{2}\\Big),"
+msgstr "s_q(t) = kq \\quad\\text{if}\\quad q\\Big(k - \\frac{1}{2}\\Big) \\le s(t) < q\\Big(k + \\frac{1}{2}\\Big),"
+
+msgid "où :math:`V` est la dynamique de quantification et :math:`q = V/L` le pas, pour :math:`L = 2^R` niveaux. L'erreur de quantification :math:`N_q(t) = s_q(t) - s(t)` est modélisée par une variable aléatoire uniforme sur :math:`[-q/2, q/2]`, de puissance :math:`q^2/12`. On en déduit :"
+msgstr "where :math:`V` is the quantisation range and :math:`q = V/L` the step, for :math:`L = 2^R` levels. The quantisation error :math:`N_q(t) = s_q(t) - s(t)` is modelled by a random variable uniform over :math:`[-q/2, q/2]`, of power :math:`q^2/12`. It follows that:"
+
+msgid "\\mathrm{SNR}_{\\mathrm{dB}} \\approx 10{,}8 + 10\\log_{10}\\frac{\\bar{P}_s}{V^2} + 6R."
+msgstr ""
+
+msgid "Chaque bit supplémentaire apporte environ **6 dB** de SNR."
+msgstr "Each extra bit brings about **6 dB** of SNR."
+
+msgid "Exemple 3 · Gain en SNR après filtrage"
+msgstr "Example 3 · SNR gain after filtering"
+
+msgid "Un signal de parole est noyé dans un bruit occupant une bande de fréquences distincte (:math:`\\mathrm{SNR} \\approx 0~\\mathrm{dB}`). Le gain en SNR obtenu par filtrage passe-bas dépend du type de filtre (RIF ou RII), de son ordre et de sa fréquence de coupure : trop haute, elle laisse passer le bruit ; trop basse, elle coupe le signal utile. Le spectrogramme permet de visualiser les deux composantes et de choisir :math:`\\nu_c`."
+msgstr "A speech signal is buried in a noise occupying a separate frequency band (:math:`\\mathrm{SNR} \\approx 0~\\mathrm{dB}`). The SNR gain obtained by low-pass filtering depends on the filter type (FIR or IIR), its order and its cut-off frequency: too high, it lets the noise through; too low, it cuts the useful signal. The spectrogram shows both components and helps choose :math:`\\nu_c`."
+
+msgid "Filtrage linéaire d'un signal aléatoire"
+msgstr "Linear filtering of a random signal"
+
+msgid "Le filtrage sert à **atténuer le bruit** ou à **extraire des composantes** d'un signal. On se limite aux filtres linéaires invariants dans le temps (LIT)."
+msgstr "Filtering is used to **attenuate noise** or to **extract components** of a signal. We restrict ourselves to linear time-invariant (LTI) filters."
+
+msgid "Rappels sur les filtres LIT"
+msgstr "LTI filter refresher"
+
+msgid "Réponse impulsionnelle et gain complexe"
+msgstr "Impulse response and complex gain"
+
+msgid "La **réponse impulsionnelle** (RI) :math:`h(t)` est la réponse du filtre à une impulsion de Dirac."
+msgstr "The **impulse response** (IR) :math:`h(t)` is the response of the filter to a Dirac impulse."
+
+msgid "Le **gain complexe** est sa transformée de Fourier : :math:`H(\\nu) = \\mathrm{TF}\\big(h(t)\\big)`."
+msgstr "The **complex gain** is its Fourier transform: :math:`H(\\nu) = \\mathrm{TF}\\big(h(t)\\big)`."
+
+msgid "La sortie s'obtient par convolution : :math:`y(t) = (x * h)(t)`."
+msgstr "The output is obtained by convolution: :math:`y(t) = (x * h)(t)`."
+
+msgid "Filtre linéaire invariant dans le temps"
+msgstr "Linear time-invariant filter"
+
+msgid "linéarité : :math:`a_1 x_1(t) + a_2 x_2(t) \\xrightarrow{h} a_1 y_1(t) + a_2 y_2(t)` ;"
+msgstr "linearity: :math:`a_1 x_1(t) + a_2 x_2(t) \\xrightarrow{h} a_1 y_1(t) + a_2 y_2(t)`;"
+
+msgid "invariance : :math:`x(t - \\tau) \\xrightarrow{h} y(t - \\tau)`."
+msgstr "invariance: :math:`x(t - \\tau) \\xrightarrow{h} y(t - \\tau)`."
+
+msgid "Filtrer un signal aléatoire :math:`X(t)`, c'est filtrer chacune de ses réalisations : :math:`y_k(t) = (x_k * h)(t)`. La sortie :math:`Y(t) = (X * h)(t)` est elle-même un signal aléatoire."
+msgstr "Filtering a random signal :math:`X(t)` means filtering each of its realisations: :math:`y_k(t) = (x_k * h)(t)`. The output :math:`Y(t) = (X * h)(t)` is itself a random signal."
+
+msgid "Moments en sortie de filtre"
+msgstr "Moments at the filter output"
+
+msgid "Soit :math:`X` stationnaire à l'ordre 2 et :math:`Y = X * h`."
+msgstr "Let :math:`X` be stationary to order 2 and :math:`Y = X * h`."
+
+msgid ""
+"m_Y = H(0)\\, m_X,\n"
+"\\qquad\n"
+"H(0) = \\int_{\\mathbb{R}} h(u)\\,\\mathrm{d}u."
+msgstr ""
+
+msgid "Autocorrélation et DSP"
+msgstr "Autocorrelation and PSD"
+
+msgid ""
+"\\gamma_Y(\\tau) = (h^- * h * \\gamma_X)(\\tau),\n"
+"\\qquad\n"
+"\\Gamma_Y(\\nu) = |H(\\nu)|^2\\,\\Gamma_X(\\nu),"
+msgstr ""
+
+msgid "où :math:`h^-(\\tau) = h^*(-\\tau)`."
+msgstr "where :math:`h^-(\\tau) = h^*(-\\tau)`."
+
+msgid "Exercice 2.2"
+msgstr "Exercise 2.2"
+
+msgid "Démontrer l'expression de :math:`\\gamma_Y(\\tau)` en écrivant :math:`Y(t) = \\displaystyle\\int_{\\mathbb{R}} h(u)\\, X(t - u)\\,\\mathrm{d}u` et en échangeant espérance et intégrales."
+msgstr "Prove the expression of :math:`\\gamma_Y(\\tau)` by writing :math:`Y(t) = \\displaystyle\\int_{\\mathbb{R}} h(u)\\, X(t - u)\\,\\mathrm{d}u` and swapping expectation and integrals."
+
+msgid "Intercorrélations entrée/sortie"
+msgstr "Input/output cross-correlations"
+
+msgid ""
+"\\gamma_{YX}(\\tau) = (h * \\gamma_X)(\\tau),\n"
+"\\qquad\n"
+"\\gamma_{XY}(\\tau) = (h^- * \\gamma_X)(\\tau),"
+msgstr ""
+
+msgid ""
+"\\Gamma_{YX}(\\nu) = H(\\nu)\\,\\Gamma_X(\\nu),\n"
+"\\qquad\n"
+"\\Gamma_{XY}(\\nu) = H^*(\\nu)\\,\\Gamma_X(\\nu)."
+msgstr ""
+
+msgid "Le calcul de :math:`\\gamma_{YX}` est direct :"
+msgstr "The computation of :math:`\\gamma_{YX}` is direct:"
+
+msgid ""
+"\\gamma_{YX}(t_1, t_2)\n"
+"= \\mathbb{E}\\Big(X^*(t_2)\\int_{\\mathbb{R}} h(u)\\,X(t_1 - u)\\,\\mathrm{d}u\\Big)\n"
+"= \\int_{\\mathbb{R}} h(u)\\,\\gamma_X(\\tau - u)\\,\\mathrm{d}u,\n"
+"\\quad \\tau = t_1 - t_2."
+msgstr ""
+
+msgid "Pour deux filtres :math:`h_1` et :math:`h_2` attaqués par le même signal :math:`X`, les sorties :math:`Y_1` et :math:`Y_2` sont stationnaires à l'ordre 2, et :math:`\\gamma_{Y_1Y_2}(\\tau) = (h_1 * h_2^- * \\gamma_X)(\\tau)`."
+msgstr "For two filters :math:`h_1` and :math:`h_2` driven by the same signal :math:`X`, the outputs :math:`Y_1` and :math:`Y_2` are stationary to order 2, and :math:`\\gamma_{Y_1Y_2}(\\tau) = (h_1 * h_2^- * \\gamma_X)(\\tau)`."
+
+msgid "Exemple · Filtre RIF du premier ordre"
+msgstr "Example · First-order FIR filter"
+
+msgid "On filtre un signal à temps discret :math:`X[k]` stationnaire à l'ordre 2 par la moyenne glissante :math:`Y[k] = \\tfrac{1}{2}\\big(X[k] + X[k-1]\\big)`."
+msgstr "A discrete-time signal :math:`X[k]` stationary to order 2 is filtered by the moving average :math:`Y[k] = \\tfrac{1}{2}\\big(X[k] + X[k-1]\\big)`."
+
+msgid ""
+"m_Y = m_X,\n"
+"\\qquad\n"
+"\\bar{P}_Y = \\frac{1}{2}\\big(\\gamma_X(0) + \\gamma_X(1)\\big)."
+msgstr ""
+
+msgid "si :math:`X` est blanc et centré, :math:`\\gamma_X(1) = 0` et :math:`\\bar{P}_Y = \\bar{P}_X/2` : la puissance du bruit est divisée par deux ;"
+msgstr "if :math:`X` is white and zero-mean, :math:`\\gamma_X(1) = 0` and :math:`\\bar{P}_Y = \\bar{P}_X/2`: the noise power is halved;"
+
+msgid "si :math:`\\gamma_X(1) \\approx \\gamma_X(0)` (signal très corrélé), :math:`\\bar{P}_Y \\approx \\bar{P}_X` : le filtre ne réduit pas le bruit."
+msgstr "if :math:`\\gamma_X(1) \\approx \\gamma_X(0)` (highly correlated signal), :math:`\\bar{P}_Y \\approx \\bar{P}_X`: the filter does not reduce the noise."
+
+msgid "Filtrage d'un signal gaussien"
+msgstr "Filtering a Gaussian signal"
+
+msgid "Soit :math:`G(t) = \\tilde{G}(t) + m_G` un signal gaussien réel stationnaire à l'ordre 2, où :math:`\\tilde{G}` représente les fluctuations et :math:`m_G` le niveau moyen. On a :"
+msgstr "Let :math:`G(t) = \\tilde{G}(t) + m_G` be a real Gaussian signal stationary to order 2, where :math:`\\tilde{G}` represents the fluctuations and :math:`m_G` the mean level. We have:"
+
+msgid ""
+"\\gamma_G(\\tau) = \\gamma_{\\tilde{G}}(\\tau) + m_G^2,\n"
+"\\qquad\n"
+"\\Gamma_G(\\nu) = \\Gamma_{\\tilde{G}}(\\nu) + m_G^2\\,\\delta(\\nu)."
+msgstr ""
+
+msgid "Si les fluctuations sont blanches sur :math:`[-B, B]`, :math:`\\Gamma_G(\\nu) = \\Gamma_0 + m_G^2\\,\\delta(\\nu)` sur cette bande."
+msgstr "If the fluctuations are white over :math:`[-B, B]`, :math:`\\Gamma_G(\\nu) = \\Gamma_0 + m_G^2\\,\\delta(\\nu)` over this band."
+
+msgid "Sortie d'un filtre attaqué par un signal gaussien"
+msgstr "Output of a filter driven by a Gaussian signal"
+
+msgid "DDP"
+msgstr "PDF"
+
+msgid "gaussienne"
+msgstr "Gaussian"
+
+msgid ":math:`m_Y = H(0)\\, m_G`"
+msgstr ""
+
+msgid ":math:`\\bar{P}_Y = \\displaystyle\\int_{\\mathbb{R}}|H(\\nu)|^2\\,\\Gamma_{\\tilde{G}}(\\nu)\\,\\mathrm{d}\\nu + m_Y^2`"
+msgstr ""
+
+msgid "Variance"
+msgstr "Variance"
+
+msgid ":math:`\\sigma_Y^2 = \\displaystyle\\int_{\\mathbb{R}}|H(\\nu)|^2\\,\\Gamma_{\\tilde{G}}(\\nu)\\,\\mathrm{d}\\nu`"
+msgstr ""
+
+msgid ":math:`\\Gamma_Y(\\nu) = |H(\\nu)|^2\\,\\Gamma_{\\tilde{G}}(\\nu) + m_Y^2\\,\\delta(\\nu)`"
+msgstr ""
+
+msgid "Par exemple, un bruit gaussien de moyenne :math:`m_G = 5` et d'écart type 1, filtré par un passe-bas de fréquence de coupure 10 Hz, garde sa moyenne (si :math:`H(0) = 1`), mais ses fluctuations sont plus lentes et de plus faible variance."
+msgstr "For example, a Gaussian noise with mean :math:`m_G = 5` and standard deviation 1, filtered by a low-pass filter with a 10 Hz cut-off frequency, keeps its mean (if :math:`H(0) = 1`), but its fluctuations are slower and have a smaller variance."
+
+msgid "À retenir"
+msgstr "Key points"
+
+msgid "Un filtre LIT **conserve la stationnarité** et **conserve le caractère gaussien**. Pour :math:`Y = X * h` :"
+msgstr "An LTI filter **preserves stationarity** and **preserves Gaussianity**. For :math:`Y = X * h`:"
+
+msgid ":math:`m_Y = H(0)\\, m_X`"
+msgstr ""
+
+msgid ":math:`\\bar{P}_Y = \\gamma_Y(0) = \\displaystyle\\int_{\\mathbb{R}}\\Gamma_Y(\\nu)\\,\\mathrm{d}\\nu`"
+msgstr ""
+
+msgid ":math:`\\gamma_Y(\\tau) = (h^- * h * \\gamma_X)(\\tau)`"
+msgstr ""
+
+msgid "Intercorrélation E/S"
+msgstr "I/O cross-correlation"
+
+msgid ":math:`\\gamma_{YX}(\\tau) = (h * \\gamma_X)(\\tau)`"
+msgstr ""
+
+msgid ":math:`\\Gamma_Y(\\nu) = |H(\\nu)|^2\\,\\Gamma_X(\\nu)`"
+msgstr ""

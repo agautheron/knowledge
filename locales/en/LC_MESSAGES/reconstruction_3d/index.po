@@ -1,0 +1,83 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Cours magistraux (CM)"
+msgstr "Lectures (CM)"
+
+msgid "Reconstruction 3D"
+msgstr "3D Reconstruction"
+
+msgid "Cours de la majeure *IMI* d'ETI à CPE Lyon, en S9, dans le module *Acquisition, calibrage et reconstruction 3D*."
+msgstr "Course of the ETI *IMI* major at CPE Lyon, in S9, within the module *Acquisition, calibration and 3D reconstruction*."
+
+msgid "Ce cours réutilise des supports de Fei-Fei Li, Silvio Savarese, Kristen Grauman, Noah Snavely, Pascal Monasse et Guy Le Besnerais."
+msgstr "This course reuses material by Fei-Fei Li, Silvio Savarese, Kristen Grauman, Noah Snavely, Pascal Monasse and Guy Le Besnerais."
+
+msgid "Présentation"
+msgstr "Overview"
+
+msgid "Une seule image ne suffit pas à retrouver la structure 3D d'une scène : la projection de la 3D vers le plan image est intrinsèquement ambiguë. Avec deux vues, on peut **trianguler** chaque point, à condition de savoir quels pixels des deux images correspondent au même point de la scène. Le cours traite donc d'abord la **mise en correspondance** (points d'intérêt, descripteurs, appariement robuste), puis la **géométrie épipolaire** et l'estimation de la profondeur en stéréovision."
+msgstr "A single image is not enough to recover the 3D structure of a scene: the projection from 3D onto the image plane is inherently ambiguous. With two views, each point can be **triangulated**, provided we know which pixels of the two images correspond to the same scene point. The course therefore first covers **matching** (interest points, descriptors, robust matching), then **epipolar geometry** and depth estimation in stereo vision."
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "À l'issue du cours, vous saurez :"
+msgstr "By the end of the course, you will be able to:"
+
+msgid "détecter et décrire des points d'intérêt (Harris, SIFT) ;"
+msgstr "detect and describe interest points (Harris, SIFT);"
+
+msgid "apparier des descripteurs et rejeter les appariements aberrants (test de ratio, RANSAC) ;"
+msgstr "match descriptors and reject outlier matches (ratio test, RANSAC);"
+
+msgid "exprimer la contrainte épipolaire avec les matrices essentielle et fondamentale ;"
+msgstr "express the epipolar constraint with the essential and fundamental matrices;"
+
+msgid "relier disparité et profondeur dans une configuration rectifiée."
+msgstr "relate disparity and depth in a rectified configuration."
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "Séance"
+msgstr "Session"
+
+msgid "Contenu"
+msgstr "Content"
+
+msgid ":doc:`cm/01_reconstruction_3d`"
+msgstr ":doc:`cm/01_reconstruction_3d`"
+
+msgid "Points d'intérêt, appariement, RANSAC, géométrie épipolaire, rectification, profondeur."
+msgstr "Interest points, matching, RANSAC, epipolar geometry, rectification, depth."
+
+msgid "TP"
+msgstr "Lab"
+
+msgid "Odométrie par stéréovision."
+msgstr "Stereo visual odometry."
+
+msgid "Références"
+msgstr "References"
+
+msgid "R. I. Hartley, A. Zisserman, *Multiple View Geometry in Computer Vision*, 2\\ :sup:`e` éd., Cambridge University Press, 2004."
+msgstr "R. I. Hartley, A. Zisserman, *Multiple View Geometry in Computer Vision*, 2\\ :sup:`nd` ed., Cambridge University Press, 2004."
+
+msgid "R. Szeliski, *Computer Vision: Algorithms and Applications*, 2\\ :sup:`e` éd., Springer, 2022 (https://szeliski.org/Book/)."
+msgstr "R. Szeliski, *Computer Vision: Algorithms and Applications*, 2\\ :sup:`nd` ed., Springer, 2022 (https://szeliski.org/Book/)."
+
+msgid "D. G. Lowe, « Distinctive image features from scale-invariant keypoints », *IJCV* 60(2), 91–110, 2004."
+msgstr "D. G. Lowe, \"Distinctive image features from scale-invariant keypoints\", *IJCV* 60(2), 91–110, 2004."
+
+msgid "M. A. Fischler, R. C. Bolles, « Random sample consensus », *Commun. ACM* 24(6), 381–395, 1981."
+msgstr "M. A. Fischler, R. C. Bolles, \"Random sample consensus\", *Commun. ACM* 24(6), 381–395, 1981."
+
+msgid "C. Harris, M. Stephens, « A combined corner and edge detector », *Alvey Vision Conference*, 147–151, 1988."
+msgstr "C. Harris, M. Stephens, \"A combined corner and edge detector\", *Alvey Vision Conference*, 147–151, 1988."

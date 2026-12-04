@@ -1,0 +1,122 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Projet ETI · Chaîne de transmission numérique"
+msgstr "ETI project · Digital transmission chain"
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "En binôme, **6 séances**, en Python."
+msgstr "In pairs, **6 sessions**, in Python."
+
+msgid "Livrables : un notebook (à partir d'un modèle fourni) et une restitution orale au format imposé."
+msgstr "Deliverables: a notebook (from a provided template) and an oral presentation in a set format."
+
+msgid "Contexte"
+msgstr "Context"
+
+msgid "Le projet consiste à étudier une **chaîne de transmission numérique complète** pour un signal choisi parmi quatre contextes :"
+msgstr "The project studies a **complete digital transmission chain** for a signal chosen among four contexts:"
+
+msgid "**implantation d'énergies renouvelables** : transmission de mesures de vitesse du vent par liaison satellite ;"
+msgstr "**renewable energy siting**: transmission of wind speed measurements over a satellite link;"
+
+msgid "**surveillance EEG à distance** : transmission d'un signal d'électroencéphalographie par WiFi ;"
+msgstr "**remote EEG monitoring**: transmission of an electroencephalography signal over WiFi;"
+
+msgid "**enregistrement de concert** : amélioration de la qualité audio d'un enregistrement transmis par câble ;"
+msgstr "**concert recording**: improving the audio quality of a recording transmitted over a cable;"
+
+msgid "**robot autonome d'entretien de jardin** (preuve de concept) : transmission de données de capteurs environnementaux par Bluetooth."
+msgstr "**autonomous garden maintenance robot** (proof of concept): transmission of environmental sensor data over Bluetooth."
+
+msgid "Déroulement"
+msgstr "Schedule"
+
+msgid "Les séances suivent la chaîne de traitement, de l'émetteur au récepteur :"
+msgstr "The sessions follow the processing chain, from transmitter to receiver:"
+
+msgid "Séance"
+msgstr "Session"
+
+msgid "Étape"
+msgstr "Step"
+
+msgid "Notions mobilisées"
+msgstr "Concepts involved"
+
+msgid "1"
+msgstr ""
+
+msgid "Binarisation et modulation"
+msgstr "Binarisation and modulation"
+
+msgid "codage binaire du signal, modulation par déplacement de fréquence (FSK)"
+msgstr "binary coding of the signal, frequency-shift keying (FSK)"
+
+msgid "2"
+msgstr ""
+
+msgid "Caractérisation statistique du bruit de transmission"
+msgstr "Statistical characterisation of the transmission noise"
+
+msgid "estimation de la DDP par histogramme normalisé, in silico puis in situ ; compromis biais/variance (chapitre 3)"
+msgstr "estimation of the PDF by a normalised histogram, in silico then in situ; bias/variance trade-off (chapter 3)"
+
+msgid "3"
+msgstr ""
+
+msgid "Caractérisation spectrale du bruit"
+msgstr "Spectral characterisation of the noise"
+
+msgid "estimateurs simple, moyenné et de Welch de la DSP (chapitre 3)"
+msgstr "simple, averaged and Welch estimators of the PSD (chapter 3)"
+
+msgid "4"
+msgstr ""
+
+msgid "Détection et décodage"
+msgstr "Detection and decoding"
+
+msgid "transmission par le canal ; deux filtres adaptés (un par fréquence de la FSK), comparaison de leurs sorties, taux d'erreur binaire, décodage du signal reçu (chapitre 4)"
+msgstr "transmission through the channel; two matched filters (one per FSK frequency), comparison of their outputs, bit error rate, decoding of the received signal (chapter 4)"
+
+msgid "5"
+msgstr ""
+
+msgid "Prédiction linéaire"
+msgstr "Linear prediction"
+
+msgid "estimation de l'autocorrélation, identification d'un modèle autorégressif AR(:math:`M`) par résolution d'un système de Toeplitz (filtre de Wiener), puissance de l'erreur, prédiction et restauration par filtrage causal/anticausal"
+msgstr "estimation of the autocorrelation, identification of an autoregressive AR(:math:`M`) model by solving a Toeplitz system (Wiener filter), error power, prediction and restoration by causal/anticausal filtering"
+
+msgid "6"
+msgstr ""
+
+msgid "Synthèse"
+msgstr "Synthesis"
+
+msgid "préparation des livrables et de la restitution"
+msgstr "preparation of the deliverables and of the presentation"
+
+msgid "Questions directrices"
+msgstr "Guiding questions"
+
+msgid "Comment binariser le signal choisi, et quels paramètres de modulation (amplitude, fréquences :math:`\\nu_0` et :math:`\\nu_1`, durée d'un symbole) retenir ?"
+msgstr "How should the chosen signal be binarised, and which modulation parameters (amplitude, frequencies :math:`\\nu_0` and :math:`\\nu_1`, symbol duration) should be used?"
+
+msgid "Quelles sont la loi, la nature spectrale et la puissance du bruit du canal de transmission ?"
+msgstr "What are the distribution, the spectral nature and the power of the channel noise?"
+
+msgid "Comment le taux d'erreur de détection évolue-t-il avec le niveau de bruit ?"
+msgstr "How does the detection error rate change with the noise level?"
+
+msgid "Quel ordre :math:`M` du modèle AR choisir pour la prédiction ?"
+msgstr "Which order :math:`M` of the AR model should be chosen for prediction?"

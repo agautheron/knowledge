@@ -9,8 +9,9 @@ d'origine.
 Seuls les documents listés dans DOCUMENTS sont traduits : les cours d'optique
 (Biomedical Optics et Light Scattering, rédigés en anglais, traduits en
 français ; Radiative Transfer, rédigé en français, traduit en anglais),
-Capteurs et instrumentation, Électronique numérique et Traitement du
-signal (rédigés en français, traduits en anglais) et la page d'accueil. Les
+Capteurs et instrumentation, Électronique numérique, Traitement du
+signal et les cours de CPE Lyon (rédigés en français, traduits en anglais)
+et la page d'accueil. Les
 traductions existantes sont conservées. Quand un paragraphe source change,
 son entrée redevient vide et l'ancienne traduction est gardée en commentaire
 (entrée obsolète « #~ ») pour pouvoir être reprise.
@@ -25,7 +26,10 @@ import polib
 DOCUMENTS = {
     "fr": ["biomedical_optics/", "light_scattering/"],
     "en": ["transfert_radiatif/", "capteurs_instrumentation/",
-           "electronique_numerique/", "traitement_signal/", "index"],
+           "electronique_numerique/", "traitement_signal/",
+           "signaux_aleatoires/", "synthese_filtres/", "opto_electronique/",
+           "python_avance/", "detection_contours/", "reconstruction_3d/",
+           "index"],
 }
 
 here = os.path.dirname(os.path.abspath(__file__))

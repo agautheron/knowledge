@@ -1,0 +1,452 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Reconstruction 3D par stéréovision"
+msgstr "3D reconstruction by stereo vision"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Comprendre pourquoi deux vues permettent de reconstruire la 3D."
+msgstr "Understand why two views make it possible to reconstruct 3D."
+
+msgid "Détecter, décrire et apparier des points d'intérêt."
+msgstr "Detect, describe and match interest points."
+
+msgid "Estimer un modèle de façon robuste avec RANSAC."
+msgstr "Estimate a model robustly with RANSAC."
+
+msgid "Exprimer la géométrie épipolaire et l'exploiter pour la reconstruction."
+msgstr "Express epipolar geometry and use it for reconstruction."
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "Restaurer la structure 3D d'une scène à partir d'une **seule vue** est difficile : tous les points d'un même rayon optique se projettent sur le même pixel. Avec **deux vues**, un point :math:`P` de la scène est à l'intersection des deux rayons optiques :math:`\\ell` et :math:`\\ell'` issus de ses images :"
+msgstr "Recovering the 3D structure of a scene from a **single view** is difficult: all the points of the same optical ray project onto the same pixel. With **two views**, a scene point :math:`P` lies at the intersection of the two optical rays :math:`\\ell` and :math:`\\ell'` coming from its images:"
+
+msgid "P = \\ell \\times \\ell'."
+msgstr ""
+
+msgid "C'est la **triangulation**. Elle suppose de connaître les caméras et, surtout, de savoir **quels points des deux images se correspondent**."
+msgstr "This is **triangulation**. It assumes the cameras are known and, above all, that we know **which points of the two images correspond**."
+
+msgid "Correspondance et points d'intérêt"
+msgstr "Correspondence and interest points"
+
+msgid "Les représentations globales de l'image sont peu robustes aux occultations, aux changements de point de vue et à l'encombrement de la scène. On décrit et on apparie plutôt des **régions locales** :"
+msgstr "Global image representations are not robust to occlusions, viewpoint changes and clutter. Instead, **local regions** are described and matched:"
+
+msgid "trouver un ensemble de **points d'intérêt** distinctifs ;"
+msgstr "find a set of distinctive **interest points**;"
+
+msgid "définir une région autour de chaque point ;"
+msgstr "define a region around each point;"
+
+msgid "extraire et normaliser le contenu de cette région ;"
+msgstr "extract and normalise the content of this region;"
+
+msgid "calculer un **descripteur** local à partir de la région normalisée ;"
+msgstr "compute a local **descriptor** from the normalised region;"
+
+msgid "**apparier** les descripteurs."
+msgstr "**match** the descriptors."
+
+msgid "Deux problèmes se posent : détecter les mêmes points **indépendamment** dans chaque image, ce qui exige un détecteur **répétable** ; puis reconnaître pour chaque point celui qui lui correspond, ce qui exige un descripteur **fiable et distinctif**."
+msgstr "Two problems arise: detecting the same points **independently** in each image, which requires a **repeatable** detector; then recognising, for each point, the one that corresponds to it, which requires a **reliable and distinctive** descriptor."
+
+msgid "Détection"
+msgstr "Detection"
+
+msgid "Qualités d'un bon point d'intérêt"
+msgstr "Qualities of a good interest point"
+
+msgid "**Répétabilité** : il est retrouvé malgré les transformations géométriques (rotation, échelle) et photométriques (intensité)."
+msgstr "**Repeatability**: it is found again despite geometric (rotation, scale) and photometric (intensity) transformations."
+
+msgid "**Saillance** : chaque point est distinct."
+msgstr "**Saliency**: each point is distinctive."
+
+msgid "**Compacité** : beaucoup moins de points que de pixels."
+msgstr "**Compactness**: far fewer points than pixels."
+
+msgid "**Localité** : il occupe une petite partie de l'image, ce qui le rend robuste à l'encombrement et à l'occultation."
+msgstr "**Locality**: it occupies a small part of the image, which makes it robust to clutter and occlusion."
+
+msgid "On veut des emplacements **invariants** aux transformations photométriques et **équivariants** aux transformations géométriques : si l'image est transformée, les points détectés se déplacent avec elle."
+msgstr "We want locations that are **invariant** to photometric transformations and **equivariant** to geometric transformations: if the image is transformed, the detected points move with it."
+
+msgid "Grandes familles de détecteurs"
+msgstr "Main families of detectors"
+
+msgid "Détecteurs d'angles"
+msgstr "Corner detectors"
+
+msgid "Détecteurs de blobs"
+msgstr "Blob detectors"
+
+msgid "Hessien et Harris"
+msgstr "Hessian and Harris"
+
+msgid "laplacien, différence de gaussiennes (DoG)"
+msgstr "Laplacian, difference of Gaussians (DoG)"
+
+msgid "Harris-Laplace, Hessian-Laplace"
+msgstr ""
+
+msgid "Harris-affine, Hessian-affine"
+msgstr ""
+
+msgid "EBR, IBR"
+msgstr ""
+
+msgid "MSER (régions extrêmes maximalement stables)"
+msgstr "MSER (maximally stable extremal regions)"
+
+msgid "**Détecteur de Harris.** Un coin se reconnaît facilement à travers une petite fenêtre : déplacer la fenêtre dans **n'importe quelle** direction change fortement l'intensité. Dans une région plate, aucune direction ne change l'intensité ; le long d'un bord, la direction du bord ne la change pas. Pour un déplacement :math:`(u, v)` d'une fenêtre :math:`w`, la variation d'intensité s'approche au second ordre par"
+msgstr "**Harris detector.** A corner is easy to recognise through a small window: shifting the window in **any** direction strongly changes the intensity. In a flat region, no direction changes the intensity; along an edge, the edge direction does not change it. For a shift :math:`(u, v)` of a window :math:`w`, the intensity change is approximated to second order by"
+
+msgid ""
+"E(u, v) = \\sum_{x, y} w(x, y)\\,\\big[I(x + u, y + v) - I(x, y)\\big]^2\n"
+"\\approx \\begin{pmatrix} u & v \\end{pmatrix} M\n"
+"\\begin{pmatrix} u \\\\ v \\end{pmatrix},\n"
+"\\qquad\n"
+"M = \\sum_{x, y} w(x, y)\n"
+"\\begin{pmatrix} I_x^2 & I_x I_y \\\\ I_x I_y & I_y^2 \\end{pmatrix}."
+msgstr ""
+
+msgid "Les valeurs propres :math:`\\lambda_1, \\lambda_2` de :math:`M` classent le point : toutes deux faibles pour une région plate, une seule grande pour un bord, toutes deux grandes pour un coin. Harris évite le calcul des valeurs propres avec la réponse :math:`R = \\det M - k\\,(\\operatorname{tr} M)^2`, avec :math:`k` de l'ordre de 0,04 à 0,06."
+msgstr "The eigenvalues :math:`\\lambda_1, \\lambda_2` of :math:`M` classify the point: both small for a flat region, only one large for an edge, both large for a corner. Harris avoids computing the eigenvalues with the response :math:`R = \\det M - k\\,(\\operatorname{tr} M)^2`, with :math:`k` of the order of 0.04 to 0.06."
+
+msgid "Exercice 1.1"
+msgstr "Exercise 1.1"
+
+msgid "Exprimer :math:`R` en fonction de :math:`\\lambda_1` et :math:`\\lambda_2`. Dans quelles régions du plan :math:`(\\lambda_1, \\lambda_2)` :math:`R` est-il grand et positif, grand et négatif, proche de zéro ? Le détecteur de Harris est-il invariant à la rotation ? au changement d'échelle ?"
+msgstr "Express :math:`R` in terms of :math:`\\lambda_1` and :math:`\\lambda_2`. In which regions of the :math:`(\\lambda_1, \\lambda_2)` plane is :math:`R` large and positive, large and negative, close to zero? Is the Harris detector invariant to rotation? To scale changes?"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Un descripteur doit être **invariant** (aux rotations, au changement d'échelle, à l'exposition) et **discriminant** (unique pour chaque point). La liste brute des intensités d'un patch autour du point est le descripteur le plus simple, mais elle est très sensible aux moindres décalages et rotations."
+msgstr "A descriptor must be **invariant** (to rotations, scale changes, exposure) and **discriminative** (unique for each point). The raw list of intensities of a patch around the point is the simplest descriptor, but it is very sensitive to the slightest shifts and rotations."
+
+msgid "Le descripteur **SIFT** (*Scale Invariant Feature Transform*, Lowe 2004) regroupe les pixels du voisinage en sous-zones et construit pour chacune un **histogramme des orientations du gradient**, après normalisation de l'échelle et de l'orientation dominante. Il est extrêmement robuste : il supporte des rotations hors plan d'environ 60° et de forts changements d'éclairage, et peut fonctionner en temps réel. De nombreuses variantes existent : SURF, HOG, GLOH, PCA-SIFT, BRIEF, ORB…"
+msgstr "The **SIFT** descriptor (*Scale Invariant Feature Transform*, Lowe 2004) groups the neighbourhood pixels into sub-regions and builds for each a **histogram of gradient orientations**, after normalising the scale and the dominant orientation. It is extremely robust: it handles out-of-plane rotations of about 60° and strong illumination changes, and can run in real time. Many variants exist: SURF, HOG, GLOH, PCA-SIFT, BRIEF, ORB…"
+
+msgid "Appariement"
+msgstr "Matching"
+
+msgid "Pour trouver la meilleure correspondance dans :math:`I_2` d'un descripteur de :math:`I_1`, on définit une **distance** entre descripteurs, puis on cherche le descripteur de distance minimale."
+msgstr "To find the best match in :math:`I_2` for a descriptor of :math:`I_1`, a **distance** between descriptors is defined, then the descriptor at minimum distance is sought."
+
+msgid "Mesure"
+msgstr "Measure"
+
+msgid "Formule"
+msgstr "Formula"
+
+msgid "norme :math:`L_1` (SAD)"
+msgstr ":math:`L_1` norm (SAD)"
+
+msgid ":math:`d(f_a, f_b) = \\sum |f_a - f_b|`"
+msgstr ""
+
+msgid "norme :math:`L_2` (SSD)"
+msgstr ":math:`L_2` norm (SSD)"
+
+msgid ":math:`d(f_a, f_b) = \\sum (f_a - f_b)^2`"
+msgstr ""
+
+msgid "distance de Hamming (descripteurs binaires)"
+msgstr "Hamming distance (binary descriptors)"
+
+msgid ":math:`d(f_a, f_b) = \\sum \\operatorname{XOR}(f_a, f_b)`"
+msgstr ""
+
+msgid "La distance :math:`\\|f_1 - f_2\\|` seule peut être faible pour des appariements ambigus. On lui préfère le **test de ratio** :math:`\\|f_1 - f_2\\| / \\|f_1 - f_2'\\|`, où :math:`f_2` et :math:`f_2'` sont la meilleure et la deuxième meilleure correspondance : ce ratio est élevé pour les appariements ambigus."
+msgstr "The distance :math:`\\|f_1 - f_2\\|` alone can be small for ambiguous matches. The **ratio test** :math:`\\|f_1 - f_2\\| / \\|f_1 - f_2'\\|` is preferred, where :math:`f_2` and :math:`f_2'` are the best and second-best matches: this ratio is high for ambiguous matches."
+
+msgid "Le **seuil** sur la distance règle le compromis entre vrais positifs (appariements corrects détectés) et faux positifs (appariements incorrects acceptés) ; on l'évalue par une courbe ROC. Pour éliminer les appariements aberrants (*outliers*), on utilise :"
+msgstr "The **threshold** on the distance sets the trade-off between true positives (correct matches detected) and false positives (incorrect matches accepted); it is assessed with an ROC curve. To remove outlier matches, one uses:"
+
+msgid "le **test de recoupement** (*cross-check*) : on ne garde :math:`(f_a, f_b)` que si :math:`f_b` est le meilleur appariement de :math:`f_a` dans :math:`I_b` et réciproquement ;"
+msgstr "the **cross-check test**: :math:`(f_a, f_b)` is kept only if :math:`f_b` is the best match of :math:`f_a` in :math:`I_b` and vice versa;"
+
+msgid "l'estimation robuste d'un modèle géométrique par **RANSAC**."
+msgstr "robust estimation of a geometric model with **RANSAC**."
+
+msgid "RANSAC"
+msgstr "RANSAC"
+
+msgid "Un ajustement par moindres carrés est faussé par les points aberrants. Il n'est pas non plus possible de tester tous les sous-ensembles de points. On **émet des hypothèses et on les teste** : pour une droite candidate, on compte les points qui « concordent » avec elle (à faible distance), ses *inliers*, et l'on garde la droite qui en a le plus."
+msgstr "A least-squares fit is corrupted by outliers. Nor is it possible to test every subset of points. We **make hypotheses and test them**: for a candidate line, we count the points that \"agree\" with it (at a small distance), its *inliers*, and keep the line that has the most."
+
+msgid "Algorithme RANSAC (*RANdom SAmple Consensus*, Fischler et Bolles 1981)"
+msgstr "RANSAC algorithm (*RANdom SAmple Consensus*, Fischler and Bolles 1981)"
+
+msgid "Répéter :math:`N` fois :"
+msgstr "Repeat :math:`N` times:"
+
+msgid "tirer au hasard un échantillon minimal de :math:`n` points ;"
+msgstr "draw a minimal sample of :math:`n` points at random;"
+
+msgid "calculer les paramètres du modèle à partir de cet échantillon ;"
+msgstr "compute the model parameters from this sample;"
+
+msgid "trouver les *inliers* de ce modèle ;"
+msgstr "find the *inliers* of this model;"
+
+msgid "si leur nombre est suffisant, réestimer le modèle par moindres carrés sur tous les *inliers* ;"
+msgstr "if there are enough of them, re-estimate the model by least squares on all the *inliers*;"
+
+msgid "conserver le modèle qui a le plus d'*inliers*."
+msgstr "keep the model with the most *inliers*."
+
+msgid "Ajustement d'une droite en présence de points aberrants : moindres carrés (à gauche) et RANSAC, avec la bande de tolérance et les *inliers* retenus (à droite)."
+msgstr "Fitting a line in the presence of outliers: least squares (left) and RANSAC, with the tolerance band and the selected *inliers* (right)."
+
+msgid "**Nombre d'itérations.** Soit :math:`e` la proportion de points aberrants et :math:`n` la taille de l'échantillon minimal (2 pour une droite). Un échantillon est entièrement correct avec la probabilité :math:`(1 - e)^n`. Pour obtenir au moins un échantillon correct avec la probabilité :math:`p`, il faut"
+msgstr "**Number of iterations.** Let :math:`e` be the proportion of outliers and :math:`n` the size of the minimal sample (2 for a line). A sample is entirely correct with probability :math:`(1 - e)^n`. To obtain at least one correct sample with probability :math:`p`, we need"
+
+msgid "N \\ge \\frac{\\log(1 - p)}{\\log\\big(1 - (1 - e)^n\\big)}."
+msgstr ""
+
+msgid "Nombre d'itérations :math:`N` pour :math:`p = 0{,}99`"
+msgstr "Number of iterations :math:`N` for :math:`p = 0{,}99`"
+
+msgid ":math:`n` \\\\ :math:`e`"
+msgstr ""
+
+msgid "5 %"
+msgstr ""
+
+msgid "10 %"
+msgstr ""
+
+msgid "20 %"
+msgstr ""
+
+msgid "30 %"
+msgstr ""
+
+msgid "40 %"
+msgstr ""
+
+msgid "50 %"
+msgstr ""
+
+msgid "2"
+msgstr ""
+
+msgid "3"
+msgstr ""
+
+msgid "5"
+msgstr ""
+
+msgid "7"
+msgstr ""
+
+msgid "11"
+msgstr ""
+
+msgid "17"
+msgstr ""
+
+msgid "4"
+msgstr ""
+
+msgid "9"
+msgstr ""
+
+msgid "34"
+msgstr ""
+
+msgid "72"
+msgstr ""
+
+msgid "8"
+msgstr ""
+
+msgid "26"
+msgstr ""
+
+msgid "78"
+msgstr ""
+
+msgid "272"
+msgstr ""
+
+msgid "1177"
+msgstr ""
+
+msgid "Pour l'alignement d'images, chaque échantillon est un ensemble de correspondances, et :math:`n` dépend du modèle de mouvement."
+msgstr "For image alignment, each sample is a set of correspondences, and :math:`n` depends on the motion model."
+
+msgid "RANSAC est simple, général et fonctionne souvent bien en pratique. Il a cependant des paramètres à régler, nécessite parfois beaucoup d'itérations et peut échouer pour des taux d'*inliers* très faibles. Une stratégie de vote comme la transformée de Hough tolère un fort taux de points aberrants."
+msgstr "RANSAC is simple, general and often works well in practice. However, it has parameters to tune, sometimes requires many iterations and can fail for very low inlier ratios. A voting strategy such as the Hough transform tolerates a high proportion of outliers."
+
+msgid "Exercice 1.2"
+msgstr "Exercise 1.2"
+
+msgid "Retrouver la formule donnant :math:`N`. Combien d'itérations faut-il pour estimer une matrice fondamentale (8 correspondances) avec 25 % d'appariements aberrants et :math:`p = 0{,}99` ?"
+msgstr "Derive the formula for :math:`N`. How many iterations are needed to estimate a fundamental matrix (8 correspondences) with 25 % outlier matches and :math:`p = 0{,}99`?"
+
+msgid "Géométrie épipolaire"
+msgstr "Epipolar geometry"
+
+msgid "Deux caméras de centres :math:`C_g` et :math:`C_d` observent un point :math:`X`. On définit :"
+msgstr "Two cameras with centres :math:`C_g` and :math:`C_d` (subscripts g and d for left and right) observe a point :math:`X`. We define:"
+
+msgid "la **ligne de base**, qui joint les deux centres optiques ;"
+msgstr "the **baseline**, which joins the two optical centres;"
+
+msgid "le **plan épipolaire**, qui contient :math:`X`, :math:`C_g` et :math:`C_d` ;"
+msgstr "the **epipolar plane**, which contains :math:`X`, :math:`C_g` and :math:`C_d`;"
+
+msgid "les **épipôles** :math:`e_g` et :math:`e_d`, intersections de la ligne de base avec les plans image ;"
+msgstr "the **epipoles** :math:`e_g` and :math:`e_d`, intersections of the baseline with the image planes;"
+
+msgid "les **lignes épipolaires** :math:`\\ell_g` et :math:`\\ell_d`, intersections du plan épipolaire avec les plans image."
+msgstr "the **epipolar lines** :math:`\\ell_g` and :math:`\\ell_d`, intersections of the epipolar plane with the image planes."
+
+msgid "Contrainte épipolaire"
+msgstr "Epipolar constraint"
+
+msgid "Le correspondant d'un point :math:`x_g` de l'image gauche se trouve nécessairement sur la ligne épipolaire :math:`\\ell_d` associée, et réciproquement. La recherche des correspondances passe ainsi d'une recherche 2D à une recherche **1D**."
+msgstr "The match of a point :math:`x_g` of the left image necessarily lies on the associated epipolar line :math:`\\ell_d`, and vice versa. The search for correspondences thus goes from a 2D search to a **1D** search."
+
+msgid "Lorsque les plans image sont parallèles à la ligne de base, les épipôles sont rejetés à l'infini et les lignes épipolaires sont **parallèles** à l'axe horizontal des images."
+msgstr "When the image planes are parallel to the baseline, the epipoles are pushed to infinity and the epipolar lines are **parallel** to the horizontal axis of the images."
+
+msgid "**Produit vectoriel matriciel.** Pour :math:`a = (a_1, a_2, a_3)^t`, on note :math:`[a]_\\times` la matrice antisymétrique telle que :math:`a \\times b = [a]_\\times\\,b` :"
+msgstr "**Cross product as a matrix.** For :math:`a = (a_1, a_2, a_3)^t`, :math:`[a]_\\times` denotes the skew-symmetric matrix such that :math:`a \\times b = [a]_\\times\\,b`:"
+
+msgid ""
+"[a]_\\times = \\begin{pmatrix}\n"
+"  0 & -a_3 & a_2 \\\\\n"
+"  a_3 & 0 & -a_1 \\\\\n"
+"  -a_2 & a_1 & 0\n"
+"\\end{pmatrix}."
+msgstr ""
+
+msgid "Pour toute matrice :math:`M` inversible, :math:`[Ma]_\\times = \\det(M)\\,M^{-t}[a]_\\times M^{-1}`, et :math:`[a]_\\times[a]_\\times = aa^t - \\|a\\|^2 I`."
+msgstr "For any invertible matrix :math:`M`, :math:`[Ma]_\\times = \\det(M)\\,M^{-t}[a]_\\times M^{-1}`, and :math:`[a]_\\times[a]_\\times = aa^t - \\|a\\|^2 I`."
+
+msgid "**Matrice essentielle.** Soit :math:`(R, T)` le déplacement de la caméra gauche vers la caméra droite. En coordonnées normalisées (:math:`\\hat{x} = K^{-1}x`), les vecteurs :math:`\\hat{x}_d`, :math:`R\\hat{x}_g` et :math:`T` sont coplanaires (ils sont dans le plan épipolaire), d'où"
+msgstr "**Essential matrix.** Let :math:`(R, T)` be the displacement from the left camera to the right camera. In normalised coordinates (:math:`\\hat{x} = K^{-1}x`), the vectors :math:`\\hat{x}_d`, :math:`R\\hat{x}_g` and :math:`T` are coplanar (they lie in the epipolar plane), hence"
+
+msgid ""
+"\\hat{x}_d^{\\,t}\\,E\\,\\hat{x}_g = 0,\n"
+"\\qquad E = [T]_\\times R."
+msgstr ""
+
+msgid "**Matrice fondamentale.** En coordonnées pixels, avec les matrices intrinsèques :math:`K_g` et :math:`K_d` :"
+msgstr "**Fundamental matrix.** In pixel coordinates, with the intrinsic matrices :math:`K_g` and :math:`K_d`:"
+
+msgid ""
+"x_d^{\\,t}\\,F\\,x_g = 0,\n"
+"\\qquad F = K_d^{-t}\\,E\\,K_g^{-1}."
+msgstr ""
+
+msgid "Propriétés de la matrice fondamentale"
+msgstr "Properties of the fundamental matrix"
+
+msgid ":math:`F` ne dépend que des matrices de projection (:math:`K_g`, :math:`K_d`, :math:`R`, :math:`T`)."
+msgstr ":math:`F` depends only on the projection matrices (:math:`K_g`, :math:`K_d`, :math:`R`, :math:`T`)."
+
+msgid ":math:`F` est de rang 2 et possède 7 degrés de liberté."
+msgstr ":math:`F` has rank 2 and 7 degrees of freedom."
+
+msgid ":math:`F^t` est la matrice fondamentale du couple (:math:`C_d`, :math:`C_g`)."
+msgstr ":math:`F^t` is the fundamental matrix of the pair (:math:`C_d`, :math:`C_g`)."
+
+msgid "Lignes épipolaires : :math:`\\ell_d = F\\,x_g` et :math:`\\ell_g = F^t\\,x_d`."
+msgstr "Epipolar lines: :math:`\\ell_d = F\\,x_g` and :math:`\\ell_g = F^t\\,x_d`."
+
+msgid "Épipôles : :math:`F\\,e_g = 0` et :math:`F^t\\,e_d = 0`."
+msgstr "Epipoles: :math:`F\\,e_g = 0` and :math:`F^t\\,e_d = 0`."
+
+msgid ":math:`F` s'estime à partir de correspondances seules (algorithme des 8 points), de façon robuste avec RANSAC."
+msgstr ":math:`F` can be estimated from correspondences alone (eight-point algorithm), robustly with RANSAC."
+
+msgid "Exercice 1.3"
+msgstr "Exercise 1.3"
+
+msgid "Montrer que :math:`E = [T]_\\times R` à partir de la coplanarité de :math:`\\hat{x}_d`, :math:`R\\hat{x}_g` et :math:`T`. Pourquoi :math:`F` est-elle de rang 2 ? Pourquoi a-t-elle 7 degrés de liberté et non 8 ?"
+msgstr "Show that :math:`E = [T]_\\times R` from the coplanarity of :math:`\\hat{x}_d`, :math:`R\\hat{x}_g` and :math:`T`. Why does :math:`F` have rank 2? Why does it have 7 degrees of freedom and not 8?"
+
+msgid "Rectification et « miracle stéréo »"
+msgstr "Rectification and the \"stereo miracle\""
+
+msgid "La **rectification** transforme les images pour se ramener à la configuration où les lignes épipolaires sont horizontales et alignées. Il s'agit de deux rotations des caméras autour de leur centre optique, donc de deux **homographies** appliquées aux images."
+msgstr "**Rectification** transforms the images to bring them to the configuration where the epipolar lines are horizontal and aligned. It consists of two rotations of the cameras about their optical centres, hence two **homographies** applied to the images."
+
+msgid "Avec deux images quelconques non calibrées dans lesquelles on a trouvé des points homologues, on peut ainsi :"
+msgstr "With two arbitrary uncalibrated images in which corresponding points have been found, one can thus:"
+
+msgid "identifier la géométrie épipolaire, ce qui fournit une contrainte d'appariement pour l'estimation robuste ;"
+msgstr "identify the epipolar geometry, which provides a matching constraint for robust estimation;"
+
+msgid "rectifier les images, pour chercher les correspondances sur une même ligne ;"
+msgstr "rectify the images, to search for correspondences along the same row;"
+
+msgid "estimer la **disparité** associée à chaque point de la scène ;"
+msgstr "estimate the **disparity** associated with each scene point;"
+
+msgid "estimer les matrices de projection et reconstruire la scène, à une transformation près."
+msgstr "estimate the projection matrices and reconstruct the scene, up to a transformation."
+
+msgid "Configuration stéréoscopique rectifiée : deux caméras de focale :math:`f` séparées par la base :math:`B` observent le point :math:`P` à la profondeur :math:`Z`."
+msgstr "Rectified stereo configuration: two cameras of focal length :math:`f` separated by the baseline :math:`B` observe the point :math:`P` at depth :math:`Z`."
+
+msgid "Exercice 1.4 · Configuration rectifiée"
+msgstr "Exercise 1.4 · Rectified configuration"
+
+msgid "On considère une configuration stéréoscopique rectifiée et, pour simplifier, des caméras réduites à une ligne."
+msgstr "Consider a rectified stereo configuration and, for simplicity, cameras reduced to a single row."
+
+msgid "Donner :math:`Z` en fonction de :math:`B`, :math:`f` et des coordonnées image :math:`x` et :math:`x'`."
+msgstr "Give :math:`Z` as a function of :math:`B`, :math:`f` and the image coordinates :math:`x` and :math:`x'`."
+
+msgid "La scène est globalement à une distance :math:`H` des caméras et l'appariement des points conduit à une erreur :math:`\\mathrm{d}x`. Quel facteur gouverne l'erreur en :math:`Z` au premier ordre ?"
+msgstr "The scene lies roughly at a distance :math:`H` from the cameras, and point matching leads to an error :math:`\\mathrm{d}x`. Which factor governs the first-order error in :math:`Z`?"
+
+msgid "Comment l'incertitude sur :math:`Z` évolue-t-elle quand :math:`Z` augmente ?"
+msgstr "How does the uncertainty on :math:`Z` evolve as :math:`Z` increases?"
+
+msgid "TP · Odométrie par stéréovision"
+msgstr "Lab · Stereo visual odometry"
+
+msgid "Un robot embarque un système stéréo calibré et rectifié. À chaque instant :"
+msgstr "A robot carries a calibrated and rectified stereo system. At each instant:"
+
+msgid "il reconstruit en 3D des points extraits de l'environnement ;"
+msgstr "it reconstructs in 3D points extracted from the environment;"
+
+msgid "il suit ces points dans l'image à l'instant suivant ;"
+msgstr "it tracks these points in the image at the next instant;"
+
+msgid "il calcule sa pose par rapport au modèle 3D construit à l'étape 1."
+msgstr "it computes its pose with respect to the 3D model built in step 1."
+
+msgid "À retenir"
+msgstr "Key points"
+
+msgid "La reconstruction 3D repose sur la mise en correspondance : détecteur répétable (Harris, DoG) et descripteur invariant et discriminant (SIFT et variantes)."
+msgstr "3D reconstruction relies on matching: a repeatable detector (Harris, DoG) and an invariant, discriminative descriptor (SIFT and variants)."
+
+msgid "Le test de ratio et RANSAC éliminent les appariements aberrants."
+msgstr "The ratio test and RANSAC remove outlier matches."
+
+msgid "La contrainte épipolaire :math:`x_d^{\\,t}\\,F\\,x_g = 0` réduit la recherche des correspondances à une ligne ; la rectification rend ces lignes horizontales."
+msgstr "The epipolar constraint :math:`x_d^{\\,t}\\,F\\,x_g = 0` reduces the correspondence search to a line; rectification makes these lines horizontal."
+
+msgid "En configuration rectifiée, la profondeur se déduit de la disparité."
+msgstr "In a rectified configuration, depth is deduced from disparity."

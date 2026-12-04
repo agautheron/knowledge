@@ -1,0 +1,234 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Contours et transformée de Hough"
+msgstr "Edges and the Hough transform"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Détecter des contours avec des filtres passe-haut et améliorer le résultat par pré- et post-traitements."
+msgstr "Detect edges with high-pass filters and improve the result with pre- and post-processing."
+
+msgid "Comprendre les quatre étapes du détecteur de Canny."
+msgstr "Understand the four steps of the Canny detector."
+
+msgid "Détecter des droites et des cercles avec la transformée de Hough."
+msgstr "Detect lines and circles with the Hough transform."
+
+msgid "Détection de contours"
+msgstr "Edge detection"
+
+msgid "Une image est **structurée** : un dessin réduit à ses seuls contours reste parfaitement lisible. Un contour correspond à une **variation brutale de l'intensité**, donc à des hautes fréquences : on le détecte par **filtrage passe-haut**."
+msgstr "An image is **structured**: a drawing reduced to its edges alone remains perfectly readable. An edge corresponds to an **abrupt change in intensity**, hence to high frequencies: it is detected by **high-pass filtering**."
+
+msgid "Filtres passe-haut pour la détection de contours"
+msgstr "High-pass filters for edge detection"
+
+msgid "Filtre"
+msgstr "Filter"
+
+msgid "Principe"
+msgstr "Principle"
+
+msgid "filtres fréquentiels"
+msgstr "frequency-domain filters"
+
+msgid "atténuation des basses fréquences dans le domaine de Fourier"
+msgstr "attenuation of low frequencies in the Fourier domain"
+
+msgid "dérivateurs d'ordre 1"
+msgstr "first-order derivative filters"
+
+msgid "gradients :math:`I_x` et :math:`I_y` (Prewitt, Sobel…), puis norme :math:`G = \\sqrt{I_x^2 + I_y^2}`"
+msgstr "gradients :math:`I_x` and :math:`I_y` (Prewitt, Sobel…), then magnitude :math:`G = \\sqrt{I_x^2 + I_y^2}`"
+
+msgid "laplacien"
+msgstr "Laplacian"
+
+msgid "dérivée seconde :math:`\\Delta I = I_{xx} + I_{yy}` ; les contours sont aux passages par zéro"
+msgstr "second derivative :math:`\\Delta I = I_{xx} + I_{yy}`; edges lie at the zero crossings"
+
+msgid "Ces filtres linéaires sont simples à mettre en œuvre, **mais peu robustes au bruit** : le bruit est lui aussi composé de hautes fréquences, que les filtres amplifient."
+msgstr "These linear filters are simple to implement, **but not robust to noise**: noise also consists of high frequencies, which the filters amplify."
+
+msgid "Deux familles d'améliorations sont possibles :"
+msgstr "Two families of improvements are possible:"
+
+msgid "**pré-traitements** (passe-bas, filtre médian, lissage morphologique) : ils éliminent tout ou partie du bruit, mais suppriment certains contours, impossibles à reconstruire ensuite, et peuvent en ajouter d'autres ;"
+msgstr "**pre-processing** (low-pass, median filter, morphological smoothing): it removes all or part of the noise, but suppresses some edges, which cannot be recovered afterwards, and may add others;"
+
+msgid "**post-traitements** sur la norme du gradient (seuillage, suppression des non-maxima, hystérésis) : ils conservent les détails haute fréquence, mais n'éliminent que partiellement le bruit et peuvent supprimer certains contours."
+msgstr "**post-processing** of the gradient magnitude (thresholding, non-maximum suppression, hysteresis): it keeps the high-frequency details, but removes the noise only partially and may suppress some edges."
+
+msgid "Détecteur de contours de Canny"
+msgstr "Canny edge detector"
+
+msgid "Le filtre de Canny (1986) combine pré- et post-traitements pour répondre à trois critères :"
+msgstr "The Canny filter (1986) combines pre- and post-processing to meet three criteria:"
+
+msgid "**bonne détection** des points de contour, même de faible intensité ;"
+msgstr "**good detection** of edge points, even of low intensity;"
+
+msgid "**localisation fiable** des points de contour ;"
+msgstr "**reliable localisation** of edge points;"
+
+msgid "**unicité** de la détection : un seul point par contour."
+msgstr "**uniqueness** of the detection: a single point per edge."
+
+msgid "Algorithme de Canny"
+msgstr "Canny algorithm"
+
+msgid "**Réduction du bruit** par un filtre passe-bas, en général gaussien."
+msgstr "**Noise reduction** by a low-pass filter, usually Gaussian."
+
+msgid "**Calcul de la norme du gradient** : gradients :math:`I_x` et :math:`I_y` par filtrage dérivateur, puis :math:`G = \\sqrt{I_x^2 + I_y^2}`."
+msgstr "**Gradient magnitude**: gradients :math:`I_x` and :math:`I_y` by derivative filtering, then :math:`G = \\sqrt{I_x^2 + I_y^2}`."
+
+msgid "**Suppression des non-maxima** (*Non-Maximal Suppression*, NMS) : on calcule la direction du gradient :math:`\\theta = \\operatorname{atan}(I_y / I_x)` et l'on ne conserve :math:`G(i, j)` que s'il est un maximum local dans cette direction, c'est-à-dire si :math:`G(i, j) \\ge G(i_1, j_1)` et :math:`G(i, j) \\ge G(i_2, j_2)`, où :math:`(i_1, j_1)` et :math:`(i_2, j_2)` sont les voisins de part et d'autre du pixel le long du gradient. Sinon, :math:`G(i, j) \\leftarrow 0`."
+msgstr "**Non-maximum suppression** (NMS): compute the gradient direction :math:`\\theta = \\operatorname{atan}(I_y / I_x)` and keep :math:`G(i, j)` only if it is a local maximum in this direction, that is, if :math:`G(i, j) \\ge G(i_1, j_1)` and :math:`G(i, j) \\ge G(i_2, j_2)`, where :math:`(i_1, j_1)` and :math:`(i_2, j_2)` are the neighbours on either side of the pixel along the gradient. Otherwise, :math:`G(i, j) \\leftarrow 0`."
+
+msgid "**Seuillage par hystérésis**, avec un seuil bas :math:`s_{low}` et un seuil haut :math:`s_{high}` :"
+msgstr "**Hysteresis thresholding**, with a low threshold :math:`s_{low}` and a high threshold :math:`s_{high}`:"
+
+msgid "si :math:`G > s_{high}`, le contour est retenu ;"
+msgstr "if :math:`G > s_{high}`, the edge is kept;"
+
+msgid "si :math:`s_{low} < G < s_{high}`, il n'est retenu que s'il est connecté à un contour retenu ;"
+msgstr "if :math:`s_{low} < G < s_{high}`, it is kept only if it is connected to a kept edge;"
+
+msgid "si :math:`G < s_{low}`, il est supprimé."
+msgstr "if :math:`G < s_{low}`, it is removed."
+
+msgid "La NMS amincit les contours à un pixel d'épaisseur (critère d'unicité) ; l'hystérésis élimine les réponses isolées dues au bruit tout en préservant les contours faibles mais continus (critère de bonne détection)."
+msgstr "NMS thins the edges to one pixel (uniqueness criterion); hysteresis removes isolated responses due to noise while preserving weak but continuous edges (good detection criterion)."
+
+msgid "Étapes du détecteur de Canny sur une image bruitée : image, norme du gradient après lissage, suppression des non-maxima, puis seuillage par hystérésis."
+msgstr "Steps of the Canny detector on a noisy image: image, gradient magnitude after smoothing, non-maximum suppression, then hysteresis thresholding."
+
+msgid "Exercice 1.1"
+msgstr "Exercise 1.1"
+
+msgid "Implémenter le détecteur de Canny en Python (ou en MATLAB) à l'aide de filtres de convolution. Étudier l'influence de l'écart type du filtre gaussien et des deux seuils de l'hystérésis sur le résultat."
+msgstr "Implement the Canny detector in Python (or MATLAB) using convolution filters. Study the influence of the standard deviation of the Gaussian filter and of the two hysteresis thresholds on the result."
+
+msgid "Transformée de Hough"
+msgstr "Hough transform"
+
+msgid "La transformée de Hough est l'outil standard pour la **reconnaissance de droites, de cercles, d'ellipses**, et plus généralement de toute courbe paramétrée par peu de paramètres. Elle s'applique à une carte de contours mais **ne permet pas, à elle seule, de définir un contour**."
+msgstr "The Hough transform is the standard tool for **recognising lines, circles, ellipses**, and more generally any curve described by few parameters. It applies to an edge map but **cannot, on its own, define an edge**."
+
+msgid "Développée par P. Hough en 1962, elle a été généralisée sous sa forme actuelle par R. Duda et P. Hart en 1972."
+msgstr "Developed by P. Hough in 1962, it was generalised into its current form by R. Duda and P. Hart in 1972."
+
+msgid "Détection de droites"
+msgstr "Line detection"
+
+msgid "**Principe.** Pour chaque point de l'objet, on considère toutes les droites qui passent par ce point. Les droites **les plus décrites** sont celles qui sont présentes dans l'image."
+msgstr "**Principle.** For each point of the object, consider all the lines passing through that point. The lines **described most often** are those present in the image."
+
+msgid "On change de repère, de l'espace image :math:`\\mathcal{I}(x, y)` vers l'espace des paramètres :math:`\\mathcal{H}(a, b)` :"
+msgstr "We change frame, from the image space :math:`\\mathcal{I}(x, y)` to the parameter space :math:`\\mathcal{H}(a, b)`:"
+
+msgid "Espace image :math:`\\mathcal{I}(x, y)`"
+msgstr "Image space :math:`\\mathcal{I}(x, y)`"
+
+msgid "Espace des paramètres :math:`\\mathcal{H}(a, b)`"
+msgstr "Parameter space :math:`\\mathcal{H}(a, b)`"
+
+msgid "droite :math:`D_i : y = a_i x + b_i`"
+msgstr "line :math:`D_i : y = a_i x + b_i`"
+
+msgid "point :math:`(a_i, b_i)`"
+msgstr "point :math:`(a_i, b_i)`"
+
+msgid "toutes les droites passant par :math:`P_i = (x_i, y_i)`"
+msgstr "all lines passing through :math:`P_i = (x_i, y_i)`"
+
+msgid "droite :math:`D_i : b = -a\\,x_i + y_i`"
+msgstr "line :math:`D_i : b = -a\\,x_i + y_i`"
+
+msgid "Des points alignés dans l'image donnent des droites qui se coupent en un même point :math:`(\\hat{a}, \\hat{b})` de l'espace des paramètres : ce point définit la droite :math:`y = \\hat{a}x + \\hat{b}` qui les relie. Cette première approche ne permet cependant **pas de traiter les droites verticales** (:math:`a = \\infty`)."
+msgstr "Aligned points in the image give lines that intersect at the same point :math:`(\\hat{a}, \\hat{b})` of the parameter space: this point defines the line :math:`y = \\hat{a}x + \\hat{b}` joining them. This first approach, however, **cannot handle vertical lines** (:math:`a = \\infty`)."
+
+msgid "**Paramétrisation polaire.** On représente plutôt une droite par sa distance signée à l'origine :math:`\\rho` et par l'angle :math:`\\theta` de sa normale :"
+msgstr "**Polar parameterisation.** A line is instead represented by its signed distance to the origin :math:`\\rho` and the angle :math:`\\theta` of its normal:"
+
+msgid ""
+"D : \\begin{pmatrix} x \\\\ y \\end{pmatrix} \\cdot\n"
+"\\begin{pmatrix} \\cos\\theta \\\\ \\sin\\theta \\end{pmatrix} = \\rho\n"
+"\\quad\\Longleftrightarrow\\quad\n"
+"\\rho = x\\cos\\theta + y\\sin\\theta."
+msgstr ""
+
+msgid "Toutes les droites passant par :math:`P_i = (x_i, y_i)` forment alors, dans l'espace :math:`\\mathcal{H}(\\theta, \\rho)`, une **sinusoïde** :math:`C_i : \\rho = x_i\\cos\\theta + y_i\\sin\\theta`. L'intersection des sinusoïdes de points alignés donne les paramètres :math:`(\\hat{\\theta}, \\hat{\\rho})` de la droite."
+msgstr "All lines passing through :math:`P_i = (x_i, y_i)` then form, in the space :math:`\\mathcal{H}(\\theta, \\rho)`, a **sinusoid** :math:`C_i : \\rho = x_i\\cos\\theta + y_i\\sin\\theta`. The intersection of the sinusoids of aligned points gives the parameters :math:`(\\hat{\\theta}, \\hat{\\rho})` of the line."
+
+msgid "Trois points alignés dans l'espace image (à gauche) et leurs sinusoïdes dans l'espace des paramètres (à droite), qui se coupent en :math:`(\\hat{\\theta}, \\hat{\\rho})`."
+msgstr "Three aligned points in the image space (left) and their sinusoids in the parameter space (right), which intersect at :math:`(\\hat{\\theta}, \\hat{\\rho})`."
+
+msgid "**Matrice d'accumulation.** Pour trouver numériquement les points où se coupent le plus grand nombre de courbes, on discrétise l'espace des paramètres en une **matrice d'accumulation** :math:`H` dont on cherche les maxima locaux."
+msgstr "**Accumulator matrix.** To find numerically the points where the largest number of curves intersect, the parameter space is discretised into an **accumulator matrix** :math:`H` whose local maxima are sought."
+
+msgid "Algorithme de la transformée de Hough (droites)"
+msgstr "Hough transform algorithm (lines)"
+
+msgid "Données : une image de contours de taille :math:`N_1 \\times N_2`, :math:`\\rho \\in [-\\rho_{\\max}, \\rho_{\\max}]` avec :math:`\\rho_{\\max} = \\sqrt{(N_1 - 1)^2 + (N_2 - 1)^2}`, et :math:`\\theta \\in [0, \\pi[`."
+msgstr "Input: an edge image of size :math:`N_1 \\times N_2`, :math:`\\rho \\in [-\\rho_{\\max}, \\rho_{\\max}]` with :math:`\\rho_{\\max} = \\sqrt{(N_1 - 1)^2 + (N_2 - 1)^2}`, and :math:`\\theta \\in [0, \\pi[`."
+
+msgid "Pour chaque point :math:`P` de l'objet, ajouter à :math:`H` la sinusoïde de :math:`P`."
+msgstr "For each point :math:`P` of the object, add the sinusoid of :math:`P` to :math:`H`."
+
+msgid "Déterminer les maxima locaux de :math:`H` (seuillage :math:`H(\\theta, \\rho) \\ge` seuil, :math:`n` plus grandes valeurs, filtre max…)."
+msgstr "Find the local maxima of :math:`H` (thresholding :math:`H(\\theta, \\rho) \\ge` threshold, :math:`n` largest values, max filter…)."
+
+msgid "Pour chaque maximum local :math:`(\\theta, \\rho)`, tracer la droite correspondante dans l'espace image."
+msgstr "For each local maximum :math:`(\\theta, \\rho)`, draw the corresponding line in the image space."
+
+msgid "Carte de contours (à gauche), matrice d'accumulation et maxima locaux retenus (au centre), droites détectées (à droite)."
+msgstr "Edge map (left), accumulator matrix and selected local maxima (centre), detected lines (right)."
+
+msgid "Le choix du critère de sélection des maxima est déterminant : un seuil trop bas fait apparaître des droites parasites, un seuil trop haut en manque."
+msgstr "The choice of the maxima selection criterion is decisive: a threshold that is too low produces spurious lines, one that is too high misses some."
+
+msgid "Détection de cercles"
+msgstr "Circle detection"
+
+msgid "**Rayon** :math:`r` **connu.** En chaque point :math:`P_i = (x_i, y_i)`, on considère tous les cercles de centre :math:`(a, b)` et de rayon :math:`r` qui passent par :math:`P_i`. Dans l'espace des paramètres :math:`\\mathcal{H}(a, b)`, ces centres forment le cercle"
+msgstr "**Radius** :math:`r` **known.** At each point :math:`P_i = (x_i, y_i)`, consider all circles of centre :math:`(a, b)` and radius :math:`r` passing through :math:`P_i`. In the parameter space :math:`\\mathcal{H}(a, b)`, these centres form the circle"
+
+msgid "(x_i - a)^2 + (y_i - b)^2 = r^2."
+msgstr ""
+
+msgid "Les cercles associés aux points d'un même cercle de l'image se coupent en son centre."
+msgstr "The circles associated with the points of the same circle in the image intersect at its centre."
+
+msgid "Trois points d'un cercle de rayon :math:`r` (à gauche) et les cercles de centres possibles dans l'espace :math:`\\mathcal{H}(a, b)` (à droite), qui se coupent au centre recherché."
+msgstr "Three points of a circle of radius :math:`r` (left) and the circles of possible centres in the space :math:`\\mathcal{H}(a, b)` (right), which intersect at the sought centre."
+
+msgid "**Rayon inconnu.** Si :math:`r \\in [r_{\\min}, r_{\\max}]`, l'espace des paramètres devient tridimensionnel, :math:`\\mathcal{H}(a, b, r)`, et chaque point de l'image y décrit un **cône**. La matrice d'accumulation est alors un tableau 3D, ce qui augmente fortement le coût en calcul et en mémoire."
+msgstr "**Unknown radius.** If :math:`r \\in [r_{\\min}, r_{\\max}]`, the parameter space becomes three-dimensional, :math:`\\mathcal{H}(a, b, r)`, and each image point describes a **cone** in it. The accumulator matrix is then a 3D array, which greatly increases the computational and memory cost."
+
+msgid "Exercice 1.2"
+msgstr "Exercise 1.2"
+
+msgid "Implémenter la transformée de Hough pour les droites, puis pour les cercles de rayon connu. Appliquer la chaîne Canny + Hough à une photo (par exemple des lettres formées de pièces de bois) et discuter le choix de la discrétisation de :math:`(\\theta, \\rho)` et du critère de sélection des maxima."
+msgstr "Implement the Hough transform for lines, then for circles of known radius. Apply the Canny + Hough chain to a photo (for example letters made of wooden blocks) and discuss the choice of the discretisation of :math:`(\\theta, \\rho)` and of the maxima selection criterion."
+
+msgid "À retenir"
+msgstr "Key points"
+
+msgid "Les filtres passe-haut détectent les contours mais amplifient le bruit."
+msgstr "High-pass filters detect edges but amplify noise."
+
+msgid "Le détecteur de Canny enchaîne lissage, norme du gradient, suppression des non-maxima et seuillage par hystérésis."
+msgstr "The Canny detector chains smoothing, gradient magnitude, non-maximum suppression and hysteresis thresholding."
+
+msgid "La transformée de Hough transforme la détection d'une forme paramétrée en une recherche de maxima dans une matrice d'accumulation ; la paramétrisation polaire :math:`\\rho = x\\cos\\theta + y\\sin\\theta` traite toutes les droites."
+msgstr "The Hough transform turns the detection of a parametric shape into a search for maxima in an accumulator matrix; the polar parameterisation :math:`\\rho = x\\cos\\theta + y\\sin\\theta` handles all lines."

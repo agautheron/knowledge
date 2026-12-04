@@ -1,0 +1,74 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Cours magistraux (CM)"
+msgstr "Lectures (CM)"
+
+msgid "Travaux pratiques (TP)"
+msgstr "Lab sessions (TP)"
+
+msgid "Python avancé : POO et interfaces graphiques"
+msgstr "Advanced Python: OOP and graphical interfaces"
+
+msgid "Module *Approfondissement Python* de CPE Lyon, en 4\\ :sup:`e` année PSM (I2). Ce cours est adapté d'un cours de Cyril Keime et Arnaud Bêche."
+msgstr "*Advanced Python* module at CPE Lyon, in the 4\\ :sup:`th` year of PSM (I2). This course is adapted from a course by Cyril Keime and Arnaud Bêche."
+
+msgid "Présentation"
+msgstr "Overview"
+
+msgid "Le module approfondit la programmation en Python : programmation orientée objet (classes, méthodes spéciales, héritage), organisation du code en modules, tests unitaires avec ``pytest``, puis interfaces graphiques avec Qt. Il se termine par un projet en groupe."
+msgstr "The module deepens Python programming: object-oriented programming (classes, special methods, inheritance), organising code into modules, unit testing with ``pytest``, then graphical interfaces with Qt. It ends with a group project."
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "À l'issue du module, vous saurez :"
+msgstr "By the end of the module, you will be able to:"
+
+msgid "organiser un programme en modules et en classes ;"
+msgstr "organise a program into modules and classes;"
+
+msgid "utiliser l'encapsulation, l'héritage et le polymorphisme ;"
+msgstr "use encapsulation, inheritance and polymorphism;"
+
+msgid "écrire et lancer des tests unitaires ;"
+msgstr "write and run unit tests;"
+
+msgid "concevoir une interface graphique Qt (widgets, layouts, signaux et slots) ;"
+msgstr "design a Qt graphical interface (widgets, layouts, signals and slots);"
+
+msgid "structurer une application selon l'architecture modèle-vue-contrôleur."
+msgstr "structure an application following the model-view-controller architecture."
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "Séance"
+msgstr "Session"
+
+msgid "Contenu"
+msgstr "Content"
+
+msgid ":doc:`cm/01_poo`"
+msgstr ":doc:`cm/01_poo`"
+
+msgid "Paradigmes, modules, ``pytest``, classes, méthodes spéciales, héritage, MVC."
+msgstr "Paradigms, modules, ``pytest``, classes, special methods, inheritance, MVC."
+
+msgid ":doc:`cm/02_gui`"
+msgstr ":doc:`cm/02_gui`"
+
+msgid "Qt : fenêtres, widgets, layouts, signaux et slots, dessin, timer."
+msgstr "Qt: windows, widgets, layouts, signals and slots, drawing, timer."
+
+msgid ":doc:`tp/tp_pacman`"
+msgstr ":doc:`tp/tp_pacman`"
+
+msgid "Mini Pacman, de la console à l'interface Qt."
+msgstr "Mini Pacman, from the console to the Qt interface."

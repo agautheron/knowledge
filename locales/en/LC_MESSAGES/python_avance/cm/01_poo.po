@@ -1,0 +1,278 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Partie 1 · Programmation orientée objet en Python"
+msgstr "Part 1 · Object-oriented programming in Python"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Situer Python parmi les langages et les paradigmes de programmation."
+msgstr "Place Python among programming languages and paradigms."
+
+msgid "Organiser un code en modules et en paquetages, et le tester avec ``pytest``."
+msgstr "Organise code into modules and packages, and test it with ``pytest``."
+
+msgid "Définir des classes, leurs méthodes spéciales, et utiliser l'héritage et le polymorphisme."
+msgstr "Define classes and their special methods, and use inheritance and polymorphism."
+
+msgid "Structurer une application selon l'architecture modèle-vue-contrôleur."
+msgstr "Structure an application following the model-view-controller architecture."
+
+msgid "Langages et paradigmes"
+msgstr "Languages and paradigms"
+
+msgid "Les **langages compilés** (C, C++, Haskell…) sont traduits en code machine avant l'exécution : ils donnent la maîtrise de la machine et des programmes rapides. Les **langages interprétés** (Python, JavaScript, Lua, Ruby…) sont traduits au fur et à mesure de l'exécution : plus lents, ils sont productifs et adaptés au maquettage rapide."
+msgstr "**Compiled languages** (C, C++, Haskell…) are translated into machine code before execution: they give control over the machine and fast programs. **Interpreted languages** (Python, JavaScript, Lua, Ruby…) are translated as they run: slower, they are productive and suited to rapid prototyping."
+
+msgid "Principaux paradigmes de programmation"
+msgstr "Main programming paradigms"
+
+msgid "Paradigme"
+msgstr "Paradigm"
+
+msgid "Principe"
+msgstr "Principle"
+
+msgid "Exemples de langages"
+msgstr "Example languages"
+
+msgid "impératif"
+msgstr "imperative"
+
+msgid "décrit les étapes à suivre pour obtenir le résultat"
+msgstr "describes the steps to follow to obtain the result"
+
+msgid "C, Pascal, Fortran"
+msgstr ""
+
+msgid "procédural"
+msgstr "procedural"
+
+msgid "organise le code en fonctions réutilisables"
+msgstr "organises code into reusable functions"
+
+msgid "C, Ada, Python"
+msgstr ""
+
+msgid "orienté objet"
+msgstr "object-oriented"
+
+msgid "combine données et comportements dans des objets"
+msgstr "combines data and behaviour in objects"
+
+msgid "Java, C++, C#, Python"
+msgstr ""
+
+msgid "fonctionnel"
+msgstr "functional"
+
+msgid "fonctions pures, sans effets de bord"
+msgstr "pure functions, without side effects"
+
+msgid "Haskell, Lisp, Scala, F#"
+msgstr ""
+
+msgid "déclaratif"
+msgstr "declarative"
+
+msgid "décrit le résultat attendu, pas les étapes"
+msgstr "describes the expected result, not the steps"
+
+msgid "SQL, HTML, CSS"
+msgstr ""
+
+msgid "logique"
+msgstr "logic"
+
+msgid "faits et règles logiques"
+msgstr "logical facts and rules"
+
+msgid "Prolog"
+msgstr ""
+
+msgid "événementiel"
+msgstr "event-driven"
+
+msgid "réagit à des événements (clics, signaux, messages)"
+msgstr "reacts to events (clicks, signals, messages)"
+
+msgid "JavaScript, Swift"
+msgstr ""
+
+msgid "concurrent"
+msgstr "concurrent"
+
+msgid "exécute plusieurs tâches en parallèle ou de façon asynchrone"
+msgstr "runs several tasks in parallel or asynchronously"
+
+msgid "Go, Rust, Erlang, Python (``asyncio``)"
+msgstr ""
+
+msgid "Python est **multiparadigme**. Il s'exécute en **mode interactif** (console, commandes une à une) ou en **mode fichier** (``python test.py``). La documentation officielle (https://docs.python.org), en particulier le *Tutorial* et la *Library Reference*, est l'outil de travail indispensable."
+msgstr "Python is **multi-paradigm**. It runs in **interactive mode** (console, one command at a time) or in **file mode** (``python test.py``). The official documentation (https://docs.python.org), in particular the *Tutorial* and the *Library Reference*, is the essential working tool."
+
+msgid "Rappels sur le langage"
+msgstr "Language refresher"
+
+msgid "Un **itérable** se parcourt dans une boucle. Les fonctions ``iter()``, ``enumerate()`` et ``zip()`` renvoient des itérables ; ``next()`` donne l'élément suivant."
+msgstr "An **iterable** can be traversed in a loop. The functions ``iter()``, ``enumerate()`` and ``zip()`` return iterables; ``next()`` gives the next element."
+
+msgid "Les **exceptions** gèrent les erreurs à l'exécution (``try``/``except``) ; ``raise`` lève une exception et ``assert expr`` lève ``AssertionError`` si ``expr`` est fausse."
+msgstr "**Exceptions** handle errors at run time (``try``/``except``); ``raise`` raises an exception and ``assert expr`` raises ``AssertionError`` if ``expr`` is false."
+
+msgid "Exercice 1.1"
+msgstr "Exercise 1.1"
+
+msgid "Demander à l'utilisateur de saisir un entier. Si la saisie est invalide, gérer l'exception et renvoyer −1. Commencer par identifier l'exception levée en faisant un essai sans bloc ``try``."
+msgstr "Ask the user to enter an integer. If the input is invalid, handle the exception and return −1. Start by identifying the exception raised by trying without a ``try`` block."
+
+msgid "Modules et paquetages"
+msgstr "Modules and packages"
+
+msgid "Un **module** est un fichier ``.py`` qui définit un espace de noms et contient du code réutilisable. Un **paquetage** (*package*) est un dossier de modules et de sous-paquetages (par exemple ``numpy/``). Ils se réutilisent avec ``import`` :"
+msgstr "A **module** is a ``.py`` file that defines a namespace and contains reusable code. A **package** is a folder of modules and sub-packages (for example ``numpy/``). They are reused with ``import``:"
+
+msgid "Un module bien structuré contient une docstring de description, ses imports, ses fonctions et classes, puis une fonction de test exécutée seulement quand le module est lancé directement :"
+msgstr "A well-structured module contains a description docstring, its imports, its functions and classes, then a test function that runs only when the module is launched directly:"
+
+msgid "Lancé par ``python mymodule.py``, la condition est vraie et le test s'exécute. Importé par ``import mymodule``, la condition est fausse : seules les définitions sont chargées. ``sys.path`` donne la liste des dossiers où Python cherche les modules."
+msgstr "Launched with ``python mymodule.py``, the condition is true and the test runs. Imported with ``import mymodule``, the condition is false: only the definitions are loaded. ``sys.path`` gives the list of folders where Python looks for modules."
+
+msgid "Exercice 1.2"
+msgstr "Exercise 1.2"
+
+msgid "Importer le paquetage standard de gestion des dates et afficher l'heure courante. Saisir ensuite le module ci-dessus, l'exécuter dans une console système, puis l'importer dans une console Python. Que constatez-vous ?"
+msgstr "Import the standard date-handling package and display the current time. Then type in the module above, run it in a system console, then import it in a Python console. What do you observe?"
+
+msgid "Tests unitaires avec pytest"
+msgstr "Unit testing with pytest"
+
+msgid "Les outils *xUnit* (JUnit, ``unittest``…) automatisent les tests unitaires, garantissent la non-régression et améliorent la qualité du logiciel. **pytest** (paquetage tiers, licence MIT) s'installe avec ``python -m pip install pytest`` et se lance simplement par ``pytest`` (``-q`` pour un rapport concis, ``-v`` pour un rapport détaillé, ``-rA`` pour un résumé complet)."
+msgstr "*xUnit* tools (JUnit, ``unittest``…) automate unit tests, guarantee non-regression and improve software quality. **pytest** (third-party package, MIT licence) is installed with ``python -m pip install pytest`` and run simply with ``pytest`` (``-q`` for a concise report, ``-v`` for a detailed report, ``-rA`` for a full summary)."
+
+msgid "Les tests sont trouvés automatiquement :"
+msgstr "Tests are discovered automatically:"
+
+msgid "dans les fichiers ``test_*.py`` ou ``*_test.py`` ;"
+msgstr "in files ``test_*.py`` or ``*_test.py``;"
+
+msgid "ce sont les fonctions préfixées par ``test``, et les méthodes préfixées par ``test`` des classes préfixées par ``Test`` (sans ``__init__``)."
+msgstr "they are the functions prefixed with ``test``, and the methods prefixed with ``test`` of classes prefixed with ``Test`` (without ``__init__``)."
+
+msgid "Un test utilise simplement l'instruction ``assert`` :"
+msgstr "A test simply uses the ``assert`` statement:"
+
+msgid "Exercice 1.3"
+msgstr "Exercise 1.3"
+
+msgid "À partir d'un fichier ``animaux.py`` contenant des classes ``Animal`` et ``Chien`` incomplètes et des tests prédéfinis, modifier progressivement les classes jusqu'à ce que ``pytest -v animaux.py`` passe tous les tests."
+msgstr "Starting from a file ``animaux.py`` containing incomplete ``Animal`` and ``Chien`` classes and predefined tests, gradually modify the classes until ``pytest -v animaux.py`` passes all the tests."
+
+msgid "Classes et objets"
+msgstr "Classes and objects"
+
+msgid "Objet et classe"
+msgstr "Object and class"
+
+msgid "Un **objet** est un conteneur qui regroupe des **attributs** (données membres, qui décrivent son état) et des **méthodes** (fonctions membres, qui manipulent cet état). Il est créé (**instancié**) à partir d'un modèle, la **classe**, puis manipulé via son **interface publique**."
+msgstr "An **object** is a container that groups **attributes** (data members, which describe its state) and **methods** (member functions, which manipulate this state). It is created (**instantiated**) from a template, the **class**, then manipulated through its **public interface**."
+
+msgid "La programmation orientée objet (POO) structure un programme comme un ensemble d'objets qui interagissent. Développer, c'est alors définir les classes, instancier les objets et programmer leurs interactions."
+msgstr "Object-oriented programming (OOP) structures a program as a set of interacting objects. Developing then means defining the classes, instantiating the objects and programming their interactions."
+
+msgid "Prenons l'exemple d'une simulation de robots autonomes sur un plateau, avec deux équipes : une classe ``Robot`` (équipe, position, direction, méthode ``deplacer``), une classe ``Plateau`` (largeur, hauteur) et une classe ``Jeu`` (un plateau, une liste de robots, une méthode ``next``)."
+msgstr "Take the example of a simulation of autonomous robots on a board, with two teams: a ``Robot`` class (team, position, direction, ``deplacer`` method), a ``Plateau`` class (width, height) and a ``Jeu`` class (a board, a list of robots, a ``next`` method)."
+
+msgid "Une méthode est définie dans le bloc de la classe et reçoit toujours l'objet appelant comme premier argument, nommé ``self`` par convention. À l'appel, cet argument est implicite : ``robot.deplacer(...)``. Le constructeur ``__init__`` initialise les attributs."
+msgstr "A method is defined in the class block and always receives the calling object as its first argument, named ``self`` by convention. When calling, this argument is implicit: ``robot.deplacer(...)``. The constructor ``__init__`` initialises the attributes."
+
+msgid "Méthodes spéciales"
+msgstr "Special methods"
+
+msgid "Les méthodes encadrées de doubles soulignés donnent aux objets le comportement des types natifs :"
+msgstr "Methods surrounded by double underscores give objects the behaviour of built-in types:"
+
+msgid "``__repr__`` : description complète de l'objet pour le développeur (à toujours définir) ; ``__str__`` : description lisible, appelée par ``print()``. ``__repr__`` remplace ``__str__`` si celle-ci n'est pas définie, et l'affichage d'un conteneur utilise ``__repr__``."
+msgstr "``__repr__``: complete description of the object for the developer (always define it); ``__str__``: readable description, called by ``print()``. ``__repr__`` replaces ``__str__`` if the latter is not defined, and displaying a container uses ``__repr__``."
+
+msgid "``__eq__``, ``__lt__``, ``__le__``, ``__gt__``, ``__ge__``, ``__ne__`` : comparaisons ;"
+msgstr "``__eq__``, ``__lt__``, ``__le__``, ``__gt__``, ``__ge__``, ``__ne__``: comparisons;"
+
+msgid "``__add__``, ``__sub__``, ``__mul__`` : opérateurs arithmétiques."
+msgstr "``__add__``, ``__sub__``, ``__mul__``: arithmetic operators."
+
+msgid "L'affectation ``p2 = p1`` ne copie pas l'objet : elle crée une seconde **référence** vers le même objet. Utiliser le module ``copy`` pour copier."
+msgstr "The assignment ``p2 = p1`` does not copy the object: it creates a second **reference** to the same object. Use the ``copy`` module to copy."
+
+msgid "Exercice 1.4 · Classe ``Complexe``"
+msgstr "Exercise 1.4 · ``Complexe`` class"
+
+msgid "Écrire une classe représentant un nombre complexe, capable de renvoyer ses parties réelle et imaginaire, son module et son argument, de s'inverser et de s'ajouter un autre complexe ; définir ``__repr__``. Écrire une fonction de test dès le début et tester chaque fonctionnalité au fur et à mesure. Pour aller plus loin, définir les opérateurs ``+`` et ``*``."
+msgstr "Write a class representing a complex number, able to return its real and imaginary parts, its modulus and its argument, to invert itself and to add another complex number to itself; define ``__repr__``. Write a test function from the start and test each feature as you go. Going further, define the ``+`` and ``*`` operators."
+
+msgid "Les quatre notions de la POO"
+msgstr "The four OOP concepts"
+
+msgid "Notions clés"
+msgstr "Key concepts"
+
+msgid "**Classes et instances** (les objets)."
+msgstr "**Classes and instances** (the objects)."
+
+msgid "**Encapsulation** : les attributs ne doivent être lus ou modifiés que par la classe elle-même. En Python, un nom préfixé par ``__`` est privé ; ``property()`` implémente des accesseurs (*get*/*set*)."
+msgstr "**Encapsulation**: attributes should only be read or modified by the class itself. In Python, a name prefixed with ``__`` is private; ``property()`` implements accessors (*get*/*set*)."
+
+msgid "**Héritage** : une classe peut étendre une autre classe ; le constructeur parent s'appelle avec ``super().__init__(...)``."
+msgstr "**Inheritance**: a class can extend another class; the parent constructor is called with ``super().__init__(...)``."
+
+msgid "**Polymorphisme** : un même code s'exécute sur des objets différents qui partagent une interface. En Python, il est implicite."
+msgstr "**Polymorphism**: the same code runs on different objects that share an interface. In Python, it is implicit."
+
+msgid "Pour comparer les stratégies d'Alice et de Bob, il suffit que ``Jeu`` instancie des ``RobotAlice`` et des ``RobotBob`` : le reste du programme ne change pas."
+msgstr "To compare Alice's and Bob's strategies, it is enough for ``Jeu`` to instantiate ``RobotAlice`` and ``RobotBob`` objects: the rest of the program does not change."
+
+msgid "Exercice 1.5 · Figures géométriques"
+msgstr "Exercise 1.5 · Geometric shapes"
+
+msgid "Écrire une classe ``FigureGeometrique`` définissant l'interface ``perimetre()`` et ``surface()``, puis des classes ``Rectangle`` et ``Cercle`` qui en héritent, et une classe ``Carre`` qui hérite de ``Rectangle``. Stocker plusieurs figures dans une liste et afficher le nom, le périmètre et la surface de chacune dans une boucle, **sans tester leur type**."
+msgstr "Write a ``FigureGeometrique`` class defining the interface ``perimetre()`` and ``surface()``, then ``Rectangle`` and ``Cercle`` classes that inherit from it, and a ``Carre`` class that inherits from ``Rectangle``. Store several shapes in a list and display the name, perimeter and area of each in a loop, **without testing their type**."
+
+msgid "Architecture modèle-vue-contrôleur"
+msgstr "Model-view-controller architecture"
+
+msgid "L'architecture **MVC** sépare une application en trois rôles :"
+msgstr "The **MVC** architecture splits an application into three roles:"
+
+msgid "le **modèle** : le cœur algorithmique et les données ;"
+msgstr "the **model**: the algorithmic core and the data;"
+
+msgid "la **vue** : l'interface graphique ou console ;"
+msgstr "the **view**: the graphical or console interface;"
+
+msgid "le **contrôleur** : l'intermédiaire, qui reçoit les actions de l'utilisateur, agit sur le modèle et demande aux vues de se mettre à jour."
+msgstr "the **controller**: the intermediary, which receives user actions, acts on the model and asks the views to update."
+
+msgid "Un contrôleur de base tient la liste de ses vues abonnées et les avertit :"
+msgstr "A basic controller keeps the list of its subscribed views and notifies them:"
+
+msgid "À retenir"
+msgstr "Key points"
+
+msgid "La POO structure un programme comme un ensemble d'objets ; classes, encapsulation, héritage et polymorphisme en sont les notions clés."
+msgstr "OOP structures a program as a set of objects; classes, encapsulation, inheritance and polymorphism are its key concepts."
+
+msgid "Les méthodes spéciales donnent aux objets le comportement des types natifs."
+msgstr "Special methods give objects the behaviour of built-in types."
+
+msgid "Les tests unitaires automatisent la vérification et la non-régression."
+msgstr "Unit tests automate checking and non-regression."
+
+msgid "La POO facilite la réutilisation d'une chaîne de traitement de données."
+msgstr "OOP makes it easier to reuse a data processing pipeline."
