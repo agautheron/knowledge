@@ -10,15 +10,21 @@ Knowledge Hub
 
 .. toctree::
    :hidden:
-   :caption: Université Claude Bernard Lyon 1 · Master Ingénierie de la santé
+   :caption: Université Claude Bernard Lyon 1 · Master MISS et Polytech Lyon
 
    biomedical_optics/index
+   capteurs_instrumentation/index
 
 .. toctree::
    :hidden:
-   :caption: Polytech Lyon
+   :caption: CPE Lyon
 
-   capteurs_instrumentation/index
+   signaux_aleatoires/index
+   synthese_filtres/index
+   opto_electronique/index
+   python_avance/index
+   detection_contours/index
+   reconstruction_3d/index
 
 .. toctree::
    :hidden:
@@ -32,17 +38,6 @@ Knowledge Hub
    :caption: Institut d'Optique Graduate School
 
    light_scattering/index
-
-.. toctree::
-   :hidden:
-   :caption: CPE Lyon
-
-   signaux_aleatoires/index
-   synthese_filtres/index
-   opto_electronique/index
-   python_avance/index
-   detection_contours/index
-   reconstruction_3d/index
 
 .. toctree::
    :hidden:
@@ -67,7 +62,7 @@ Knowledge Hub
 
    .. raw:: html
 
-      <h2 class="course-group__title">Université Claude Bernard Lyon 1 · Master Ingénierie de la santé</h2>
+      <h2 class="course-group__title">Université Claude Bernard Lyon 1 · Master MISS et Polytech Lyon</h2>
 
       <div class="course-grid">
 
@@ -91,12 +86,6 @@ Knowledge Hub
           </div>
         </a>
 
-      </div>
-
-      <h2 class="course-group__title">Polytech Lyon</h2>
-
-      <div class="course-grid">
-
         <a class="course-card" href="capteurs_instrumentation/index.html">
           <div class="course-card__header course-card__header--ci">
             <span class="course-card__badge">Instrumentation</span>
@@ -112,76 +101,6 @@ Knowledge Hub
               <li>Ponts de Wheatstone et de Sauty</li>
               <li>Température, pression, pesage, accélération</li>
               <li>Incertitudes, linéarisation, auto-échauffement</li>
-            </ul>
-            <span class="course-card__cta">Accéder au cours →</span>
-          </div>
-        </a>
-
-      </div>
-
-      <h2 class="course-group__title">ISTR Lyon</h2>
-
-      <div class="course-grid">
-
-        <a class="course-card" href="electronique_numerique/index.html">
-          <div class="course-card__header course-card__header--en">
-            <span class="course-card__badge">Électronique</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Électronique numérique</h2>
-            <p class="course-card__desc">
-              ISTR Lyon, diplôme d'État d'audioprothésiste. Travaux pratiques
-              d'électronique numérique sur platine de câblage. Disponible en
-              français et en anglais.
-            </p>
-            <ul class="course-card__topics">
-              <li>Instruments, portes logiques SN7400</li>
-              <li>Bascules RS, D maître-esclave</li>
-              <li>Compteur, afficheur 7 segments, CNA R-2R</li>
-            </ul>
-            <span class="course-card__cta">Accéder au cours →</span>
-          </div>
-        </a>
-
-        <a class="course-card" href="traitement_signal/index.html">
-          <div class="course-card__header course-card__header--ts">
-            <span class="course-card__badge">Signal</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Traitement du signal</h2>
-            <p class="course-card__desc">
-              ISTR Lyon, diplôme d'État d'audioprothésiste. Travaux pratiques
-              sous Octave et sujets d'examen. Disponible en français et en anglais.
-            </p>
-            <ul class="course-card__topics">
-              <li>Prise en main d'Octave, signaux audio</li>
-              <li>Convolution, filtrage</li>
-              <li>Échantillonnage, FFT, spectrogramme</li>
-            </ul>
-            <span class="course-card__cta">Accéder au cours →</span>
-          </div>
-        </a>
-
-      </div>
-
-      <h2 class="course-group__title">Institut d'Optique Graduate School</h2>
-
-      <div class="course-grid">
-
-        <a class="course-card" href="light_scattering/index.html">
-          <div class="course-card__header course-card__header--ls">
-            <span class="course-card__badge">Optique</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Light Scattering for Material Appearance</h2>
-            <p class="course-card__desc">
-              Institut d'Optique Graduate School, Saint-Étienne. Transfert
-              radiatif et apparence des matériaux. Rédigé en anglais, disponible en français.
-            </p>
-            <ul class="course-card__topics">
-              <li>ETR en géométrie plan-parallèle, fonctions de phase</li>
-              <li>Ordonnées discrètes, réflexions internes</li>
-              <li>Simulations Monte Carlo (MCX)</li>
             </ul>
             <span class="course-card__cta">Accéder au cours →</span>
           </div>
@@ -303,6 +222,76 @@ Knowledge Hub
 
       </div>
 
+      <h2 class="course-group__title">ISTR Lyon</h2>
+
+      <div class="course-grid">
+
+        <a class="course-card" href="electronique_numerique/index.html">
+          <div class="course-card__header course-card__header--en">
+            <span class="course-card__badge">Électronique</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Électronique numérique</h2>
+            <p class="course-card__desc">
+              ISTR Lyon, diplôme d'État d'audioprothésiste. Travaux pratiques
+              d'électronique numérique sur platine de câblage. Disponible en
+              français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Instruments, portes logiques SN7400</li>
+              <li>Bascules RS, D maître-esclave</li>
+              <li>Compteur, afficheur 7 segments, CNA R-2R</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="traitement_signal/index.html">
+          <div class="course-card__header course-card__header--ts">
+            <span class="course-card__badge">Signal</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Traitement du signal</h2>
+            <p class="course-card__desc">
+              ISTR Lyon, diplôme d'État d'audioprothésiste. Travaux pratiques
+              sous Octave et sujets d'examen. Disponible en français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Prise en main d'Octave, signaux audio</li>
+              <li>Convolution, filtrage</li>
+              <li>Échantillonnage, FFT, spectrogramme</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <h2 class="course-group__title">Institut d'Optique Graduate School</h2>
+
+      <div class="course-grid">
+
+        <a class="course-card" href="light_scattering/index.html">
+          <div class="course-card__header course-card__header--ls">
+            <span class="course-card__badge">Optique</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Light Scattering for Material Appearance</h2>
+            <p class="course-card__desc">
+              Institut d'Optique Graduate School, Saint-Étienne. Transfert
+              radiatif et apparence des matériaux. Rédigé en anglais, disponible en français.
+            </p>
+            <ul class="course-card__topics">
+              <li>ETR en géométrie plan-parallèle, fonctions de phase</li>
+              <li>Ordonnées discrètes, réflexions internes</li>
+              <li>Simulations Monte Carlo (MCX)</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+      </div>
+
       <h2 class="course-group__title">Notes de cours</h2>
 
       <div class="course-grid">
@@ -380,7 +369,7 @@ Knowledge Hub
 
    .. raw:: html
 
-      <h2 class="course-group__title">Université Claude Bernard Lyon 1 · Master in Health Engineering</h2>
+      <h2 class="course-group__title">Université Claude Bernard Lyon 1 · MISS Master and Polytech Lyon</h2>
 
       <div class="course-grid">
 
@@ -404,12 +393,6 @@ Knowledge Hub
           </div>
         </a>
 
-      </div>
-
-      <h2 class="course-group__title">Polytech Lyon</h2>
-
-      <div class="course-grid">
-
         <a class="course-card" href="capteurs_instrumentation/index.html">
           <div class="course-card__header course-card__header--ci">
             <span class="course-card__badge">Instrumentation</span>
@@ -427,76 +410,6 @@ Knowledge Hub
               <li>Uncertainty, linearisation, self-heating</li>
             </ul>
             <span class="course-card__cta">Go to the course →</span>
-          </div>
-        </a>
-
-      </div>
-
-      <h2 class="course-group__title">ISTR Lyon</h2>
-
-      <div class="course-grid">
-
-        <a class="course-card" href="electronique_numerique/index.html">
-          <div class="course-card__header course-card__header--en">
-            <span class="course-card__badge">Electronics</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Digital Electronics</h2>
-            <p class="course-card__desc">
-              ISTR Lyon, French state diploma in audiology (hearing-aid
-              specialists). Breadboard lab sessions in digital electronics.
-              Available in French and English.
-            </p>
-            <ul class="course-card__topics">
-              <li>Instruments, SN7400 logic gates</li>
-              <li>RS and master-slave D flip-flops</li>
-              <li>Counter, 7-segment display, R-2R DAC</li>
-            </ul>
-            <span class="course-card__cta">Go to the course →</span>
-          </div>
-        </a>
-
-        <a class="course-card" href="traitement_signal/index.html">
-          <div class="course-card__header course-card__header--ts">
-            <span class="course-card__badge">Signal</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Signal Processing</h2>
-            <p class="course-card__desc">
-              ISTR Lyon, French state diploma of hearing aid specialist. Lab
-              sessions with Octave and exam papers. Available in French and English.
-            </p>
-            <ul class="course-card__topics">
-              <li>Getting started with Octave, audio signals</li>
-              <li>Convolution, filtering</li>
-              <li>Sampling, FFT, spectrogram</li>
-            </ul>
-            <span class="course-card__cta">Open the course →</span>
-          </div>
-        </a>
-
-      </div>
-
-      <h2 class="course-group__title">Institut d'Optique Graduate School</h2>
-
-      <div class="course-grid">
-
-        <a class="course-card" href="light_scattering/index.html">
-          <div class="course-card__header course-card__header--ls">
-            <span class="course-card__badge">Optics</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Light Scattering for Material Appearance</h2>
-            <p class="course-card__desc">
-              Institut d'Optique Graduate School, Saint-Étienne. Radiative
-              transfer and material appearance. Written in English, available in French.
-            </p>
-            <ul class="course-card__topics">
-              <li>RTE in plane-parallel geometry, phase functions</li>
-              <li>Discrete ordinates, internal reflections</li>
-              <li>Monte Carlo simulations (MCX)</li>
-            </ul>
-            <span class="course-card__cta">Open the course →</span>
           </div>
         </a>
 
@@ -609,6 +522,76 @@ Knowledge Hub
               <li>Harris, SIFT, matching</li>
               <li>RANSAC</li>
               <li>E and F matrices, rectification</li>
+            </ul>
+            <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <h2 class="course-group__title">ISTR Lyon</h2>
+
+      <div class="course-grid">
+
+        <a class="course-card" href="electronique_numerique/index.html">
+          <div class="course-card__header course-card__header--en">
+            <span class="course-card__badge">Electronics</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Digital Electronics</h2>
+            <p class="course-card__desc">
+              ISTR Lyon, French state diploma in audiology (hearing-aid
+              specialists). Breadboard lab sessions in digital electronics.
+              Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Instruments, SN7400 logic gates</li>
+              <li>RS and master-slave D flip-flops</li>
+              <li>Counter, 7-segment display, R-2R DAC</li>
+            </ul>
+            <span class="course-card__cta">Go to the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="traitement_signal/index.html">
+          <div class="course-card__header course-card__header--ts">
+            <span class="course-card__badge">Signal</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Signal Processing</h2>
+            <p class="course-card__desc">
+              ISTR Lyon, French state diploma of hearing aid specialist. Lab
+              sessions with Octave and exam papers. Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Getting started with Octave, audio signals</li>
+              <li>Convolution, filtering</li>
+              <li>Sampling, FFT, spectrogram</li>
+            </ul>
+            <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <h2 class="course-group__title">Institut d'Optique Graduate School</h2>
+
+      <div class="course-grid">
+
+        <a class="course-card" href="light_scattering/index.html">
+          <div class="course-card__header course-card__header--ls">
+            <span class="course-card__badge">Optics</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Light Scattering for Material Appearance</h2>
+            <p class="course-card__desc">
+              Institut d'Optique Graduate School, Saint-Étienne. Radiative
+              transfer and material appearance. Written in English, available in French.
+            </p>
+            <ul class="course-card__topics">
+              <li>RTE in plane-parallel geometry, phase functions</li>
+              <li>Discrete ordinates, internal reflections</li>
+              <li>Monte Carlo simulations (MCX)</li>
             </ul>
             <span class="course-card__cta">Open the course →</span>
           </div>
