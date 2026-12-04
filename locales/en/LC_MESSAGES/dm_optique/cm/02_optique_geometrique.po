@@ -1,0 +1,258 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Énoncer les principes de l'optique géométrique et ses limites."
+msgstr "State the principles of geometrical optics and its limits."
+
+msgid "Appliquer les lois de Descartes, déterminer un angle limite et prévoir une réflexion totale (fibres optiques)."
+msgstr "Apply the Snell-Descartes laws, determine a critical angle and predict total internal reflection (optical fibres)."
+
+msgid "Calculer la déviation par un prisme et expliquer la dispersion."
+msgstr "Compute the deviation by a prism and explain dispersion."
+
+msgid "Construire l'image d'un objet par une lentille mince et utiliser les relations de conjugaison et de grandissement."
+msgstr "Construct the image of an object formed by a thin lens and use the conjugation and magnification relations."
+
+msgid "Calculer les grandeurs caractéristiques de l'œil, de la loupe et du microscope."
+msgstr "Compute the characteristic quantities of the eye, the magnifier and the microscope."
+
+msgid "Préambule"
+msgstr "Preamble"
+
+msgid "L'optique géométrique est une **approximation** valable lorsque les obstacles sont grands devant la longueur d'onde (:math:`a \\gg \\lambda`). Elle repose sur la notion de **rayon lumineux**, qui n'a pas d'existence physique : seules les surfaces d'onde en ont une."
+msgstr "Geometrical optics is an **approximation** valid when obstacles are large compared with the wavelength (:math:`a \\gg \\lambda`). It relies on the notion of **light ray**, which has no physical existence: only wavefronts do."
+
+msgid "**Principe de Huygens** : tout point d'un front d'onde sert de source à des ondelettes sphériques secondaires ; le front d'onde à l'instant :math:`t + \\mathrm{d}t` est l'enveloppe de ces ondelettes, qui ont avancé de :math:`v\\,\\mathrm{d}t`. Les rayons sont perpendiculaires aux fronts d'onde."
+msgstr "**Huygens' principle**: every point of a wavefront acts as a source of secondary spherical wavelets; the wavefront at time :math:`t + \\mathrm{d}t` is the envelope of these wavelets, which have travelled :math:`v\\,\\mathrm{d}t`. Rays are perpendicular to the wavefronts."
+
+msgid "Un objet éclairé peut arrêter la lumière (objet opaque), la diffuser (brouillard), l'absorber (filtre) ou en émettre (luminescence). Une source à l'infini donne des rayons parallèles ; une source à distance finie, non collimatée, des rayons divergents."
+msgstr "An illuminated object can stop light (opaque object), scatter it (fog), absorb it (filter) or emit light (luminescence). A source at infinity gives parallel rays; an uncollimated source at a finite distance gives diverging rays."
+
+msgid "Les trois principes"
+msgstr "The three principles"
+
+msgid "**Propagation rectiligne** dans un milieu homogène (indice :math:`n` constant)."
+msgstr "**Rectilinear propagation** in a homogeneous medium (constant index :math:`n`)."
+
+msgid "**Indépendance des rayons** : des rayons qui se croisent ne se perturbent pas."
+msgstr "**Independence of rays**: rays that cross do not disturb each other."
+
+msgid "**Retour inverse** : le trajet de B vers A est le même que de A vers B."
+msgstr "**Reversibility**: the path from B to A is the same as from A to B."
+
+msgid "Lois de Descartes"
+msgstr "Snell-Descartes laws"
+
+msgid "À l'interface entre deux milieux homogènes d'indices :math:`n_1` et :math:`n_2` (:math:`n = c/v \\ge 1`, fonction de :math:`\\lambda`), un rayon incident donne un rayon réfléchi et un rayon réfracté. Les angles sont mesurés **par rapport à la normale** à l'interface."
+msgstr "At the interface between two homogeneous media of indices :math:`n_1` and :math:`n_2` (:math:`n = c/v \\ge 1`, a function of :math:`\\lambda`), an incident ray gives a reflected ray and a refracted ray. Angles are measured **from the normal** to the interface."
+
+msgid "Le rayon réfléchi et le rayon réfracté sont dans le **plan d'incidence** (plan contenant le rayon incident et la normale)."
+msgstr "The reflected and refracted rays lie in the **plane of incidence** (the plane containing the incident ray and the normal)."
+
+msgid "**Réflexion** : l'angle de réflexion est égal à l'angle d'incidence, :math:`i' = i_1` (au signe près). Une surface polie donne une réflexion **spéculaire**, une surface rugueuse une réflexion **diffuse**."
+msgstr "**Reflection**: the angle of reflection equals the angle of incidence, :math:`i' = i_1` (up to the sign). A polished surface gives **specular** reflection, a rough surface **diffuse** reflection."
+
+msgid "**Réfraction** :"
+msgstr "**Refraction**:"
+
+msgid "n_1 \\sin i_1 = n_2 \\sin i_2."
+msgstr ""
+
+msgid "Aux petits angles (en radians), :math:`n_1 i_1 \\approx n_2 i_2`."
+msgstr "At small angles (in radians), :math:`n_1 i_1 \\approx n_2 i_2`."
+
+msgid "La loi de la réfraction découle du **principe de Fermat** : la lumière suit un trajet dont la durée de parcours est extrémale. C'est le problème du maître-nageur qui court sur la plage puis nage pour rejoindre un ballon : le trajet le plus rapide n'est pas la ligne droite."
+msgstr "The law of refraction follows from **Fermat's principle**: light follows a path whose travel time is extremal. This is the lifeguard problem: running along the beach then swimming to reach a ball, the fastest path is not the straight line."
+
+msgid "Les différents cas de réfraction"
+msgstr "The different cases of refraction"
+
+msgid ":math:`n_1 = n_2` : pas de déviation. C'est le principe des **objectifs à immersion** en microscopie (l'huile a le même indice que la lamelle)."
+msgstr ":math:`n_1 = n_2`: no deviation. This is the principle of **immersion objectives** in microscopy (the oil has the same index as the coverslip)."
+
+msgid ":math:`n_2 > n_1` (milieu plus réfringent) : le rayon se rapproche de la normale, il y a **toujours** un rayon réfracté. En incidence rasante (:math:`i_1 = 90^\\circ`), :math:`i_2` atteint l'angle limite de réfraction :math:`\\arcsin(n_1/n_2)`."
+msgstr ":math:`n_2 > n_1` (denser medium): the ray bends towards the normal and there is **always** a refracted ray. At grazing incidence (:math:`i_1 = 90^\\circ`), :math:`i_2` reaches the limiting refraction angle :math:`\\arcsin(n_1/n_2)`."
+
+msgid ":math:`n_2 < n_1` (milieu moins réfringent) : le rayon s'écarte de la normale. Au-delà de l'**angle limite**"
+msgstr ":math:`n_2 < n_1` (less dense medium): the ray bends away from the normal. Beyond the **critical angle**"
+
+msgid "\\sin i_\\ell = \\frac{n_2}{n_1},"
+msgstr ""
+
+msgid "il n'y a plus de rayon réfracté : c'est la **réflexion totale**. Pour l'eau dans l'air, :math:`i_\\ell = 48{,}8^\\circ`."
+msgstr "there is no refracted ray any more: this is **total internal reflection**. For water into air, :math:`i_\\ell = 48.8^\\circ`."
+
+msgid "Angle de réfraction en fonction de l'angle d'incidence. Vers un milieu plus réfringent (bleu), il existe toujours un rayon réfracté ; vers un milieu moins réfringent (orange), la réflexion est totale au-delà de l'angle limite."
+msgstr "Refraction angle as a function of the angle of incidence. Towards a denser medium (blue), there is always a refracted ray; towards a less dense medium (orange), reflection is total beyond the critical angle."
+
+msgid "Fibres optiques"
+msgstr "Optical fibres"
+
+msgid "Une fibre est formée d'un **cœur** d'indice :math:`n_1` entouré d'une **gaine** d'indice :math:`n_2 < n_1`. La lumière est guidée par réflexions totales successives. Il existe un angle maximal d'injection, qui définit le **cône d'acceptance** et l'**ouverture numérique** :"
+msgstr "A fibre consists of a **core** of index :math:`n_1` surrounded by a **cladding** of index :math:`n_2 < n_1`. Light is guided by successive total internal reflections. There is a maximum launch angle, which defines the **acceptance cone** and the **numerical aperture**:"
+
+msgid "\\mathrm{ON} = \\sin \\theta_{\\max} = \\sqrt{n_1^2 - n_2^2}."
+msgstr ""
+
+msgid "On distingue les fibres **multimodes** (cœur de 20 à 500 µm) et **monomodes** (cœur < 10 µm). Application : la fibroscopie (endoscopie)."
+msgstr "**Multimode** fibres (core of 20 to 500 µm) and **single-mode** fibres (core < 10 µm) are distinguished. Application: fibroscopy (endoscopy)."
+
+msgid "Dispersion et prisme"
+msgstr "Dispersion and prism"
+
+msgid "L'indice dépend de la longueur d'onde : c'est la **dispersion** chromatique. En général, :math:`n` diminue quand :math:`\\lambda` augmente : le bleu est plus dévié que le rouge."
+msgstr "The index depends on the wavelength: this is chromatic **dispersion**. In general :math:`n` decreases as :math:`\\lambda` increases: blue is deviated more than red."
+
+msgid "Un **prisme** est un milieu transparent limité par deux dioptres plans formant un angle :math:`A`. Placé dans l'air, il dévie les rayons vers sa base et étale les couleurs. Avec :math:`i, r` à l'entrée et :math:`i', r'` à la sortie :"
+msgstr "A **prism** is a transparent medium bounded by two plane interfaces forming an angle :math:`A`. In air, it deviates rays towards its base and spreads the colours. With :math:`i, r` at the entrance and :math:`i', r'` at the exit:"
+
+msgid ""
+"\\sin i = n \\sin r, \\qquad \\sin i' = n \\sin r', \\qquad\n"
+"r + r' = A, \\qquad D = i + i' - A."
+msgstr ""
+
+msgid "**L'arc-en-ciel** : la lumière solaire est réfractée, réfléchie puis de nouveau réfractée dans les gouttes de pluie. La déviation dépend de la couleur : l'observateur voit le rouge sous environ 42° et le bleu sous 40,5° par rapport à la direction opposée au Soleil, d'où le rouge à l'extérieur de l'arc. L'arc secondaire, inversé, provient d'une double réflexion dans les gouttes."
+msgstr "**The rainbow**: sunlight is refracted, reflected, then refracted again in raindrops. The deviation depends on the colour: the observer sees red at about 42° and blue at 40.5° from the direction opposite the Sun, hence red on the outside of the bow. The secondary bow, with reversed colours, comes from a double reflection inside the drops."
+
+msgid "Systèmes optiques et lentilles minces"
+msgstr "Optical systems and thin lenses"
+
+msgid "Un **système optique** est un ensemble de milieux transparents séparés par des dioptres (système dioptrique), des miroirs (catoptrique) ou les deux (catadioptrique). Il est **centré** s'il admet un axe de symétrie, l'**axe optique**."
+msgstr "An **optical system** is a set of transparent media separated by refracting surfaces (dioptric system), mirrors (catoptric) or both (catadioptric). It is **centred** if it has an axis of symmetry, the **optical axis**."
+
+msgid "Un **objet réel** se trouve avant la face d'entrée (faisceau incident divergent) ; un objet virtuel, après (faisceau incident convergent)."
+msgstr "A **real object** lies before the entrance face (diverging incident beam); a virtual object lies after it (converging incident beam)."
+
+msgid "Une **image réelle** se forme après la face de sortie (faisceau émergent convergent) et peut être observée sur un écran ; une image virtuelle ne le peut pas."
+msgstr "A **real image** forms after the exit face (converging emerging beam) and can be observed on a screen; a virtual image cannot."
+
+msgid "Une **lentille mince** est un milieu d'indice :math:`n > 1` limité par deux dioptres sphériques, d'épaisseur faible devant leurs rayons de courbure. Les lentilles à bords minces sont **convergentes**, à bords épais **divergentes**. Points remarquables :"
+msgstr "A **thin lens** is a medium of index :math:`n > 1` bounded by two spherical surfaces, whose thickness is small compared with their radii of curvature. Lenses with thin edges are **converging**, lenses with thick edges **diverging**. Key points:"
+
+msgid "le **centre optique** O : un rayon qui y passe n'est pas dévié ;"
+msgstr "the **optical centre** O: a ray passing through it is not deviated;"
+
+msgid "le **foyer image** F' : un rayon parallèle à l'axe ressort en passant par F' ;"
+msgstr "the **image focal point** F': a ray parallel to the axis emerges through F';"
+
+msgid "le **foyer objet** F : un rayon qui y passe ressort parallèle à l'axe."
+msgstr "the **object focal point** F: a ray passing through it emerges parallel to the axis."
+
+msgid "F et F' sont symétriques par rapport à O. La **distance focale image** est :math:`f' = \\overline{OF'}` (:math:`f' > 0` pour une lentille convergente, :math:`< 0` pour une divergente) et la **vergence** :math:`V = 1/f'` s'exprime en dioptries (m\\ :sup:`−1`)."
+msgstr "F and F' are symmetric about O. The **image focal length** is :math:`f' = \\overline{OF'}` (:math:`f' > 0` for a converging lens, :math:`< 0` for a diverging one) and the **optical power** :math:`V = 1/f'` is expressed in dioptres (m\\ :sup:`−1`)."
+
+msgid "Construction d'une image"
+msgstr "Constructing an image"
+
+msgid "Dans les **conditions de Gauss** (rayons proches de l'axe et peu inclinés), un point objet donne un point image. Pour construire l'image B' de B, on trace deux des trois rayons particuliers (par O, parallèle à l'axe, par F) ; A' est sur l'axe à l'aplomb de B'."
+msgstr "Under **Gauss conditions** (paraxial rays, close to the axis and slightly inclined), an object point gives an image point. To construct the image B' of B, draw two of the three special rays (through O, parallel to the axis, through F); A' lies on the axis directly below B'."
+
+msgid "Image d'un objet réel AB situé avant le foyer objet d'une lentille convergente : l'image A'B' est réelle et renversée."
+msgstr "Image of a real object AB located before the object focal point of a converging lens: the image A'B' is real and inverted."
+
+msgid "Si l'objet est entre F et O, les rayons émergents divergent : l'image est **virtuelle** et droite (principe de la loupe)."
+msgstr "If the object lies between F and O, the emerging rays diverge: the image is **virtual** and upright (principle of the magnifier)."
+
+msgid "Relations de conjugaison (valeurs algébriques) :"
+msgstr "Conjugation relations (signed values):"
+
+msgid ""
+"\\frac{1}{\\overline{OA'}} - \\frac{1}{\\overline{OA}} = \\frac{1}{f'}\n"
+"\\quad \\text{(Descartes)}, \\qquad\n"
+"\\overline{FA}\\cdot\\overline{F'A'} = -f'^2 \\quad \\text{(Newton)},"
+msgstr ""
+
+msgid "et grandissement :"
+msgstr "and magnification:"
+
+msgid ""
+"\\gamma = \\frac{\\overline{A'B'}}{\\overline{AB}}\n"
+"= \\frac{\\overline{OA'}}{\\overline{OA}}."
+msgstr ""
+
+msgid ":math:`\\gamma > 0` : image droite ; :math:`\\gamma < 0` : image renversée."
+msgstr ":math:`\\gamma > 0`: upright image; :math:`\\gamma < 0`: inverted image."
+
+msgid "Instruments d'optique"
+msgstr "Optical instruments"
+
+msgid "L'œil"
+msgstr "The eye"
+
+msgid "L'œil comporte une **cornée** (dioptre frontal), un **iris** qui règle l'ouverture (pupille), un **cristallin** (lentille à focale variable) et la **rétine** (écran relié au cerveau), le tout dans une cavité remplie d'un liquide d'indice voisin de celui de l'eau."
+msgstr "The eye comprises a **cornea** (front refracting surface), an **iris** that sets the aperture (pupil), a **crystalline lens** (variable focal length lens) and the **retina** (screen connected to the brain), all in a cavity filled with a liquid whose index is close to that of water."
+
+msgid "**Punctum proximum** P : point le plus proche vu net en accommodant (environ 25 cm pour un œil normal ; cette distance augmente avec l'âge)."
+msgstr "**Near point** P: the closest point seen sharply with accommodation (about 25 cm for a normal eye; this distance increases with age)."
+
+msgid "**Punctum remotum** R : point le plus éloigné vu net sans accommoder (à l'infini pour un œil normal)."
+msgstr "**Far point** R: the farthest point seen sharply without accommodation (at infinity for a normal eye)."
+
+msgid "**Pouvoir séparateur** : angle minimal sous lequel deux points sont vus séparés, environ :math:`3 \\times 10^{-4}` rad (1 minute d'arc)."
+msgstr "**Resolving power**: the minimum angle at which two points are seen as separate, about :math:`3 \\times 10^{-4}` rad (1 arcminute)."
+
+msgid "Grandeurs caractéristiques d'un instrument"
+msgstr "Characteristic quantities of an instrument"
+
+msgid "Pour un instrument qui donne d'un objet AB une image vue sous l'angle :math:`\\alpha'` :"
+msgstr "For an instrument that gives, of an object AB, an image seen under the angle :math:`\\alpha'`:"
+
+msgid "**puissance** :math:`P = \\alpha'/\\overline{AB}` (en dioptries) ;"
+msgstr "**power** :math:`P = \\alpha'/\\overline{AB}` (in dioptres);"
+
+msgid "**grossissement** :math:`G = \\alpha'/\\alpha`, où :math:`\\alpha` est l'angle sous lequel on voit l'objet à l'œil nu au punctum proximum (:math:`d_m = 25` cm) ;"
+msgstr "**angular magnification** :math:`G = \\alpha'/\\alpha`, where :math:`\\alpha` is the angle under which the object is seen with the naked eye at the near point (:math:`d_m = 25` cm);"
+
+msgid "**latitude de mise au point** : distance entre les positions extrêmes de l'objet dont l'image est vue nette (entre R et P)."
+msgstr "**focusing range** (depth of field): the distance between the extreme positions of the object whose image is seen sharply (between R and P)."
+
+msgid "La loupe"
+msgstr "The magnifier"
+
+msgid "Lentille convergente de courte focale (2 à 20 cm). L'objet est placé entre F et O ; l'œil observe l'image virtuelle, droite et agrandie. Pour une image à l'infini, :math:`\\alpha' = AB/f'` et le **grossissement commercial** vaut :math:`G_c = d_m/f' = 1/(4 f')` (:math:`f'` en mètres)."
+msgstr "A converging lens of short focal length (2 to 20 cm). The object is placed between F and O; the eye observes the virtual, upright, magnified image. For an image at infinity, :math:`\\alpha' = AB/f'` and the **commercial magnification** is :math:`G_c = d_m/f' = 1/(4 f')` (:math:`f'` in metres)."
+
+msgid "Le microscope"
+msgstr "The microscope"
+
+msgid "L'**objectif** (focale de quelques mm, lentille :math:`L_1`) donne d'un petit objet une image réelle, renversée et très agrandie :math:`A_1B_1` ; l'**oculaire** (focale de l'ordre de 2 cm, lentille :math:`L_2`) est une loupe qui en donne une image virtuelle. La distance :math:`\\Delta = \\overline{F'_1F_2}` est l'**intervalle optique**. Si :math:`A_1B_1` est au foyer objet de l'oculaire, l'image finale est à l'infini et l'œil observe sans accommoder."
+msgstr "The **objective** (focal length of a few mm, lens :math:`L_1`) forms a real, inverted and highly magnified image :math:`A_1B_1` of a small object; the **eyepiece** (focal length about 2 cm, lens :math:`L_2`) is a magnifier that gives a virtual image of it. The distance :math:`\\Delta = \\overline{F'_1F_2}` is the **optical tube length**. If :math:`A_1B_1` lies at the object focal point of the eyepiece, the final image is at infinity and the eye observes without accommodating."
+
+msgid "La puissance du microscope est :math:`P = |\\gamma_1| \\, P_2` (grandissement de l'objectif fois puissance de l'oculaire) et son grossissement commercial :math:`G = |\\gamma_1| \\, G_{c2}`."
+msgstr "The power of the microscope is :math:`P = |\\gamma_1| \\, P_2` (magnification of the objective times power of the eyepiece) and its commercial magnification is :math:`G = |\\gamma_1| \\, G_{c2}`."
+
+msgid "**Pouvoir séparateur** : pour un microscope de puissance moyenne, la résolution est limitée par l'œil (:math:`AB_{\\min} = 3 \\times 10^{-4}/P`) ; pour un microscope de forte puissance, elle est limitée par la **diffraction** (:doc:`05_diffraction`)."
+msgstr "**Resolving power**: for a microscope of moderate power, resolution is limited by the eye (:math:`AB_{\\min} = 3 \\times 10^{-4}/P`); for a high-power microscope, it is limited by **diffraction** (:doc:`05_diffraction`)."
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Problème 1 : prisme et réflexion totale"
+msgstr "Problem 1: prism and total internal reflection"
+
+msgid "Un prisme de verre d'indice :math:`n = 1{,}5`, placé dans l'air, est limité par deux dioptres plans AB et AC faisant entre eux un angle de 30°. Un rayon se propageant dans le verre atteint le dioptre AB au point I sous un angle d'incidence :math:`i = 60^\\circ`."
+msgstr "A glass prism of index :math:`n = 1.5`, in air, is bounded by two plane faces AB and AC making an angle of 30°. A ray travelling in the glass reaches face AB at point I with an angle of incidence :math:`i = 60^\\circ`."
+
+msgid "Calculer l'angle d'incidence limite correspondant à l'émergence rasante en I. En déduire le tracé du rayon à partir de I."
+msgstr "Compute the critical angle of incidence corresponding to grazing emergence at I. Deduce the path of the ray from I."
+
+msgid "Le rayon issu de I rencontre le dioptre AC au point J. Quel est l'angle d'incidence en J ? Le rayon peut-il sortir par la face AC ? Si oui, sous quel angle ?"
+msgstr "The ray from I meets face AC at point J. What is the angle of incidence at J? Can the ray exit through face AC? If so, at what angle?"
+
+msgid "On place en I une goutte de liquide d'indice :math:`N`. Quelle doit être la valeur minimale de :math:`N` pour que le rayon sorte par la face AB ?"
+msgstr "A drop of liquid of index :math:`N` is placed at I. What is the minimum value of :math:`N` for the ray to exit through face AB?"
+
+msgid "Chapitre II · Optique géométrique"
+msgstr "Chapter II · Geometrical optics"
+
+msgid "D'autres exercices (appareil photo, miroir plan, constructions géométriques, loupe, microscope, endoscope) sont proposés dans le :doc:`TD 1 <../td/td1_optique_geometrique>`."
+msgstr "Further exercises (camera, plane mirror, ray-tracing constructions, magnifier, microscope, endoscope) are given in :doc:`Tutorial 1 <../td/td1_optique_geometrique>`."

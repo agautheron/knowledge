@@ -14,6 +14,7 @@ Knowledge Hub
 
    biomedical_optics/index
    capteurs_instrumentation/index
+   dm_optique/index
    electronique_numerique/index
    traitement_signal/index
 
@@ -93,6 +94,27 @@ Knowledge Hub
               <li>Ponts de Wheatstone et de Sauty</li>
               <li>Température, pression, pesage, accélération</li>
               <li>Incertitudes, linéarisation, auto-échauffement</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="dm_optique/index.html">
+          <div class="course-card__header course-card__header--dmo">
+            <span class="course-card__badge">Optique</span>
+            <span class="course-card__badge course-card__badge--program" title="Département Génie biomédical, Polytech Lyon">GBM</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">DM Optique</h2>
+            <p class="course-card__desc">
+              Master 2 Génie biomédical. Bases physiques de l'optique, de la
+              nature de la lumière aux lasers, illustrées par l'imagerie
+              biomédicale. Disponible en français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Sources, optique géométrique, microscope</li>
+              <li>Polarisation, interférences, diffraction</li>
+              <li>Lasers, cohérence, OCT</li>
             </ul>
             <span class="course-card__cta">Accéder au cours →</span>
           </div>
@@ -398,6 +420,27 @@ Knowledge Hub
               <li>Wheatstone and Sauty bridges</li>
               <li>Temperature, pressure, weighing, acceleration</li>
               <li>Uncertainty, linearisation, self-heating</li>
+            </ul>
+            <span class="course-card__cta">Go to the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="dm_optique/index.html">
+          <div class="course-card__header course-card__header--dmo">
+            <span class="course-card__badge">Optics</span>
+            <span class="course-card__badge course-card__badge--program" title="Biomedical Engineering department, Polytech Lyon">GBM</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">DM Optics</h2>
+            <p class="course-card__desc">
+              Master 2 Biomedical Engineering. Physical foundations of optics,
+              from the nature of light to lasers, illustrated by biomedical
+              imaging. Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Sources, geometrical optics, microscope</li>
+              <li>Polarisation, interference, diffraction</li>
+              <li>Lasers, coherence, OCT</li>
             </ul>
             <span class="course-card__cta">Go to the course →</span>
           </div>

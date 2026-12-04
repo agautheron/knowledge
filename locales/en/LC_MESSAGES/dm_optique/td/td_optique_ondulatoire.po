@@ -1,0 +1,458 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "*Interférences et diffraction appliquées à l'imagerie biomédicale.*"
+msgstr "*Interference and diffraction applied to biomedical imaging.*"
+
+msgid "Déroulement de la séance"
+msgstr "Session outline"
+
+msgid "Durée"
+msgstr "Duration"
+
+msgid "Documents"
+msgstr "Documents"
+
+msgid "Calculatrice"
+msgstr "Calculator"
+
+msgid "Prérequis"
+msgstr "Prerequisites"
+
+msgid "3 h"
+msgstr "3 h"
+
+msgid "Cours, formulaire ci-dessous"
+msgstr "Lecture notes, formula sheet below"
+
+msgid "Autorisée"
+msgstr "Allowed"
+
+msgid "Interférences (Young, lames, Michelson, réseau), diffraction (fente, Rayleigh)"
+msgstr "Interference (Young, plates, Michelson, grating), diffraction (slit, Rayleigh)"
+
+msgid "Les exercices sont classés par difficulté croissante (★ application directe du cours, ★★ raisonnement en plusieurs étapes, ★★★ problème ouvert ou de synthèse). Dans chaque exercice, les premières questions sont des applications directes ; les questions marquées ★ en fin d'exercice sont des approfondissements."
+msgstr "The exercises are ranked by increasing difficulty (★ direct application of the lectures, ★★ multi-step reasoning, ★★★ open-ended or synthesis problem). In each exercise, the first questions are direct applications; questions marked ★ at the end of an exercise go further."
+
+msgid "N°"
+msgstr "No."
+
+msgid "Thème"
+msgstr "Topic"
+
+msgid "Notions du cours"
+msgstr "Concepts from the lectures"
+
+msgid "Niveau"
+msgstr "Level"
+
+msgid "1"
+msgstr ""
+
+msgid "Résolution du microscope et de l'œil"
+msgstr "Resolution of the microscope and of the eye"
+
+msgid "Critère de Rayleigh, ouverture numérique, immersion"
+msgstr "Rayleigh criterion, numerical aperture, immersion"
+
+msgid "★"
+msgstr ""
+
+msgid "25 min"
+msgstr "25 min"
+
+msgid "2"
+msgstr ""
+
+msgid "Interférométrie du film lacrymal"
+msgstr "Tear film interferometry"
+
+msgid "Lame à faces parallèles, ordre d'interférence, cohérence"
+msgstr "Plate with parallel faces, interference order, coherence"
+
+msgid "★★"
+msgstr ""
+
+msgid "3"
+msgstr ""
+
+msgid "Du Michelson à l'OCT"
+msgstr "From the Michelson to OCT"
+
+msgid "Michelson, contraste, longueur de cohérence"
+msgstr "Michelson, contrast, coherence length"
+
+msgid "30 min"
+msgstr "30 min"
+
+msgid "4"
+msgstr ""
+
+msgid "Diffraction par une fibre musculaire"
+msgstr "Diffraction by a muscle fibre"
+
+msgid "Réseau, diffraction par une fente, N fentes"
+msgstr "Grating, diffraction by a slit, N slits"
+
+msgid "5"
+msgstr ""
+
+msgid "OCT spectral et spectromètre à réseau"
+msgstr "Spectral-domain OCT and grating spectrometer"
+
+msgid "Spectre cannelé, dispersion du réseau"
+msgstr "Channelled spectrum, grating dispersion"
+
+msgid "★★★"
+msgstr ""
+
+msgid "6"
+msgstr ""
+
+msgid "Synthèse : hématies et holographie"
+msgstr "Synthesis: red blood cells and holography"
+
+msgid "Toutes les notions, lame à faces parallèles"
+msgstr "All concepts, plate with parallel faces"
+
+msgid "Bonus"
+msgstr "Bonus"
+
+msgid "Dermoscopie en lumière polarisée"
+msgstr "Polarised-light dermoscopy"
+
+msgid "Polariseur, angle de Brewster"
+msgstr "Polariser, Brewster angle"
+
+msgid "10 min"
+msgstr "10 min"
+
+msgid "Formulaire"
+msgstr "Formula sheet"
+
+msgid "Deux ondes : :math:`I = I_1 + I_2 + 2\\sqrt{I_1 I_2}\\cos\\Delta\\varphi`, avec :math:`\\Delta\\varphi = 2\\pi\\delta/\\lambda` ; frange brillante :math:`\\delta = p\\lambda`, sombre :math:`\\delta = (p + \\tfrac12)\\lambda` ; contraste :math:`V = (I_{\\max} - I_{\\min})/(I_{\\max} + I_{\\min})`."
+msgstr "Two waves: :math:`I = I_1 + I_2 + 2\\sqrt{I_1 I_2}\\cos\\Delta\\varphi`, with :math:`\\Delta\\varphi = 2\\pi\\delta/\\lambda`; bright fringe :math:`\\delta = p\\lambda`, dark :math:`\\delta = (p + \\tfrac12)\\lambda`; contrast :math:`V = (I_{\\max} - I_{\\min})/(I_{\\max} + I_{\\min})`."
+
+msgid "Longueur de cohérence : :math:`\\ell_C = c\\,\\tau_C`. Pour une source de largeur spectrale :math:`\\Delta\\lambda` centrée sur :math:`\\lambda_0`, on admettra :math:`\\ell_C \\approx \\lambda_0^2/\\Delta\\lambda`. Deux ondes n'interfèrent que si :math:`|\\delta| < \\ell_C`."
+msgstr "Coherence length: :math:`\\ell_C = c\\,\\tau_C`. For a source of spectral width :math:`\\Delta\\lambda` centred on :math:`\\lambda_0`, we take :math:`\\ell_C \\approx \\lambda_0^2/\\Delta\\lambda`. Two waves interfere only if :math:`|\\delta| < \\ell_C`."
+
+msgid "Lame à faces parallèles (air/lame/air), en réflexion : :math:`\\delta = 2ne\\cos r + \\lambda/2`. Michelson : :math:`\\delta = 2e\\cos i`."
+msgstr "Plate with parallel faces (air/plate/air), in reflection: :math:`\\delta = 2ne\\cos r + \\lambda/2`. Michelson: :math:`\\delta = 2e\\cos i`."
+
+msgid "Règle de réflexion : une réflexion sur un milieu plus réfringent introduit un déphasage :math:`\\pi` (retard :math:`\\lambda/2`) ; aucun sur un milieu moins réfringent."
+msgstr "Reflection rule: a reflection on a denser medium introduces a phase shift :math:`\\pi` (a delay of :math:`\\lambda/2`); none on a less dense medium."
+
+msgid ":math:`N` fentes de pas :math:`d` : :math:`I = a^2\\sin^2(N\\Delta\\varphi/2)/\\sin^2(\\Delta\\varphi/2)`, :math:`\\Delta\\varphi = 2\\pi d\\sin\\theta/\\lambda`. Réseau (incidence normale, :math:`\\rho = 1/d`) : :math:`\\sin\\theta_p = p\\rho\\lambda` ; :math:`\\mathrm{d}\\theta/\\mathrm{d}\\lambda = p\\rho/\\cos\\theta_p`."
+msgstr ":math:`N` slits of pitch :math:`d`: :math:`I = a^2\\sin^2(N\\Delta\\varphi/2)/\\sin^2(\\Delta\\varphi/2)`, :math:`\\Delta\\varphi = 2\\pi d\\sin\\theta/\\lambda`. Grating (normal incidence, :math:`\\rho = 1/d`): :math:`\\sin\\theta_p = p\\rho\\lambda`; :math:`\\mathrm{d}\\theta/\\mathrm{d}\\lambda = p\\rho/\\cos\\theta_p`."
+
+msgid "Fente de largeur :math:`a` : :math:`I = A^2\\sin^2(\\pi a\\sin\\theta/\\lambda)/(\\pi a\\sin\\theta/\\lambda)^2` ; largeur de la frange centrale :math:`\\Delta x = 2f\\lambda/a`."
+msgstr "Slit of width :math:`a`: :math:`I = A^2\\sin^2(\\pi a\\sin\\theta/\\lambda)/(\\pi a\\sin\\theta/\\lambda)^2`; width of the central fringe :math:`\\Delta x = 2f\\lambda/a`."
+
+msgid "Rayleigh : :math:`\\theta_c = 1{,}22\\,\\lambda/D` ; microscope : :math:`\\mathrm{NA} = n\\sin\\theta \\approx nD/(2f_{\\text{obj}})`, :math:`\\Delta l = 0{,}61\\,\\lambda/\\mathrm{NA}`."
+msgstr "Rayleigh: :math:`\\theta_c = 1.22\\,\\lambda/D`; microscope: :math:`\\mathrm{NA} = n\\sin\\theta \\approx nD/(2f_{\\text{obj}})`, :math:`\\Delta l = 0.61\\,\\lambda/\\mathrm{NA}`."
+
+msgid "1′ (minute d'arc) = :math:`2{,}91 \\times 10^{-4}` rad ; :math:`c = 3{,}00 \\times 10^8` m/s."
+msgstr "1′ (arcminute) = :math:`2.91 \\times 10^{-4}` rad; :math:`c = 3.00 \\times 10^8` m/s."
+
+msgid "Exercice 1 ★ · Résolution du microscope et de l'œil (≈ 25 min)"
+msgstr "Exercise 1 ★ · Resolution of the microscope and of the eye (≈ 25 min)"
+
+msgid "Données"
+msgstr "Data"
+
+msgid "Œil réduit : distance pupille-rétine :math:`f = 17` mm ; pupille :math:`D = 3` mm (vision diurne), 7 mm après dilatation."
+msgstr "Reduced eye: pupil-retina distance :math:`f = 17` mm; pupil :math:`D = 3` mm (daylight vision), 7 mm after dilation."
+
+msgid "Espacement des cônes : ≈ 2,5 µm au centre de la fovéa, ≈ 4 µm à 1° d'excentricité."
+msgstr "Cone spacing: ≈ 2.5 µm at the centre of the fovea, ≈ 4 µm at 1° eccentricity."
+
+msgid "Fluorophore GFP : émission :math:`\\lambda = 520` nm."
+msgstr "GFP fluorophore: emission :math:`\\lambda = 520` nm."
+
+msgid "Objectif A : 60×, NA = 1,40 (immersion huile, :math:`n = 1{,}515`). Objectif B : 10×, NA = 0,25 (sec). Objectif C : 40×, NA = 1,30 (huile)."
+msgstr "Objective A: 60×, NA = 1.40 (oil immersion, :math:`n = 1.515`). Objective B: 10×, NA = 0.25 (dry). Objective C: 40×, NA = 1.30 (oil)."
+
+msgid "Caméra : pixels de 6,5 µm."
+msgstr "Camera: 6.5 µm pixels."
+
+msgid "A. L'œil"
+msgstr "A. The eye"
+
+msgid "**1.1** Rappeler le critère de Rayleigh. Calculer la limite de résolution angulaire :math:`\\theta_c` de l'œil pour :math:`\\lambda = 555` nm, en radians puis en minutes d'arc. Comparer à l'acuité visuelle « 10/10 » (1′). (Le cours traite le cas :math:`D = 2` mm.)"
+msgstr "**1.1** Recall the Rayleigh criterion. Compute the angular resolution limit :math:`\\theta_c` of the eye for :math:`\\lambda = 555` nm, in radians and then in arcminutes. Compare with \"20/20\" visual acuity (1′). (The lectures cover the case :math:`D = 2` mm.)"
+
+msgid "**1.2** Calculer le rayon :math:`f\\theta_c` de la tache de diffraction sur la rétine et le comparer à l'espacement des cônes fovéaux. Commenter."
+msgstr "**1.2** Compute the radius :math:`f\\theta_c` of the diffraction spot on the retina and compare it with the spacing of foveal cones. Comment."
+
+msgid "B. Le microscope de fluorescence"
+msgstr "B. The fluorescence microscope"
+
+msgid "**1.3** L'objet est plongé dans un milieu d'indice :math:`n` (air ou huile), où la longueur d'onde vaut :math:`\\lambda_n = \\lambda/n`. La limite angulaire s'écrit donc :math:`\\theta_c = 1{,}22\\,\\lambda_n/D`. En utilisant :math:`\\mathrm{NA} = n\\sin\\theta \\approx nD/(2f_{\\text{obj}})`, retrouver l'expression :math:`\\Delta l = 0{,}61\\,\\lambda/\\mathrm{NA}` (:math:`\\lambda` : longueur d'onde dans le vide). Que trouverait-on en oubliant de remplacer :math:`\\lambda` par :math:`\\lambda_n` ?"
+msgstr "**1.3** The object is immersed in a medium of index :math:`n` (air or oil), where the wavelength is :math:`\\lambda_n = \\lambda/n`. The angular limit is therefore :math:`\\theta_c = 1.22\\,\\lambda_n/D`. Using :math:`\\mathrm{NA} = n\\sin\\theta \\approx nD/(2f_{\\text{obj}})`, derive the expression :math:`\\Delta l = 0.61\\,\\lambda/\\mathrm{NA}` (:math:`\\lambda`: wavelength in vacuum). What would you get if you forgot to replace :math:`\\lambda` with :math:`\\lambda_n`?"
+
+msgid "**1.4** Calculer :math:`\\Delta l` pour les objectifs A et B. Peut-on séparer deux mitochondries distantes de 0,5 µm ? Deux vésicules synaptiques distantes de 50 nm ?"
+msgstr "**1.4** Compute :math:`\\Delta l` for objectives A and B. Can two mitochondria 0.5 µm apart be resolved? Two synaptic vesicles 50 nm apart?"
+
+msgid "**1.5** Expliquer, à l'aide de la longueur d'onde dans l'huile, l'intérêt de l'immersion. Un objectif sec a au mieux NA ≈ 0,95 : quel est le gain en résolution de l'objectif A ?"
+msgstr "**1.5** Using the wavelength in oil, explain the benefit of immersion. A dry objective has at best NA ≈ 0.95: what is the resolution gain of objective A?"
+
+msgid "**1.6** Pour ne pas perdre de résolution, la taille d'un pixel ramenée dans le plan objet doit être inférieure à :math:`\\Delta l/2` (critère de Nyquist). Vérifier ce critère pour les objectifs A et C. Proposer une solution si nécessaire."
+msgstr "**1.6** To avoid losing resolution, the pixel size referred to the object plane must be smaller than :math:`\\Delta l/2` (Nyquist criterion). Check this criterion for objectives A and C. Propose a solution if needed."
+
+msgid "**1.7 ★** On veut imager la mosaïque des cônes à 1° d'excentricité avec un ophtalmoscope à :math:`\\lambda = 840` nm. Calculer la résolution sur la rétine pour une pupille de 3 mm puis de 7 mm. Pourquoi, en pratique, la dilatation seule ne suffit-elle pas ? (Indice : les défauts optiques de la cornée et du cristallin.)"
+msgstr "**1.7 ★** We want to image the cone mosaic at 1° eccentricity with an ophthalmoscope at :math:`\\lambda = 840` nm. Compute the resolution on the retina for a 3 mm pupil and then a 7 mm pupil. Why, in practice, is dilation alone not enough? (Hint: the optical defects of the cornea and the crystalline lens.)"
+
+msgid "Rappel : les spectres cannelés"
+msgstr "Reminder: channelled spectra"
+
+msgid "Spectre cannelé simulé pour :math:`\\delta = 17{,}5\\ \\mu`\\ m (film lacrymal de l'exercice 2), en fonction de :math:`\\lambda` (a) et de :math:`\\sigma = 1/\\lambda` (b). Les points marquent les 11 maxima entre 500 et 700 nm."
+msgstr "Simulated channelled spectrum for :math:`\\delta = 17.5\\ \\mu`\\ m (tear film of exercise 2), as a function of :math:`\\lambda` (a) and of :math:`\\sigma = 1/\\lambda` (b). The dots mark the 11 maxima between 500 and 700 nm."
+
+msgid "Exercice 2 ★★ · Interférométrie du film lacrymal (≈ 25 min)"
+msgstr "Exercise 2 ★★ · Tear film interferometry (≈ 25 min)"
+
+msgid "Le film lacrymal qui recouvre la cornée comporte une fine couche lipidique externe (quelques dizaines de nanomètres) et une couche aqueuse de quelques micromètres. Son amincissement est un marqueur du syndrome de l'œil sec. On l'étudie en éclairant la cornée sous incidence quasi normale (:math:`i \\approx r \\approx 0`) avec une source de lumière blanche (lampe halogène, spectre continu de 400 à 800 nm), puis en analysant la lumière réfléchie avec un spectromètre de résolution 2 nm."
+msgstr "The tear film covering the cornea comprises a thin outer lipid layer (a few tens of nanometres) and an aqueous layer a few micrometres thick. Its thinning is a marker of dry eye syndrome. It is studied by illuminating the cornea at near-normal incidence (:math:`i \\approx r \\approx 0`) with a white light source (halogen lamp, continuous spectrum from 400 to 800 nm), then analysing the reflected light with a spectrometer of 2 nm resolution."
+
+msgid "Indices : air 1,000 ; lipides :math:`n_L = 1{,}48` ; couche aqueuse :math:`n_A = 1{,}337` ; épithélium cornéen :math:`n_C = 1{,}376`."
+msgstr "Indices: air 1.000; lipids :math:`n_L = 1.48`; aqueous layer :math:`n_A = 1.337`; corneal epithelium :math:`n_C = 1.376`."
+
+msgid "On ne considère que les deux premiers rayons réfléchis (:math:`R_1` et :math:`R_2` dans le schéma du cours)."
+msgstr "Only the first two reflected rays are considered (:math:`R_1` and :math:`R_2` in the lecture diagram)."
+
+msgid "**2.1** À l'aide de la règle de réflexion du formulaire, justifier le terme :math:`\\lambda/2` dans la formule du cours :math:`\\delta = 2ne\\cos r + \\lambda/2` pour une lame de verre dans l'air."
+msgstr "**2.1** Using the reflection rule from the formula sheet, justify the :math:`\\lambda/2` term in the lecture formula :math:`\\delta = 2ne\\cos r + \\lambda/2` for a glass plate in air."
+
+msgid "A. Couche aqueuse (on néglige la couche lipidique)"
+msgstr "A. Aqueous layer (the lipid layer is neglected)"
+
+msgid "**2.2** La couche aqueuse est comprise entre l'air et la cornée. Préciser les déphasages à la réflexion sur chaque interface. En déduire la différence de marche :math:`\\delta` et la condition sur :math:`\\lambda` pour une frange brillante."
+msgstr "**2.2** The aqueous layer lies between air and the cornea. Specify the phase shifts on reflection at each interface. Deduce the path difference :math:`\\delta` and the condition on :math:`\\lambda` for a bright fringe."
+
+msgid "**2.3** Le spectre réfléchi est cannelé. On compte 11 maxima entre :math:`\\lambda_a = 500{,}0` nm et :math:`\\lambda_b = 700{,}0` nm, le premier et le dernier coïncidant avec ces bornes. Déterminer les ordres d'interférence :math:`p_a` et :math:`p_b`, puis l'épaisseur :math:`e_A`."
+msgstr "**2.3** The reflected spectrum is channelled. 11 maxima are counted between :math:`\\lambda_a = 500.0` nm and :math:`\\lambda_b = 700.0` nm, the first and last coinciding with these bounds. Determine the interference orders :math:`p_a` and :math:`p_b`, then the thickness :math:`e_A`."
+
+msgid "**2.4** Estimer l'écart entre deux maxima voisins vers 600 nm. La résolution du spectromètre (2 nm) suffit-elle ?"
+msgstr "**2.4** Estimate the spacing between two neighbouring maxima around 600 nm. Is the spectrometer resolution (2 nm) sufficient?"
+
+msgid "**2.5** Un clinicien regarde la même cornée, éclairée par la même lampe, à l'œil nu (sensible de 400 à 700 nm). Voit-il des franges dues à la couche aqueuse ? Répondre en comparant :math:`\\delta` à la longueur de cohérence de la lumière blanche, puis à celle de la lumière reçue par un pixel du spectromètre (bande de 2 nm). Pourquoi faut-il une source à large spectre pour cette mesure ?"
+msgstr "**2.5** A clinician looks at the same cornea, illuminated by the same lamp, with the naked eye (sensitive from 400 to 700 nm). Do they see fringes due to the aqueous layer? Answer by comparing :math:`\\delta` with the coherence length of white light, then with that of the light received by one spectrometer pixel (2 nm band). Why is a broadband source needed for this measurement?"
+
+msgid "B. Couche lipidique"
+msgstr "B. Lipid layer"
+
+msgid "**2.6** Pour la couche lipidique (air/lipides/aqueux), préciser les déphasages à la réflexion. Montrer qu'une couche très mince (:math:`e \\ll \\lambda`) apparaît sombre en réflexion (comparer à la frange noire de la lame de savon du cours)."
+msgstr "**2.6** For the lipid layer (air/lipids/aqueous), specify the phase shifts on reflection. Show that a very thin layer (:math:`e \\ll \\lambda`) looks dark in reflection (compare with the black fringe of the soap film in the lectures)."
+
+msgid "**2.7 ★** Calculer l'épaisseur minimale :math:`e_L` donnant une réflexion maximale à :math:`\\lambda = 550` nm. Expliquer pourquoi les couleurs interférentielles de la couche lipidique permettent de grader cliniquement sa qualité, alors que la couche aqueuse n'en présente pas."
+msgstr "**2.7 ★** Compute the minimum thickness :math:`e_L` giving maximum reflection at :math:`\\lambda = 550` nm. Explain why the interference colours of the lipid layer allow its quality to be graded clinically, whereas the aqueous layer shows none."
+
+msgid "Exercice 3 ★★ · Du Michelson à la tomographie par cohérence optique (≈ 30 min)"
+msgstr "Exercise 3 ★★ · From the Michelson to optical coherence tomography (≈ 30 min)"
+
+msgid "La tomographie par cohérence optique (OCT) produit des coupes du tissu, en particulier de la rétine, avec une résolution de quelques micromètres. Elle repose sur un interféromètre de Michelson : un bras contient un miroir de référence mobile, l'autre bras le tissu, dont les différentes couches renvoient une faible partie de la lumière. On travaille en incidence normale (:math:`i = 0`)."
+msgstr "Optical coherence tomography (OCT) produces cross-sections of tissue, in particular of the retina, with a resolution of a few micrometres. It relies on a Michelson interferometer: one arm contains a movable reference mirror, the other arm the tissue, whose various layers send back a small part of the light. Normal incidence is assumed (:math:`i = 0`)."
+
+msgid "Principe de l'OCT : la source S éclaire un Michelson dont la séparatrice :math:`L_s` envoie la lumière vers le miroir de référence :math:`M_1` (mobile, vitesse :math:`v`) et vers le tissu (couches à la profondeur :math:`z`) ; le détecteur D enregistre les interférences."
+msgstr "Principle of OCT: source S illuminates a Michelson whose beam splitter :math:`L_s` sends light to the reference mirror :math:`M_1` (moving at speed :math:`v`) and to the tissue (layers at depth :math:`z`); detector D records the interference."
+
+msgid "Diode superluminescente (SLD) : :math:`\\lambda_0 = 840` nm, largeur spectrale :math:`\\Delta\\lambda = 50` nm."
+msgstr "Superluminescent diode (SLD): :math:`\\lambda_0 = 840` nm, spectral width :math:`\\Delta\\lambda = 50` nm."
+
+msgid "Indice moyen de la rétine : :math:`n = 1{,}38`. Vitesse du miroir de référence : :math:`v = 20` mm/s."
+msgstr "Mean refractive index of the retina: :math:`n = 1.38`. Speed of the reference mirror: :math:`v = 20` mm/s."
+
+msgid "A. Échauffement : Michelson éclairé par un laser"
+msgstr "A. Warm-up: Michelson illuminated by a laser"
+
+msgid "**3.1** Le Michelson est éclairé par un laser He-Ne (:math:`\\lambda = 632{,}8` nm) ; les deux bras renvoient la même intensité :math:`I_0`. Exprimer :math:`I` en fonction de l'épaisseur :math:`e` de la lame d'air équivalente. Quel est le contraste :math:`V` ?"
+msgstr "**3.1** The Michelson is illuminated by a He-Ne laser (:math:`\\lambda = 632.8` nm); both arms return the same intensity :math:`I_0`. Express :math:`I` as a function of the thickness :math:`e` of the equivalent air layer. What is the contrast :math:`V`?"
+
+msgid "**3.2** En déplaçant le miroir, on voit disparaître 50 anneaux au centre de la figure. De combien et dans quel sens le miroir a-t-il bougé ?"
+msgstr "**3.2** While moving the mirror, 50 rings are seen to vanish at the centre of the pattern. By how much, and in which direction, has the mirror moved?"
+
+msgid "**3.3** On remplace un miroir par un tissu qui ne renvoie que :math:`I_2 = 10^{-4} I_1`. Calculer le contraste :math:`V`. Montrer que le terme d'interférence est proportionnel à :math:`\\sqrt{I_2}` et non à :math:`I_2` : pourquoi est-ce un avantage pour détecter des signaux faibles ?"
+msgstr "**3.3** One mirror is replaced by a tissue that returns only :math:`I_2 = 10^{-4} I_1`. Compute the contrast :math:`V`. Show that the interference term is proportional to :math:`\\sqrt{I_2}` and not to :math:`I_2`: why is this an advantage for detecting weak signals?"
+
+msgid "B. Source de faible cohérence"
+msgstr "B. Low-coherence source"
+
+msgid "**3.4** Calculer la longueur de cohérence :math:`\\ell_C` et le temps de cohérence :math:`\\tau_C` de la SLD. Comparer à un laser He-Ne (:math:`\\Delta\\lambda \\approx 0{,}002` nm)."
+msgstr "**3.4** Compute the coherence length :math:`\\ell_C` and the coherence time :math:`\\tau_C` of the SLD. Compare with a He-Ne laser (:math:`\\Delta\\lambda \\approx 0.002` nm)."
+
+msgid "**3.5** Avec la SLD, on n'observe des franges que lorsque :math:`|\\delta| < \\ell_C`. Expliquer, à l'aide de la notion de trains d'onde, pourquoi cela permet de localiser un réflecteur en profondeur, contrairement au laser."
+msgstr "**3.5** With the SLD, fringes are observed only when :math:`|\\delta| < \\ell_C`. Using the notion of wave trains, explain why this makes it possible to locate a reflector in depth, unlike with the laser."
+
+msgid "**3.6** On admet que deux couches sont séparées si leurs signaux sont distants d'au moins :math:`\\ell_C` en différence de marche. En déduire la résolution axiale :math:`\\Delta z` dans l'air, puis dans la rétine."
+msgstr "**3.6** Assume that two layers are resolved if their signals are at least :math:`\\ell_C` apart in path difference. Deduce the axial resolution :math:`\\Delta z` in air, then in the retina."
+
+msgid "**3.7** Le miroir se déplaçant à la vitesse :math:`v`, montrer que l'intensité détectée est modulée à une fréquence :math:`f_D` que l'on calculera."
+msgstr "**3.7** With the mirror moving at speed :math:`v`, show that the detected intensity is modulated at a frequency :math:`f_D` to be computed."
+
+msgid "**3.8 ★** Lors d'un balayage, les deux salves de franges les plus intenses (membrane limitante interne et épithélium pigmentaire) sont obtenues pour deux positions du miroir distantes de 0,338 mm. En déduire l'épaisseur de la rétine. Pour la peau, on utilise souvent :math:`\\lambda_0 = 1310` nm, :math:`\\Delta\\lambda = 100` nm : calculer :math:`\\Delta z` et proposer une raison à ce choix."
+msgstr "**3.8 ★** During a scan, the two most intense bursts of fringes (inner limiting membrane and pigment epithelium) are obtained for two mirror positions 0.338 mm apart. Deduce the thickness of the retina. For skin, :math:`\\lambda_0 = 1310` nm and :math:`\\Delta\\lambda = 100` nm are often used: compute :math:`\\Delta z` and suggest a reason for this choice."
+
+msgid "Exercice 4 ★★ · Diffraction laser par une fibre musculaire (≈ 30 min)"
+msgstr "Exercise 4 ★★ · Laser diffraction by a muscle fibre (≈ 30 min)"
+
+msgid "La striation d'une fibre de muscle squelettique est périodique ; le pas est la longueur de sarcomère :math:`s`, succession d'une bande A (myosine, dense) et d'une bande I (plus claire). Éclairée par un laser, une fibre isolée se comporte comme un réseau de pas :math:`d = s` : c'est une méthode classique de mesure de :math:`s` en physiologie. Le faisceau traverse la fibre et donne sur un écran une série de taches (ordres 0, ±1, ±2, …)."
+msgstr "The striation of a skeletal muscle fibre is periodic; its pitch is the sarcomere length :math:`s`, a succession of an A band (myosin, dense) and an I band (lighter). Illuminated by a laser, an isolated fibre behaves as a grating of pitch :math:`d = s`: this is a classic method for measuring :math:`s` in physiology. The beam passes through the fibre and gives a series of spots on a screen (orders 0, ±1, ±2, …)."
+
+msgid "Lors de la contraction (théorie des filaments glissants), les filaments fins d'actine glissent entre les filaments épais de myosine sans que ces filaments changent de longueur. La bande A, dont la longueur est celle des filaments de myosine, reste donc constante ; la bande I, qui ne contient que de l'actine, raccourcit lors d'une contraction et s'allonge lors d'un étirement. La longueur de sarcomère :math:`s = A + I` diminue ainsi à la contraction (d'environ 2,4 µm au repos jusqu'à 2,0 µm ou moins)."
+msgstr "During contraction (sliding filament theory), the thin actin filaments slide between the thick myosin filaments without these filaments changing length. The A band, whose length is that of the myosin filaments, therefore remains constant; the I band, which contains only actin, shortens during contraction and lengthens during stretching. The sarcomere length :math:`s = A + I` thus decreases on contraction (from about 2.4 µm at rest down to 2.0 µm or less)."
+
+msgid "Laser He-Ne : :math:`\\lambda = 632{,}8` nm ; diamètre du faisceau sur la fibre : 1,0 mm."
+msgstr "He-Ne laser: :math:`\\lambda = 632.8` nm; beam diameter on the fibre: 1.0 mm."
+
+msgid "Écran à :math:`D = 10{,}0` cm de la fibre, perpendiculaire au faisceau incident."
+msgstr "Screen at :math:`D = 10.0` cm from the fibre, perpendicular to the incident beam."
+
+msgid "Modèle : réseau de :math:`N` fentes transparentes de largeur :math:`a` (bande I), de pas :math:`s`."
+msgstr "Model: grating of :math:`N` transparent slits of width :math:`a` (I band), with pitch :math:`s`."
+
+msgid "**4.1** La distance entre les taches d'ordre +1 et −1 vaut 5,47 cm. À l'aide de l'équation fondamentale du réseau, calculer :math:`s`. (Attention : on ne peut pas confondre :math:`\\sin\\theta` et :math:`\\theta`.)"
+msgstr "**4.1** The distance between the order +1 and −1 spots is 5.47 cm. Using the grating equation, compute :math:`s`. (Caution: :math:`\\sin\\theta` cannot be replaced by :math:`\\theta`.)"
+
+msgid "**4.2** Où se trouvent les taches d'ordre ±2 ? Combien d'ordres peut-on observer au maximum ?"
+msgstr "**4.2** Where are the order ±2 spots? What is the maximum number of orders that can be observed?"
+
+msgid "**4.3** On étire le muscle jusqu'à :math:`s = 2{,}80` µm. Calculer la nouvelle position :math:`x_1` de l'ordre 1. Dans quel sens se déplacent les taches lors d'une contraction ? Intérêt de la méthode ?"
+msgstr "**4.3** The muscle is stretched to :math:`s = 2.80` µm. Compute the new position :math:`x_1` of order 1. In which direction do the spots move during contraction? What is the benefit of the method?"
+
+msgid "**4.4** Par analogie avec la figure diffracto-interférentielle des fentes d'Young du cours, écrire l'intensité diffractée par les :math:`N` fentes. Identifier le facteur de diffraction et le facteur d'interférence."
+msgstr "**4.4** By analogy with the combined diffraction-interference pattern of Young's slits from the lectures, write the intensity diffracted by the :math:`N` slits. Identify the diffraction factor and the interference factor."
+
+msgid "**4.5** On constate que l'ordre 3 est pratiquement éteint. Interpréter. Sachant que la bande I est plus étroite que la bande A, déterminer :math:`a` puis la longueur de la bande A. Comparer à la longueur des filaments de myosine (≈ 1,6 µm)."
+msgstr "**4.5** Order 3 is found to be practically missing. Interpret. Knowing that the I band is narrower than the A band, determine :math:`a`, then the length of the A band. Compare with the length of the myosin filaments (≈ 1.6 µm)."
+
+msgid "**4.6 ★** D'après la formule des :math:`N` fentes, le premier zéro autour d'un maximum principal correspond à une variation :math:`\\Delta(\\sin\\theta) = \\lambda/(Ns)`. Calculer la demi-largeur angulaire de l'ordre 1 pour un réseau parfait éclairé sur 1,0 mm. On mesure en fait une demi-largeur de 1,5 mm sur l'écran : montrer que cela traduit une dispersion des longueurs de sarcomère et estimer :math:`\\delta s/s`."
+msgstr "**4.6 ★** From the :math:`N`-slit formula, the first zero around a principal maximum corresponds to a change :math:`\\Delta(\\sin\\theta) = \\lambda/(Ns)`. Compute the angular half-width of order 1 for a perfect grating illuminated over 1.0 mm. A half-width of 1.5 mm is actually measured on the screen: show that this reflects a spread of sarcomere lengths and estimate :math:`\\delta s/s`."
+
+msgid "**4.7 ★** Le muscle se contracte jusqu'à :math:`s = 2{,}00` µm. En utilisant la longueur de bande A trouvée en 4.5, calculer la nouvelle largeur :math:`a` de la bande I et le rapport :math:`a/s`. Où se trouve l'ordre 1 ? L'ordre 3 est-il toujours éteint ? Qu'apporte donc la mesure des intensités des ordres, en plus de leurs positions ?"
+msgstr "**4.7 ★** The muscle contracts down to :math:`s = 2.00` µm. Using the A band length found in 4.5, compute the new width :math:`a` of the I band and the ratio :math:`a/s`. Where is order 1? Is order 3 still missing? What, then, does measuring the intensities of the orders add to measuring their positions?"
+
+msgid "Exercice 5 ★★★ · OCT spectral et spectromètre à réseau (≈ 30 min)"
+msgstr "Exercise 5 ★★★ · Spectral-domain OCT and grating spectrometer (≈ 30 min)"
+
+msgid "Dans l'OCT « spectral », le miroir de référence est fixe et le détecteur est remplacé par un spectromètre à réseau : on enregistre l'intensité en fonction de :math:`\\lambda`. On considère un réflecteur unique, de réflectivité :math:`R \\ll 1`, situé à une distance :math:`z` (dans l'air) au-delà de la position où les deux bras sont égaux."
+msgstr "In \"spectral-domain\" OCT, the reference mirror is fixed and the detector is replaced by a grating spectrometer: the intensity is recorded as a function of :math:`\\lambda`. Consider a single reflector of reflectivity :math:`R \\ll 1`, located at a distance :math:`z` (in air) beyond the position where the two arms are equal."
+
+msgid "Même source qu'à l'exercice 3 : :math:`\\lambda_0 = 840` nm, :math:`\\Delta\\lambda = 50` nm."
+msgstr "Same source as in exercise 3: :math:`\\lambda_0 = 840` nm, :math:`\\Delta\\lambda = 50` nm."
+
+msgid "Spectromètre : barrette de 2048 pixels de 10 µm couvrant :math:`\\Delta\\lambda_{\\text{tot}} = 100` nm centrés sur :math:`\\lambda_0` ; réseau en transmission éclairé sous incidence normale, utilisé dans l'ordre :math:`p = 1`, suivi d'une lentille de focale :math:`f`."
+msgstr "Spectrometer: array of 2048 pixels of 10 µm covering :math:`\\Delta\\lambda_{\\text{tot}} = 100` nm centred on :math:`\\lambda_0`; transmission grating illuminated at normal incidence, used in order :math:`p = 1`, followed by a lens of focal length :math:`f`."
+
+msgid "A. Le spectre cannelé"
+msgstr "A. The channelled spectrum"
+
+msgid "**5.1** Exprimer la différence de marche :math:`\\delta` entre les deux ondes. Montrer que, pour chaque longueur d'onde, l'intensité détectée est :math:`I(\\lambda) = S(\\lambda)\\,[1 + R + 2\\sqrt{R}\\cos(4\\pi z/\\lambda)]`, où :math:`S(\\lambda)` est le spectre de la source. Que vaut l'ordre d'interférence ? Faire le lien avec l'exercice 2."
+msgstr "**5.1** Express the path difference :math:`\\delta` between the two waves. Show that, for each wavelength, the detected intensity is :math:`I(\\lambda) = S(\\lambda)\\,[1 + R + 2\\sqrt{R}\\cos(4\\pi z/\\lambda)]`, where :math:`S(\\lambda)` is the source spectrum. What is the interference order? Relate this to exercise 2."
+
+msgid "**5.2** Montrer que l'écart entre deux maxima voisins du spectre vaut :math:`\\Delta\\lambda_c \\approx \\lambda_0^2/(2z)`. Calculer :math:`\\Delta\\lambda_c` et le nombre de cannelures sur la barrette pour :math:`z = 1` mm. Expliquer qualitativement comment on retrouve la profondeur :math:`z` à partir du spectre, et ce que l'on obtient avec plusieurs réflecteurs."
+msgstr "**5.2** Show that the spacing between two neighbouring maxima of the spectrum is :math:`\\Delta\\lambda_c \\approx \\lambda_0^2/(2z)`. Compute :math:`\\Delta\\lambda_c` and the number of channels on the array for :math:`z = 1` mm. Explain qualitatively how the depth :math:`z` is recovered from the spectrum, and what is obtained with several reflectors."
+
+msgid "**5.3** Chaque pixel reçoit une bande :math:`\\delta\\lambda = \\Delta\\lambda_{\\text{tot}}/2048`. Pour être correctement mesurée, une cannelure doit couvrir au moins 2 pixels. En déduire la profondeur maximale imageable :math:`z_{\\max}`, dans l'air puis dans la rétine."
+msgstr "**5.3** Each pixel receives a band :math:`\\delta\\lambda = \\Delta\\lambda_{\\text{tot}}/2048`. To be measured correctly, a channel must cover at least 2 pixels. Deduce the maximum imaging depth :math:`z_{\\max}`, in air and then in the retina."
+
+msgid "B. Le spectromètre"
+msgstr "B. The spectrometer"
+
+msgid "**5.4** Montrer qu'un réseau de 1200 traits/mm ne convient pas à 840 nm dans l'ordre 1. Avec :math:`\\rho = 600` traits/mm, calculer :math:`\\theta_1` pour :math:`\\lambda_0` et la dispersion :math:`\\mathrm{d}\\theta/\\mathrm{d}\\lambda` (en rad/nm)."
+msgstr "**5.4** Show that a grating with 1200 lines/mm is not suitable at 840 nm in order 1. With :math:`\\rho = 600` lines/mm, compute :math:`\\theta_1` for :math:`\\lambda_0` and the dispersion :math:`\\mathrm{d}\\theta/\\mathrm{d}\\lambda` (in rad/nm)."
+
+msgid "**5.5** Déterminer la focale :math:`f` permettant d'étaler exactement :math:`\\Delta\\lambda_{\\text{tot}}` sur la longueur de la barrette."
+msgstr "**5.5** Determine the focal length :math:`f` that spreads exactly :math:`\\Delta\\lambda_{\\text{tot}}` over the length of the array."
+
+msgid "**5.6 ★** Deux longueurs d'onde :math:`\\lambda` et :math:`\\lambda + \\delta\\lambda` sont séparées si le maximum d'ordre :math:`p` de l'une tombe sur le premier zéro de l'autre (critère de Rayleigh appliqué au réseau). En utilisant le résultat admis en 4.6, montrer que :math:`\\delta\\lambda = \\lambda/(pN)`, où :math:`N` est le nombre de traits éclairés. Quel diamètre minimal de faisceau faut-il sur le réseau pour résoudre :math:`\\delta\\lambda` ? Que se passe-t-il pour les réflecteurs profonds si ce n'est pas le cas ?"
+msgstr "**5.6 ★** Two wavelengths :math:`\\lambda` and :math:`\\lambda + \\delta\\lambda` are resolved if the order-:math:`p` maximum of one falls on the first zero of the other (Rayleigh criterion applied to the grating). Using the result admitted in 4.6, show that :math:`\\delta\\lambda = \\lambda/(pN)`, where :math:`N` is the number of illuminated lines. What minimum beam diameter on the grating is needed to resolve :math:`\\delta\\lambda`? What happens to deep reflectors if this is not the case?"
+
+msgid "Exercice 6 ★★★ · Synthèse : hématies, diffraction et holographie (≈ 30 min)"
+msgstr "Exercise 6 ★★★ · Synthesis: red blood cells, diffraction and holography (≈ 30 min)"
+
+msgid "On caractérise des globules rouges (hématies), disques biconcaves d'environ 7,5 µm de diamètre, d'abord par diffraction (mesure sur une population), puis par microscopie holographique numérique (DHM, mesure cellule par cellule)."
+msgstr "Red blood cells (erythrocytes), biconcave discs about 7.5 µm in diameter, are characterised first by diffraction (measurement over a population), then by digital holographic microscopy (DHM, cell-by-cell measurement)."
+
+msgid "A. Diffraction par une suspension d'hématies"
+msgstr "A. Diffraction by a suspension of red blood cells"
+
+msgid "Une suspension diluée est éclairée par un laser He-Ne collimaté (:math:`\\lambda = 632{,}8` nm) ; on observe la figure de diffraction dans le plan focal d'une lentille de focale :math:`f = 50` mm. On assimile chaque hématie à un disque opaque de diamètre :math:`d`."
+msgstr "A dilute suspension is illuminated by a collimated He-Ne laser (:math:`\\lambda = 632.8` nm); the diffraction pattern is observed in the focal plane of a lens of focal length :math:`f = 50` mm. Each red blood cell is modelled as an opaque disc of diameter :math:`d`."
+
+msgid "Théorème de Babinet (admis)"
+msgstr "Babinet's theorem (admitted)"
+
+msgid "Deux écrans sont complémentaires si les parties transparentes de l'un sont exactement les parties opaques de l'autre (par exemple un trou circulaire et un disque opaque de même diamètre). D'après le principe de Huygens-Fresnel, les champs diffractés s'ajoutent : :math:`E_{\\text{trou}} + E_{\\text{disque}} = E_{\\text{sans écran}}`. Or, sans écran, le faisceau parallèle est focalisé en un seul point, le centre du plan focal. Hors du centre, on a donc :math:`E_{\\text{disque}} = -E_{\\text{trou}}`, et les deux écrans donnent la même intensité."
+msgstr "Two screens are complementary if the transparent parts of one are exactly the opaque parts of the other (for instance a circular hole and an opaque disc of the same diameter). From the Huygens-Fresnel principle, the diffracted fields add up: :math:`E_{\\text{hole}} + E_{\\text{disc}} = E_{\\text{no screen}}`. Without a screen, however, the parallel beam is focused at a single point, the centre of the focal plane. Away from the centre, we therefore have :math:`E_{\\text{disc}} = -E_{\\text{hole}}`, and both screens give the same intensity."
+
+msgid "**6.1** a) Déduire du théorème de Babinet l'allure de la figure de diffraction d'une hématie : où se trouvent les anneaux sombres ? Que voit-on au centre de la figure, et quelle précaution expérimentale cela impose-t-il ? b) Les hématies sont réparties au hasard. Pourquoi la figure observée est-elle celle d'une seule hématie, multipliée par leur nombre ? (Penser aux déphasages entre les ondes issues de deux cellules différentes.)"
+msgstr "**6.1** a) Deduce from Babinet's theorem the shape of the diffraction pattern of a red blood cell: where are the dark rings? What is seen at the centre of the pattern, and what experimental precaution does this require? b) The red blood cells are randomly distributed. Why is the observed pattern that of a single cell, multiplied by their number? (Think about the phase differences between the waves coming from two different cells.)"
+
+msgid "**6.2** Le premier anneau sombre a un rayon de 5,2 mm. En déduire le diamètre :math:`d` des hématies."
+msgstr "**6.2** The first dark ring has a radius of 5.2 mm. Deduce the diameter :math:`d` of the red blood cells."
+
+msgid "**6.3** Dans la sphérocytose héréditaire, les hématies deviennent sphériques de diamètre ≈ 6,2 µm. Prévoir le rayon du premier anneau sombre. Quelle est la principale limite du modèle « disque opaque » ?"
+msgstr "**6.3** In hereditary spherocytosis, red blood cells become spherical with a diameter of ≈ 6.2 µm. Predict the radius of the first dark ring. What is the main limitation of the \"opaque disc\" model?"
+
+msgid "B. Microscopie holographique numérique"
+msgstr "B. Digital holographic microscopy"
+
+msgid "L'onde transmise par l'hématie, agrandie par un objectif (:math:`M = 40`, NA = 0,75), arrive sur la caméra en incidence normale. Elle interfère avec une onde de référence plane inclinée d'un angle :math:`\\alpha` (montage « hors axe »). On enregistre l'intensité, dont on extrait la phase :math:`\\varphi(x)` de l'onde objet."
+msgstr "The wave transmitted by the red blood cell, magnified by an objective (:math:`M = 40`, NA = 0.75), reaches the camera at normal incidence. It interferes with a plane reference wave tilted by an angle :math:`\\alpha` (\"off-axis\" set-up). The intensity is recorded, and the phase :math:`\\varphi(x)` of the object wave is extracted from it."
+
+msgid "Pixels de la caméra : :math:`p_x = 3{,}45` µm."
+msgstr "Camera pixels: :math:`p_x = 3.45` µm."
+
+msgid "Indice de l'hématie :math:`n_c = 1{,}400` ; milieu :math:`n_m = 1{,}335` ; épaisseur 2,5 µm au bourrelet, 1,0 µm au centre."
+msgstr "Index of the red blood cell :math:`n_c = 1.400`; medium :math:`n_m = 1.335`; thickness 2.5 µm at the rim, 1.0 µm at the centre."
+
+msgid "Bruit de phase : :math:`\\sigma_\\varphi = 0{,}02` rad."
+msgstr "Phase noise: :math:`\\sigma_\\varphi = 0.02` rad."
+
+msgid "Lamelle couvre-objet : épaisseur 170 µm, indice 1,52."
+msgstr "Coverslip: thickness 170 µm, index 1.52."
+
+msgid "**6.4** Sans objet, montrer que la différence de marche entre les deux ondes au point :math:`x` de la caméra est :math:`\\delta = x\\sin\\alpha` (analogie avec le réseau). En déduire l'intensité et l'interfrange :math:`\\Lambda`. Avec l'hématie, l'onde objet est retardée d'une phase :math:`\\varphi(x)` : montrer que les franges sont décalées de :math:`\\varphi\\Lambda/(2\\pi)`."
+msgstr "**6.4** Without an object, show that the path difference between the two waves at point :math:`x` of the camera is :math:`\\delta = x\\sin\\alpha` (analogy with the grating). Deduce the intensity and the fringe spacing :math:`\\Lambda`. With the red blood cell, the object wave is delayed by a phase :math:`\\varphi(x)`: show that the fringes are shifted by :math:`\\varphi\\Lambda/(2\\pi)`."
+
+msgid "**6.5** Deux contraintes fixent :math:`\\alpha` : (i) chaque interfrange doit couvrir au moins 2 pixels ; (ii) il faut au moins 2 franges dans le plus petit détail résolu, dont la taille sur la caméra est :math:`M\\Delta l`. En déduire l'intervalle d'angles :math:`\\alpha` admissibles."
+msgstr "**6.5** Two constraints set :math:`\\alpha`: (i) each fringe period must cover at least 2 pixels; (ii) there must be at least 2 fringes across the smallest resolved detail, whose size on the camera is :math:`M\\Delta l`. Deduce the range of admissible angles :math:`\\alpha`."
+
+msgid "**6.6** Exprimer la différence de chemin optique puis le déphasage :math:`\\varphi` introduits par une épaisseur :math:`h` d'hématie. Calculer :math:`\\varphi` au bourrelet et au centre, et le décalage de franges correspondant. Pour quelle épaisseur :math:`\\varphi` atteindrait-il :math:`2\\pi` (ambiguïté de mesure) ?"
+msgstr "**6.6** Express the optical path difference and then the phase shift :math:`\\varphi` introduced by a thickness :math:`h` of red blood cell. Compute :math:`\\varphi` at the rim and at the centre, and the corresponding fringe shift. For what thickness would :math:`\\varphi` reach :math:`2\\pi` (measurement ambiguity)?"
+
+msgid "**6.7** Calculer la plus petite variation d'épaisseur :math:`\\delta h` mesurable compte tenu de :math:`\\sigma_\\varphi`. Comparer à la résolution latérale :math:`\\Delta l`. Commenter."
+msgstr "**6.7** Compute the smallest measurable thickness change :math:`\\delta h` given :math:`\\sigma_\\varphi`. Compare with the lateral resolution :math:`\\Delta l`. Comment."
+
+msgid "**6.8 ★** Avec un laser He-Ne (:math:`\\ell_C` de plusieurs dizaines de cm), les réflexions sur les deux faces de la lamelle produisent des franges parasites. En traitant la lamelle comme une lame à faces parallèles, calculer la différence de marche correspondante, puis la largeur spectrale minimale :math:`\\Delta\\lambda` de la source pour faire disparaître ces franges. Quelle nouvelle contrainte cela impose-t-il sur les longueurs des deux bras de l'interféromètre ?"
+msgstr "**6.8 ★** With a He-Ne laser (:math:`\\ell_C` of several tens of cm), reflections on the two faces of the coverslip produce parasitic fringes. Treating the coverslip as a plate with parallel faces, compute the corresponding path difference, then the minimum spectral width :math:`\\Delta\\lambda` of the source that makes these fringes disappear. What new constraint does this impose on the lengths of the two interferometer arms?"
+
+msgid "Exercice bonus ★ · Dermoscopie en lumière polarisée (≈ 10 min)"
+msgstr "Bonus exercise ★ · Polarised-light dermoscopy (≈ 10 min)"
+
+msgid "En dermatologie, un dermoscope éclaire la peau et en forme une image agrandie. La réflexion spéculaire à la surface (couche cornée) éblouit et masque les structures sous-cutanées (pigments, vaisseaux). On utilise pour l'éliminer un polariseur :math:`P_1` à l'éclairage et un analyseur :math:`P_2` devant la caméra."
+msgstr "In dermatology, a dermoscope illuminates the skin and forms a magnified image of it. Specular reflection at the surface (stratum corneum) dazzles and hides subsurface structures (pigments, vessels). To remove it, a polariser :math:`P_1` is placed on the illumination and an analyser :math:`P_2` in front of the camera."
+
+msgid "**B.1** La source émet une lumière naturelle d'intensité :math:`I_0`. Quelle intensité est transmise par :math:`P_1` ? Justifier."
+msgstr "**B.1** The source emits natural light of intensity :math:`I_0`. What intensity is transmitted by :math:`P_1`? Justify."
+
+msgid "**B.2** La lumière polarisée rectilignement (amplitude :math:`E`) arrive sur :math:`P_2` dont l'axe fait un angle :math:`\\theta` avec celui de :math:`P_1`. En décomposant le champ selon l'axe de :math:`P_2` et sa perpendiculaire (comme dans le cours), montrer que l'intensité transmise est :math:`(I_0/2)\\cos^2\\theta` (loi de Malus). Que se passe-t-il pour des polariseurs croisés ?"
+msgstr "**B.2** The linearly polarised light (amplitude :math:`E`) reaches :math:`P_2`, whose axis makes an angle :math:`\\theta` with that of :math:`P_1`. By decomposing the field along the axis of :math:`P_2` and its perpendicular (as in the lectures), show that the transmitted intensity is :math:`(I_0/2)\\cos^2\\theta` (Malus's law). What happens with crossed polarisers?"
+
+msgid "**B.3** La réflexion spéculaire conserve la polarisation, alors que la lumière qui a pénétré dans le derme est diffusée de nombreuses fois et ressort non polarisée. Avec :math:`P_1` et :math:`P_2` croisés, que devient chacune des deux contributions ? Quel est l'intérêt clinique ?"
+msgstr "**B.3** Specular reflection preserves polarisation, whereas light that has entered the dermis is scattered many times and comes out unpolarised. With :math:`P_1` and :math:`P_2` crossed, what happens to each of the two contributions? What is the clinical benefit?"
+
+msgid "**B.4** Autre méthode : calculer l'angle de Brewster pour la couche cornée (:math:`n = 1{,}55`) et pour le film lacrymal (:math:`n = 1{,}337`). Sous cette incidence, quelle polarisation de l'éclairage faut-il choisir pour supprimer le reflet de surface ?"
+msgstr "**B.4** Another method: compute the Brewster angle for the stratum corneum (:math:`n = 1.55`) and for the tear film (:math:`n = 1.337`). At this incidence, which polarisation of the illumination should be chosen to suppress the surface reflection?"
+
+msgid "Les exercices 2 et 5 utilisent les spectres cannelés : relire le :ref:`complément sur les spectres cannelés <dmo-spectres-canneles>` (origine, position et espacement des cannelures, mesure d'une épaisseur, conditions d'observation, ouverture vers l'OCT spectrale)."
+msgstr "Exercises 2 and 5 use channelled spectra: reread the :ref:`complement on channelled spectra <dmo-spectres-canneles>` (origin, position and spacing of the channels, thickness measurement, observation conditions, opening towards spectral-domain OCT)."
+
+msgid "TD 2 · Optique ondulatoire"
+msgstr "Tutorial 2 · Wave optics"

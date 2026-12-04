@@ -1,0 +1,162 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "TD 1 · Optique géométrique"
+msgstr "Tutorial 1 · Geometrical optics"
+
+msgid "*Prisme, lentilles minces, miroir plan et instruments d'optique.*"
+msgstr "*Prism, thin lenses, plane mirror and optical instruments.*"
+
+msgid "Ce TD accompagne le :doc:`chapitre II <../cm/02_optique_geometrique>`."
+msgstr "This tutorial accompanies :doc:`chapter II <../cm/02_optique_geometrique>`."
+
+msgid "Exercice 1 · Condition d'émergence du prisme"
+msgstr "Exercise 1 · Emergence condition for a prism"
+
+msgid "On considère un prisme d'indice :math:`n = 1{,}576` et un rayon incident SI (figure ci-dessous)."
+msgstr "Consider a prism of index :math:`n = 1.576` and an incident ray SI (figure below)."
+
+msgid "Prisme d'angle 30° ; le rayon SI arrive perpendiculairement à la face d'entrée."
+msgstr "Prism with a 30° angle; the ray SI hits the entrance face at normal incidence."
+
+msgid "Tracer la marche du rayon lumineux."
+msgstr "Trace the path of the light ray."
+
+msgid "Quel est l'angle d'émergence du rayon lorsqu'il sort du prisme ?"
+msgstr "What is the angle of emergence of the ray when it leaves the prism?"
+
+msgid "Exercice 2 · L'appareil photo"
+msgstr "Exercise 2 · The camera"
+
+msgid "L'objectif d'un appareil photographique est assimilé à une lentille mince de distance focale 50 mm."
+msgstr "The lens of a camera is modelled as a thin lens of focal length 50 mm."
+
+msgid "La mise au point initiale est réalisée sur un objet très éloigné. Quelle est alors la distance entre le centre optique O de l'objectif et le plan du film ? Justifier la réponse à l'aide d'un schéma."
+msgstr "The camera is first focused on a very distant object. What is then the distance between the optical centre O of the lens and the film plane? Justify your answer with a diagram."
+
+msgid "On effectue maintenant la mise au point sur un objet de dimension verticale :math:`h = 1{,}00` m situé à 1,50 m de l'objectif."
+msgstr "The camera is now focused on an object of vertical size :math:`h = 1.00` m located 1.50 m from the lens."
+
+msgid "De quelle longueur et dans quel sens faut-il déplacer l'objectif par rapport au plan du film pour obtenir une image nette ?"
+msgstr "By how much, and in which direction, must the lens be moved relative to the film plane to obtain a sharp image?"
+
+msgid "Les dimensions du négatif étant 24 × 36 mm, pourra-t-on photographier la totalité de l'objet ? (Justifier la réponse en calculant la taille de l'image.)"
+msgstr "The negative measures 24 × 36 mm: can the whole object be photographed? (Justify your answer by computing the size of the image.)"
+
+msgid "Exercice 3 · Le miroir plan"
+msgstr "Exercise 3 · The plane mirror"
+
+msgid "Une personne de 1,60 m, dont les yeux se trouvent à 1,50 m du sol, se regarde dans un miroir plan vertical. Quelle est la hauteur minimale du miroir, ainsi que sa position par rapport au sol, pour qu'elle puisse se voir en entier ? Que peut-on dire de la distance entre la personne et le miroir ?"
+msgstr "A person 1.60 m tall, whose eyes are 1.50 m above the floor, looks at themselves in a vertical plane mirror. What is the minimum height of the mirror, and its position relative to the floor, for them to see their whole body? What can be said about the distance between the person and the mirror?"
+
+msgid "Exercice 4 · Lentilles minces : constructions géométriques"
+msgstr "Exercise 4 · Thin lenses: ray-tracing constructions"
+
+msgid "Représenter dans les cas suivants l'image A'B' de l'objet AB. Conclure sur la nature de l'image."
+msgstr "In each of the following cases, draw the image A'B' of the object AB. Conclude on the nature of the image."
+
+msgid "Lentille convergente : (a) objet avant le foyer objet F, (b) objet entre F et O, (c) objet dans le plan focal objet. Lentille divergente : (d) objet avant le foyer image F', (e) objet entre F' et O."
+msgstr "Converging lens: (a) object before the object focal point F, (b) object between F and O, (c) object in the object focal plane. Diverging lens: (d) object before the image focal point F', (e) object between F' and O."
+
+msgid "Exercice 5 · La loupe"
+msgstr "Exercise 5 · The magnifier"
+
+msgid "Un objet :math:`AB = 1` cm est placé 4 cm en avant d'une lentille mince de vergence :math:`C = 20` dioptries."
+msgstr "An object :math:`AB = 1` cm is placed 4 cm in front of a thin lens of power :math:`C = 20` dioptres."
+
+msgid "Déterminer graphiquement la position et la nature de l'image A'B'."
+msgstr "Determine graphically the position and nature of the image A'B'."
+
+msgid "À quelle distance de la lentille se trouve cette image, et quelle est sa taille ?"
+msgstr "How far from the lens is this image, and what is its size?"
+
+msgid "Sous quel angle :math:`\\alpha'` l'image est-elle vue par un observateur dont l'œil est placé 2 cm en arrière de la lentille ?"
+msgstr "Under what angle :math:`\\alpha'` is the image seen by an observer whose eye is 2 cm behind the lens?"
+
+msgid "Sous quel angle maximal :math:`\\alpha` l'objet est-il vu par le même observateur, dont le minimum de vision nette est égal à 20 cm ? Que vaut alors le grossissement :math:`G = \\alpha'/\\alpha` ?"
+msgstr "Under what maximum angle :math:`\\alpha` is the object seen by the same observer, whose near point is at 20 cm? What is then the angular magnification :math:`G = \\alpha'/\\alpha`?"
+
+msgid "Exercice 6 · Relation de conjugaison d'une lentille mince"
+msgstr "Exercise 6 · Conjugation relation of a thin lens"
+
+msgid "À partir de considérations géométriques, démontrer les relations de grandissement et de conjugaison d'une lentille mince."
+msgstr "From geometrical considerations, derive the magnification and conjugation relations of a thin lens."
+
+msgid "Exercice 7 · Le microscope"
+msgstr "Exercise 7 · The microscope"
+
+msgid "Un microscope optique porte les indications suivantes : ×40 sur son objectif, ×10 sur l'oculaire. La notice précise : intervalle optique :math:`\\Delta = 16` cm. La signification de ces indications sera précisée dans la suite. Le microscope est modélisé par deux lentilles minces convergentes. Il est réglé pour donner une image à l'infini d'un objet réel AB, perpendiculaire à l'axe optique, A étant placé sur l'axe, légèrement en avant du foyer de l'objectif. Cette image est observée par un œil emmétrope (qui voit l'image finale sans accommodation si elle se situe à l'infini) placé au voisinage du foyer image de l'oculaire. L'œil nu voit nettement des objets situés entre la distance :math:`\\delta_{\\min} = 25` cm et l'infini. On note :"
+msgstr "An optical microscope is marked as follows: ×40 on its objective, ×10 on the eyepiece. The manual specifies: optical tube length :math:`\\Delta = 16` cm. The meaning of these markings is explained below. The microscope is modelled by two thin converging lenses. It is adjusted to give an image at infinity of a real object AB, perpendicular to the optical axis, A lying on the axis slightly in front of the focal point of the objective. This image is observed by an emmetropic eye (which sees the final image without accommodation if it is at infinity) placed near the image focal point of the eyepiece. The naked eye sees objects sharply between the distance :math:`\\delta_{\\min} = 25` cm and infinity. We write:"
+
+msgid ""
+"A \\xrightarrow{\\ L_1\\ (\\text{objectif})\\ } A'\n"
+"  \\xrightarrow{\\ L_2\\ (\\text{oculaire})\\ } A''."
+msgstr ""
+"A \\xrightarrow{\\ L_1\\ (\\text{objective})\\ } A'\n"
+"  \\xrightarrow{\\ L_2\\ (\\text{eyepiece})\\ } A''."
+
+msgid "Faire un schéma du dispositif (sans respecter l'échelle) et tracer soigneusement la marche de deux rayons lumineux issus du point B de l'objet AB."
+msgstr "Draw a diagram of the set-up (not to scale) and carefully trace the path of two light rays from point B of the object AB."
+
+msgid "L'indication portée sur l'oculaire (×10) est le grossissement commercial :math:`G_{oc}`, c'est-à-dire le rapport de l'angle sous lequel on voit l'image à l'infini d'un objet à travers l'oculaire seul et de l'angle sous lequel on voit ce même objet à l'œil nu lorsqu'il est situé à la distance minimale de vision distincte. Déterminer :math:`f'_2`, distance focale image de l'oculaire."
+msgstr "The marking on the eyepiece (×10) is the commercial magnification :math:`G_{oc}`, i.e. the ratio of the angle under which the image at infinity of an object is seen through the eyepiece alone to the angle under which the same object is seen with the naked eye at the near point. Determine :math:`f'_2`, the image focal length of the eyepiece."
+
+msgid "L'intervalle optique correspond à la distance :math:`F'_1F_2`. La valeur absolue :math:`|\\gamma|` du grandissement de l'objet AB par l'objectif vaut 40. Calculer :math:`f'_1`, distance focale image de la lentille équivalente à l'objectif. Calculer la distance :math:`\\overline{O_1A}` permettant de positionner l'objet."
+msgstr "The optical tube length is the distance :math:`F'_1F_2`. The absolute value :math:`|\\gamma|` of the magnification of AB by the objective is 40. Compute :math:`f'_1`, the image focal length of the lens equivalent to the objective. Compute the distance :math:`\\overline{O_1A}` at which the object must be placed."
+
+msgid "Déterminer la latitude de mise au point :math:`\\ell`, c'est-à-dire la variation de la distance :math:`O_1A` compatible avec une vision nette de l'image finale par l'observateur, dont l'œil est au foyer image de l'oculaire. On donnera le résultat littéral en fonction de :math:`f'_1`, :math:`f'_2`, :math:`\\delta_{\\min}`, :math:`\\Delta` et :math:`\\gamma`. Faire l'application numérique et interpréter le résultat obtenu."
+msgstr "Determine the focusing range :math:`\\ell`, i.e. the variation of the distance :math:`O_1A` compatible with sharp vision of the final image by the observer, whose eye is at the image focal point of the eyepiece. Give the literal result in terms of :math:`f'_1`, :math:`f'_2`, :math:`\\delta_{\\min}`, :math:`\\Delta` and :math:`\\gamma`. Compute the numerical value and interpret the result."
+
+msgid "Calculer, dans le cas d'une image finale à l'infini, le grossissement commercial du microscope :math:`G_m`."
+msgstr "For a final image at infinity, compute the commercial magnification of the microscope :math:`G_m`."
+
+msgid "Exercice 8 · Endoscope"
+msgstr "Exercise 8 · Endoscope"
+
+msgid "Soit une lentille :math:`L_1` de puissance 62,5 δ."
+msgstr "Consider a lens :math:`L_1` of power 62.5 δ."
+
+msgid "On place un objet AB à 16 mm devant la lentille, A appartenant à son axe optique. En déduire la position de l'image :math:`A_1B_1`."
+msgstr "An object AB is placed 16 mm in front of the lens, with A on its optical axis. Deduce the position of the image :math:`A_1B_1`."
+
+msgid "Une seconde lentille :math:`L_2`, identique à :math:`L_1`, est placée derrière :math:`L_1`, à une distance de 32 mm."
+msgstr "A second lens :math:`L_2`, identical to :math:`L_1`, is placed behind :math:`L_1` at a distance of 32 mm."
+
+msgid "Faire un schéma. Dessiner l'image :math:`A_2B_2` de AB par le système des deux lentilles associées, et déterminer précisément sa position. Quelle est la distance :math:`d` qui sépare l'objet de l'image ?"
+msgstr "Draw a diagram. Draw the image :math:`A_2B_2` of AB through the two-lens system, and determine its position precisely. What is the distance :math:`d` between the object and the image?"
+
+msgid "Que peut-on dire du grandissement :math:`A_2B_2/AB` ? Calculer (et vérifier géométriquement) sa valeur."
+msgstr "What can be said about the magnification :math:`A_2B_2/AB`? Compute its value (and check it geometrically)."
+
+msgid "Derrière :math:`L_2`, on place une lentille :math:`L_3` telle que la distance entre :math:`L_3` et :math:`L_2` soit la même qu'entre :math:`L_1` et :math:`L_2`."
+msgstr "Behind :math:`L_2`, a lens :math:`L_3` is placed so that the distance between :math:`L_3` and :math:`L_2` equals that between :math:`L_1` and :math:`L_2`."
+
+msgid "Compléter le schéma."
+msgstr "Complete the diagram."
+
+msgid "On place ainsi au total 32 lentilles en série."
+msgstr "In this way, 32 lenses are placed in series in total."
+
+msgid "Quelle distance sépare l'objet AB de la dernière image :math:`A_{32}B_{32}` ?"
+msgstr "What distance separates the object AB from the last image :math:`A_{32}B_{32}`?"
+
+msgid "Chaque lentille transmet une fraction :math:`T = 0{,}96` de la lumière."
+msgstr "Each lens transmits a fraction :math:`T = 0.96` of the light."
+
+msgid "Quel pourcentage de la lumière reste-t-il lorsque l'image a traversé tout le dispositif ?"
+msgstr "What percentage of the light remains once the image has passed through the whole device?"
+
+msgid "Même question si les lentilles ont subi un traitement antireflet qui donne à :math:`T` la valeur 0,996."
+msgstr "Same question if the lenses have an anti-reflection coating that raises :math:`T` to 0.996."
+
+msgid "Un opérateur enlève la dernière lentille :math:`L_{32}` et place son œil à cette position."
+msgstr "An operator removes the last lens :math:`L_{32}` and places their eye at that position."
+
+msgid "Qu'observe-t-il ? Que se passe-t-il s'il avance d'une distance de 5 mm ? de 10 mm ? S'il recule de 10 mm ?"
+msgstr "What do they observe? What happens if they move forward by 5 mm? By 10 mm? If they move back by 10 mm?"

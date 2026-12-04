@@ -171,6 +171,17 @@ RECO3D_IMAGES = $(addprefix $(R3D_FIG)/, \
 $(RECO3D_IMAGES) &: $(R3D_FIG)/figures.py style.py
 	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
 
+DMO_FIG = dm_optique/figures
+DM_OPTIQUE_IMAGES = $(addprefix $(DMO_FIG)/, \
+	dmo_corps_noir.png dmo_refraction.png dmo_lentille.png \
+	dmo_polarisation.png dmo_fresnel.png dmo_young.png dmo_n_fentes.png \
+	dmo_coherence.png dmo_spectre_cannele.png dmo_diffraction.png \
+	dmo_rayleigh.png dmo_niveaux.png dmo_modes_laser.png \
+	dmo_verrouillage.png dmo_gaussien.png dmo_michelson.png \
+	dmo_td1_prisme.png dmo_td1_lentilles.png)
+$(DM_OPTIQUE_IMAGES) &: $(DMO_FIG)/figures.py style.py
+	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
+
 #-------------------------------------------------------------------------------
 
 IMAGES = \
@@ -188,7 +199,8 @@ IMAGES = \
 	$(SYNTHESE_FILTRES_IMAGES) \
 	$(OPTO_IMAGES) \
 	$(DETECTION_IMAGES) \
-	$(RECO3D_IMAGES)
+	$(RECO3D_IMAGES) \
+	$(DM_OPTIQUE_IMAGES)
 
 # Le site est construit deux fois : français à la racine de $(BUILDDIR),
 # anglais dans $(BUILDDIR)/en (traductions dans locales/).
