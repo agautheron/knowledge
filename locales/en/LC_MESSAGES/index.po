@@ -28,8 +28,8 @@ msgstr "Institut d'Optique Graduate School"
 msgid "CPE Lyon"
 msgstr "CPE Lyon"
 
-msgid "Lyon 1 Université · Master MISS et Polytech Lyon"
-msgstr "Lyon 1 Université · MISS Master and Polytech Lyon"
+msgid "Lyon 1 Université · Master MISS et Génie Biomédical - Polytech Lyon"
+msgstr "Lyon 1 Université · MISS Master and Biomedical Engineering - Polytech Lyon"
 
 msgid "Modèles de Transfert Radiatif"
 msgstr "Radiative Transfer Models"
