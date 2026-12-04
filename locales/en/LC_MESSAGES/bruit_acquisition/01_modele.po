@@ -1,0 +1,309 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "1 · Modéliser le bruit"
+msgstr "1 · Modelling noise"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Décrire un bruit par sa moyenne, sa variance et sa densité spectrale."
+msgstr "Describe a noise by its mean, its variance and its spectral density."
+
+msgid "Additionner des bruits indépendants et repérer le terme dominant."
+msgstr "Add independent noises and identify the dominant term."
+
+msgid "Distinguer bruit temporel et bruit spatial fixe."
+msgstr "Distinguish temporal noise from fixed spatial noise."
+
+msgid "Écrire le modèle linéaire EMVA 1288 et en déduire le rapport signal sur bruit, la dynamique et le seuil de détection."
+msgstr "Write the EMVA 1288 linear model and derive the signal-to-noise ratio, the dynamic range and the detection threshold."
+
+msgid "Le bruit est une variable aléatoire"
+msgstr "Noise is a random variable"
+
+msgid "Prenons une caméra qui regarde une scène parfaitement stable, et notons :math:`y` la valeur d'un pixel. D'une image à l'autre, :math:`y` change : c'est une **variable aléatoire**. Deux nombres suffisent la plupart du temps à la décrire :"
+msgstr "Take a camera looking at a perfectly stable scene, and call :math:`y` the value of a pixel. From one frame to the next, :math:`y` changes: it is a **random variable**. Most of the time, two numbers are enough to describe it:"
+
+msgid "sa **moyenne** :math:`\\mu_y = \\langle y\\rangle`, qui porte l'information utile (le *signal*) ;"
+msgstr "its **mean** :math:`\\mu_y = \\langle y\\rangle`, which carries the useful information (the *signal*);"
+
+msgid "sa **variance** :math:`\\sigma_y^2 = \\langle (y-\\mu_y)^2\\rangle`, dont la racine :math:`\\sigma_y` est le *bruit*."
+msgstr "its **variance** :math:`\\sigma_y^2 = \\langle (y-\\mu_y)^2\\rangle`, whose square root :math:`\\sigma_y` is the *noise*."
+
+msgid "On les estime à partir de :math:`N` mesures :math:`y_1, \\dots, y_N` :"
+msgstr "They are estimated from :math:`N` measurements :math:`y_1, \\dots, y_N`:"
+
+msgid ""
+"\\hat\\mu_y = \\frac{1}{N}\\sum_{k=1}^N y_k, \\qquad\n"
+"\\hat\\sigma_y^2 = \\frac{1}{N-1}\\sum_{k=1}^N (y_k-\\hat\\mu_y)^2 ."
+msgstr ""
+
+msgid "Ces estimateurs sont eux-mêmes incertains. L'écart-type de la moyenne vaut :math:`\\sigma_y/\\sqrt{N}` : moyenner :math:`N` mesures indépendantes divise le bruit par :math:`\\sqrt N`. La variance estimée a une incertitude relative d'environ :math:`\\sqrt{2/(N-1)}` : avec 2 images, une variance n'est connue qu'à 100 % près ; il faut **beaucoup de pixels** ou beaucoup d'images pour la mesurer à quelques pourcents."
+msgstr "These estimators are themselves uncertain. The standard deviation of the mean is :math:`\\sigma_y/\\sqrt{N}`: averaging :math:`N` independent measurements divides the noise by :math:`\\sqrt N`. The estimated variance has a relative uncertainty of about :math:`\\sqrt{2/(N-1)}`: with 2 frames, a variance is only known to within 100 %; **many pixels** or many frames are needed to measure it to within a few percent."
+
+msgid "Addition quadratique"
+msgstr "Quadrature addition"
+
+msgid "Si le signal est la somme de contributions **indépendantes**, :math:`y = a + b + c`, alors leurs variances s'ajoutent :"
+msgstr "If the signal is the sum of **independent** contributions, :math:`y = a + b + c`, then their variances add up:"
+
+msgid "\\sigma_y^2 = \\sigma_a^2 + \\sigma_b^2 + \\sigma_c^2 ."
+msgstr ""
+
+msgid "Ce sont les **variances** qui s'additionnent, pas les écarts-types. Une conséquence pratique très importante : un terme deux fois plus petit que le terme dominant n'augmente le bruit total que de 12 % (:math:`\\sqrt{1+1/4} = 1.12`). Il est donc inutile d'améliorer une source de bruit qui n'est pas dominante."
+msgstr "It is the **variances** that add up, not the standard deviations. A very important practical consequence: a term half as large as the dominant term increases the total noise by only 12 % (:math:`\\sqrt{1+1/4} = 1.12`). It is therefore pointless to improve a noise source that is not dominant."
+
+msgid "Si :math:`y = G\\,x`, alors :math:`\\sigma_y = G\\,\\sigma_x` : un gain multiplie le bruit comme le signal. Pour comparer des bruits, il faut donc les ramener **au même point de la chaîne**, en général à l'entrée (en photons, électrons ou ampères)."
+msgstr "If :math:`y = G\\,x`, then :math:`\\sigma_y = G\\,\\sigma_x`: a gain multiplies the noise like the signal. To compare noises, they must therefore be referred **to the same point of the chain**, usually the input (in photons, electrons or amperes)."
+
+msgid "Bruit temporel et bruit spatial"
+msgstr "Temporal noise and spatial noise"
+
+msgid "Sur un capteur d'image, il faut distinguer deux types de fluctuations :"
+msgstr "On an image sensor, two kinds of fluctuations must be distinguished:"
+
+msgid "le **bruit temporel** : la valeur d'un pixel donné change d'une image à l'autre ;"
+msgstr "**temporal noise**: the value of a given pixel changes from one frame to the next;"
+
+msgid "le **bruit spatial**, ou **bruit fixe** (*fixed pattern noise*, FPN) : deux pixels éclairés de la même façon ne donnent pas la même valeur moyenne. Ce motif est identique d'une image à l'autre."
+msgstr "**spatial noise**, or **fixed-pattern noise** (FPN): two pixels illuminated in the same way do not give the same mean value. This pattern is identical from one frame to the next."
+
+msgid "Une image d'obscurité (à gauche) mélange les deux types de bruit. La moyenne de nombreuses images (au centre) fait disparaître le bruit temporel et révèle le bruit fixe : ici des colonnes plus ou moins claires et un assombrissement vers les bords. L'écart-type temporel pixel par pixel (à droite) est, lui, presque uniforme."
+msgstr "A dark frame (left) mixes both kinds of noise. The mean of many frames (centre) removes the temporal noise and reveals the fixed pattern: here, brighter or darker columns and a darkening towards the edges. The pixel-by-pixel temporal standard deviation (right) is almost uniform."
+
+msgid "Le bruit fixe se **corrige** : on mesure une fois pour toutes l'image d'obscurité moyenne et la réponse de chaque pixel (*flat field*), puis on les retire de chaque image. Le bruit temporel, lui, ne peut être réduit qu'en moyennant. La norme EMVA 1288 sépare toujours les deux, et la méthode est simple : la **différence de deux images** acquises dans les mêmes conditions ne contient plus de bruit fixe,"
+msgstr "Fixed-pattern noise can be **corrected**: the mean dark frame and the response of each pixel (*flat field*) are measured once and for all, then removed from each frame. Temporal noise can only be reduced by averaging. The EMVA 1288 standard always separates the two, and the method is simple: the **difference of two frames** acquired under the same conditions no longer contains fixed-pattern noise,"
+
+msgid "alors que la **moyenne d'un grand nombre d'images** ne contient presque plus de bruit temporel."
+msgstr "whereas the **mean of a large number of frames** contains almost no temporal noise."
+
+msgid "Densité spectrale et bande passante"
+msgstr "Spectral density and bandwidth"
+
+msgid "Pour un signal continu :math:`x(t)`, comme la tension en sortie d'un amplificateur, la variance ne suffit plus : il faut savoir comment le bruit se répartit en fréquence. On utilise la **densité spectrale de puissance** unilatérale :math:`S_x(f)`, en V²/Hz, définie pour :math:`f \\geq 0` et telle que"
+msgstr "For a continuous signal :math:`x(t)`, such as the voltage at the output of an amplifier, the variance is no longer enough: we need to know how the noise is distributed in frequency. We use the one-sided **power spectral density** :math:`S_x(f)`, in V²/Hz, defined for :math:`f \\geq 0` and such that"
+
+msgid "\\sigma_x^2 = \\int_0^\\infty S_x(f)\\,|H(f)|^2\\,\\mathrm{d}f,"
+msgstr ""
+
+msgid "où :math:`H(f)` est la fonction de transfert du filtre (ou de l'instrument) qui précède la mesure. Les fiches techniques donnent plutôt la **densité spectrale d'amplitude** :math:`\\sqrt{S_x}`, en :math:`\\text{V}/\\sqrt{\\text{Hz}}`."
+msgstr "where :math:`H(f)` is the transfer function of the filter (or of the instrument) preceding the measurement. Datasheets rather give the **amplitude spectral density** :math:`\\sqrt{S_x}`, in :math:`\\text{V}/\\sqrt{\\text{Hz}}`."
+
+msgid "Un bruit dont la densité est constante est dit **blanc**. Dans ce cas,"
+msgstr "A noise with a constant density is called **white**. In this case,"
+
+msgid ""
+"\\sigma_x = \\sqrt{S_x}\\,\\sqrt{\\Delta f},\n"
+"\\qquad \\Delta f = \\int_0^\\infty |H(f)|^2\\,\\mathrm{d}f / |H(0)|^2,"
+msgstr ""
+
+msgid "où :math:`\\Delta f` est la **bande passante équivalente de bruit**. Pour un filtre du premier ordre de fréquence de coupure :math:`f_c`, :math:`\\Delta f = \\tfrac{\\pi}{2} f_c`. Pour une moyenne sur une durée :math:`T`, :math:`\\Delta f = 1/(2T)`. Réduire la bande passante réduit donc le bruit blanc en :math:`\\sqrt{\\Delta f}` ; c'est le même résultat que le moyennage, vu dans le domaine fréquentiel."
+msgstr "where :math:`\\Delta f` is the **equivalent noise bandwidth**. For a first-order filter with cut-off frequency :math:`f_c`, :math:`\\Delta f = \\tfrac{\\pi}{2} f_c`. For an average over a duration :math:`T`, :math:`\\Delta f = 1/(2T)`. Reducing the bandwidth therefore reduces white noise as :math:`\\sqrt{\\Delta f}`; this is the same result as averaging, seen in the frequency domain."
+
+msgid "Le bruit de photons"
+msgstr "Photon noise"
+
+msgid "Le rayonnement lui-même est bruité. Les photons arrivent de façon aléatoire et indépendante : le nombre détecté pendant un temps donné suit une **loi de Poisson**,"
+msgstr "Radiation itself is noisy. Photons arrive randomly and independently: the number detected during a given time follows a **Poisson distribution**,"
+
+msgid "P(n) = \\frac{\\mu^n}{n!}\\,e^{-\\mu}, \\qquad \\sigma^2 = \\mu ."
+msgstr ""
+
+msgid "**La variance est égale à la moyenne.** C'est la propriété clé de tout ce cours. Le rapport signal sur bruit d'une mesure limitée par le bruit de photons vaut donc :math:`\\mu/\\sqrt\\mu = \\sqrt\\mu` : il faut 10 000 photoélectrons pour atteindre un SNR de 100."
+msgstr "**The variance equals the mean.** This is the key property of this whole course. The signal-to-noise ratio of a measurement limited by photon noise is therefore :math:`\\mu/\\sqrt\\mu = \\sqrt\\mu`: 10,000 photoelectrons are needed to reach an SNR of 100."
+
+msgid "Loi de Poisson (barres) et loi de Gauss de même moyenne et de même variance (trait), pour :math:`\\mu = 2, 10, 100`. Au-delà de quelques dizaines, l'approximation gaussienne est excellente ; pour quelques photons, la loi est nettement asymétrique et ne prend que des valeurs entières."
+msgstr "Poisson distribution (bars) and Gaussian distribution with the same mean and variance (line), for :math:`\\mu = 2, 10, 100`. Beyond a few tens, the Gaussian approximation is excellent; for a few photons, the distribution is clearly asymmetric and only takes integer values."
+
+msgid "Le processus de détection conserve la statistique de Poisson : si chaque photon a une probabilité :math:`\\eta` d'être converti en électron, le nombre d'électrons suit encore une loi de Poisson, de moyenne :math:`\\mu_e = \\eta\\mu_p`. En revanche, une perte **après** détection (un gain inférieur à un, un filtre numérique) ne la conserve pas."
+msgstr "The detection process preserves Poisson statistics: if each photon has a probability :math:`\\eta` of being converted into an electron, the number of electrons still follows a Poisson distribution, with mean :math:`\\mu_e = \\eta\\mu_p`. On the other hand, a loss **after** detection (a gain below one, a digital filter) does not preserve it."
+
+msgid "Pour un courant :math:`I` mesuré dans une bande :math:`\\Delta f`, la même statistique donne le **bruit de grenaille** (*shot noise*) :"
+msgstr "For a current :math:`I` measured in a bandwidth :math:`\\Delta f`, the same statistics give the **shot noise**:"
+
+msgid "\\sigma_I^2 = 2qI\\,\\Delta f ."
+msgstr ""
+
+msgid "Le bruit de quantification"
+msgstr "Quantisation noise"
+
+msgid "Le convertisseur analogique-numérique arrondit la tension à l'entier le plus proche. L'erreur commise est comprise entre :math:`-1/2` et :math:`+1/2` DN. Si le signal varie sur plusieurs pas, cette erreur est uniformément répartie, de variance"
+msgstr "The analogue-to-digital converter rounds the voltage to the nearest integer. The error lies between :math:`-1/2` and :math:`+1/2` DN. If the signal varies over several steps, this error is uniformly distributed, with variance"
+
+msgid ""
+"\\sigma_q^2 = \\int_{-1/2}^{1/2} x^2\\,\\mathrm{d}x = \\frac{1}{12}\\\n"
+"\\text{DN}^2, \\qquad \\sigma_q \\approx 0.29\\ \\text{DN}."
+msgstr ""
+
+msgid "Quantification d'un signal continu (à gauche) et erreur commise (à droite), en dents de scie entre :math:`-1/2` et :math:`+1/2` DN."
+msgstr "Quantisation of a continuous signal (left) and resulting error (right), a sawtooth between :math:`-1/2` and :math:`+1/2` DN."
+
+msgid "Ce terme est en général négligeable, sauf si le bruit total en entrée du convertisseur est inférieur à environ 0.5 DN : la sortie devient alors presque constante et **cache le bruit réel** (et toute variation fine du signal). Un bon réglage de gain garantit que le bruit d'obscurité représente au moins un pas de quantification."
+msgstr "This term is generally negligible, unless the total noise at the converter input is below about 0.5 DN: the output then becomes almost constant and **hides the real noise** (and any fine variation of the signal). A good gain setting ensures that the dark noise spans at least one quantisation step."
+
+msgid "Le modèle linéaire EMVA 1288"
+msgstr "The EMVA 1288 linear model"
+
+msgid "Tous ces ingrédients s'assemblent dans le modèle de la norme EMVA 1288, qui décrit un pixel de caméra, mais aussi, à quelques adaptations près, n'importe quel détecteur suivi d'une électronique d'acquisition."
+msgstr "All these ingredients come together in the model of the EMVA 1288 standard, which describes a camera pixel but also, with a few adaptations, any detector followed by acquisition electronics."
+
+msgid "Modèle linéaire d'un pixel. (1) :math:`\\mu_p` photons arrivent pendant le temps de pose ; (2) une fraction :math:`\\eta` est convertie en électrons ; (3) s'y ajoutent les électrons d'obscurité, de moyenne :math:`\\mu_d` et de variance :math:`\\sigma_d^2` ; (4) l'électronique convertit les électrons en DN avec le gain :math:`K` ; (5) le convertisseur ajoute le bruit de quantification ; (6) on lit :math:`\\mu_y` et :math:`\\sigma_y^2`."
+msgstr "Linear model of a pixel. (1) :math:`\\mu_p` photons arrive during the exposure time; (2) a fraction :math:`\\eta` is converted into electrons; (3) dark electrons are added, with mean :math:`\\mu_d` and variance :math:`\\sigma_d^2`; (4) the electronics convert electrons into DN with gain :math:`K`; (5) the converter adds quantisation noise; (6) we read :math:`\\mu_y` and :math:`\\sigma_y^2`."
+
+msgid "En suivant la chaîne et en additionnant les variances indépendantes :"
+msgstr "Following the chain and adding the independent variances:"
+
+msgid ""
+"\\mu_y = K\\,(\\mu_d + \\eta\\,\\mu_p),\n"
+"\\qquad\n"
+"\\sigma_y^2 = K^2\\,(\\sigma_d^2 + \\eta\\,\\mu_p) + \\sigma_q^2 ."
+msgstr ""
+
+msgid "En remarquant que :math:`\\eta\\mu_p = (\\mu_y - \\mu_{y,d})/K`, où :math:`\\mu_{y,d} = K\\mu_d` est le signal d'obscurité, on obtient la relation fondamentale :"
+msgstr "Noting that :math:`\\eta\\mu_p = (\\mu_y - \\mu_{y,d})/K`, where :math:`\\mu_{y,d} = K\\mu_d` is the dark signal, we obtain the fundamental relation:"
+
+msgid ""
+"\\boxed{\\sigma_y^2 = \\underbrace{K^2\\sigma_d^2 + \\sigma_q^2}_{\\sigma_{y,d}^2}\n"
+"+ K\\,(\\mu_y - \\mu_{y,d})}"
+msgstr ""
+
+msgid "**La variance temporelle croît linéairement avec le signal, et la pente est le gain de conversion** :math:`K`. Cette droite, appelée **courbe de transfert photonique** (*photon transfer curve*, PTC), permet de mesurer :math:`K` sans connaître ni le nombre de photons ni le rendement quantique. Elle repose sur une seule hypothèse physique : la statistique de Poisson des électrons. C'est la mesure centrale du :doc:`06_protocole`."
+msgstr "**The temporal variance grows linearly with the signal, and the slope is the conversion gain** :math:`K`. This line, called the **photon transfer curve** (PTC), makes it possible to measure :math:`K` without knowing either the number of photons or the quantum efficiency. It relies on a single physical assumption: the Poisson statistics of the electrons. It is the central measurement of :doc:`06_protocole`."
+
+msgid "Une fois :math:`K` connu, tout s'exprime en électrons : on divise les signaux par :math:`K` et les variances par :math:`K^2`. Si de plus on connaît :math:`\\mu_p` (grâce à un éclairement mesuré), la pente de :math:`\\mu_y - \\mu_{y,d}` en fonction de :math:`\\mu_p` donne :math:`K\\eta`, donc le rendement quantique."
+msgstr "Once :math:`K` is known, everything can be expressed in electrons: signals are divided by :math:`K` and variances by :math:`K^2`. If, in addition, :math:`\\mu_p` is known (thanks to a measured irradiance), the slope of :math:`\\mu_y - \\mu_{y,d}` versus :math:`\\mu_p` gives :math:`K\\eta`, hence the quantum efficiency."
+
+msgid "Rapport signal sur bruit"
+msgstr "Signal-to-noise ratio"
+
+msgid "Le signal utile est :math:`\\mu_y - \\mu_{y,d}`. Ramené en électrons, le rapport signal sur bruit vaut"
+msgstr "The useful signal is :math:`\\mu_y - \\mu_{y,d}`. Referred to electrons, the signal-to-noise ratio is"
+
+msgid ""
+"\\text{SNR}(\\mu_p) = \\frac{\\eta\\,\\mu_p}\n"
+"{\\sqrt{\\sigma_d^2 + \\sigma_q^2/K^2 + \\eta\\,\\mu_p}} ."
+msgstr ""
+
+msgid "Si l'on ne corrige pas le bruit fixe, il faut ajouter au dénominateur la contribution de la PRNU, :math:`(\\text{PRNU}\\cdot\\eta\\mu_p)^2`, et celle de la DSNU."
+msgstr "If fixed-pattern noise is not corrected, the contribution of the PRNU, :math:`(\\text{PRNU}\\cdot\\eta\\mu_p)^2`, and that of the DSNU must be added to the denominator."
+
+msgid "Rapport signal sur bruit en fonction du nombre de photons, en échelles logarithmiques. (A) Aux faibles flux, le bruit d'obscurité domine et le SNR croît comme :math:`\\mu_p`. (B) Aux flux moyens, le bruit de photons domine : le SNR croît comme :math:`\\sqrt{\\eta\\mu_p}`, parallèlement à la limite idéale :math:`\\sqrt{\\mu_p}`. (C) Aux forts flux, la PRNU non corrigée plafonne le SNR à :math:`1/\\text{PRNU}`. La saturation arrête la courbe."
+msgstr "Signal-to-noise ratio versus number of photons, on logarithmic scales. (A) At low flux, dark noise dominates and the SNR grows as :math:`\\mu_p`. (B) At medium flux, photon noise dominates: the SNR grows as :math:`\\sqrt{\\eta\\mu_p}`, parallel to the ideal limit :math:`\\sqrt{\\mu_p}`. (C) At high flux, uncorrected PRNU caps the SNR at :math:`1/\\text{PRNU}`. Saturation ends the curve."
+
+msgid "Trois grandeurs résument les performances :"
+msgstr "Three quantities summarise the performance:"
+
+msgid "le **seuil de détection** :math:`\\mu_{p,\\min}`, nombre de photons pour lequel SNR = 1. En résolvant l'équation :"
+msgstr "the **detection threshold** :math:`\\mu_{p,\\min}`, the number of photons for which SNR = 1. Solving the equation:"
+
+msgid ""
+"\\mu_{p,\\min} = \\frac{1}{\\eta}\\left(\\frac12 +\n"
+"\\sqrt{\\frac14 + \\sigma_d^2 + \\frac{\\sigma_q^2}{K^2}}\\right)\n"
+"\\approx \\frac{\\sigma_d}{\\eta} \\quad (\\sigma_d \\gg 1) ;"
+msgstr ""
+
+msgid "la **capacité de saturation** :math:`\\mu_{e,\\text{sat}}`, nombre d'électrons au-delà duquel la réponse n'est plus linéaire (puits plein ou convertisseur saturé) ;"
+msgstr "the **saturation capacity** :math:`\\mu_{e,\\text{sat}}`, the number of electrons beyond which the response is no longer linear (full well or saturated converter);"
+
+msgid "la **dynamique** :math:`\\text{DR} = \\mu_{p,\\text{sat}}/\\mu_{p,\\min} \\approx \\mu_{e,\\text{sat}}/\\sigma_d`, souvent exprimée en dB (:math:`20\\log_{10}\\text{DR}`)."
+msgstr "the **dynamic range** :math:`\\text{DR} = \\mu_{p,\\text{sat}}/\\mu_{p,\\min} \\approx \\mu_{e,\\text{sat}}/\\sigma_d`, often expressed in dB (:math:`20\\log_{10}\\text{DR}`)."
+
+msgid "Le SNR maximal, atteint juste avant la saturation, vaut :math:`\\sqrt{\\mu_{e,\\text{sat}}}` : un capteur de 10 000 e⁻ de capacité ne peut pas dépasser un SNR de 100 sur une seule image, quel que soit le reste de sa chaîne."
+msgstr "The maximum SNR, reached just before saturation, is :math:`\\sqrt{\\mu_{e,\\text{sat}}}`: a sensor with a capacity of 10,000 e⁻ cannot exceed an SNR of 100 on a single frame, whatever the rest of its chain."
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 1.1 · Addition quadratique"
+msgstr "Exercise 1.1 · Quadrature addition"
+
+msgid "Un pixel reçoit 400 photoélectrons. Son bruit de lecture vaut 3 e⁻, son courant d'obscurité 50 e⁻/s et le temps de pose 2 s."
+msgstr "A pixel receives 400 photoelectrons. Its read noise is 3 e⁻, its dark current 50 e⁻/s and the exposure time 2 s."
+
+msgid "Calculer chacune des trois contributions au bruit, puis le bruit total."
+msgstr "Compute each of the three noise contributions, then the total noise."
+
+msgid "Quel gain apporterait une caméra au bruit de lecture de 1 e⁻ ? Et une caméra refroidie au courant d'obscurité dix fois plus faible ?"
+msgstr "What would be gained with a camera with 1 e⁻ read noise? And with a cooled camera with a dark current ten times lower?"
+
+msgid "Bruit de photons :math:`\\sqrt{400} = 20` e⁻ ; bruit du courant d'obscurité :math:`\\sqrt{50 \\times 2} = 10` e⁻ (c'est aussi un bruit de Poisson) ; lecture 3 e⁻. Total : :math:`\\sqrt{400 + 100 + 9} = 22.6` e⁻, soit SNR = 17.7."
+msgstr "Photon noise :math:`\\sqrt{400} = 20` e⁻; dark current noise :math:`\\sqrt{50 \\times 2} = 10` e⁻ (it is also a Poisson noise); read noise 3 e⁻. Total: :math:`\\sqrt{400 + 100 + 9} = 22.6` e⁻, i.e. SNR = 17.7."
+
+msgid "Avec 1 e⁻ de lecture : :math:`\\sqrt{501} = 22.4` e⁻, gain négligeable (1 %). Avec le refroidissement : :math:`\\sqrt{400 + 10 + 9} = 20.5` e⁻, soit 10 % de mieux. Seul le bruit de photons est incompressible."
+msgstr "With 1 e⁻ read noise: :math:`\\sqrt{501} = 22.4` e⁻, a negligible gain (1 %). With cooling: :math:`\\sqrt{400 + 10 + 9} = 20.5` e⁻, i.e. 10 % better. Only photon noise cannot be reduced."
+
+msgid "Exercice 1.2 · Combien d'images ?"
+msgstr "Exercise 1.2 · How many frames?"
+
+msgid "On souhaite mesurer la variance temporelle d'un pixel à 5 % près."
+msgstr "We want to measure the temporal variance of a pixel to within 5 %."
+
+msgid "Combien d'images faut-il si l'on utilise un seul pixel ?"
+msgstr "How many frames are needed if a single pixel is used?"
+
+msgid "Avec la méthode de la différence de deux images sur une zone de :math:`500 \\times 500` pixels uniformément éclairée, quelle précision obtient-on ?"
+msgstr "With the two-frame difference method on a uniformly illuminated :math:`500 \\times 500` pixel area, what precision is obtained?"
+
+msgid "L'incertitude relative sur la variance vaut :math:`\\sqrt{2/(N-1)}`. Pour 5 %, :math:`N - 1 = 2/0.05^2 = 800` images."
+msgstr "The relative uncertainty on the variance is :math:`\\sqrt{2/(N-1)}`. For 5 %, :math:`N - 1 = 2/0.05^2 = 800` frames."
+
+msgid "La différence fournit :math:`250\\,000` échantillons indépendants : :math:`\\sqrt{2/250\\,000} = 0.3\\,\\%`. C'est pourquoi la norme exploite la dimension spatiale pour estimer une grandeur temporelle, ce qui suppose que tous les pixels ont le même bruit (ce n'est pas le cas d'un sCMOS, voir le :doc:`02_cameras`)."
+msgstr "The difference provides :math:`250\\,000` independent samples: :math:`\\sqrt{2/250\\,000} = 0.3\\,\\%`. This is why the standard uses the spatial dimension to estimate a temporal quantity, which assumes that all pixels have the same noise (this is not the case for an sCMOS, see :doc:`02_cameras`)."
+
+msgid "Exercice 1.3 · Bande passante équivalente"
+msgstr "Exercise 1.3 · Equivalent bandwidth"
+
+msgid "Un amplificateur présente un bruit blanc de :math:`20 \\text{nV}/\\sqrt{\\text{Hz}}` en sortie, suivi d'un filtre du premier ordre coupant à 10 kHz."
+msgstr "An amplifier has a white noise of :math:`20 \\text{nV}/\\sqrt{\\text{Hz}}` at its output, followed by a first-order filter with a cut-off at 10 kHz."
+
+msgid "Calculer le bruit rms en sortie du filtre."
+msgstr "Compute the rms noise at the filter output."
+
+msgid "Quelle serait la fréquence de coupure nécessaire pour descendre à :math:`1\\ \\mu\\text{V}` rms ?"
+msgstr "What cut-off frequency would be needed to go down to :math:`1\\ \\mu\\text{V}` rms?"
+
+msgid ":math:`\\Delta f = \\tfrac{\\pi}{2} \\times 10^4 = 15.7` kHz, donc :math:`\\sigma = 20 \\times 10^{-9} \\times \\sqrt{15\\,700} = 2.5 \\mu\\text{V}`."
+msgstr ":math:`\\Delta f = \\tfrac{\\pi}{2} \\times 10^4 = 15.7` kHz, hence :math:`\\sigma = 20 \\times 10^{-9} \\times \\sqrt{15\\,700} = 2.5 \\mu\\text{V}`."
+
+msgid "Il faut :math:`\\Delta f = (10^{-6}/(20\\times10^{-9}))^2 = 2500` Hz, soit :math:`f_c = 2500 \\times 2/\\pi = 1.6` kHz."
+msgstr "We need :math:`\\Delta f = (10^{-6}/(20\\times10^{-9}))^2 = 2500` Hz, i.e. :math:`f_c = 2500 \\times 2/\\pi = 1.6` kHz."
+
+msgid "Exercice 1.4 · Performances d'une caméra"
+msgstr "Exercise 1.4 · Performance of a camera"
+
+msgid "Une caméra a pour paramètres :math:`K = 0.42` DN/e⁻, :math:`\\eta = 0.55`, :math:`\\sigma_d = 7` e⁻ et :math:`\\mu_{e,\\text{sat}} = 3600` e⁻, avec un convertisseur de 12 bits."
+msgstr "A camera has parameters :math:`K = 0.42` DN/e⁻, :math:`\\eta = 0.55`, :math:`\\sigma_d = 7` e⁻ and :math:`\\mu_{e,\\text{sat}} = 3600` e⁻, with a 12-bit converter."
+
+msgid "Calculer le seuil de détection en photons."
+msgstr "Compute the detection threshold in photons."
+
+msgid "Calculer la dynamique, en rapport et en dB."
+msgstr "Compute the dynamic range, as a ratio and in dB."
+
+msgid "Calculer le SNR maximal. Combien d'images faut-il moyenner pour atteindre un SNR de 300 ?"
+msgstr "Compute the maximum SNR. How many frames must be averaged to reach an SNR of 300?"
+
+msgid "Le bruit de quantification est-il négligeable ?"
+msgstr "Is the quantisation noise negligible?"
+
+msgid ":math:`\\sigma_q/K = 0.29/0.42 = 0.69` e⁻, négligeable devant 7 e⁻. :math:`\\mu_{p,\\min} = (0.5 + \\sqrt{0.25 + 49 + 0.48})/0.55 = 13.7` photons."
+msgstr ":math:`\\sigma_q/K = 0.29/0.42 = 0.69` e⁻, negligible compared with 7 e⁻. :math:`\\mu_{p,\\min} = (0.5 + \\sqrt{0.25 + 49 + 0.48})/0.55 = 13.7` photons."
+
+msgid ":math:`\\text{DR} = 3600/7 = 514`, soit 54 dB."
+msgstr ":math:`\\text{DR} = 3600/7 = 514`, i.e. 54 dB."
+
+msgid ":math:`\\sqrt{3600} = 60`. Il faut :math:`(300/60)^2 = 25` images, chacune proche de la saturation."
+msgstr ":math:`\\sqrt{3600} = 60`. We need :math:`(300/60)^2 = 25` frames, each close to saturation."
+
+msgid "Oui : :math:`K\\sigma_d = 2.9` DN, bien au-dessus d'un pas. On remarque que :math:`\\mu_{e,\\text{sat}} K = 1500` DN : la saturation est atteinte bien avant la fin de la plage du convertisseur (4095 DN), qui n'est donc utilisée qu'à 40 %."
+msgstr "Yes: :math:`K\\sigma_d = 2.9` DN, well above one step. Note that :math:`\\mu_{e,\\text{sat}} K = 1500` DN: saturation is reached well before the end of the converter range (4095 DN), which is therefore only 40 % used."
+
+msgid "\\sigma_{y,\\text{temp}}^2 = \\tfrac12\\,\\mathrm{var}(y_A - y_B),"
+msgstr ""

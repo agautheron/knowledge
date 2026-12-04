@@ -1,0 +1,273 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "3 · Photodiode et amplificateur transimpédance"
+msgstr "3 · Photodiode and transimpedance amplifier"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Établir le bilan de bruit d'une photodiode suivie d'un amplificateur transimpédance."
+msgstr "Establish the noise budget of a photodiode followed by a transimpedance amplifier."
+
+msgid "Identifier le régime dominant (grenaille, Johnson, amplificateur) et choisir la résistance de contre-réaction."
+msgstr "Identify the dominant regime (shot, Johnson, amplifier) and choose the feedback resistor."
+
+msgid "Calculer la NEP et le bruit intégré sur une bande passante."
+msgstr "Compute the NEP and the noise integrated over a bandwidth."
+
+msgid "Interpréter une densité spectrale de bruit et une déviation d'Allan pour choisir un temps d'intégration."
+msgstr "Interpret a noise spectral density and an Allan deviation to choose an integration time."
+
+msgid "Le montage"
+msgstr "The circuit"
+
+msgid "Une photodiode délivre un courant proportionnel à la puissance reçue, :math:`I_{ph} = \\mathcal{R}\\,P`, avec une sensibilité"
+msgstr "A photodiode delivers a current proportional to the received power, :math:`I_{ph} = \\mathcal{R}\\,P`, with a responsivity"
+
+msgid ""
+"\\mathcal{R} = \\eta\\,\\frac{q\\lambda}{hc}\n"
+"\\approx \\eta\\,\\frac{\\lambda\\ [\\mu\\text{m}]}{1.24}\\ \\text{A/W}."
+msgstr ""
+
+msgid "Pour convertir ce courant en tension, on utilise presque toujours un **amplificateur transimpédance** (TIA) : un amplificateur opérationnel dont la contre-réaction est une résistance :math:`R_f`, en parallèle avec une petite capacité :math:`C_f` qui assure la stabilité. La photodiode est maintenue à tension nulle (mode photovoltaïque) ou polarisée en inverse (mode photoconducteur, plus rapide mais avec un courant d'obscurité plus élevé). La tension de sortie vaut :math:`V = -R_f\\,I_{ph}`."
+msgstr "To convert this current into a voltage, a **transimpedance amplifier** (TIA) is almost always used: an operational amplifier whose feedback is a resistor :math:`R_f`, in parallel with a small capacitor :math:`C_f` that ensures stability. The photodiode is held at zero voltage (photovoltaic mode) or reverse-biased (photoconductive mode, faster but with a higher dark current). The output voltage is :math:`V = -R_f\\,I_{ph}`."
+
+msgid "Photodiode (capacité :math:`C_d`) suivie d'un amplificateur transimpédance. Les sources de bruit sont indiquées en rouge : bruit de grenaille du photocourant :math:`i_{sh}`, bruit thermique de la résistance :math:`i_{R_f}`, bruits de tension :math:`e_n` et de courant :math:`i_n` de l'amplificateur."
+msgstr "Photodiode (capacitance :math:`C_d`) followed by a transimpedance amplifier. The noise sources are shown in red: shot noise of the photocurrent :math:`i_{sh}`, thermal noise of the resistor :math:`i_{R_f}`, voltage noise :math:`e_n` and current noise :math:`i_n` of the amplifier."
+
+msgid "Les sources de bruit"
+msgstr "The noise sources"
+
+msgid "On ramène tous les bruits **en courant à l'entrée**, en :math:`\\text{A}/\\sqrt{\\text{Hz}}`, pour les comparer directement au photocourant."
+msgstr "All noises are referred **to the input as currents**, in :math:`\\text{A}/\\sqrt{\\text{Hz}}`, so that they can be compared directly with the photocurrent."
+
+msgid "**Bruit de grenaille.** C'est la version « courant » du bruit de photons (:doc:`01_modele`). Il concerne le photocourant et le courant d'obscurité :"
+msgstr "**Shot noise.** This is the \"current\" version of photon noise (:doc:`01_modele`). It concerns the photocurrent and the dark current:"
+
+msgid "i_{sh} = \\sqrt{2q\\,(I_{ph} + I_d)} ."
+msgstr ""
+
+msgid "**Bruit de Johnson de la résistance.** Toute résistance à la température :math:`T` produit un bruit thermique :"
+msgstr "**Johnson noise of the resistor.** Any resistor at temperature :math:`T` produces a thermal noise:"
+
+msgid ""
+"i_{R_f} = \\sqrt{\\frac{4k_BT}{R_f}}\n"
+"\\approx \\frac{0.13\\ \\text{pA}/\\sqrt{\\text{Hz}}}{\\sqrt{R_f/1\\ \\text{M}\\Omega}} ."
+msgstr ""
+
+msgid "Le signal croît comme :math:`R_f` mais ce bruit (ramené en entrée) décroît comme :math:`1/\\sqrt{R_f}` : **une grande résistance est toujours favorable au rapport signal sur bruit**, au prix de la bande passante et de la plage de mesure."
+msgstr "The signal grows as :math:`R_f` but this noise (referred to the input) decreases as :math:`1/\\sqrt{R_f}`: **a large resistor always improves the signal-to-noise ratio**, at the cost of bandwidth and measurement range."
+
+msgid "**Bruit de courant de l'amplificateur.** :math:`i_n` s'ajoute directement au photocourant. Il est très faible pour un amplificateur à entrée JFET ou CMOS (quelques fA/√Hz), plus élevé pour une entrée bipolaire."
+msgstr "**Amplifier current noise.** :math:`i_n` adds directly to the photocurrent. It is very low for an amplifier with a JFET or CMOS input (a few fA/√Hz), higher for a bipolar input."
+
+msgid "**Bruit de tension de l'amplificateur.** :math:`e_n` apparaît aux bornes de l'impédance d'entrée, formée de :math:`R_f` et de la capacité totale :math:`C_d + C_{\\text{in}}`. Ramené en courant :"
+msgstr "**Amplifier voltage noise.** :math:`e_n` appears across the input impedance, formed by :math:`R_f` and the total capacitance :math:`C_d + C_{\\text{in}}`. Referred to a current:"
+
+msgid "i_{e_n}(f) = e_n\\,\\left|\\frac{1}{R_f} + j\\,2\\pi f\\,(C_d+C_{\\text{in}})\\right| ."
+msgstr ""
+
+msgid "Négligeable à basse fréquence, ce terme **croît avec la fréquence** : c'est le « bruit en :math:`e_n C` », qui domine aux hautes fréquences, d'autant plus que la photodiode est grande (capacité élevée)."
+msgstr "Negligible at low frequency, this term **grows with frequency**: this is the \":math:`e_n C` noise\", which dominates at high frequencies, all the more so as the photodiode is large (high capacitance)."
+
+msgid "**Bruit en** :math:`1/f`. Aux basses fréquences, l'amplificateur et la photodiode présentent un bruit dont la densité de puissance croît comme :math:`1/f`. On le caractérise par sa **fréquence de coin**, où il égale le bruit blanc."
+msgstr ":math:`1/f` **noise.** At low frequencies, the amplifier and the photodiode exhibit a noise whose power density grows as :math:`1/f`. It is characterised by its **corner frequency**, where it equals the white noise."
+
+msgid "Le bruit total en entrée est la somme quadratique :"
+msgstr "The total input noise is the quadrature sum:"
+
+msgid ""
+"i_{\\text{tot}}^2(f) = 2q(I_{ph}+I_d) + \\frac{4k_BT}{R_f} + i_n^2\n"
+"+ i_{e_n}^2(f) + i_{1/f}^2(f) ."
+msgstr ""
+
+msgid "Densité spectrale de bruit ramenée en courant d'entrée pour :math:`R_f = 1` MΩ, :math:`C_d = 50` pF, :math:`e_n = 5 \\text{nV}/\\sqrt{\\text{Hz}}` et :math:`I_{ph} = 100` nA. Le bruit de grenaille domine de 30 Hz à 100 kHz ; en dessous, le bruit en :math:`1/f` ; au-dessus, le bruit en :math:`e_n C`. La courbe en pointillés tient compte de la bande passante de l'amplificateur, qui coupe la remontée."
+msgstr "Noise spectral density referred to the input current for :math:`R_f = 1` MΩ, :math:`C_d = 50` pF, :math:`e_n = 5 \\text{nV}/\\sqrt{\\text{Hz}}` and :math:`I_{ph} = 100` nA. Shot noise dominates from 30 Hz to 100 kHz; below, :math:`1/f` noise; above, :math:`e_n C` noise. The dotted curve takes into account the bandwidth of the amplifier, which cuts off the rise."
+
+msgid "Quand est-on limité par le bruit de photons ?"
+msgstr "When are we limited by photon noise?"
+
+msgid "Le bruit de grenaille domine le bruit de Johnson si :math:`2qI_{ph} > 4k_BT/R_f`, soit"
+msgstr "Shot noise dominates Johnson noise if :math:`2qI_{ph} > 4k_BT/R_f`, i.e."
+
+msgid "R_f\\,I_{ph} > \\frac{2k_BT}{q} \\approx 50\\ \\text{mV} ."
+msgstr ""
+
+msgid "La règle est simple : **si la tension de sortie dépasse 50 mV, le bruit de la résistance est négligeable devant celui des photons** (dans la bande où :math:`e_n C` reste faible). Un montage bien conçu travaille avec quelques volts en sortie."
+msgstr "The rule is simple: **if the output voltage exceeds 50 mV, the noise of the resistor is negligible compared with that of the photons** (in the band where :math:`e_n C` remains small). A well-designed circuit works with a few volts at the output."
+
+msgid "Bande passante"
+msgstr "Bandwidth"
+
+msgid "Une grande résistance réduit la bande passante. La fréquence de coupure du TIA est limitée par la contre-réaction, :math:`f_c = 1/(2\\pi R_f C_f)`, et par la stabilité de l'amplificateur, dont le produit gain-bande vaut :math:`\\text{GBW}` :"
+msgstr "A large resistor reduces the bandwidth. The cut-off frequency of the TIA is limited by the feedback, :math:`f_c = 1/(2\\pi R_f C_f)`, and by the stability of the amplifier, whose gain-bandwidth product is :math:`\\text{GBW}`:"
+
+msgid "f_{-3\\,\\text{dB}} \\approx \\sqrt{\\frac{\\text{GBW}}{2\\pi R_f\\,(C_d + C_{\\text{in}})}} ."
+msgstr ""
+
+msgid "Avec :math:`\\text{GBW} = 10` MHz, :math:`R_f = 1` MΩ et :math:`C_d = 50` pF, on obtient 180 kHz. Diminuer la capacité (photodiode plus petite, polarisation inverse) augmente à la fois la bande passante et réduit le bruit en :math:`e_n C`."
+msgstr "With :math:`\\text{GBW} = 10` MHz, :math:`R_f = 1` MΩ and :math:`C_d = 50` pF, we get 180 kHz. Decreasing the capacitance (smaller photodiode, reverse bias) both increases the bandwidth and reduces the :math:`e_n C` noise."
+
+msgid "Puissance équivalente de bruit"
+msgstr "Noise equivalent power"
+
+msgid "La **NEP** (*noise equivalent power*) est la puissance optique qui donne un rapport signal sur bruit de 1 dans une bande de 1 Hz :"
+msgstr "The **NEP** (*noise equivalent power*) is the optical power that gives a signal-to-noise ratio of 1 in a 1 Hz bandwidth:"
+
+msgid ""
+"\\text{NEP} = \\frac{i_{\\text{tot}}}{\\mathcal{R}}\n"
+"\\quad (\\text{W}/\\sqrt{\\text{Hz}}),\n"
+"\\qquad\n"
+"P_{\\min} = \\text{NEP}\\,\\sqrt{\\Delta f} ."
+msgstr ""
+
+msgid "La NEP des fiches techniques est mesurée **dans l'obscurité** : elle n'inclut pas le bruit de grenaille du signal lui-même, et ne caractérise que le plancher de bruit du détecteur."
+msgstr "The NEP given in datasheets is measured **in the dark**: it does not include the shot noise of the signal itself, and only characterises the noise floor of the detector."
+
+msgid "Bruit intégré"
+msgstr "Integrated noise"
+
+msgid "Le bruit rms mesuré par un voltmètre ou un oscilloscope est l'intégrale de la densité spectrale sur la bande passante utile :"
+msgstr "The rms noise measured with a voltmeter or an oscilloscope is the integral of the spectral density over the useful bandwidth:"
+
+msgid "\\sigma_I = \\sqrt{\\int_{f_1}^{f_2} i_{\\text{tot}}^2(f)\\,\\mathrm{d}f} ."
+msgstr ""
+
+msgid "La borne basse :math:`f_1` vaut environ :math:`1/T`, où :math:`T` est la durée de la mesure. Si le bruit en :math:`1/f` domine, l'intégrale vaut :math:`\\sqrt{A\\ln(f_2/f_1)}` : le bruit augmente lentement, mais sans limite, avec la durée de la mesure. Le moyennage ne sert plus à rien."
+msgstr "The lower bound :math:`f_1` is about :math:`1/T`, where :math:`T` is the duration of the measurement. If :math:`1/f` noise dominates, the integral equals :math:`\\sqrt{A\\ln(f_2/f_1)}`: the noise increases slowly, but without limit, with the duration of the measurement. Averaging no longer helps."
+
+msgid "La détection synchrone"
+msgstr "Lock-in detection"
+
+msgid "Pour échapper au bruit en :math:`1/f` et aux dérives, on **module** la source (hacheur mécanique, modulation électrique d'une diode) à une fréquence :math:`f_m` située dans la zone de bruit blanc, puis on démodule avec une **détection synchrone** (*lock-in*). Le signal est mesuré dans une bande étroite :math:`\\Delta f = 1/(4\\tau_{\\text{lock-in}})` (pour un filtre du premier ordre de constante de temps :math:`\\tau_{\\text{lock-in}}`) centrée sur :math:`f_m`, là où seul le bruit blanc subsiste."
+msgstr "To escape :math:`1/f` noise and drifts, the source is **modulated** (mechanical chopper, electrical modulation of a diode) at a frequency :math:`f_m` located in the white-noise region, then demodulated with a **lock-in amplifier**. The signal is measured in a narrow band :math:`\\Delta f = 1/(4\\tau_{\\text{lock-in}})` (for a first-order filter with time constant :math:`\\tau_{\\text{lock-in}}`) centred on :math:`f_m`, where only white noise remains."
+
+msgid "La déviation d'Allan"
+msgstr "The Allan deviation"
+
+msgid "La densité spectrale décrit le bruit en fréquence ; la **variance d'Allan** le décrit en fonction du temps d'intégration, ce qui répond directement à la question pratique : **combien de temps faut-il moyenner ?**"
+msgstr "The spectral density describes noise in frequency; the **Allan variance** describes it as a function of the integration time, which directly answers the practical question: **how long should we average?**"
+
+msgid "On découpe l'enregistrement en tranches de durée :math:`\\tau`, on calcule la moyenne :math:`\\bar y_k` de chaque tranche, puis"
+msgstr "The record is split into slices of duration :math:`\\tau`, the mean :math:`\\bar y_k` of each slice is computed, then"
+
+msgid "\\sigma_A^2(\\tau) = \\frac12\\,\\big\\langle(\\bar y_{k+1} - \\bar y_k)^2\\big\\rangle ."
+msgstr ""
+
+msgid "Contrairement à la variance classique, qui diverge en présence de dérive, la variance d'Allan ne compare que des tranches successives. Sa pente, en échelles logarithmiques, identifie le type de bruit :"
+msgstr "Unlike the classical variance, which diverges in the presence of drift, the Allan variance only compares successive slices. Its slope, on logarithmic scales, identifies the type of noise:"
+
+msgid "Type de bruit"
+msgstr "Type of noise"
+
+msgid "Densité :math:`S(f)`"
+msgstr "Density :math:`S(f)`"
+
+msgid ":math:`\\sigma_A(\\tau)`"
+msgstr ""
+
+msgid "Blanc"
+msgstr "White"
+
+msgid "constante"
+msgstr "constant"
+
+msgid ":math:`\\tau^{-1/2}`"
+msgstr ""
+
+msgid "En :math:`1/f` (scintillation)"
+msgstr ":math:`1/f` (flicker)"
+
+msgid ":math:`1/f`"
+msgstr ""
+
+msgid "Marche aléatoire"
+msgstr "Random walk"
+
+msgid ":math:`1/f^2`"
+msgstr ""
+
+msgid ":math:`\\tau^{+1/2}`"
+msgstr ""
+
+msgid "Dérive linéaire"
+msgstr "Linear drift"
+
+msgid ":math:`\\tau^{+1}`"
+msgstr ""
+
+msgid "Déviation d'Allan d'un signal comportant un bruit blanc et une dérive linéaire. Le bruit diminue d'abord en :math:`\\tau^{-1/2}` (moyennage du bruit blanc), puis remonte en :math:`\\tau^{+1}` (dérive). Le minimum, atteint vers :math:`\\tau_{\\text{opt}} \\approx 2` s, est le meilleur temps d'intégration : moyenner plus longtemps dégrade la mesure."
+msgstr "Allan deviation of a signal with white noise and a linear drift. The noise first decreases as :math:`\\tau^{-1/2}` (averaging of white noise), then rises as :math:`\\tau^{+1}` (drift). The minimum, reached around :math:`\\tau_{\\text{opt}} \\approx 2` s, is the best integration time: averaging longer degrades the measurement."
+
+msgid "Au-delà de :math:`\\tau_{\\text{opt}}`, il faut **recalibrer** : mesurer périodiquement une référence (le zéro, un étalon) et soustraire, ou alterner signal et référence plus vite que :math:`\\tau_{\\text{opt}}`. C'est exactement ce que fait la détection synchrone, à une fréquence beaucoup plus élevée."
+msgstr "Beyond :math:`\\tau_{\\text{opt}}`, one must **recalibrate**: measure a reference (the zero, a standard) periodically and subtract it, or alternate signal and reference faster than :math:`\\tau_{\\text{opt}}`. This is exactly what lock-in detection does, at a much higher frequency."
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 3.1 · Choix de la résistance"
+msgstr "Exercise 3.1 · Choosing the resistor"
+
+msgid "Une photodiode silicium (:math:`\\mathcal{R} = 0.4` A/W à 650 nm) reçoit :math:`1\\ \\mu\\text{W}`. Elle est suivie d'un TIA."
+msgstr "A silicon photodiode (:math:`\\mathcal{R} = 0.4` A/W at 650 nm) receives :math:`1\\ \\mu\\text{W}`. It is followed by a TIA."
+
+msgid "Calculer le photocourant et le bruit de grenaille."
+msgstr "Compute the photocurrent and the shot noise."
+
+msgid "Pour :math:`R_f = 10` kΩ, puis 1 MΩ, calculer la tension de sortie et le bruit de Johnson ramené en entrée. Quel bruit domine ?"
+msgstr "For :math:`R_f = 10` kΩ, then 1 MΩ, compute the output voltage and the Johnson noise referred to the input. Which noise dominates?"
+
+msgid "L'alimentation est de ±15 V. Quelle est la plus grande résistance utilisable ?"
+msgstr "The supply is ±15 V. What is the largest usable resistor?"
+
+msgid ":math:`I_{ph} = 0.4\\ \\mu\\text{A}`, :math:`i_{sh} = \\sqrt{2 \\times 1.6\\times10^{-19} \\times 4\\times10^{-7}} = 0.36\\ \\text{pA}/\\sqrt{\\text{Hz}}`."
+msgstr ""
+
+msgid "Pour 10 kΩ : 4 mV en sortie, :math:`i_{R_f} = 1.28 \\text{pA}/\\sqrt{\\text{Hz}}` ; le bruit de Johnson domine (4 mV < 50 mV). Pour 1 MΩ : 0.4 V, :math:`0.13 \\text{pA}/\\sqrt{\\text{Hz}}` ; le bruit de grenaille domine."
+msgstr "For 10 kΩ: 4 mV at the output, :math:`i_{R_f} = 1.28 \\text{pA}/\\sqrt{\\text{Hz}}`; Johnson noise dominates (4 mV < 50 mV). For 1 MΩ: 0.4 V, :math:`0.13 \\text{pA}/\\sqrt{\\text{Hz}}`; shot noise dominates."
+
+msgid "Environ 13 V de sortie utile : :math:`R_f = 13/(4\\times10^{-7}) \\approx 30` MΩ (en pratique 10 MΩ pour garder une marge)."
+msgstr "About 13 V of usable output: :math:`R_f = 13/(4\\times10^{-7}) \\approx 30` MΩ (10 MΩ in practice, to keep a margin)."
+
+msgid "Exercice 3.2 · NEP et puissance minimale"
+msgstr "Exercise 3.2 · NEP and minimum power"
+
+msgid "Dans l'obscurité, un récepteur (:math:`R_f = 10` MΩ, amplificateur à entrée JFET, :math:`I_d = 1` nA) est mesuré sur une bande de 1 kHz."
+msgstr "In the dark, a receiver (:math:`R_f = 10` MΩ, JFET-input amplifier, :math:`I_d = 1` nA) is measured over a 1 kHz bandwidth."
+
+msgid "Calculer le bruit en courant et la NEP à 850 nm (:math:`\\mathcal{R} = 0.55` A/W)."
+msgstr "Compute the current noise and the NEP at 850 nm (:math:`\\mathcal{R} = 0.55` A/W)."
+
+msgid "Quelle puissance minimale peut-on détecter avec un SNR de 10 ?"
+msgstr "What minimum power can be detected with an SNR of 10?"
+
+msgid "Johnson : :math:`\\sqrt{4k_BT/R_f} = 0.040\\ \\text{pA}/\\sqrt{\\text{Hz}}` ; courant d'obscurité : :math:`\\sqrt{2q \\times 10^{-9}} = 0.018 \\text{pA}/\\sqrt{\\text{Hz}}`. Total :math:`0.044 \\text{pA}/\\sqrt{\\text{Hz}}`, NEP :math:`= 0.044/0.55 = 0.080 \\text{pW}/\\sqrt{\\text{Hz}}`."
+msgstr "Johnson: :math:`\\sqrt{4k_BT/R_f} = 0.040\\ \\text{pA}/\\sqrt{\\text{Hz}}`; dark current: :math:`\\sqrt{2q \\times 10^{-9}} = 0.018 \\text{pA}/\\sqrt{\\text{Hz}}`. Total :math:`0.044 \\text{pA}/\\sqrt{\\text{Hz}}`, NEP :math:`= 0.044/0.55 = 0.080 \\text{pW}/\\sqrt{\\text{Hz}}`."
+
+msgid ":math:`P = 10 \\times 0.080 \\times \\sqrt{1000} = 2.5` pW (on néglige le bruit de grenaille du signal, qui est ici très faible)."
+msgstr ":math:`P = 10 \\times 0.080 \\times \\sqrt{1000} = 2.5` pW (the shot noise of the signal, which is very small here, is neglected)."
+
+msgid "Exercice 3.3 · Lire une déviation d'Allan"
+msgstr "Exercise 3.3 · Reading an Allan deviation"
+
+msgid "La déviation d'Allan d'un signal vaut :math:`10^{-2}` à :math:`\\tau = 1` ms et décroît en :math:`\\tau^{-1/2}`, jusqu'à un minimum, puis croît en :math:`\\tau^{+1}`. À :math:`\\tau = 100` s, elle vaut :math:`10^{-2}`."
+msgstr "The Allan deviation of a signal is :math:`10^{-2}` at :math:`\\tau = 1` ms and decreases as :math:`\\tau^{-1/2}`, down to a minimum, then grows as :math:`\\tau^{+1}`. At :math:`\\tau = 100` s, it is :math:`10^{-2}`."
+
+msgid "Écrire :math:`\\sigma_A(\\tau)` comme la somme quadratique de deux termes et calculer :math:`\\tau_{\\text{opt}}`."
+msgstr "Write :math:`\\sigma_A(\\tau)` as the quadrature sum of two terms and compute :math:`\\tau_{\\text{opt}}`."
+
+msgid "Quel est le bruit minimal atteignable ?"
+msgstr "What is the minimum achievable noise?"
+
+msgid ":math:`\\sigma_A^2 = a^2/\\tau + b^2\\tau^2` avec :math:`a = 10^{-2} \\times \\sqrt{10^{-3}} = 3.2\\times10^{-4} \\text{s}^{1/2}` et :math:`b = 10^{-2}/100 = 10^{-4}\\ \\text{s}^{-1}` (chaque terme domine seul aux extrémités). La dérivée s'annule pour :math:`\\tau^3 = a^2/(2b^2)`, soit :math:`\\tau_{\\text{opt}} = (10^{-7}/(2\\times10^{-8}))^{1/3} = 1.7` s."
+msgstr ":math:`\\sigma_A^2 = a^2/\\tau + b^2\\tau^2` with :math:`a = 10^{-2} \\times \\sqrt{10^{-3}} = 3.2\\times10^{-4} \\text{s}^{1/2}` and :math:`b = 10^{-2}/100 = 10^{-4}\\ \\text{s}^{-1}` (each term dominates alone at the ends). The derivative vanishes for :math:`\\tau^3 = a^2/(2b^2)`, i.e. :math:`\\tau_{\\text{opt}} = (10^{-7}/(2\\times10^{-8}))^{1/3} = 1.7` s."
+
+msgid ":math:`\\sigma_A = \\sqrt{10^{-7}/1.7 + 10^{-8}\\times 2.9} = 3.0\\times10^{-4}`."
+msgstr ""

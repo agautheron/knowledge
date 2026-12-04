@@ -1,0 +1,347 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Notations et unités"
+msgstr "Notations and units"
+
+msgid "Grandeurs du modèle linéaire"
+msgstr "Quantities of the linear model"
+
+msgid "Les notations suivent celles de la norme EMVA 1288. Les signaux sont exprimés en photons (p), en électrons (e⁻) ou en unités numériques (DN, *digital numbers*)."
+msgstr "The notations follow those of the EMVA 1288 standard. Signals are expressed in photons (p), electrons (e⁻) or digital units (DN, *digital numbers*)."
+
+msgid "Grandeur"
+msgstr "Quantity"
+
+msgid "Symbole"
+msgstr "Symbol"
+
+msgid "Unité"
+msgstr "Unit"
+
+msgid "Remarque"
+msgstr "Remark"
+
+msgid "Nombre moyen de photons par pixel"
+msgstr "Mean number of photons per pixel"
+
+msgid ":math:`\\mu_p`"
+msgstr ""
+
+msgid "p"
+msgstr ""
+
+msgid "pendant le temps de pose"
+msgstr "during the exposure time"
+
+msgid "Rendement quantique"
+msgstr "Quantum efficiency"
+
+msgid ":math:`\\eta`"
+msgstr ""
+
+msgid "sans unité"
+msgstr "dimensionless"
+
+msgid ":math:`\\mu_e = \\eta\\,\\mu_p`"
+msgstr ""
+
+msgid "Nombre moyen de photoélectrons"
+msgstr "Mean number of photoelectrons"
+
+msgid ":math:`\\mu_e`"
+msgstr ""
+
+msgid "e⁻"
+msgstr ""
+
+msgid "Signal d'obscurité moyen"
+msgstr "Mean dark signal"
+
+msgid ":math:`\\mu_d`"
+msgstr ""
+
+msgid "offset et courant d'obscurité"
+msgstr "offset and dark current"
+
+msgid "Bruit d'obscurité (temporel)"
+msgstr "Dark noise (temporal)"
+
+msgid ":math:`\\sigma_d`"
+msgstr ""
+
+msgid "lecture et courant d'obscurité"
+msgstr "read noise and dark current"
+
+msgid "Gain de conversion"
+msgstr "Conversion gain"
+
+msgid ":math:`K`"
+msgstr ""
+
+msgid "DN/e⁻"
+msgstr ""
+
+msgid "souvent donné par son inverse en e⁻/DN"
+msgstr "often given as its inverse in e⁻/DN"
+
+msgid "Signal numérique moyen"
+msgstr "Mean digital signal"
+
+msgid ":math:`\\mu_y`"
+msgstr ""
+
+msgid "DN"
+msgstr ""
+
+msgid ":math:`\\mu_{y,d}` dans l'obscurité"
+msgstr ":math:`\\mu_{y,d}` in the dark"
+
+msgid "Variance temporelle du signal"
+msgstr "Temporal variance of the signal"
+
+msgid ":math:`\\sigma_y^2`"
+msgstr ""
+
+msgid "DN²"
+msgstr ""
+
+msgid ":math:`\\sigma_{y,d}^2` dans l'obscurité"
+msgstr ":math:`\\sigma_{y,d}^2` in the dark"
+
+msgid "Bruit de quantification"
+msgstr "Quantisation noise"
+
+msgid ":math:`\\sigma_q^2`"
+msgstr ""
+
+msgid ":math:`1/12` pour un pas de 1 DN"
+msgstr ":math:`1/12` for a 1 DN step"
+
+msgid "Capacité de saturation"
+msgstr "Saturation capacity"
+
+msgid ":math:`\\mu_{e,\\text{sat}}`"
+msgstr ""
+
+msgid "*full well capacity*"
+msgstr ""
+
+msgid "Courant d'obscurité"
+msgstr "Dark current"
+
+msgid ":math:`\\mu_I`"
+msgstr ""
+
+msgid "e⁻/s"
+msgstr ""
+
+msgid "par pixel"
+msgstr "per pixel"
+
+msgid "Non-uniformité d'obscurité"
+msgstr "Dark signal non-uniformity"
+
+msgid "DSNU"
+msgstr ""
+
+msgid "e⁻ ou DN"
+msgstr "e⁻ or DN"
+
+msgid "écart-type spatial de l'offset"
+msgstr "spatial standard deviation of the offset"
+
+msgid "Non-uniformité de réponse"
+msgstr "Photo response non-uniformity"
+
+msgid "PRNU"
+msgstr ""
+
+msgid "%"
+msgstr ""
+
+msgid "écart-type spatial relatif du gain"
+msgstr "relative spatial standard deviation of the gain"
+
+msgid "Rapport signal sur bruit"
+msgstr "Signal-to-noise ratio"
+
+msgid "SNR"
+msgstr ""
+
+msgid "parfois en dB : :math:`20\\log_{10}`"
+msgstr "sometimes in dB: :math:`20\\log_{10}`"
+
+msgid "Grandeurs électriques"
+msgstr "Electrical quantities"
+
+msgid "Photocourant"
+msgstr "Photocurrent"
+
+msgid ":math:`I_{ph}`"
+msgstr ""
+
+msgid "A"
+msgstr ""
+
+msgid ":math:`I_d`"
+msgstr ""
+
+msgid "Sensibilité"
+msgstr "Responsivity"
+
+msgid ":math:`\\mathcal{R}`"
+msgstr ""
+
+msgid "A/W"
+msgstr ""
+
+msgid ":math:`\\mathcal{R} = \\eta\\,q\\lambda/(hc)`"
+msgstr ""
+
+msgid "Résistance de contre-réaction"
+msgstr "Feedback resistor"
+
+msgid ":math:`R_f`"
+msgstr ""
+
+msgid "Ω"
+msgstr ""
+
+msgid "amplificateur transimpédance"
+msgstr "transimpedance amplifier"
+
+msgid "Densité spectrale de puissance"
+msgstr "Power spectral density"
+
+msgid ":math:`S(f)`"
+msgstr ""
+
+msgid "A²/Hz ou V²/Hz"
+msgstr "A²/Hz or V²/Hz"
+
+msgid "unilatérale"
+msgstr "one-sided"
+
+msgid "Densité spectrale d'amplitude"
+msgstr "Amplitude spectral density"
+
+msgid ":math:`\\sqrt{S(f)}`"
+msgstr ""
+
+msgid ":math:`\\text{A}/\\sqrt{\\text{Hz}}`"
+msgstr ""
+
+msgid "ce que tracent les fiches techniques"
+msgstr "what datasheets plot"
+
+msgid "Bande passante équivalente de bruit"
+msgstr "Equivalent noise bandwidth"
+
+msgid ":math:`\\Delta f`"
+msgstr ""
+
+msgid "Hz"
+msgstr ""
+
+msgid "Puissance équivalente de bruit"
+msgstr "Noise equivalent power"
+
+msgid "NEP"
+msgstr ""
+
+msgid ":math:`\\text{W}/\\sqrt{\\text{Hz}}`"
+msgstr ""
+
+msgid ":math:`\\sqrt{S_i}/\\mathcal{R}`"
+msgstr ""
+
+msgid "Facteur d'excès de bruit"
+msgstr "Excess noise factor"
+
+msgid ":math:`F^2`"
+msgstr ""
+
+msgid "multiplie la variance ; parfois noté :math:`F`"
+msgstr "multiplies the variance; sometimes written :math:`F`"
+
+msgid "Gain interne"
+msgstr "Internal gain"
+
+msgid ":math:`G` ou :math:`M`"
+msgstr ":math:`G` or :math:`M`"
+
+msgid "PMT, APD, EMCCD"
+msgstr ""
+
+msgid "Temps mort"
+msgstr "Dead time"
+
+msgid ":math:`\\tau`"
+msgstr ""
+
+msgid "s"
+msgstr ""
+
+msgid "comptage de photons (chapitre 4)"
+msgstr "photon counting (chapter 4)"
+
+msgid "Temps d'intégration (Allan)"
+msgstr "Integration time (Allan)"
+
+msgid "chapitre 3"
+msgstr "chapter 3"
+
+msgid "Constantes"
+msgstr "Constants"
+
+msgid "Constante"
+msgstr "Constant"
+
+msgid "Valeur"
+msgstr "Value"
+
+msgid "Charge élémentaire"
+msgstr "Elementary charge"
+
+msgid ":math:`q`"
+msgstr ""
+
+msgid ":math:`1.602 \\times 10^{-19}` C"
+msgstr ""
+
+msgid "Constante de Boltzmann"
+msgstr "Boltzmann constant"
+
+msgid ":math:`k_B`"
+msgstr ""
+
+msgid ":math:`1.381 \\times 10^{-23}\\ \\text{J}/\\text{K}`"
+msgstr ""
+
+msgid "Constante de Planck"
+msgstr "Planck constant"
+
+msgid ":math:`h`"
+msgstr ""
+
+msgid ":math:`6.626 \\times 10^{-34}\\ \\text{J}\\cdot\\text{s}`"
+msgstr ""
+
+msgid "Vitesse de la lumière"
+msgstr "Speed of light"
+
+msgid ":math:`c`"
+msgstr ""
+
+msgid ":math:`2.998 \\times 10^{8}\\ \\text{m}/\\text{s}`"
+msgstr ""
+
+msgid "Attention à la convention sur le facteur d'excès de bruit. Nous notons :math:`F^2` le facteur qui multiplie la variance (:math:`F^2 = 2` pour un EMCCD à fort gain). Certains ouvrages notent :math:`F` ce même facteur : vérifiez toujours la définition avant de comparer des valeurs."
+msgstr "Beware of the convention for the excess noise factor. We write :math:`F^2` for the factor that multiplies the variance (:math:`F^2 = 2` for an EMCCD at high gain). Some textbooks write :math:`F` for this same factor: always check the definition before comparing values."

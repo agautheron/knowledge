@@ -1,0 +1,337 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "2 · Caméras CCD, CMOS et sCMOS"
+msgstr "2 · CCD, CMOS and sCMOS cameras"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Identifier les sources de bruit d'un capteur d'image et leur dépendance au temps de pose, à la température et au flux."
+msgstr "Identify the noise sources of an image sensor and how they depend on exposure time, temperature and flux."
+
+msgid "Mesurer et corriger les non-uniformités (DSNU, PRNU)."
+msgstr "Measure and correct non-uniformities (DSNU, PRNU)."
+
+msgid "Connaître les particularités des capteurs sCMOS : bruit pixel par pixel, bruit télégraphique."
+msgstr "Know the specific features of sCMOS sensors: pixel-by-pixel noise, random telegraph noise."
+
+msgid "Lire une courbe de transfert photonique et un spectre spatial de bruit."
+msgstr "Read a photon transfer curve and a spatial noise spectrum."
+
+msgid "Inventaire des bruits d'un pixel"
+msgstr "Inventory of pixel noises"
+
+msgid "En reprenant le modèle du :doc:`01_modele`, le bruit d'un pixel se décompose en quatre familles."
+msgstr "Going back to the model of :doc:`01_modele`, the noise of a pixel splits into four families."
+
+msgid "Source"
+msgstr ""
+
+msgid "Variance (e⁻²)"
+msgstr ""
+
+msgid "Dépend de"
+msgstr "Depends on"
+
+msgid "Se réduit par"
+msgstr "Reduced by"
+
+msgid "Photons"
+msgstr ""
+
+msgid ":math:`\\eta\\mu_p`"
+msgstr ""
+
+msgid "flux, temps de pose"
+msgstr "flux, exposure time"
+
+msgid "rien (limite physique)"
+msgstr "nothing (physical limit)"
+
+msgid "Courant d'obscurité"
+msgstr "Dark current"
+
+msgid ":math:`\\mu_I\\,t_{\\text{exp}}`"
+msgstr ""
+
+msgid "température, temps de pose"
+msgstr "temperature, exposure time"
+
+msgid "refroidissement"
+msgstr "cooling"
+
+msgid "Lecture"
+msgstr "Readout"
+
+msgid ":math:`\\sigma_r^2`"
+msgstr ""
+
+msgid "électronique, vitesse de lecture"
+msgstr "electronics, readout speed"
+
+msgid "lecture lente, double échantillonnage"
+msgstr "slow readout, correlated double sampling"
+
+msgid "Quantification"
+msgstr "Quantisation"
+
+msgid ":math:`1/(12K^2)`"
+msgstr ""
+
+msgid "gain"
+msgstr ""
+
+msgid "gain plus élevé"
+msgstr "higher gain"
+
+msgid "Le **bruit d'obscurité** de la norme regroupe lecture et courant d'obscurité :"
+msgstr "The **dark noise** of the standard combines read noise and dark current:"
+
+msgid "\\sigma_d^2 = \\sigma_r^2 + \\mu_I\\,t_{\\text{exp}} ."
+msgstr ""
+
+msgid "Ces quatre termes sont **temporels**. Viennent s'y ajouter deux bruits **spatiaux**, présentés plus bas."
+msgstr "These four terms are **temporal**. Two **spatial** noises, presented below, come on top of them."
+
+msgid "Le bruit de lecture"
+msgstr "Read noise"
+
+msgid "À la fin de la pose, la charge du pixel est convertie en tension par une petite capacité, puis amplifiée. Le **bruit de remise à zéro** (*reset noise*, ou bruit :math:`kTC`) de cette capacité vaut :math:`\\sqrt{k_BTC}/q` électrons, soit une trentaine d'électrons pour 10 fF à température ambiante. Il est éliminé par le **double échantillonnage corrélé** (CDS) : on lit le niveau juste après la remise à zéro, puis le niveau après transfert de la charge, et on soustrait. Il reste le bruit thermique et en :math:`1/f` de l'amplificateur, qui augmente avec la vitesse de lecture (la bande passante)."
+msgstr "At the end of the exposure, the pixel charge is converted into a voltage by a small capacitance, then amplified. The **reset noise** (or :math:`kTC` noise) of this capacitance is :math:`\\sqrt{k_BTC}/q` electrons, i.e. about thirty electrons for 10 fF at room temperature. It is removed by **correlated double sampling** (CDS): the level is read just after the reset, then after the charge transfer, and the two are subtracted. What remains is the thermal and :math:`1/f` noise of the amplifier, which increases with the readout speed (the bandwidth)."
+
+msgid "Ordres de grandeur : 5 à 15 e⁻ pour un CCD scientifique lu rapidement, 2 à 5 e⁻ lu lentement, 1 à 2 e⁻ pour un sCMOS, 10 à 30 e⁻ pour un CMOS industriel bon marché."
+msgstr "Orders of magnitude: 5 to 15 e⁻ for a scientific CCD read out quickly, 2 to 5 e⁻ read out slowly, 1 to 2 e⁻ for an sCMOS, 10 to 30 e⁻ for a cheap industrial CMOS."
+
+msgid "Le courant d'obscurité"
+msgstr "The dark current"
+
+msgid "Même sans lumière, l'agitation thermique crée des paires électron-trou dans le silicium. Leur nombre croît linéairement avec le temps de pose, avec une **variance égale à la moyenne** (statistique de Poisson) :"
+msgstr "Even without light, thermal agitation creates electron-hole pairs in the silicon. Their number grows linearly with exposure time, with a **variance equal to the mean** (Poisson statistics):"
+
+msgid ""
+"\\mu_d(t_{\\text{exp}}) = \\mu_{d,0} + \\mu_I\\,t_{\\text{exp}},\n"
+"\\qquad\n"
+"\\sigma_d^2(t_{\\text{exp}}) = \\sigma_{d,0}^2 + \\mu_I\\,t_{\\text{exp}} ."
+msgstr ""
+
+msgid "Le courant d'obscurité croît exponentiellement avec la température. La norme EMVA 1288 le modélise par un doublement tous les :math:`T_d` degrés :"
+msgstr "The dark current grows exponentially with temperature. The EMVA 1288 standard models it as a doubling every :math:`T_d` degrees:"
+
+msgid "\\mu_I(T) = \\mu_{I,\\text{ref}}\\;2^{(T - T_{\\text{ref}})/T_d},"
+msgstr ""
+
+msgid "avec :math:`T_d` de l'ordre de 6 à 8 °C pour le silicium. Refroidir de 20 °C divise donc le courant d'obscurité par environ 8."
+msgstr "with :math:`T_d` of the order of 6 to 8 °C for silicon. Cooling by 20 °C therefore divides the dark current by about 8."
+
+msgid "À gauche : signal d'obscurité en fonction du temps de pose, pour trois températures. L'ordonnée à l'origine est l'offset, la pente est le courant d'obscurité. À droite : courant d'obscurité en fonction de la température, en échelle logarithmique ; il double environ tous les 6.5 °C."
+msgstr "Left: dark signal versus exposure time, for three temperatures. The intercept is the offset, the slope is the dark current. Right: dark current versus temperature, on a logarithmic scale; it doubles roughly every 6.5 °C."
+
+msgid "On mesure :math:`\\mu_I` de deux façons indépendantes : par la **pente du signal** moyen et par la **pente de la variance** temporelle. Les deux doivent concorder (après conversion par :math:`K`) ; un écart signale un offset qui dérive, une mauvaise soustraction ou des pixels chauds."
+msgstr ":math:`\\mu_I` is measured in two independent ways: from the **slope of the mean signal** and from the **slope of the temporal variance**. Both must agree (after conversion by :math:`K`); a discrepancy points to a drifting offset, a wrong subtraction or hot pixels."
+
+msgid "Les non-uniformités"
+msgstr "Non-uniformities"
+
+msgid "Chaque pixel a son propre offset et son propre gain. La norme définit :"
+msgstr "Each pixel has its own offset and its own gain. The standard defines:"
+
+msgid "la **DSNU** (*dark signal non-uniformity*) : écart-type spatial du signal d'obscurité moyen, en e⁻ ou en DN ;"
+msgstr "the **DSNU** (*dark signal non-uniformity*): spatial standard deviation of the mean dark signal, in e⁻ or in DN;"
+
+msgid "la **PRNU** (*photo response non-uniformity*) : écart-type spatial de la sensibilité, en pourcentage du signal moyen."
+msgstr "the **PRNU** (*photo response non-uniformity*): spatial standard deviation of the sensitivity, as a percentage of the mean signal."
+
+msgid "La DSNU vient surtout du courant d'obscurité, différent d'un pixel à l'autre (elle croît donc avec le temps de pose), et des différences d'offset entre colonnes sur un CMOS. La PRNU vient des variations de surface photosensible, de microlentilles et de rendement quantique. Elle vaut typiquement 0.5 à 2 %."
+msgstr "The DSNU comes mainly from the dark current, which differs from one pixel to another (it therefore grows with exposure time), and from offset differences between columns on a CMOS. The PRNU comes from variations in photosensitive area, microlenses and quantum efficiency. It is typically 0.5 to 2 %."
+
+msgid "Mesure"
+msgstr "Measurement"
+
+msgid "Avec :math:`L = 16` et un bruit spatial du même ordre que le bruit temporel, l'erreur commise sans correction serait de 6 % sur la variance. On retire également, avant ce calcul, les variations lentes dues à l'éclairement (un éclairement non uniforme n'est pas une PRNU) : la norme recommande de soustraire une tendance de bas degré ou de filtrer passe-haut l'image moyenne."
+msgstr "With :math:`L = 16` and a spatial noise of the same order as the temporal noise, the error made without this correction would be 6 % on the variance. Before this computation, slow variations due to the illumination are also removed (non-uniform illumination is not PRNU): the standard recommends subtracting a low-order trend or high-pass filtering the mean frame."
+
+msgid "Correction"
+msgstr ""
+
+msgid "La **correction de plage uniforme** (*flat field correction*) applique à chaque image"
+msgstr "**Flat field correction** applies to each frame"
+
+msgid "Le bruit fixe structuré"
+msgstr "Structured fixed-pattern noise"
+
+msgid "Les non-uniformités ne sont pas toujours aléatoires : un capteur CMOS lit ses pixels colonne par colonne, avec un amplificateur et un convertisseur par colonne. Les différences entre ces circuits créent des **raies verticales** ; les fluctuations d'alimentation pendant la lecture d'une ligne créent des **raies horizontales**, qui changent d'une image à l'autre. L'œil les détecte bien en dessous du bruit aléatoire, car elles sont corrélées sur toute une ligne ou une colonne."
+msgstr "Non-uniformities are not always random: a CMOS sensor reads its pixels column by column, with one amplifier and one converter per column. Differences between these circuits create **vertical stripes**; supply fluctuations during the readout of a row create **horizontal stripes**, which change from one frame to the next. The eye detects them well below the random noise level, because they are correlated over a whole row or column."
+
+msgid "Pour les repérer, la norme utilise le **spectre spatial** du bruit : la transformée de Fourier des lignes (ou des colonnes) de l'image, moyennée."
+msgstr "To spot them, the standard uses the **spatial spectrum** of the noise: the Fourier transform of the rows (or columns) of the frame, averaged."
+
+msgid "Spectre spatial d'une image d'obscurité, le long des lignes (:math:`\\nu_x`) et des colonnes (:math:`\\nu_y`), en cycles par pixel. Un bruit blanc donne un spectre plat, au niveau du bruit aléatoire. Le pic à :math:`\\nu_x = 0.125` révèle un motif périodique de 8 colonnes (des convertisseurs partagés). Le niveau plus élevé le long de :math:`\\nu_y` révèle un bruit de lignes : chaque ligne porte un décalage aléatoire, qui ajoute de la puissance dans cette seule direction."
+msgstr "Spatial spectrum of a dark frame, along the rows (:math:`\\nu_x`) and columns (:math:`\\nu_y`), in cycles per pixel. A white noise gives a flat spectrum, at the level of the random noise. The peak at :math:`\\nu_x = 0.125` reveals a periodic pattern of 8 columns (shared converters). The higher level along :math:`\\nu_y` reveals row noise: each row carries a random offset, which adds power in this direction only."
+
+msgid "CCD, CMOS et sCMOS"
+msgstr "CCD, CMOS and sCMOS"
+
+msgid "Dans un **CCD**, les charges sont transférées de pixel en pixel jusqu'à un amplificateur unique : tous les pixels ont le même bruit de lecture et le même gain. Le bruit est homogène et gaussien."
+msgstr "In a **CCD**, charges are transferred from pixel to pixel to a single amplifier: all pixels have the same read noise and the same gain. The noise is homogeneous and Gaussian."
+
+msgid "Dans un **CMOS** et un **sCMOS** (*scientific CMOS*), chaque pixel possède son propre transistor d'amplification, et chaque colonne son convertisseur. Le bruit de lecture est très faible en moyenne, mais **il varie d'un pixel à l'autre**."
+msgstr "In a **CMOS** and an **sCMOS** (*scientific CMOS*), each pixel has its own amplifying transistor, and each column its converter. The read noise is very low on average, but **it varies from one pixel to another**."
+
+msgid "Histogramme du bruit de lecture pixel par pixel pour un CCD et un sCMOS. Le CCD donne une distribution étroite. Le sCMOS a une médiane :math:`\\tilde\\sigma` plus faible, mais une longue queue de pixels bruyants, qui tire la moyenne quadratique :math:`\\overline{\\sigma}_{rms}` vers le haut."
+msgstr "Histogram of the pixel-by-pixel read noise for a CCD and an sCMOS. The CCD gives a narrow distribution. The sCMOS has a lower median :math:`\\tilde\\sigma`, but a long tail of noisy pixels, which pulls the root mean square :math:`\\overline{\\sigma}_{rms}` upwards."
+
+msgid "La queue de distribution vient en partie du **bruit télégraphique** (*random telegraph signal*, RTS) : un défaut du transistor piège et libère un électron de façon aléatoire, et la sortie du pixel saute entre deux ou trois niveaux. Ce bruit n'est pas gaussien : un pixel RTS peut produire un « faux photon » isolé, ce qui gêne la microscopie de localisation ou le comptage de photons."
+msgstr "Part of the tail comes from **random telegraph noise** (*random telegraph signal*, RTS): a defect in the transistor traps and releases an electron randomly, and the pixel output jumps between two or three levels. This noise is not Gaussian: an RTS pixel can produce an isolated \"fake photon\", which hampers localisation microscopy or photon counting."
+
+msgid "Conséquences pratiques :"
+msgstr "Practical consequences:"
+
+msgid "les fabricants annoncent la **médiane** du bruit de lecture, plus flatteuse que la moyenne quadratique. La norme EMVA 1288 demande la moyenne quadratique ; comparez les deux ;"
+msgstr "manufacturers quote the **median** read noise, which is more flattering than the root mean square. The EMVA 1288 standard asks for the root mean square; compare the two;"
+
+msgid "une analyse fine (localisation de molécules uniques, imagerie à très bas flux) doit utiliser une **carte du bruit** pixel par pixel, mesurée sur quelques centaines d'images d'obscurité ;"
+msgstr "a fine analysis (single-molecule localisation, very low-flux imaging) must use a pixel-by-pixel **noise map**, measured on a few hundred dark frames;"
+
+msgid "pour un sCMOS, :math:`K` peut aussi varier d'un pixel à l'autre : on peut tracer une courbe de transfert photonique par pixel, comme pour un spectromètre (voir le :doc:`05_spectrometres`)."
+msgstr "for an sCMOS, :math:`K` may also vary from one pixel to another: a photon transfer curve can be plotted per pixel, as for a spectrometer (see :doc:`05_spectrometres`)."
+
+msgid "La courbe de transfert photonique"
+msgstr "The photon transfer curve"
+
+msgid "La relation :math:`\\sigma_y^2 = \\sigma_{y,d}^2 + K(\\mu_y - \\mu_{y,d})` est l'outil principal de caractérisation. On la trace de deux manières."
+msgstr "The relation :math:`\\sigma_y^2 = \\sigma_{y,d}^2 + K(\\mu_y - \\mu_{y,d})` is the main characterisation tool. It is plotted in two ways."
+
+msgid "À gauche : variance temporelle en fonction du signal, corrigés de l'obscurité, pour une caméra simulée. La pente donne :math:`K = 0.420` DN/e⁻. À la saturation, la variance s'effondre : tous les pixels sont bloqués à la même valeur. À droite : bruit total (temporel et spatial) en fonction du signal, en échelles logarithmiques. On lit successivement trois pentes : 0 (bruit d'obscurité), 1/2 (bruit de photons) et 1 (PRNU)."
+msgstr "Left: temporal variance versus signal, both dark-corrected, for a simulated camera. The slope gives :math:`K = 0.420` DN/e⁻. At saturation, the variance collapses: all pixels are stuck at the same value. Right: total noise (temporal and spatial) versus signal, on logarithmic scales. Three slopes are read in turn: 0 (dark noise), 1/2 (photon noise) and 1 (PRNU)."
+
+msgid "**Représentation linéaire** (à gauche). C'est celle de la norme. On ajuste une droite sur la partie linéaire, de 0 à environ 70 % de la saturation. L'ordonnée à l'origine, si l'on n'a pas soustrait l'obscurité, donne :math:`\\sigma_{y,d}^2`. Une courbure vers le bas avant la saturation indique une non-linéarité, une saturation partielle de certains pixels, ou un écrêtage du convertisseur."
+msgstr "**Linear representation** (left). This is the one used by the standard. A straight line is fitted on the linear part, from 0 to about 70 % of saturation. The intercept, if the dark level has not been subtracted, gives :math:`\\sigma_{y,d}^2`. A downward bend before saturation indicates a non-linearity, partial saturation of some pixels, or clipping by the converter."
+
+msgid "**Représentation logarithmique** (à droite). Popularisée par J. Janesick, elle montre d'un coup d'œil quel bruit domine. Le bruit de photons :math:`\\sigma = \\sqrt{K\\mu}` (en DN) est une droite de pente 1/2 ; elle coupe l'axe :math:`\\sigma = 1` DN en :math:`\\mu = 1/K`, ce qui donne une lecture graphique du gain. Si l'on trace le bruit *total* (sans retirer le bruit fixe), une pente 1 apparaît aux forts flux : c'est la PRNU, qui croît proportionnellement au signal. Le point où les pentes 1/2 et 1 se croisent, :math:`\\mu_e = 1/\\text{PRNU}^2`, indique le flux au-delà duquel la correction de plage uniforme devient indispensable."
+msgstr "**Logarithmic representation** (right). Popularised by J. Janesick, it shows at a glance which noise dominates. Photon noise :math:`\\sigma = \\sqrt{K\\mu}` (in DN) is a straight line of slope 1/2; it crosses the :math:`\\sigma = 1` DN axis at :math:`\\mu = 1/K`, which gives a graphical reading of the gain. If the *total* noise is plotted (without removing fixed-pattern noise), a slope of 1 appears at high flux: this is the PRNU, which grows in proportion to the signal. The point where slopes 1/2 and 1 cross, :math:`\\mu_e = 1/\\text{PRNU}^2`, gives the flux beyond which flat field correction becomes essential."
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 2.1 · Lire une courbe de transfert"
+msgstr "Exercise 2.1 · Reading a transfer curve"
+
+msgid "Une caméra 16 bits donne les mesures suivantes (moyennes et variances temporelles, en DN et DN²) :"
+msgstr "A 16-bit camera gives the following measurements (means and temporal variances, in DN and DN²):"
+
+msgid ":math:`\\mu_y`"
+msgstr ""
+
+msgid "100"
+msgstr ""
+
+msgid "1100"
+msgstr ""
+
+msgid "5100"
+msgstr ""
+
+msgid "20100"
+msgstr ""
+
+msgid "40100"
+msgstr ""
+
+msgid ":math:`\\sigma_y^2`"
+msgstr ""
+
+msgid "36"
+msgstr ""
+
+msgid "536"
+msgstr ""
+
+msgid "2536"
+msgstr ""
+
+msgid "10036"
+msgstr ""
+
+msgid "20036"
+msgstr ""
+
+msgid "Calculer le gain :math:`K` en DN/e⁻ et son inverse en e⁻/DN."
+msgstr "Compute the gain :math:`K` in DN/e⁻ and its inverse in e⁻/DN."
+
+msgid "Calculer le bruit d'obscurité en électrons."
+msgstr "Compute the dark noise in electrons."
+
+msgid "La caméra sature à 60 000 DN (sans compter l'offset). Calculer la capacité de saturation et la dynamique."
+msgstr "The camera saturates at 60,000 DN (not counting the offset). Compute the saturation capacity and the dynamic range."
+
+msgid "La variance augmente de 500 DN² quand le signal augmente de 1000 DN : :math:`K = 0.5` DN/e⁻, soit 2 e⁻/DN."
+msgstr "The variance increases by 500 DN² when the signal increases by 1000 DN: :math:`K = 0.5` DN/e⁻, i.e. 2 e⁻/DN."
+
+msgid ":math:`\\sigma_{y,d}^2 = 36` DN², donc :math:`\\sigma_{y,d} = 6` DN et :math:`\\sigma_d = \\sqrt{36 - 1/12}/0.5 = 12` e⁻."
+msgstr ":math:`\\sigma_{y,d}^2 = 36` DN², so :math:`\\sigma_{y,d} = 6` DN and :math:`\\sigma_d = \\sqrt{36 - 1/12}/0.5 = 12` e⁻."
+
+msgid ":math:`\\mu_{e,\\text{sat}} = 60\\,000/0.5 = 120\\,000` e⁻ ; :math:`\\text{DR} = 120\\,000/12 = 10\\,000`, soit 80 dB."
+msgstr ":math:`\\mu_{e,\\text{sat}} = 60\\,000/0.5 = 120\\,000` e⁻; :math:`\\text{DR} = 120\\,000/12 = 10\\,000`, i.e. 80 dB."
+
+msgid "Exercice 2.2 · Faut-il refroidir ?"
+msgstr "Exercise 2.2 · Should we cool?"
+
+msgid "Un capteur a un bruit de lecture de 3 e⁻ et un courant d'obscurité de 20 e⁻/s à 20 °C, qui double tous les 6.5 °C. On l'utilise avec des poses de 10 s."
+msgstr "A sensor has a read noise of 3 e⁻ and a dark current of 20 e⁻/s at 20 °C, which doubles every 6.5 °C. It is used with 10 s exposures."
+
+msgid "Calculer le bruit d'obscurité à 20 °C."
+msgstr "Compute the dark noise at 20 °C."
+
+msgid "À quelle température faut-il refroidir pour que le courant d'obscurité contribue autant que le bruit de lecture ?"
+msgstr "To what temperature must it be cooled for the dark current to contribute as much as the read noise?"
+
+msgid "Quel est l'intérêt de refroidir davantage ?"
+msgstr "What is the benefit of cooling further?"
+
+msgid ":math:`\\sqrt{9 + 200} = 14.5` e⁻ : le courant d'obscurité domine largement."
+msgstr ":math:`\\sqrt{9 + 200} = 14.5` e⁻: the dark current largely dominates."
+
+msgid "Il faut :math:`\\mu_I t = 9`, soit :math:`\\mu_I = 0.9` e⁻/s : il faut diviser par 22, soit :math:`\\log_2 22 = 4.5` doublements, donc :math:`4.5 \\times 6.5 = 29` °C de moins : environ −9 °C."
+msgstr "We need :math:`\\mu_I t = 9`, i.e. :math:`\\mu_I = 0.9` e⁻/s: it must be divided by 22, i.e. :math:`\\log_2 22 = 4.5` doublings, hence :math:`4.5 \\times 6.5 = 29` °C less: about −9 °C."
+
+msgid "À cette température, le bruit d'obscurité vaut :math:`\\sqrt{18} = 4.2` e⁻. Refroidir indéfiniment ne le ferait descendre qu'à 3 e⁻, soit 30 % de mieux ; le gain n'est utile que si le signal est de l'ordre de quelques dizaines de photons."
+msgstr "At this temperature, the dark noise is :math:`\\sqrt{18} = 4.2` e⁻. Cooling indefinitely would only bring it down to 3 e⁻, i.e. 30 % better; the gain only matters if the signal is of the order of a few tens of photons."
+
+msgid "Exercice 2.3 · DSNU et nombre d'images"
+msgstr "Exercise 2.3 · DSNU and number of frames"
+
+msgid "On moyenne :math:`L = 8` images d'obscurité. La variance spatiale de l'image moyenne vaut 4.0 DN², et la variance temporelle d'un pixel vaut 16 DN²."
+msgstr ":math:`L = 8` dark frames are averaged. The spatial variance of the mean frame is 4.0 DN², and the temporal variance of a pixel is 16 DN²."
+
+msgid "Calculer la DSNU."
+msgstr "Compute the DSNU."
+
+msgid "Avec combien d'images l'erreur relative, sans correction, serait-elle inférieure à 5 % ?"
+msgstr "With how many frames would the relative error, without correction, be below 5 %?"
+
+msgid ":math:`s^2 = 4.0 - 16/8 = 2.0` DN², DSNU = 1.4 DN. Sans la correction, on aurait trouvé 2.0 DN, soit 40 % de trop."
+msgstr ":math:`s^2 = 4.0 - 16/8 = 2.0` DN², DSNU = 1.4 DN. Without the correction, we would have found 2.0 DN, i.e. 40 % too much."
+
+msgid "Il faut :math:`16/L < 0.05 \\times 2.0 \\times 2`, en tolérant 10 % sur la variance (5 % sur l'écart-type) : :math:`L > 80` images. Retrancher le terme :math:`\\sigma^2/L` est bien plus économique."
+msgstr "We need :math:`16/L < 0.05 \\times 2.0 \\times 2`, allowing 10 % on the variance (5 % on the standard deviation): :math:`L > 80` frames. Subtracting the :math:`\\sigma^2/L` term is much more economical."
+
+msgid "On moyenne :math:`L` images pour réduire le bruit temporel, puis on calcule la variance spatiale :math:`\\hat s_y^2` de l'image moyenne. Il reste une part de bruit temporel, réduite d'un facteur :math:`L`, qu'il faut retrancher :"
+msgstr ":math:`L` frames are averaged to reduce temporal noise, then the spatial variance :math:`\\hat s_y^2` of the mean frame is computed. Part of the temporal noise remains, reduced by a factor :math:`L`, and must be subtracted:"
+
+msgid "\\hat s_y^2 = s_y^2 + \\frac{\\sigma_y^2}{L} ."
+msgstr ""
+
+msgid ""
+"y_{\\text{corr}} = \\frac{y - \\bar y_d}{\\bar y_f - \\bar y_d}\\;\n"
+"\\langle \\bar y_f - \\bar y_d\\rangle,"
+msgstr ""
+
+msgid "où :math:`\\bar y_d` est la moyenne d'images d'obscurité (même temps de pose, même température) et :math:`\\bar y_f` la moyenne d'images d'une scène uniforme (*flat field*). Ces images de référence apportent leur propre bruit temporel : il faut en moyenner suffisamment pour qu'il reste négligeable devant celui des images corrigées."
+msgstr "where :math:`\\bar y_d` is the mean of dark frames (same exposure time, same temperature) and :math:`\\bar y_f` the mean of frames of a uniform scene (*flat field*). These reference frames carry their own temporal noise: enough of them must be averaged for it to remain negligible compared with that of the corrected frames."
