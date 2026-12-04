@@ -19,12 +19,6 @@ msgstr "Appendices"
 msgid "Knowledge Hub"
 msgstr "Knowledge Hub"
 
-msgid "Université Claude Bernard Lyon 1 · Master Ingénierie de la santé"
-msgstr "Université Claude Bernard Lyon 1 · Master in Health Engineering"
-
-msgid "Polytech Lyon"
-msgstr "Polytech Lyon"
-
 msgid "ISTR Lyon"
 msgstr "ISTR Lyon"
 
@@ -36,6 +30,9 @@ msgstr "Lecture notes"
 
 msgid "CPE Lyon"
 msgstr "CPE Lyon"
+
+msgid "Université Claude Bernard Lyon 1 · Master MISS et Polytech Lyon"
+msgstr "Université Claude Bernard Lyon 1 · MISS Master and Polytech Lyon"
 
 msgid "Modèles de Transfert Radiatif"
 msgstr "Radiative Transfer Models"
