@@ -182,6 +182,21 @@ DM_OPTIQUE_IMAGES = $(addprefix $(DMO_FIG)/, \
 $(DM_OPTIQUE_IMAGES) &: $(DMO_FIG)/figures.py style.py
 	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
 
+RAD_FIG = radiometrie/figures
+RADIOMETRIE_IMAGES = $(addprefix $(RAD_FIG)/, \
+	rad_angles.png rad_angle_solide_spherique.png rad_cone.png \
+	rad_etendue.png rad_etendue_optique.png rad_grandeurs.png \
+	rad_luminance.png rad_spectral.png rad_conservation.png \
+	rad_inverse_carre.png rad_disque.png rad_camera.png \
+	rad_facteur_forme.png rad_lambert.png rad_lambert_integrale.png \
+	rad_planck.png rad_emissivite.png rad_soleil.png \
+	rad_brdf_geometrie.png rad_brdf_types.png rad_fresnel.png \
+	rad_sphere_integrante.png rad_vlambda.png rad_efficacite.png \
+	rad_responsivite.png rad_snr.png rad_chaine.png \
+	rad_etalonnage.png)
+$(RADIOMETRIE_IMAGES) &: $(RAD_FIG)/figures.py style.py
+	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
+
 #-------------------------------------------------------------------------------
 
 IMAGES = \
@@ -200,7 +215,8 @@ IMAGES = \
 	$(OPTO_IMAGES) \
 	$(DETECTION_IMAGES) \
 	$(RECO3D_IMAGES) \
-	$(DM_OPTIQUE_IMAGES)
+	$(DM_OPTIQUE_IMAGES) \
+	$(RADIOMETRIE_IMAGES)
 
 # Le site est construit deux fois : français à la racine de $(BUILDDIR),
 # anglais dans $(BUILDDIR)/en (traductions dans locales/).

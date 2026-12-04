@@ -1,0 +1,213 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "7 · Détection et chaîne de mesure"
+msgstr "7 · Detection and measurement chain"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Distinguer détecteurs thermiques et quantiques, et calculer la sensibilité d'une photodiode."
+msgstr "Distinguish thermal and quantum detectors, and compute the responsivity of a photodiode."
+
+msgid "Identifier les sources de bruit et calculer un rapport signal sur bruit."
+msgstr "Identify the noise sources and compute a signal-to-noise ratio."
+
+msgid "Définir la puissance équivalente de bruit (NEP) et la détectivité."
+msgstr "Define the noise equivalent power (NEP) and the detectivity."
+
+msgid "Établir le bilan complet d'une chaîne de mesure radiométrique."
+msgstr "Work out the full budget of a radiometric measurement chain."
+
+msgid "Comprendre le principe de l'étalonnage et de la traçabilité."
+msgstr "Understand the principle of calibration and traceability."
+
+msgid "Deux familles de détecteurs"
+msgstr "Two families of detectors"
+
+msgid "Un détecteur convertit un flux optique en signal électrique. On distingue deux grandes familles."
+msgstr "A detector converts an optical flux into an electrical signal. There are two main families."
+
+msgid "Les **détecteurs thermiques** (thermopiles, bolomètres, pyroélectriques) mesurent l'échauffement produit par le rayonnement absorbé. Leur réponse est **indépendante de la longueur d'onde** tant que l'absorbant est noir. Ils sont lents et peu sensibles, mais servent de référence en puissance (radiomètres absolus) et équipent les caméras infrarouges non refroidies (microbolomètres)."
+msgstr "**Thermal detectors** (thermopiles, bolometers, pyroelectric detectors) measure the heating produced by the absorbed radiation. Their response is **independent of wavelength** as long as the absorber is black. They are slow and not very sensitive, but serve as power references (absolute radiometers) and equip uncooled infrared cameras (microbolometers)."
+
+msgid "Les **détecteurs quantiques** (photodiodes, photomultiplicateurs, capteurs CCD et CMOS) convertissent chaque photon absorbé en photoélectron, avec une probabilité :math:`\\eta` appelée **rendement quantique**. Ils sont rapides et sensibles, mais ne répondent qu'aux photons d'énergie supérieure au gap :math:`E_g` du matériau, c'est-à-dire pour :math:`\\lambda < \\lambda_c = hc/E_g`."
+msgstr "**Quantum detectors** (photodiodes, photomultipliers, CCD and CMOS sensors) convert each absorbed photon into a photoelectron, with a probability :math:`\\eta` called the **quantum efficiency**. They are fast and sensitive, but only respond to photons with an energy above the band gap :math:`E_g` of the material, i.e. for :math:`\\lambda < \\lambda_c = hc/E_g`."
+
+msgid "Sensibilité"
+msgstr "Responsivity"
+
+msgid "La **sensibilité** (*responsivity*) :math:`\\mathcal{R}` est le rapport entre le signal électrique et le flux incident. Pour un détecteur quantique qui délivre un courant, chaque photon d'énergie :math:`hc/\\lambda` produit :math:`\\eta` électron de charge :math:`e` en moyenne :"
+msgstr "The **responsivity** :math:`\\mathcal{R}` is the ratio between the electrical signal and the incident flux. For a quantum detector delivering a current, each photon of energy :math:`hc/\\lambda` produces on average :math:`\\eta` electron of charge :math:`e`:"
+
+msgid ""
+"\\mathcal{R}(\\lambda) = \\frac{i}{\\Phi} = \\frac{\\eta\\,e\\,\\lambda}{hc}\n"
+"\\approx \\eta\\,\\frac{\\lambda\\ [\\mu\\text{m}]}{1{,}24}\\ \\ \\text{A/W}."
+msgstr ""
+"\\mathcal{R}(\\lambda) = \\frac{i}{\\Phi} = \\frac{\\eta\\,e\\,\\lambda}{hc}\n"
+"\\approx \\eta\\,\\frac{\\lambda\\ [\\mu\\text{m}]}{1.24}\\ \\ \\text{A/W}."
+
+msgid "Sensibilité d'un détecteur quantique idéal (:math:`\\eta = 1`, tirets), d'une photodiode silicium réelle (bleu) et d'un détecteur thermique (orange). La sensibilité d'un détecteur quantique croît avec :math:`\\lambda` (plus de photons par watt) puis s'effondre au-delà de la longueur d'onde de coupure :math:`\\lambda_c` (1,1 µm pour le silicium)."
+msgstr "Responsivity of an ideal quantum detector (:math:`\\eta = 1`, dashed), of a real silicon photodiode (blue) and of a thermal detector (orange). The responsivity of a quantum detector increases with :math:`\\lambda` (more photons per watt) then collapses beyond the cut-off wavelength :math:`\\lambda_c` (1.1 µm for silicon)."
+
+msgid "Les bruits"
+msgstr "Noise"
+
+msgid "Même sous un flux parfaitement constant, le signal fluctue. Les principales sources de bruit sont :"
+msgstr "Even under a perfectly constant flux, the signal fluctuates. The main noise sources are:"
+
+msgid "le **bruit de photons** (bruit de grenaille, *shot noise*) : les photons arrivent de façon aléatoire, selon une loi de Poisson. Si un pixel reçoit en moyenne :math:`N_s` photoélectrons, l'écart type vaut :math:`\\sqrt{N_s}`. Pour un courant :math:`i` mesuré dans une bande passante :math:`B`, :math:`\\sigma_i = \\sqrt{2 e i B}` ;"
+msgstr "**photon noise** (shot noise): photons arrive randomly, following a Poisson law. If a pixel receives on average :math:`N_s` photoelectrons, the standard deviation is :math:`\\sqrt{N_s}`. For a current :math:`i` measured over a bandwidth :math:`B`, :math:`\\sigma_i = \\sqrt{2 e i B}`;"
+
+msgid "le **bruit du courant d'obscurité** : les porteurs générés thermiquement, en l'absence de lumière (:math:`N_d` électrons pendant le temps de pose), ont eux aussi un bruit de Poisson :math:`\\sqrt{N_d}` ;"
+msgstr "**dark current noise**: thermally generated carriers, without light (:math:`N_d` electrons during the exposure), also have a Poisson noise :math:`\\sqrt{N_d}`;"
+
+msgid "le **bruit thermique** (Johnson) de la résistance de charge : :math:`\\sigma_i = \\sqrt{4k_B T B/R}` ;"
+msgstr "**thermal** (Johnson) noise of the load resistor: :math:`\\sigma_i = \\sqrt{4k_B T B/R}`;"
+
+msgid "le **bruit de lecture** :math:`\\sigma_r` de l'électronique d'un capteur d'image, en électrons."
+msgstr "**read noise** :math:`\\sigma_r` of the electronics of an image sensor, in electrons."
+
+msgid "Les bruits indépendants s'ajoutent **quadratiquement**. Pour un pixel :"
+msgstr "Independent noises add **in quadrature**. For a pixel:"
+
+msgid "\\mathrm{SNR} = \\frac{N_s}{\\sqrt{N_s + N_d + \\sigma_r^2}}."
+msgstr ""
+
+msgid "Rapport signal sur bruit d'un pixel en fonction du signal, avec :math:`N_d = 50` électrons et :math:`\\sigma_r = 10` électrons. À faible flux, le bruit du détecteur domine et le SNR croît comme :math:`N_s`. À fort flux, le bruit de photons domine et le SNR croît comme :math:`\\sqrt{N_s}` : c'est la **limite fondamentale** de toute mesure de lumière."
+msgstr "Signal-to-noise ratio of a pixel as a function of the signal, with :math:`N_d = 50` electrons and :math:`\\sigma_r = 10` electrons. At low flux, detector noise dominates and the SNR grows as :math:`N_s`. At high flux, photon noise dominates and the SNR grows as :math:`\\sqrt{N_s}`: this is the **fundamental limit** of any light measurement."
+
+msgid "En régime limité par le bruit de photons, pour **doubler** le SNR il faut **quadrupler** le nombre de photons collectés : quatre fois plus de temps de pose, ou un nombre d'ouverture divisé par deux. Il ne sert à rien d'améliorer l'électronique : seule l'étendue, la transmission et le rendement quantique comptent."
+msgstr "In the photon-noise-limited regime, to **double** the SNR one must **quadruple** the number of collected photons: four times the exposure time, or an f-number divided by two. Improving the electronics is useless: only étendue, transmission and quantum efficiency matter."
+
+msgid "NEP et détectivité"
+msgstr "NEP and detectivity"
+
+msgid "La **puissance équivalente de bruit** (NEP, *noise equivalent power*) est le flux qui produit un signal égal au bruit (SNR = 1), ramené à une bande passante de 1 Hz. Pour une photodiode limitée par son courant d'obscurité :math:`i_d` :"
+msgstr "The **noise equivalent power** (NEP) is the flux that produces a signal equal to the noise (SNR = 1), normalised to a 1 Hz bandwidth. For a photodiode limited by its dark current :math:`i_d`:"
+
+msgid ""
+"\\mathrm{NEP} = \\frac{\\sqrt{2 e i_d}}{\\mathcal{R}} \\qquad\n"
+"(\\text{W}/\\sqrt{\\text{Hz}})."
+msgstr ""
+
+msgid "Plus la NEP est faible, meilleur est le détecteur. Pour comparer des détecteurs de tailles différentes, on utilise la **détectivité spécifique** :math:`D^* = \\sqrt{A\\,B}/\\mathrm{NEP}`, en :math:`\\text{cm}\\cdot\\text{Hz}^{1/2}\\cdot\\text{W}^{-1}` (unité appelée *jones*), qui compense le fait que le courant d'obscurité croît avec l'aire :math:`A`."
+msgstr "The lower the NEP, the better the detector. To compare detectors of different sizes, the **specific detectivity** :math:`D^* = \\sqrt{A\\,B}/ \\mathrm{NEP}` is used, in :math:`\\text{cm}\\cdot\\text{Hz}^{1/2}\\cdot\\text{W}^{-1}` (a unit called the *jones*), which compensates for the fact that dark current grows with the area :math:`A`."
+
+msgid "La chaîne de mesure complète"
+msgstr "The full measurement chain"
+
+msgid "Tous les chapitres se rejoignent dans le **bilan radiométrique** d'un instrument : combien de comptes numériques mesure-t-on, pour une scène de luminance donnée ?"
+msgstr "All the chapters come together in the **radiometric budget** of an instrument: how many digital counts are measured for a scene of given radiance?"
+
+msgid "Chaîne de mesure : (1) la source, décrite par sa luminance spectrale ; (2) la transmission du milieu traversé (atmosphère, tissu, eau) ; (3) l'instrument, caractérisé par son étendue et sa transmission ; (4) le détecteur et sa sensibilité ; (5) l'électronique, qui convertit les électrons en comptes numériques (ADU) avec le gain :math:`g`."
+msgstr "Measurement chain: (1) the source, described by its spectral radiance; (2) the transmission of the medium crossed (atmosphere, tissue, water); (3) the instrument, characterised by its étendue and transmission; (4) the detector and its responsivity; (5) the electronics, which convert electrons into digital counts (ADU) with the gain :math:`g`."
+
+msgid "En combinant :math:`\\mathrm{d}\\Phi = L\\,G` (chapitre 2), la conservation de la luminance (chapitre 3) et la sensibilité du détecteur, le signal vaut :"
+msgstr "Combining :math:`\\mathrm{d}\\Phi = L\\,G` (chapter 2), the conservation of radiance (chapter 3) and the responsivity of the detector, the signal is:"
+
+msgid ""
+"S = g\\,t_{\\text{int}}\\int G\\,\\tau_a(\\lambda)\\,\\tau_o(\\lambda)\\,\n"
+"\\frac{\\eta(\\lambda)\\,\\lambda}{hc}\\,L_\\lambda\\,\\mathrm{d}\\lambda\n"
+"\\qquad (\\text{ADU}),"
+msgstr ""
+
+msgid "où :math:`t_{\\text{int}}` est le temps d'intégration et :math:`g` le gain de conversion (ADU par électron). Pour une caméra, l'étendue d'un pixel vaut :math:`G = \\pi A/(4N^2)`. Cette formule permet de **dimensionner** un instrument : choisir :math:`N`, :math:`t_{\\text{int}}` et le capteur pour obtenir le SNR voulu sans saturer."
+msgstr "where :math:`t_{\\text{int}}` is the integration time and :math:`g` the conversion gain (ADU per electron). For a camera, the étendue of a pixel is :math:`G = \\pi A/(4N^2)`. This formula makes it possible to **design** an instrument: choose :math:`N`, :math:`t_{\\text{int}}` and the sensor to get the desired SNR without saturating."
+
+msgid "Étalonnage"
+msgstr "Calibration"
+
+msgid "En pratique, on connaît mal chaque facteur de la chaîne (transmission réelle de l'optique, rendement quantique, gain). **Étalonner** un instrument, c'est mesurer directement le rapport entre la grandeur physique et le signal, à l'aide d'une source de référence :"
+msgstr "In practice, each factor of the chain is poorly known (actual transmission of the optics, quantum efficiency, gain). **Calibrating** an instrument means directly measuring the ratio between the physical quantity and the signal, using a reference source:"
+
+msgid ""
+"k = \\frac{L_{\\text{ref}}}{S_{\\text{ref}} - S_{\\text{obs}}}, \\qquad\n"
+"L = k\\,(S - S_{\\text{obs}}),"
+msgstr ""
+"k = \\frac{L_{\\text{ref}}}{S_{\\text{ref}} - S_{\\text{dark}}}, \\qquad\n"
+"L = k\\,(S - S_{\\text{dark}}),"
+
+msgid "où :math:`S_{\\text{obs}}` est le signal d'obscurité, mesuré source occultée."
+msgstr "where :math:`S_{\\text{dark}}` is the dark signal, measured with the source blocked."
+
+msgid "Chaîne de traçabilité : (1) une référence primaire (point fixe de température, comme la fusion de l'or, ou radiomètre cryogénique) ; (2) un corps noir dont la luminance est connue par la loi de Planck ; (3) une source de transfert (lampe étalon, sphère intégrante) ; (4) l'étalonnage de l'instrument ; (5) la mesure."
+msgstr "Traceability chain: (1) a primary reference (temperature fixed point, such as the freezing point of gold, or cryogenic radiometer); (2) a blackbody whose radiance is known from Planck's law; (3) a transfer source (standard lamp, integrating sphere); (4) the calibration of the instrument; (5) the measurement."
+
+msgid "Chaque maillon ajoute une incertitude : une mesure radiométrique absolue atteint rarement mieux que 1 à 2 %, alors qu'une mesure **relative** (comparaison de deux signaux avec le même instrument) peut être bien plus précise. On peut aussi étalonner en relatif (uniformité des pixels, *flat field*) avec une sphère intégrante, et en spectre avec des lampes à raies."
+msgstr "Each link adds uncertainty: an absolute radiometric measurement rarely does better than 1 to 2 %, whereas a **relative** measurement (comparing two signals with the same instrument) can be much more accurate. One can also calibrate in relative terms (pixel uniformity, *flat field*) with an integrating sphere, and in wavelength with spectral line lamps."
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 7.1 · Photodiode silicium"
+msgstr "Exercise 7.1 · Silicon photodiode"
+
+msgid "Une photodiode silicium a un rendement quantique de 0,8 à 850 nm et un courant d'obscurité de 1 nA. Elle reçoit 1 µW, et on mesure son courant dans une bande passante de 1 kHz avec une résistance de charge de 1 MΩ à 300 K."
+msgstr "A silicon photodiode has a quantum efficiency of 0.8 at 850 nm and a dark current of 1 nA. It receives 1 µW, and its current is measured over a 1 kHz bandwidth with a 1 MΩ load resistor at 300 K."
+
+msgid "Calculer sa sensibilité et le photocourant."
+msgstr "Compute its responsivity and the photocurrent."
+
+msgid "Calculer le bruit de photons et le bruit thermique. Lequel domine ? Calculer le SNR."
+msgstr "Compute the photon noise and the thermal noise. Which one dominates? Compute the SNR."
+
+msgid "Calculer la NEP de la photodiode."
+msgstr "Compute the NEP of the photodiode."
+
+msgid ":math:`\\mathcal{R} = 0{,}8 \\times 0{,}85/1{,}24 = 0{,}55` A/W, donc :math:`i = 0{,}55` µA."
+msgstr ":math:`\\mathcal{R} = 0.8 \\times 0.85/1.24 = 0.55` A/W, so :math:`i = 0.55` µA."
+
+msgid "Grenaille : :math:`\\sqrt{2 \\times 1{,}6 \\times 10^{-19} \\times 5{,}5 \\times 10^{-7} \\times 10^3} = 1{,}3 \\times 10^{-11}` A. Thermique : :math:`\\sqrt{4 \\times 1{,}38 \\times 10^{-23} \\times 300 \\times 10^3/ 10^6} = 4{,}1 \\times 10^{-12}` A. Le bruit de photons domine, et :math:`\\mathrm{SNR} \\approx 5{,}5 \\times 10^{-7}/1{,}4 \\times 10^{-11} \\approx 4 \\times 10^4`."
+msgstr "Shot noise: :math:`\\sqrt{2 \\times 1.6 \\times 10^{-19} \\times 5.5 \\times 10^{-7} \\times 10^3} = 1.3 \\times 10^{-11}` A. Thermal: :math:`\\sqrt{4 \\times 1.38 \\times 10^{-23} \\times 300 \\times 10^3/ 10^6} = 4.1 \\times 10^{-12}` A. Photon noise dominates, and :math:`\\mathrm{SNR} \\approx 5.5 \\times 10^{-7}/1.4 \\times 10^{-11} \\approx 4 \\times 10^4`."
+
+msgid ":math:`\\mathrm{NEP} = \\sqrt{2 \\times 1{,}6 \\times 10^{-19} \\times 10^{-9}}/0{,}55 = 3{,}3 \\times 10^{-14}\\ \\text{W}/\\sqrt{\\text{Hz}}`."
+msgstr ":math:`\\mathrm{NEP} = \\sqrt{2 \\times 1.6 \\times 10^{-19} \\times 10^{-9}}/0.55 = 3.3 \\times 10^{-14}\\ \\text{W}/\\sqrt{\\text{Hz}}`."
+
+msgid "Exercice 7.2 · SNR d'un pixel"
+msgstr "Exercise 7.2 · SNR of a pixel"
+
+msgid "Un capteur a un bruit de lecture de 5 électrons ; pendant la pose, le courant d'obscurité produit 20 électrons par pixel."
+msgstr "A sensor has a read noise of 5 electrons; during the exposure, the dark current produces 20 electrons per pixel."
+
+msgid "Calculer le SNR pour un signal de 5000 électrons, puis de 50 électrons."
+msgstr "Compute the SNR for a signal of 5000 electrons, then of 50 electrons."
+
+msgid "Dans chaque cas, quel bruit domine ? Comment améliorer la mesure ?"
+msgstr "In each case, which noise dominates? How can the measurement be improved?"
+
+msgid ":math:`5000/\\sqrt{5000 + 20 + 25} = 70` et :math:`50/\\sqrt{50 + 20 + 25} = 5{,}1`."
+msgstr ":math:`5000/\\sqrt{5000 + 20 + 25} = 70` and :math:`50/\\sqrt{50 + 20 + 25} = 5.1`."
+
+msgid "À 5000 électrons, le bruit de photons domine (:math:`\\sqrt{5000} \\approx 71`) : seule une collecte plus importante de lumière améliore le SNR. À 50 électrons, bruit de lecture et d'obscurité pèsent autant que le bruit de photons : on peut refroidir le capteur, regrouper des pixels (*binning*) ou allonger la pose."
+msgstr "At 5000 electrons, photon noise dominates (:math:`\\sqrt{5000} \\approx 71`): only collecting more light improves the SNR. At 50 electrons, read and dark noise weigh as much as photon noise: the sensor can be cooled, pixels can be grouped (*binning*), or the exposure lengthened."
+
+msgid "Exercice 7.3 · Étalonnage d'un spectroradiomètre"
+msgstr "Exercise 7.3 · Calibrating a spectroradiometer"
+
+msgid "À 600 nm, une source de référence a une luminance spectrale de :math:`10\\ \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}\\cdot\\text{µm}^{-1}`. L'instrument indique 20 000 ADU face à la référence et 500 ADU source occultée."
+msgstr "At 600 nm, a reference source has a spectral radiance of :math:`10\\ \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}\\cdot\\text{µm}^{-1}`. The instrument reads 20,000 ADU facing the reference and 500 ADU with the source blocked."
+
+msgid "Calculer le coefficient d'étalonnage."
+msgstr "Compute the calibration coefficient."
+
+msgid "Face à une scène inconnue, l'instrument indique 8000 ADU. Calculer sa luminance spectrale."
+msgstr "Facing an unknown scene, the instrument reads 8000 ADU. Compute its spectral radiance."
+
+msgid "La référence est connue à 2 % près et les signaux à 0,5 % près. Estimer l'incertitude sur le résultat."
+msgstr "The reference is known to within 2 % and the signals to within 0.5 %. Estimate the uncertainty on the result."
+
+msgid ":math:`k = 10/(20\\,000 - 500) = 5{,}13 \\times 10^{-4}` unités de luminance par ADU."
+msgstr ":math:`k = 10/(20\\,000 - 500) = 5.13 \\times 10^{-4}` radiance units per ADU."
+
+msgid ":math:`L = k\\,(8000 - 500) = 3{,}85\\ \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1} \\cdot\\text{µm}^{-1}`."
+msgstr ":math:`L = k\\,(8000 - 500) = 3.85\\ \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1} \\cdot\\text{µm}^{-1}`."
+
+msgid "Les incertitudes relatives indépendantes s'ajoutent quadratiquement : :math:`\\sqrt{2^2 + 0{,}5^2 + 0{,}5^2} \\approx 2{,}1\\,\\%`. L'incertitude de la référence domine : la qualité d'une mesure absolue dépend avant tout de sa traçabilité."
+msgstr "Independent relative uncertainties add in quadrature: :math:`\\sqrt{2^2 + 0.5^2 + 0.5^2} \\approx 2.1\\,\\%`. The uncertainty of the reference dominates: the quality of an absolute measurement depends above all on its traceability."
