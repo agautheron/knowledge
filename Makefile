@@ -137,6 +137,40 @@ LIGHT_SCATTERING_IMAGES = $(addprefix $(LS_FIG)/, \
 $(LIGHT_SCATTERING_IMAGES) &: $(LS_FIG)/figures.py style.py
 	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
 
+SA_FIG = signaux_aleatoires/figures
+SIGNAUX_ALEATOIRES_IMAGES = $(addprefix $(SA_FIG)/, \
+	sa_morphologie.png sa_realisations.png sa_phase_aleatoire.png \
+	sa_gaussienne.png sa_bruits_colores.png sa_biais_variance.png \
+	sa_estimateurs_dsp.png sa_filtre_adapte.png)
+$(SIGNAUX_ALEATOIRES_IMAGES) &: $(SA_FIG)/figures.py style.py
+	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
+
+SF_FIG = synthese_filtres/figures
+SYNTHESE_FILTRES_IMAGES = $(addprefix $(SF_FIG)/, \
+	sf_fenetres.png sf_passe_bas_fenetre.png sf_remez.png sf_familles.png \
+	sf_bilineaire.png)
+$(SYNTHESE_FILTRES_IMAGES) &: $(SF_FIG)/figures.py style.py
+	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
+
+OE_FIG = opto_electronique/figures
+OPTO_IMAGES = $(addprefix $(OE_FIG)/, \
+	oe_gap_lambda.png oe_sensibilite.png oe_spectre_solaire.png)
+$(OPTO_IMAGES) &: $(OE_FIG)/figures.py style.py
+	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
+
+DC_FIG = detection_contours/figures
+DETECTION_IMAGES = $(addprefix $(DC_FIG)/, \
+	dc_canny.png dc_hough_principe.png dc_hough_exemple.png \
+	dc_hough_cercles.png)
+$(DETECTION_IMAGES) &: $(DC_FIG)/figures.py style.py
+	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
+
+R3D_FIG = reconstruction_3d/figures
+RECO3D_IMAGES = $(addprefix $(R3D_FIG)/, \
+	r3d_ransac.png r3d_stereo_rectifiee.png)
+$(RECO3D_IMAGES) &: $(R3D_FIG)/figures.py style.py
+	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
+
 #-------------------------------------------------------------------------------
 
 IMAGES = \
@@ -149,7 +183,12 @@ IMAGES = \
 	$(CAPTEURS_IMAGES) \
 	$(ELECTRONIQUE_IMAGES) \
 	$(SIGNAL_IMAGES) \
-	$(LIGHT_SCATTERING_IMAGES)
+	$(LIGHT_SCATTERING_IMAGES) \
+	$(SIGNAUX_ALEATOIRES_IMAGES) \
+	$(SYNTHESE_FILTRES_IMAGES) \
+	$(OPTO_IMAGES) \
+	$(DETECTION_IMAGES) \
+	$(RECO3D_IMAGES)
 
 # Le site est construit deux fois : français à la racine de $(BUILDDIR),
 # anglais dans $(BUILDDIR)/en (traductions dans locales/).

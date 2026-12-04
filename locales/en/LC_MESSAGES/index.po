@@ -34,5 +34,8 @@ msgstr "Institut d'Optique Graduate School"
 msgid "Notes de cours"
 msgstr "Lecture notes"
 
+msgid "CPE Lyon"
+msgstr "CPE Lyon"
+
 msgid "Modèles de Transfert Radiatif"
 msgstr "Radiative Transfer Models"

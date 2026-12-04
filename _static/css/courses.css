@@ -24,6 +24,12 @@
   --en-accent: #8a5a00;
   --ts-accent: #1f6f9f;
   --ls-accent: #5b4bb2;
+  --sa-accent: #7b3294;
+  --sf-accent: #00796b;
+  --oe-accent: #c2410c;
+  --py-accent: #306998;
+  --dc-accent: #4d7c0f;
+  --r3d-accent: #b0306a;
   --rt-accent-dark:   hsl(var(--rt-hue), 62%, 36%);
   --rt-bg:            hsl(var(--rt-hue), 55%, 96%);
 
@@ -359,6 +365,78 @@
 
 .course-card__header--ls ~ .course-card__body .course-card__cta {
   color: var(--ls-accent);
+}
+
+.course-card__header--sa {
+  background: var(--sa-accent);
+}
+
+.course-card__header--sa ~ .course-card__body .course-card__topics li::before {
+  color: var(--sa-accent);
+}
+
+.course-card__header--sa ~ .course-card__body .course-card__cta {
+  color: var(--sa-accent);
+}
+
+.course-card__header--sf {
+  background: var(--sf-accent);
+}
+
+.course-card__header--sf ~ .course-card__body .course-card__topics li::before {
+  color: var(--sf-accent);
+}
+
+.course-card__header--sf ~ .course-card__body .course-card__cta {
+  color: var(--sf-accent);
+}
+
+.course-card__header--oe {
+  background: var(--oe-accent);
+}
+
+.course-card__header--oe ~ .course-card__body .course-card__topics li::before {
+  color: var(--oe-accent);
+}
+
+.course-card__header--oe ~ .course-card__body .course-card__cta {
+  color: var(--oe-accent);
+}
+
+.course-card__header--py {
+  background: var(--py-accent);
+}
+
+.course-card__header--py ~ .course-card__body .course-card__topics li::before {
+  color: var(--py-accent);
+}
+
+.course-card__header--py ~ .course-card__body .course-card__cta {
+  color: var(--py-accent);
+}
+
+.course-card__header--dc {
+  background: var(--dc-accent);
+}
+
+.course-card__header--dc ~ .course-card__body .course-card__topics li::before {
+  color: var(--dc-accent);
+}
+
+.course-card__header--dc ~ .course-card__body .course-card__cta {
+  color: var(--dc-accent);
+}
+
+.course-card__header--r3d {
+  background: var(--r3d-accent);
+}
+
+.course-card__header--r3d ~ .course-card__body .course-card__topics li::before {
+  color: var(--r3d-accent);
+}
+
+.course-card__header--r3d ~ .course-card__body .course-card__cta {
+  color: var(--r3d-accent);
 }
 
 /* ── Titres des groupes de cours (par établissement) ─────────────────── */

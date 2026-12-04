@@ -1,0 +1,261 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Partie 2 · Synthèse de filtres RII"
+msgstr "Part 2 · IIR filter design"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Expliquer pourquoi un filtre RII ne peut pas avoir une phase linéaire."
+msgstr "Explain why an IIR filter cannot have linear phase."
+
+msgid "Rappeler les propriétés des filtres analogiques (fonction de transfert, causalité, stabilité) et leurs grandes familles."
+msgstr "Recall the properties of analog filters (transfer function, causality, stability) and their main families."
+
+msgid "Énoncer les contraintes d'une conversion analogique/numérique."
+msgstr "State the constraints of an analog-to-digital conversion."
+
+msgid "Synthétiser un filtre RII par la transformation bilinéaire."
+msgstr "Design an IIR filter with the bilinear transform."
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "Un filtre à phase linéaire vérifie :math:`H(z) = z^{-N}H(z^{-1})` : il doit contenir l'inverse de chacun de ses pôles et zéros. Un filtre RII causal et stable a ses pôles dans le cercle unité ; leurs inverses seraient à l'extérieur. **Un filtre RII stable ne peut donc pas avoir une phase linéaire.**"
+msgstr "A linear-phase filter satisfies :math:`H(z) = z^{-N}H(z^{-1})`: it must contain the inverse of each of its poles and zeros. A causal, stable IIR filter has its poles inside the unit circle; their inverses would lie outside. **A stable IIR filter therefore cannot have linear phase.**"
+
+msgid "La synthèse des RII s'appuie sur le cadre théorique du filtrage analogique :"
+msgstr "IIR design relies on the theoretical framework of analog filtering:"
+
+msgid "on définit la fonction de transfert d'un filtre analogique qui respecte le gabarit ;"
+msgstr "the transfer function of an analog filter meeting the template is defined;"
+
+msgid "on la convertit dans le domaine discret."
+msgstr "it is converted to the discrete domain."
+
+msgid "Rappels sur les filtres analogiques"
+msgstr "Analog filter refresher"
+
+msgid "Fonction de transfert"
+msgstr "Transfer function"
+
+msgid "Un filtre analogique est décrit par sa fonction de transfert"
+msgstr "An analog filter is described by its transfer function"
+
+msgid "H_a(p) = \\frac{\\sum_{l=0}^{M}\\beta_l\\, p^l}{\\sum_{k=0}^{N}\\alpha_k\\, p^k},"
+msgstr ""
+
+msgid "qui est la transformée de Laplace de sa réponse impulsionnelle :"
+msgstr "which is the Laplace transform of its impulse response:"
+
+msgid ""
+"H_a(p) = \\int_{-\\infty}^{\\infty} h(t)\\,e^{-pt}\\,\\mathrm{d}t,\n"
+"\\qquad p = \\sigma + i\\omega \\in \\mathbb{C},"
+msgstr ""
+
+msgid "définie sur un domaine de convergence :math:`D = \\{p : \\sigma_1 < \\Re(p) < \\sigma_2\\}`."
+msgstr "defined on a region of convergence :math:`D = \\{p : \\sigma_1 < \\Re(p) < \\sigma_2\\}`."
+
+msgid "Elle correspond à l'équation différentielle à coefficients constants"
+msgstr "It corresponds to the constant-coefficient differential equation"
+
+msgid "\\sum_{k=0}^{N}\\alpha_k\\,\\frac{\\mathrm{d}^k y}{\\mathrm{d}t^k} = \\sum_{l=0}^{M}\\beta_l\\,\\frac{\\mathrm{d}^l x}{\\mathrm{d}t^l}."
+msgstr ""
+
+msgid "**Causalité** : le filtre est causal si le domaine de convergence est un demi-plan droit :math:`\\Re(p) > \\sigma_1`."
+msgstr "**Causality**: the filter is causal if the region of convergence is a right half-plane :math:`\\Re(p) > \\sigma_1`."
+
+msgid "**Gain complexe** : on pose :math:`p = 2i\\pi\\nu`. Le gain complexe, s'il existe, est la restriction de :math:`H_a(p)` à l'axe imaginaire, et c'est la TF de la RI."
+msgstr "**Complex gain**: let :math:`p = 2i\\pi\\nu`. The complex gain, if it exists, is the restriction of :math:`H_a(p)` to the imaginary axis, and it is the FT of the IR."
+
+msgid "**Stabilité** : le filtre est stable si et seulement si le domaine de convergence contient l'axe imaginaire (la RI admet une TF). Un filtre causal est stable si **tous ses pôles sont à partie réelle strictement négative**."
+msgstr "**Stability**: the filter is stable if and only if the region of convergence contains the imaginary axis (the IR has an FT). A causal filter is stable if **all its poles have strictly negative real parts**."
+
+msgid "Familles de filtres analogiques"
+msgstr "Analog filter families"
+
+msgid "Chaque famille réalise un compromis différent entre l'ordre du filtre (complexité), la largeur de la bande de transition, l'amplitude des oscillations et l'allure de la phase en bande passante."
+msgstr "Each family strikes a different trade-off between the filter order (complexity), the width of the transition band, the ripple amplitude and the phase behaviour in the passband."
+
+msgid "Famille"
+msgstr "Family"
+
+msgid "Gain"
+msgstr "Gain"
+
+msgid "Caractéristiques"
+msgstr "Characteristics"
+
+msgid "Butterworth"
+msgstr ""
+
+msgid ":math:`|H(\\nu)|^2 = \\dfrac{1}{1 + (\\nu/\\nu_c)^{2N}}`"
+msgstr ""
+
+msgid "tout-pôles ; gain monotone, maximalement plat en bande passante"
+msgstr "all-pole; monotonic gain, maximally flat in the passband"
+
+msgid "Tchebychev I"
+msgstr "Chebyshev I"
+
+msgid ":math:`|H(\\nu)|^2 = \\dfrac{1}{1 + \\epsilon^2 T_N^2(\\nu/\\nu_p)}`"
+msgstr ""
+
+msgid "tout-pôles ; oscillations constantes en bande passante, gain monotone en bande atténuée"
+msgstr "all-pole; equiripple in the passband, monotonic gain in the stopband"
+
+msgid "Tchebychev II"
+msgstr "Chebyshev II"
+
+msgid ":math:`|H(\\nu)|^2 = \\dfrac{1}{1 + \\big(\\epsilon^2 T_N^2(\\nu_p/\\nu)\\big)^{-1}}`"
+msgstr ""
+
+msgid "pôles et zéros ; gain monotone en bande passante, oscillations constantes en bande atténuée"
+msgstr "poles and zeros; monotonic gain in the passband, equiripple in the stopband"
+
+msgid "Elliptique"
+msgstr "Elliptic"
+
+msgid ":math:`|H(\\nu)|^2 = \\dfrac{1}{1 + \\epsilon^2 U_N^2(\\nu/\\nu_p)}`"
+msgstr ""
+
+msgid "pôles et zéros ; oscillations dans les deux bandes ; transition la plus étroite à ordre égal"
+msgstr "poles and zeros; ripples in both bands; narrowest transition for a given order"
+
+msgid "Bessel"
+msgstr ""
+
+msgid ":math:`H(p) = \\dfrac{1}{\\sum_{k=0}^{N} a_k p^k}`"
+msgstr ""
+
+msgid "tout-pôles ; phase quasi linéaire en bande passante, transition large"
+msgstr "all-pole; nearly linear phase in the passband, wide transition"
+
+msgid ":math:`T_N` est le polynôme de Tchebychev d'ordre :math:`N` (:math:`T_N(1) = 1`), :math:`U_N` une fonction elliptique de Jacobi, et :math:`\\epsilon` règle l'amplitude des oscillations. Pour Butterworth, :math:`|H(\\nu_p)| = 1/\\sqrt{1 + \\epsilon^2}` ; avec :math:`\\epsilon = 1`, :math:`\\nu_p = \\nu_c` est la fréquence de coupure à −3 dB. Les coefficients de Bessel valent :math:`a_k = \\dfrac{(2N-k)!}{2^{N-k}\\,k!\\,(N-k)!}`."
+msgstr ":math:`T_N` is the Chebyshev polynomial of order :math:`N` (:math:`T_N(1) = 1`), :math:`U_N` a Jacobi elliptic function, and :math:`\\epsilon` sets the ripple amplitude. For Butterworth, :math:`|H(\\nu_p)| = 1/\\sqrt{1 + \\epsilon^2}`; with :math:`\\epsilon = 1`, :math:`\\nu_p = \\nu_c` is the −3 dB cut-off frequency. The Bessel coefficients are :math:`a_k = \\dfrac{(2N-k)!}{2^{N-k}\\,k!\\,(N-k)!}`."
+
+msgid "Gain de filtres passe-bas analogiques d'ordre 5 des différentes familles (Cauer désigne le filtre elliptique)."
+msgstr "Gain of 5th-order analog low-pass filters of the different families (Cauer denotes the elliptic filter)."
+
+msgid "Exercice 2.1"
+msgstr "Exercise 2.1"
+
+msgid "À ordre égal, classer les familles selon la largeur de leur bande de transition. Laquelle choisir pour un signal dont il faut préserver la forme temporelle ?"
+msgstr "For a given order, rank the families by the width of their transition band. Which one should be chosen for a signal whose time-domain shape must be preserved?"
+
+msgid "Conversion analogique/numérique"
+msgstr "Analog-to-digital conversion"
+
+msgid "Plusieurs méthodes permettent de convertir un filtre analogique en filtre numérique. Elles doivent **préserver le profil fréquentiel** et **conserver la stabilité** :"
+msgstr "Several methods convert an analog filter into a digital filter. They must **preserve the frequency profile** and **preserve stability**:"
+
+msgid "un filtre analogique causal et stable a tous ses pôles à partie réelle strictement négative ;"
+msgstr "a causal, stable analog filter has all its poles with strictly negative real parts;"
+
+msgid "un filtre numérique causal est stable si tous ses pôles sont dans le cercle unité."
+msgstr "a causal digital filter is stable if all its poles are inside the unit circle."
+
+msgid "Principe de la conversion"
+msgstr "Principle of the conversion"
+
+msgid "L'**axe imaginaire** du plan de Laplace doit être envoyé sur le **cercle unité** du plan en :math:`z` : les gains complexes se correspondent."
+msgstr "The **imaginary axis** of the Laplace plane must be mapped onto the **unit circle** of the :math:`z`-plane: the complex gains correspond."
+
+msgid "Le **demi-plan gauche** doit être envoyé à l'**intérieur du cercle unité** : la stabilité est conservée."
+msgstr "The **left half-plane** must be mapped **inside the unit circle**: stability is preserved."
+
+msgid "Transformation bilinéaire"
+msgstr "Bilinear transform"
+
+msgid "La transformation bilinéaire repose sur l'approximation d'une intégrale par la méthode des trapèzes. Pour l'intégrateur :math:`y'(t) = x(t)`, de fonction de transfert :math:`H_a(p) = 1/p`, on a"
+msgstr "The bilinear transform relies on approximating an integral by the trapezoidal rule. For the integrator :math:`y'(t) = x(t)`, with transfer function :math:`H_a(p) = 1/p`, we have"
+
+msgid ""
+"y(t) = \\int_{t_0}^{t} x(\\tau)\\,\\mathrm{d}\\tau + y(t_0)\n"
+"\\approx \\frac{t - t_0}{2}\\big(x(t) + x(t_0)\\big) + y(t_0)."
+msgstr ""
+
+msgid "Entre deux échantillons distants de :math:`T`, :math:`y[n] = \\frac{T}{2}\\big(x[n] + x[n-1]\\big) + y[n-1]`, soit en TZ :"
+msgstr "Between two samples :math:`T` apart, :math:`y[n] = \\frac{T}{2}\\big(x[n] + x[n-1]\\big) + y[n-1]`, that is, in the ZT:"
+
+msgid "H(z) = \\frac{T}{2}\\,\\frac{1 + z^{-1}}{1 - z^{-1}}."
+msgstr ""
+
+msgid "En comparant à :math:`H_a(p) = 1/p` :"
+msgstr "Comparing with :math:`H_a(p) = 1/p`:"
+
+msgid "p = \\frac{2}{T}\\,\\frac{1 - z^{-1}}{1 + z^{-1}}."
+msgstr ""
+
+msgid "Avec :math:`p = \\sigma + 2i\\pi\\nu` et :math:`z = \\rho\\,e^{2i\\pi f}`, on identifie les parties réelles et imaginaires :"
+msgstr "With :math:`p = \\sigma + 2i\\pi\\nu` and :math:`z = \\rho\\,e^{2i\\pi f}`, the real and imaginary parts are identified:"
+
+msgid ""
+"\\sigma = \\frac{2}{T}\\,\\frac{\\rho^2 - 1}{\\rho^2 + 1 + 2\\rho\\cos(2\\pi f)},\n"
+"\\qquad\n"
+"2\\pi\\nu = \\frac{2}{T}\\,\\frac{2\\rho\\sin(2\\pi f)}{\\rho^2 + 1 + 2\\rho\\cos(2\\pi f)}."
+msgstr ""
+
+msgid ":math:`\\sigma < 0 \\Leftrightarrow \\rho < 1` : le demi-plan gauche est envoyé dans le disque unité, la **stabilité est conservée** ;"
+msgstr ":math:`\\sigma < 0 \\Leftrightarrow \\rho < 1`: the left half-plane is mapped into the unit disc, **stability is preserved**;"
+
+msgid ":math:`\\sigma = 0 \\Leftrightarrow \\rho = 1` : l'axe imaginaire est envoyé sur le cercle unité."
+msgstr ":math:`\\sigma = 0 \\Leftrightarrow \\rho = 1`: the imaginary axis is mapped onto the unit circle."
+
+msgid "Sur le cercle unité, les formules de l'angle moitié donnent la correspondance entre fréquences :"
+msgstr "On the unit circle, the half-angle formulas give the correspondence between frequencies:"
+
+msgid ""
+"\\nu = \\frac{1}{\\pi T}\\tan(\\pi f),\n"
+"\\qquad\n"
+"f = \\frac{1}{\\pi}\\arctan(\\pi\\nu T)."
+msgstr ""
+
+msgid "Cette relation est **non linéaire** (distorsion des fréquences, ou *frequency warping*) : tout l'axe :math:`\\nu \\in \\mathbb{R}` est comprimé dans :math:`]-1/2, 1/2[`. Le gain numérique est donc déformé ; on choisit :math:`T` (ou l'on pré-déforme les fréquences du gabarit) pour que les fréquences critiques soient respectées."
+msgstr "This relation is **non-linear** (frequency warping): the whole axis :math:`\\nu \\in \\mathbb{R}` is compressed into :math:`]-1/2, 1/2[`. The digital gain is therefore distorted; :math:`T` is chosen (or the template frequencies are pre-warped) so that the critical frequencies are met."
+
+msgid "Exemple · Passe-bas de Butterworth"
+msgstr "Example · Butterworth low-pass filter"
+
+msgid "On veut un filtre numérique qui perd au plus :math:`\\delta_p = 1` dB à :math:`f_p = 0{,}1` et au moins :math:`\\delta_a = 15` dB à :math:`f_a = 0{,}15`. Avec la transformation bilinéaire, le gain de Butterworth devient"
+msgstr "We want a digital filter that loses at most :math:`\\delta_p = 1` dB at :math:`f_p = 0{,}1` and at least :math:`\\delta_a = 15` dB at :math:`f_a = 0{,}15`. With the bilinear transform, the Butterworth gain becomes"
+
+msgid "|H(f)|^2 = \\frac{1}{1 + \\Big(\\dfrac{\\tan(\\pi f)}{\\pi T\\nu_c}\\Big)^{2N}}."
+msgstr ""
+
+msgid "Les deux contraintes s'écrivent :math:`\\Big(\\dfrac{\\tan(\\pi f_p)}{\\pi T\\nu_c}\\Big)^{2N} = 10^{\\delta_p/10} - 1` et :math:`\\Big(\\dfrac{\\tan(\\pi f_a)}{\\pi T\\nu_c}\\Big)^{2N} = 10^{\\delta_a/10} - 1`."
+msgstr "The two constraints read :math:`\\Big(\\dfrac{\\tan(\\pi f_p)}{\\pi T\\nu_c}\\Big)^{2N} = 10^{\\delta_p/10} - 1` and :math:`\\Big(\\dfrac{\\tan(\\pi f_a)}{\\pi T\\nu_c}\\Big)^{2N} = 10^{\\delta_a/10} - 1`."
+
+msgid "Exercice 2.2"
+msgstr "Exercise 2.2"
+
+msgid "En divisant les deux contraintes, déterminer l'ordre :math:`N` minimal, puis la valeur de :math:`\\pi T\\nu_c` qui respecte exactement la contrainte en bande atténuée. Vérifier le résultat avec ``scipy.signal.buttord`` et ``scipy.signal.butter``."
+msgstr "By dividing the two constraints, find the minimum order :math:`N`, then the value of :math:`\\pi T\\nu_c` that meets the stopband constraint exactly. Check the result with ``scipy.signal.buttord`` and ``scipy.signal.butter``."
+
+msgid "À gauche, correspondance non linéaire entre fréquence analogique et fréquence numérique. À droite, gain d'un passe-bas de Butterworth numérique obtenu par transformation bilinéaire ; les zones grisées sont interdites par le gabarit."
+msgstr "Left, non-linear correspondence between analog and digital frequency. Right, gain of a digital Butterworth low-pass filter obtained by the bilinear transform; the shaded areas are forbidden by the template."
+
+msgid "À retenir · Filtres RII"
+msgstr "Key points · IIR filters"
+
+msgid "Plus efficaces qu'un RIF à caractéristiques équivalentes (ordre plus faible)."
+msgstr "More efficient than an FIR filter with equivalent characteristics (lower order)."
+
+msgid "Ils s'appuient sur des familles de filtres analogiques bien établies."
+msgstr "They rely on well-established families of analog filters."
+
+msgid "Pas de phase linéaire possible sur toute la bande."
+msgstr "No linear phase possible over the whole band."
+
+msgid "Risque d'instabilité dû aux pôles."
+msgstr "Risk of instability due to the poles."
+
+msgid "Plus sensibles aux erreurs de quantification des coefficients."
+msgstr "More sensitive to coefficient quantisation errors."

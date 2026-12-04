@@ -1,0 +1,261 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Chapitre 4 · Filtrage adapté : détecter un signal noyé dans le bruit"
+msgstr "Chapter 4 · Matched filtering: detecting a signal buried in noise"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Formuler un problème de détection sous forme de deux hypothèses."
+msgstr "Formulate a detection problem as two hypotheses."
+
+msgid "Comparer les approches naïves de détection (autocorrélation, détection synchrone)."
+msgstr "Compare naive detection approaches (autocorrelation, synchronous detection)."
+
+msgid "Établir le filtre adapté, qui maximise le SNR en sortie, pour un bruit blanc, coloré ou quelconque."
+msgstr "Derive the matched filter, which maximises the output SNR, for white, coloured or arbitrary noise."
+
+msgid "Problème de détection"
+msgstr "Detection problem"
+
+msgid "Dans de nombreuses applications, un signal utile de faible puissance est noyé dans un bruit beaucoup plus puissant (:math:`\\bar{P}_B \\gg \\bar{P}_s`) :"
+msgstr "In many applications, a low-power useful signal is buried in much more powerful noise (:math:`\\bar{P}_B \\gg \\bar{P}_s`):"
+
+msgid "symboles d'une modulation numérique ;"
+msgstr "symbols of a digital modulation;"
+
+msgid "échos sonar ou radar ;"
+msgstr "sonar or radar echoes;"
+
+msgid "ondes gravitationnelles ;"
+msgstr "gravitational waves;"
+
+msgid "impulsions en électrophysiologie…"
+msgstr "pulses in electrophysiology…"
+
+msgid "Le but n'est pas de reconstruire le signal, mais d'**établir s'il est présent** dans l'observation."
+msgstr "The goal is not to reconstruct the signal, but to **establish whether it is present** in the observation."
+
+msgid "Hypothèses de détection"
+msgstr "Detection hypotheses"
+
+msgid "Soit :math:`s(t)` un signal **certain et connu** (le motif) et :math:`B(t)` un bruit stationnaire de DSP :math:`\\Gamma_B(\\nu)`, décorrélé de :math:`s(t)`. On observe un signal aléatoire :math:`X(t)` qui vérifie l'une des deux hypothèses :"
+msgstr "Let :math:`s(t)` be a **certain and known** signal (the pattern) and :math:`B(t)` a stationary noise of PSD :math:`\\Gamma_B(\\nu)`, uncorrelated with :math:`s(t)`. We observe a random signal :math:`X(t)` that satisfies one of the two hypotheses:"
+
+msgid ""
+"\\begin{cases}\n"
+"   (\\mathcal{H}_0) & X(t) = B(t) \\quad \\text{(bruit seul)},\\\\\n"
+"   (\\mathcal{H}_1) & X(t) = s(t) + B(t) \\quad \\text{(signal + bruit)}.\n"
+"\\end{cases}"
+msgstr ""
+"\\begin{cases}\n"
+"   (\\mathcal{H}_0) & X(t) = B(t) \\quad \\text{(noise only)},\\\\\n"
+"   (\\mathcal{H}_1) & X(t) = s(t) + B(t) \\quad \\text{(signal + noise)}.\n"
+"\\end{cases}"
+
+msgid "On veut décider entre :math:`(\\mathcal{H}_0)` et :math:`(\\mathcal{H}_1)`."
+msgstr "We want to decide between :math:`(\\mathcal{H}_0)` and :math:`(\\mathcal{H}_1)`."
+
+msgid "La **chaîne de détection** comprend deux étapes :"
+msgstr "The **detection chain** has two steps:"
+
+msgid "un **filtre de détection** :math:`h(t)`, qui produit :math:`Y(t) = B_h(t)` sous :math:`(\\mathcal{H}_0)` et :math:`Y(t) = s_h(t) + B_h(t)` sous :math:`(\\mathcal{H}_1)`. Il doit **augmenter le contraste** entre le signal et le bruit ;"
+msgstr "a **detection filter** :math:`h(t)`, which produces :math:`Y(t) = B_h(t)` under :math:`(\\mathcal{H}_0)` and :math:`Y(t) = s_h(t) + B_h(t)` under :math:`(\\mathcal{H}_1)`. It must **increase the contrast** between signal and noise;"
+
+msgid "une **décision**, en général par seuillage de :math:`|Y(t)|` ou de son enveloppe."
+msgstr "a **decision**, usually by thresholding :math:`|Y(t)|` or its envelope."
+
+msgid ":math:`Y(t)` n'est **pas** une version débruitée de :math:`X(t)`. Il ne permet ni de retrouver :math:`s(t)`, ni de le caractériser, seulement de **détecter sa présence**."
+msgstr ":math:`Y(t)` is **not** a denoised version of :math:`X(t)`. It allows neither recovering :math:`s(t)` nor characterising it, only **detecting its presence**."
+
+msgid "Approches naïves de détection"
+msgstr "Naive detection approaches"
+
+msgid "L'intercorrélation mesure la similarité entre deux signaux. On suppose ici le bruit ergodique et non périodique, et l'on travaille sur une réalisation :math:`x(t)` de l'observation."
+msgstr "Cross-correlation measures the similarity between two signals. Here the noise is assumed ergodic and non-periodic, and we work on one realisation :math:`x(t)` of the observation."
+
+msgid "Autocorrélation de l'observation"
+msgstr "Autocorrelation of the observation"
+
+msgid "On corrèle l'observation avec elle-même :"
+msgstr "The observation is correlated with itself:"
+
+msgid ""
+"\\gamma_x(\\tau) = \\int_{\\mathbb{R}} x(t)\\,x^*(t - \\tau)\\,\\mathrm{d}t\n"
+"= \\big(x(t) * x^*(-t)\\big)(\\tau)."
+msgstr ""
+
+msgid "C'est un filtrage de :math:`x` par le filtre de RI :math:`x^*(-t)`."
+msgstr "This is a filtering of :math:`x` by the filter of IR :math:`x^*(-t)`."
+
+msgid "Sous :math:`(\\mathcal{H}_0)`, :math:`\\gamma_x = \\gamma_b` est négligeable, sauf au voisinage de 0."
+msgstr "Under :math:`(\\mathcal{H}_0)`, :math:`\\gamma_x = \\gamma_b` is negligible, except near 0."
+
+msgid "Sous :math:`(\\mathcal{H}_1)`, :math:`\\gamma_x = \\gamma_s + \\gamma_{sb} + \\gamma_{bs} + \\gamma_b \\approx \\gamma_s` pour :math:`\\tau` supérieur au rayon de corrélation du bruit : la corrélation reste significative en dehors de 0."
+msgstr "Under :math:`(\\mathcal{H}_1)`, :math:`\\gamma_x = \\gamma_s + \\gamma_{sb} + \\gamma_{bs} + \\gamma_b \\approx \\gamma_s` for :math:`\\tau` larger than the correlation radius of the noise: the correlation remains significant away from 0."
+
+msgid "Cette méthode est simple et ne demande aucun a priori sur le motif. Mais elle suppose le bruit ergodique et elle est peu robuste aux faibles SNR."
+msgstr "This method is simple and needs no prior knowledge of the pattern. But it assumes ergodic noise and is not robust at low SNR."
+
+msgid "Détection synchrone"
+msgstr "Synchronous detection"
+
+msgid "On corrèle l'observation avec un signal périodique :math:`s_P(t) = \\sin(2\\pi\\nu_P t)` dont on fait varier la fréquence :"
+msgstr "The observation is correlated with a periodic signal :math:`s_P(t) = \\sin(2\\pi\\nu_P t)` whose frequency is varied:"
+
+msgid ""
+"\\gamma_{xs_P}(\\tau) = \\int_{\\mathbb{R}} x(t)\\,s_P^*(t - \\tau)\\,\\mathrm{d}t\n"
+"= \\big(x(t) * s_P^*(-t)\\big)(\\tau)."
+msgstr ""
+
+msgid ":math:`\\gamma_{xs_P}` est maximale lorsque :math:`\\nu_P` coïncide avec la fréquence fondamentale de :math:`s(t)`. Cette méthode reste simple et sans a priori sur le motif. En revanche, elle suppose le bruit ergodique, oblige à tester plusieurs fréquences et ne convient pas aux signaux non périodiques."
+msgstr ":math:`\\gamma_{xs_P}` is maximum when :math:`\\nu_P` coincides with the fundamental frequency of :math:`s(t)`. This method is still simple and needs no prior knowledge of the pattern. On the other hand, it assumes ergodic noise, requires testing several frequencies and is not suited to non-periodic signals."
+
+msgid "Filtrage adapté"
+msgstr "Matched filtering"
+
+msgid "Filtre adapté (*matched filter*)"
+msgstr "Matched filter"
+
+msgid "Le filtre adapté est le filtre de détection qui **maximise le rapport signal à bruit en sortie** à un instant :math:`t_0`. Il exploite la connaissance du motif :math:`s(t)` et des propriétés du bruit :math:`B(t)`."
+msgstr "The matched filter is the detection filter that **maximises the output signal-to-noise ratio** at an instant :math:`t_0`. It uses knowledge of the pattern :math:`s(t)` and of the properties of the noise :math:`B(t)`."
+
+msgid "Le SNR en sortie, à l'instant :math:`t_0`, s'écrit :"
+msgstr "The output SNR at instant :math:`t_0` reads:"
+
+msgid ""
+"\\eta = \\frac{P_{s_h}(t_0)}{\\bar{P}_{B_h}},\n"
+"\\qquad\n"
+"P_{s_h}(t_0) = |s_h(t_0)|^2\n"
+"= \\Big|\\int_{\\mathbb{R}} H(\\nu)\\,S(\\nu)\\,e^{2i\\pi\\nu t_0}\\,\\mathrm{d}\\nu\\Big|^2."
+msgstr ""
+
+msgid "Cas d'un bruit blanc"
+msgstr "White noise case"
+
+msgid "Si :math:`\\Gamma_B(\\nu) = \\Gamma_0`, la puissance du bruit en sortie vaut"
+msgstr "If :math:`\\Gamma_B(\\nu) = \\Gamma_0`, the output noise power is"
+
+msgid ""
+"\\bar{P}_{B_h} = \\int_{\\mathbb{R}}|H(\\nu)|^2\\,\\Gamma_B(\\nu)\\,\\mathrm{d}\\nu\n"
+"= \\Gamma_0\\int_{\\mathbb{R}}|H(\\nu)|^2\\,\\mathrm{d}\\nu,"
+msgstr ""
+
+msgid "et le SNR devient"
+msgstr "and the SNR becomes"
+
+msgid ""
+"\\eta = \\frac{\\Big|\\displaystyle\\int_{\\mathbb{R}} H(\\nu)\\,S(\\nu)\\,e^{2i\\pi\\nu t_0}\\,\\mathrm{d}\\nu\\Big|^2}\n"
+"            {\\Gamma_0\\displaystyle\\int_{\\mathbb{R}}|H(\\nu)|^2\\,\\mathrm{d}\\nu}."
+msgstr ""
+
+msgid "Pour le maximiser, on utilise l'**inégalité de Cauchy-Schwarz** :"
+msgstr "To maximise it, we use the **Cauchy-Schwarz inequality**:"
+
+msgid ""
+"\\frac{\\Big|\\displaystyle\\int F(x)\\,G^*(x)\\,\\mathrm{d}x\\Big|^2}{\\displaystyle\\int |F(x)|^2\\,\\mathrm{d}x}\n"
+"\\le \\int |G(x)|^2\\,\\mathrm{d}x,"
+msgstr ""
+
+msgid "avec égalité si et seulement si :math:`F = k_1 G`."
+msgstr "with equality if and only if :math:`F = k_1 G`."
+
+msgid "Exercice 4.1"
+msgstr "Exercise 4.1"
+
+msgid "En identifiant :math:`F(\\nu) = \\sqrt{\\Gamma_0}\\,H(\\nu)` et :math:`G^*(\\nu) = \\frac{1}{\\sqrt{\\Gamma_0}}S(\\nu)\\,e^{2i\\pi\\nu t_0}`, établir le gain complexe optimal :math:`H_{\\mathrm{opt}}(\\nu)`, puis la réponse impulsionnelle :math:`h_{\\mathrm{opt}}(t)` et le SNR maximal :math:`\\eta_{\\max}` donnés ci-dessous."
+msgstr "By identifying :math:`F(\\nu) = \\sqrt{\\Gamma_0}\\,H(\\nu)` and :math:`G^*(\\nu) = \\frac{1}{\\sqrt{\\Gamma_0}}S(\\nu)\\,e^{2i\\pi\\nu t_0}`, derive the optimal complex gain :math:`H_{\\mathrm{opt}}(\\nu)`, then the impulse response :math:`h_{\\mathrm{opt}}(t)` and the maximum SNR :math:`\\eta_{\\max}` given below."
+
+msgid "Filtre adapté en présence d'un bruit blanc"
+msgstr "Matched filter in white noise"
+
+msgid "Gain complexe"
+msgstr "Complex gain"
+
+msgid ":math:`H_{\\mathrm{opt}}(\\nu) = \\dfrac{k_1}{\\Gamma_0}\\,S^*(\\nu)\\,e^{-2i\\pi\\nu t_0}`"
+msgstr ""
+
+msgid "Réponse impulsionnelle"
+msgstr "Impulse response"
+
+msgid ":math:`h_{\\mathrm{opt}}(t) = \\dfrac{k_1}{\\Gamma_0}\\,s^*(t_0 - t)`"
+msgstr ""
+
+msgid "Signal filtré"
+msgstr "Filtered signal"
+
+msgid ":math:`Y(t) \\approx \\gamma_{Xs}(t - t_0)`"
+msgstr ""
+
+msgid "SNR maximal"
+msgstr "Maximum SNR"
+
+msgid ":math:`\\eta_{\\max} = \\dfrac{E_s}{\\Gamma_0}`"
+msgstr ""
+
+msgid "La réponse impulsionnelle est le **motif retourné dans le temps** et conjugué : le filtre adapté calcule l'intercorrélation entre l'observation et le motif recherché. Le SNR maximal ne dépend que de l'énergie :math:`E_s` du motif, pas de sa forme."
+msgstr "The impulse response is the **time-reversed** and conjugated pattern: the matched filter computes the cross-correlation between the observation and the sought pattern. The maximum SNR depends only on the energy :math:`E_s` of the pattern, not on its shape."
+
+msgid "Le filtre adapté reste efficace à des SNR d'entrée pour lesquels les approches naïves échouent. Il suppose en revanche de connaître le motif : un filtre adapté à un motif différent de celui réellement présent détecte mal."
+msgstr "The matched filter remains effective at input SNRs for which the naive approaches fail. However, it requires knowing the pattern: a filter matched to a pattern different from the one actually present detects poorly."
+
+msgid "Cas d'un bruit coloré"
+msgstr "Coloured noise case"
+
+msgid "Si :math:`\\Gamma_B(\\nu) \\propto 1/\\nu^{\\alpha}`, on décompose le filtre adapté en une cascade de deux filtres :"
+msgstr "If :math:`\\Gamma_B(\\nu) \\propto 1/\\nu^{\\alpha}`, the matched filter is decomposed into a cascade of two filters:"
+
+msgid "un filtre **blanchisseur** :math:`H_1(\\nu) = \\dfrac{e^{-i\\varphi(\\nu)}}{\\sqrt{\\nu^{-\\alpha}}}`, qui rend le bruit blanc : :math:`Y(t) = s_1(t) + B_1(t)` ;"
+msgstr "a **whitening** filter :math:`H_1(\\nu) = \\dfrac{e^{-i\\varphi(\\nu)}}{\\sqrt{\\nu^{-\\alpha}}}`, which makes the noise white: :math:`Y(t) = s_1(t) + B_1(t)`;"
+
+msgid "le filtre adapté à :math:`s_1(t)` en présence du bruit blanc :math:`B_1(t)` : :math:`H_2(\\nu) = \\dfrac{k_1}{\\Gamma_0}\\,S_1^*(\\nu)\\,e^{-2i\\pi\\nu t_0}`."
+msgstr "the filter matched to :math:`s_1(t)` in the white noise :math:`B_1(t)`: :math:`H_2(\\nu) = \\dfrac{k_1}{\\Gamma_0}\\,S_1^*(\\nu)\\,e^{-2i\\pi\\nu t_0}`."
+
+msgid "Le gain complexe global vaut :"
+msgstr "The overall complex gain is:"
+
+msgid "H_{\\mathrm{opt}}(\\nu) = \\frac{k_1}{\\Gamma_0}\\,\\frac{S^*(\\nu)}{\\nu^{-\\alpha}}\\,e^{-2i\\pi\\nu t_0}."
+msgstr ""
+
+msgid "Cas général"
+msgstr "General case"
+
+msgid "Pour un bruit de DSP :math:`\\Gamma_B(\\nu)` quelconque, la même démonstration (inégalité de Cauchy-Schwarz) conduit à :"
+msgstr "For a noise of arbitrary PSD :math:`\\Gamma_B(\\nu)`, the same derivation (Cauchy-Schwarz inequality) leads to:"
+
+msgid "H_{\\mathrm{opt}}(\\nu) = k_2\\,\\frac{S^*(\\nu)}{\\Gamma_B(\\nu)}\\,e^{-2i\\pi\\nu t_0}."
+msgstr ""
+
+msgid "Le filtre adapté privilégie les fréquences où le motif est fort et le bruit faible."
+msgstr "The matched filter favours frequencies where the pattern is strong and the noise weak."
+
+msgid "Exercice 4.2"
+msgstr "Exercise 4.2"
+
+msgid "Reprendre la démonstration du cas blanc avec un bruit de DSP :math:`\\Gamma_B(\\nu)` quelconque, en posant :math:`F(\\nu) = \\sqrt{\\Gamma_B(\\nu)}\\,H(\\nu)`."
+msgstr "Redo the derivation of the white case with a noise of arbitrary PSD :math:`\\Gamma_B(\\nu)`, setting :math:`F(\\nu) = \\sqrt{\\Gamma_B(\\nu)}\\,H(\\nu)`."
+
+msgid "À retenir"
+msgstr "Key points"
+
+msgid "La détection consiste à choisir entre deux hypothèses à partir d'un filtre de détection suivi d'un seuillage."
+msgstr "Detection consists in choosing between two hypotheses using a detection filter followed by thresholding."
+
+msgid "Le **filtre adapté** maximise le SNR en sortie. Pour un bruit blanc, sa réponse impulsionnelle est le motif retourné, :math:`h_{\\mathrm{opt}}(t) \\propto s^*(t_0 - t)`, et :math:`\\eta_{\\max} = E_s/\\Gamma_0`."
+msgstr "The **matched filter** maximises the output SNR. For white noise, its impulse response is the time-reversed pattern, :math:`h_{\\mathrm{opt}}(t) \\propto s^*(t_0 - t)`, and :math:`\\eta_{\\max} = E_s/\\Gamma_0`."
+
+msgid "Pour un bruit coloré, on blanchit d'abord le bruit, puis on applique le filtre adapté au motif transformé."
+msgstr "For coloured noise, the noise is first whitened, then the filter matched to the transformed pattern is applied."
+
+msgid "Détection d'un motif dans un bruit blanc par filtrage adapté. De haut en bas : motif émis deux fois, observation sous :math:`(\\mathcal{H}_1)`, sortie du filtre adapté et décision par seuillage de son enveloppe."
+msgstr "Detection of a pattern in white noise by matched filtering. From top to bottom: pattern transmitted twice, observation under :math:`(\\mathcal{H}_1)`, output of the matched filter and decision by thresholding its envelope."
+
+#~ msgid "Détection d'un motif dans un bruit blanc par filtrage adapté. À gauche, observation sous :math:`(\\mathcal{H}_1)` ; à droite, sortie du filtre adapté et décision par seuillage de l'enveloppe."
+#~ msgstr ""

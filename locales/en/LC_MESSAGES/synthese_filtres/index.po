@@ -1,0 +1,74 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Cours magistraux (CM)"
+msgstr "Lectures (CM)"
+
+msgid "Synthèse de filtres numériques"
+msgstr "Digital Filter Design"
+
+msgid "Partie « Filtrage numérique » du module *Filtrage numérique avancé* de CPE Lyon, en 4\\ :sup:`e` année PSM (semestre S8). Ce module est préparé avec Mathieu Bajodek et Abdelbassat Massouri."
+msgstr "\"Digital filtering\" part of the *Advanced digital filtering* module at CPE Lyon, in the 4\\ :sup:`th` year of PSM (semester S8). This module is prepared with Mathieu Bajodek and Abdelbassat Massouri."
+
+msgid "Présentation"
+msgstr "Overview"
+
+msgid "Le module part du profil fréquentiel désiré pour aboutir à un filtre numérique implémenté sur une cible matérielle. Cette partie traite de la **synthèse** : obtenir les coefficients d'un filtre RIF ou RII qui respecte un gabarit."
+msgstr "The module starts from the desired frequency profile and ends with a digital filter implemented on a hardware target. This part deals with **design**: obtaining the coefficients of an FIR or IIR filter that meets a specification template."
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "À l'issue du module, vous saurez :"
+msgstr "By the end of the module, you will be able to:"
+
+msgid "synthétiser des filtres numériques complexes et leur associer des structures de réalisation ;"
+msgstr "design complex digital filters and associate realisation structures with them;"
+
+msgid "quantifier et gérer les problèmes d'implémentation des filtres numériques (quantification, arrondi, cycles limites) ;"
+msgstr "quantify and handle the implementation issues of digital filters (quantisation, rounding, limit cycles);"
+
+msgid "implémenter un filtre numérique sur une architecture matérielle (DSP, FPGA)."
+msgstr "implement a digital filter on a hardware architecture (DSP, FPGA)."
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "Partie"
+msgstr "Part"
+
+msgid "Contenu"
+msgstr "Content"
+
+msgid "1 · Filtrage numérique"
+msgstr "1 · Digital filtering"
+
+msgid "CM de synthèse de filtres (2 h) : :doc:`cm/01_rif` et :doc:`cm/02_rii` ; TP de synthèse de filtres RII/RIF (4 h) ; TP de filtrage prédictif autorégressif (4 h)."
+msgstr "Filter design lecture (2 h): :doc:`cm/01_rif` and :doc:`cm/02_rii`; IIR/FIR filter design lab (4 h); autoregressive predictive filtering lab (4 h)."
+
+msgid "2 · Structures de réalisation et application au contrôle"
+msgstr "2 · Realisation structures and application to control"
+
+msgid "CTP sur les structures de réalisation (4 h) ; TP sur les correcteurs RST (4 h)."
+msgstr "Tutorial-lab on realisation structures (4 h); lab on RST controllers (4 h)."
+
+msgid "3 · Implémentation sur cible matérielle"
+msgstr "3 · Implementation on a hardware target"
+
+msgid "Projet d'implémentation sur FPGA pour des signaux audio (12 h)."
+msgstr "FPGA implementation project for audio signals (12 h)."
+
+msgid "Chaque partie fait l'objet d'une note (évaluation de séance, compte rendu de projet…)."
+msgstr "Each part is graded (session assessment, project report…)."
+
+msgid "Prérequis"
+msgstr "Prerequisites"
+
+msgid "Transformée en :math:`z`, transformée de Fourier à temps discret, convolution (voir :doc:`../traitement_signal/index`)."
+msgstr ":math:`z`-transform, discrete-time Fourier transform, convolution (see :doc:`../traitement_signal/index`)."

@@ -1,0 +1,101 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Cours magistraux (CM)"
+msgstr "Lectures (CM)"
+
+msgid "Projets"
+msgstr "Projects"
+
+msgid "Signaux aléatoires"
+msgstr "Random Signals"
+
+msgid "Module *Signaux aléatoires : origines et traitements* du tronc commun ETI/PSM de CPE Lyon, en 4\\ :sup:`e` année (semestre S7). Ce module est enseigné avec Marion Foare."
+msgstr "Module *Random signals: origins and processing* of the ETI/PSM common core at CPE Lyon, in the 4\\ :sup:`th` year (semester S7). This module is taught with Marion Foare."
+
+msgid "Présentation"
+msgstr "Overview"
+
+msgid "Un signal mesuré n'est jamais parfaitement connu : il est entaché de bruit, et certains phénomènes sont eux-mêmes aléatoires. Le module donne les outils pour **caractériser**, **estimer** et **filtrer** les signaux aléatoires : rappels de probabilités, stationnarité et ergodicité, densité spectrale de puissance, bruits blancs et colorés, estimateurs statistiques et spectraux, détection par filtrage adapté."
+msgstr "A measured signal is never perfectly known: it is corrupted by noise, and some phenomena are themselves random. The module provides the tools to **characterise**, **estimate** and **filter** random signals: probability refresher, stationarity and ergodicity, power spectral density, white and coloured noise, statistical and spectral estimators, detection by matched filtering."
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "À l'issue du module, vous saurez :"
+msgstr "By the end of the module, you will be able to:"
+
+msgid "classer un signal et identifier l'origine physique d'un bruit ;"
+msgstr "classify a signal and identify the physical origin of a noise;"
+
+msgid "décrire un signal aléatoire par ses moments, son autocorrélation et sa densité spectrale de puissance ;"
+msgstr "describe a random signal by its moments, its autocorrelation and its power spectral density;"
+
+msgid "vérifier la stationnarité et l'ergodicité d'un processus ;"
+msgstr "check the stationarity and ergodicity of a process;"
+
+msgid "prédire l'effet d'un filtre linéaire sur un signal aléatoire et mesurer un rapport signal à bruit ;"
+msgstr "predict the effect of a linear filter on a random signal and measure a signal-to-noise ratio;"
+
+msgid "choisir et paramétrer un estimateur de la DDP, de la moyenne, de l'autocorrélation ou de la DSP, en arbitrant entre biais et variance ;"
+msgstr "choose and tune an estimator of the PDF, the mean, the autocorrelation or the PSD, trading off bias against variance;"
+
+msgid "détecter un signal connu noyé dans le bruit à l'aide d'un filtre adapté."
+msgstr "detect a known signal buried in noise with a matched filter."
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "Séance"
+msgstr "Session"
+
+msgid "Contenu"
+msgstr "Content"
+
+msgid ":doc:`cm/01_introduction`"
+msgstr ":doc:`cm/01_introduction`"
+
+msgid "Classifications des signaux, sources physiques de bruit, rappels de probabilités."
+msgstr "Signal classifications, physical sources of noise, probability refresher."
+
+msgid ":doc:`cm/02_caracterisation`"
+msgstr ":doc:`cm/02_caracterisation`"
+
+msgid "Moments statistiques, stationnarité, ergodicité, DSP, bruits blancs et colorés, SNR, filtrage linéaire d'un signal aléatoire."
+msgstr "Statistical moments, stationarity, ergodicity, PSD, white and coloured noise, SNR, linear filtering of a random signal."
+
+msgid ":doc:`cm/03_estimation`"
+msgstr ":doc:`cm/03_estimation`"
+
+msgid "Biais, variance et précision d'un estimateur ; estimation de la DDP, de la moyenne, de l'autocorrélation ; périodogramme, estimateurs moyenné et de Welch."
+msgstr "Bias, variance and precision of an estimator; estimation of the PDF, the mean and the autocorrelation; periodogram, averaged and Welch estimators."
+
+msgid ":doc:`cm/04_filtrage_adapte`"
+msgstr ":doc:`cm/04_filtrage_adapte`"
+
+msgid "Problème de détection, approches naïves, filtre adapté (bruit blanc, coloré, quelconque)."
+msgstr "Detection problem, naive approaches, matched filter (white, coloured or arbitrary noise)."
+
+msgid ":doc:`projet/projet_psm`"
+msgstr ":doc:`projet/projet_psm`"
+
+msgid "Projet PSM : caractérisation du bruit d'un circuit de conditionnement et détection d'oscillations de faible amplitude (4 séances de 4 h)."
+msgstr "PSM project: noise characterisation of a signal conditioning circuit and detection of small-amplitude oscillations (4 sessions of 4 h)."
+
+msgid ":doc:`projet/projet_eti`"
+msgstr ":doc:`projet/projet_eti`"
+
+msgid "Projet ETI : chaîne de transmission numérique complète (6 séances)."
+msgstr "ETI project: a complete digital transmission chain (6 sessions)."
+
+msgid "Prérequis"
+msgstr "Prerequisites"
+
+msgid "Transformée de Fourier, convolution, filtrage linéaire (voir :doc:`../traitement_signal/index`), probabilités de base."
+msgstr "Fourier transform, convolution, linear filtering (see :doc:`../traitement_signal/index`), basic probability."

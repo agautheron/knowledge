@@ -1,0 +1,44 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Cours magistraux (CM)"
+msgstr "Lectures (CM)"
+
+msgid "Détection d'éléments géométriques"
+msgstr "Geometric Feature Detection"
+
+msgid "Séance de la majeure *Image* d'ETI à CPE Lyon, en S8, assurée en remplacement de Marion Foare dans son cours de traitement d'image."
+msgstr "Session of the ETI *Image* major at CPE Lyon, in S8, taught in place of Marion Foare in her image processing course."
+
+msgid "Présentation"
+msgstr "Overview"
+
+msgid "Les images naturelles sont structurées : une grande partie de leur information est portée par les **contours** des objets. Cette séance présente d'abord la détection de contours, des filtres passe-haut au détecteur de Canny, puis la **transformée de Hough**, qui reconnaît dans une carte de contours des formes paramétrées : droites et cercles."
+msgstr "Natural images are structured: much of their information is carried by the **edges** of objects. This session first presents edge detection, from high-pass filters to the Canny detector, then the **Hough transform**, which recognises parametric shapes in an edge map: lines and circles."
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "À l'issue de la séance, vous saurez :"
+msgstr "By the end of the session, you will be able to:"
+
+msgid "détecter des contours par filtrage dérivateur et en connaître les limites face au bruit ;"
+msgstr "detect edges by derivative filtering and know its limits in the presence of noise;"
+
+msgid "décrire et mettre en œuvre les quatre étapes du détecteur de Canny ;"
+msgstr "describe and implement the four steps of the Canny detector;"
+
+msgid "détecter des droites puis des cercles avec la transformée de Hough."
+msgstr "detect lines and then circles with the Hough transform."
+
+msgid "Prérequis"
+msgstr "Prerequisites"
+
+msgid "Filtrage linéaire des images (convolution, filtres passe-bas et dérivateurs) et notions de morphologie mathématique."
+msgstr "Linear image filtering (convolution, low-pass and derivative filters) and basics of mathematical morphology."

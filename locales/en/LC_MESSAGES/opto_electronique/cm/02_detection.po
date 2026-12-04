@@ -1,0 +1,353 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Chapitre 2 · Systèmes de détection"
+msgstr "Chapter 2 · Detection systems"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Distinguer détecteurs thermiques et quantiques, détecteurs de puissance et imageurs."
+msgstr "Distinguish thermal and quantum detectors, power detectors and imagers."
+
+msgid "Relier sensibilité, rendement quantique et longueur d'onde de coupure d'un détecteur quantique."
+msgstr "Relate the responsivity, quantum efficiency and cut-off wavelength of a quantum detector."
+
+msgid "Décrire les principales familles de détecteurs quantiques (photomultiplicateurs, photoconducteurs, photodiodes PIN et à avalanche)."
+msgstr "Describe the main families of quantum detectors (photomultipliers, photoconductors, PIN and avalanche photodiodes)."
+
+msgid "Identifier les sources de bruit et comparer des détecteurs par leur NEP et leur détectivité spécifique."
+msgstr "Identify noise sources and compare detectors by their NEP and specific detectivity."
+
+msgid "Expliquer le fonctionnement et la limite de rendement d'une cellule solaire."
+msgstr "Explain how a solar cell works and its efficiency limit."
+
+msgid "Ce chapitre est adapté d'un contenu original de Riad Haidar."
+msgstr "This chapter is adapted from original material by Riad Haidar."
+
+msgid "Détecter la lumière"
+msgstr "Detecting light"
+
+msgid "Aux fréquences radio (~10\\ :sup:`6` Hz), les capteurs sont assez rapides pour mesurer l'amplitude et la phase du champ électromagnétique. Aux fréquences optiques (~10\\ :sup:`14` Hz), ils sont beaucoup trop lents : un photodétecteur mesure la **valeur moyenne de l'énergie** reçue pendant son temps d'intégration, c'est-à-dire un flux de photons."
+msgstr "At radio frequencies (~10\\ :sup:`6` Hz), sensors are fast enough to measure the amplitude and phase of the electromagnetic field. At optical frequencies (~10\\ :sup:`14` Hz), they are far too slow: a photodetector measures the **mean value of the energy** received during its integration time, that is, a photon flux."
+
+msgid "La détection se fait en trois étapes :"
+msgstr "Detection takes place in three steps:"
+
+msgid "**absorption** des photons (tous les capteurs fonctionnent par absorption) ;"
+msgstr "**absorption** of photons (all sensors work by absorption);"
+
+msgid "l'absorption provoque soit une **élévation de température**, soit un **changement de l'état électronique** du matériau (voire une réaction chimique, comme en photographie argentique) ;"
+msgstr "absorption causes either a **temperature rise** or a **change in the electronic state** of the material (or even a chemical reaction, as in silver-halide photography);"
+
+msgid "ce changement produit un **signal électrique**."
+msgstr "this change produces an **electrical signal**."
+
+msgid "D'où deux familles de détecteurs :"
+msgstr "Hence two families of detectors:"
+
+msgid "Détecteurs thermiques"
+msgstr "Thermal detectors"
+
+msgid "Détecteurs quantiques (photoniques)"
+msgstr "Quantum (photonic) detectors"
+
+msgid "Signal proportionnel à"
+msgstr "Signal proportional to"
+
+msgid "la puissance absorbée"
+msgstr "the absorbed power"
+
+msgid "le nombre de photons absorbés"
+msgstr "the number of absorbed photons"
+
+msgid "Réponse spectrale"
+msgstr "Spectral response"
+
+msgid "large, quasi plate"
+msgstr "broad, nearly flat"
+
+msgid "croît avec :math:`\\lambda` jusqu'à la coupure :math:`\\lambda_g`"
+msgstr "increases with :math:`\\lambda` up to the cut-off :math:`\\lambda_g`"
+
+msgid "Exemples"
+msgstr "Examples"
+
+msgid "thermocouple (effet Seebeck), détecteur pyroélectrique, bolomètre"
+msgstr "thermocouple (Seebeck effect), pyroelectric detector, bolometer"
+
+msgid "photomultiplicateur, photoconducteur, photodiode, cellule photovoltaïque"
+msgstr "photomultiplier, photoconductor, photodiode, photovoltaic cell"
+
+msgid "Les microbolomètres non refroidis (oxyde de vanadium) ont permis des caméras infrarouges à bas coût, utilisées pour la détection de mouvement, la mesure de température, le comptage de personnes, la détection d'incendie ou de gaz."
+msgstr "Uncooled microbolometers (vanadium oxide) have made low-cost infrared cameras possible, used for motion detection, temperature measurement, people counting, fire or gas detection."
+
+msgid "Selon l'agencement des éléments sensibles, on distingue les détecteurs **0D** (élément unique, télécommunications), **1D** (barrette, imagerie satellitaire par balayage), **2D** (matrice, imagerie) et **3D** (matrice avec mesure de distance, imagerie active). Lire des milliers de pixels à cadence vidéo est difficile : c'est tout l'intérêt des architectures CCD et CMOS."
+msgstr "Depending on the arrangement of the sensitive elements, there are **0D** detectors (single element, telecommunications), **1D** detectors (linear array, satellite push-broom imaging), **2D** detectors (matrix, imaging) and **3D** detectors (matrix with range measurement, active imaging). Reading out thousands of pixels at video rate is difficult: this is the whole point of CCD and CMOS architectures."
+
+msgid "Principes physiques des détecteurs quantiques"
+msgstr "Physical principles of quantum detectors"
+
+msgid "Effet photoélectrique et absorption"
+msgstr "Photoelectric effect and absorption"
+
+msgid "L'**effet photoélectrique** désigne l'émission d'électrons par un matériau éclairé (effet externe) et, par extension, la modification de ses propriétés électriques : photoconductivité, effet photovoltaïque (effet interne)."
+msgstr "The **photoelectric effect** refers to the emission of electrons by an illuminated material (external effect) and, by extension, to the change in its electrical properties: photoconductivity, photovoltaic effect (internal effect)."
+
+msgid "Dans un semi-conducteur, un photon est absorbé par une transition de bande à bande, qui conserve l'énergie et la quantité de mouvement. Elle n'est possible que si :math:`h\\nu \\ge E_g`, soit"
+msgstr "In a semiconductor, a photon is absorbed by a band-to-band transition, which conserves energy and momentum. It is only possible if :math:`h\\nu \\ge E_g`, that is"
+
+msgid "\\lambda \\le \\lambda_g = \\frac{hc}{E_g}."
+msgstr ""
+
+msgid "Dans un semi-conducteur à **gap indirect** (silicium), la transition exige en plus un phonon, et l'absorption est plus faible près du gap qu'avec un **gap direct** (III-V comme InP, InGaAs ; pérovskites)."
+msgstr "In an **indirect-gap** semiconductor (silicon), the transition also requires a phonon, and absorption near the gap is weaker than with a **direct gap** (III-V such as InP, InGaAs; perovskites)."
+
+msgid "Loi d'absorption"
+msgstr "Absorption law"
+
+msgid "Le flux décroît exponentiellement dans le matériau (loi de Beer-Lambert) :"
+msgstr "The flux decreases exponentially in the material (Beer-Lambert law):"
+
+msgid "\\phi(x) = \\phi(0)\\,e^{-\\alpha x}."
+msgstr ""
+
+msgid "La longueur d'absorption :math:`1/\\alpha` est courte dans l'UV et le bleu, longue dans le rouge et l'infrarouge."
+msgstr "The absorption length :math:`1/\\alpha` is short in the UV and blue, long in the red and infrared."
+
+msgid "Le détecteur doit donc être assez épais pour absorber (:math:`L \\gtrsim 1/\\alpha_{\\min}`), mais les défauts cristallins provoquent des recombinaisons : il faut collecter les charges avant qu'elles ne se recombinent. Ces deux exigences sont contradictoires."
+msgstr "The detector must therefore be thick enough to absorb (:math:`L \\gtrsim 1/\\alpha_{\\min}`), but crystal defects cause recombination: the charges must be collected before they recombine. These two requirements conflict."
+
+msgid "Caractéristiques"
+msgstr "Characteristics"
+
+msgid "Sensibilité et rendement quantique"
+msgstr "Responsivity and quantum efficiency"
+
+msgid "La **sensibilité** :math:`R(\\lambda)` (A/W) relie, près d'un point de fonctionnement, la variation du photocourant à celle du flux : :math:`\\mathrm{d}I_{ph} = R(\\lambda)\\,\\mathrm{d}F_e`."
+msgstr "The **responsivity** :math:`R(\\lambda)` (A/W) relates, near an operating point, the change in photocurrent to the change in flux: :math:`\\mathrm{d}I_{ph} = R(\\lambda)\\,\\mathrm{d}F_e`."
+
+msgid "Le **rendement quantique** :math:`\\eta(\\lambda)` est la probabilité qu'un photon incident génère un électron collecté (:math:`\\eta = 1` pour un détecteur parfait) :"
+msgstr "The **quantum efficiency** :math:`\\eta(\\lambda)` is the probability that an incident photon generates a collected electron (:math:`\\eta = 1` for a perfect detector):"
+
+msgid ""
+"I_{ph} = \\eta\\,\\frac{F_e}{h\\nu}\\,e\n"
+"\\quad\\Rightarrow\\quad\n"
+"R(\\lambda) = \\frac{\\eta\\,e}{h\\nu} = \\frac{\\eta\\,e\\,\\lambda}{hc},\n"
+"\\qquad \\frac{e}{hc} \\approx 0{,}8~\\mu\\mathrm{m}^{-1}."
+msgstr ""
+
+msgid "Pour un détecteur à gain interne :math:`g`, la sensibilité est multipliée par :math:`g`."
+msgstr "For a detector with internal gain :math:`g`, the responsivity is multiplied by :math:`g`."
+
+msgid "Sensibilité d'un détecteur quantique idéal en fonction de la longueur d'onde, pour quelques rendements quantiques, et coupure du silicium."
+msgstr "Responsivity of an ideal quantum detector as a function of wavelength, for a few quantum efficiencies, and silicon cut-off."
+
+msgid "Exercice 2.1"
+msgstr "Exercise 2.1"
+
+msgid "Quelle est la sensibilité maximale d'une photodiode en silicium (:math:`E_g = 1{,}12` eV) ? À quelle longueur d'onde est-elle atteinte ?"
+msgstr "What is the maximum responsivity of a silicon photodiode (:math:`E_g = 1{,}12` eV)? At which wavelength is it reached?"
+
+msgid "Pour une source à spectre large, de luminance spectrale :math:`\\mathrm{d}L_e/\\mathrm{d}\\lambda`, vue avec l'étendue :math:`G_d` :"
+msgstr "For a broadband source of spectral radiance :math:`\\mathrm{d}L_e/\\mathrm{d}\\lambda`, seen with the étendue :math:`G_d`:"
+
+msgid "I_{ph} = G_d\\int_{\\lambda_1}^{\\lambda_2} R(\\lambda)\\,\\frac{\\mathrm{d}L_e}{\\mathrm{d}\\lambda}\\,\\mathrm{d}\\lambda."
+msgstr ""
+
+msgid "Bande passante"
+msgstr "Bandwidth"
+
+msgid "La **constante de temps** et la **bande passante équivalente** du détecteur se déduisent de sa réponse impulsionnelle :math:`H(t)` :"
+msgstr "The **time constant** and the **equivalent bandwidth** of the detector are derived from its impulse response :math:`H(t)`:"
+
+msgid ""
+"\\tau_d = \\int\\frac{H(t)}{\\max H}\\,\\mathrm{d}t,\n"
+"\\qquad\n"
+"\\Delta\\nu = \\int_0^{\\infty}\\frac{|\\mathrm{TF}(H)(\\nu)|^2}{\\max|\\mathrm{TF}(H)|^2}\\,\\mathrm{d}\\nu."
+msgstr ""
+
+msgid "Un détecteur qui intègre pendant :math:`T` a :math:`\\Delta\\nu = 1/(2T)` ; un détecteur de constante de temps :math:`\\tau_d` a :math:`\\Delta\\nu = 1/(4\\tau_d)`."
+msgstr "A detector integrating over :math:`T` has :math:`\\Delta\\nu = 1/(2T)`; a detector with time constant :math:`\\tau_d` has :math:`\\Delta\\nu = 1/(4\\tau_d)`."
+
+msgid "Familles de détecteurs quantiques"
+msgstr "Families of quantum detectors"
+
+msgid "Photomultiplicateurs"
+msgstr "Photomultipliers"
+
+msgid "Les tubes photomultiplicateurs exploitent l'**effet photoélectrique externe** : les électrons arrachés à une photocathode sont multipliés par une cascade de dynodes. Leur sensibilité est extrême : gain de 10\\ :sup:`5` ou plus, bruit thermique quasi nul. On les utilise pour les signaux très faibles (scintillateurs, rayonnements ionisants) et en instrumentation médicale (cytométrie en flux, gamma-caméras). Les **galettes de microcanaux** (*micro-channel plates*, MCP) étendent ce principe à deux dimensions."
+msgstr "Photomultiplier tubes exploit the **external photoelectric effect**: electrons ejected from a photocathode are multiplied by a cascade of dynodes. Their sensitivity is extreme: gain of 10\\ :sup:`5` or more, almost zero thermal noise. They are used for very weak signals (scintillators, ionising radiation) and in medical instrumentation (flow cytometry, gamma cameras). **Micro-channel plates** (MCPs) extend this principle to two dimensions."
+
+msgid "Photoconducteurs"
+msgstr "Photoconductors"
+
+msgid "La conductivité du matériau augmente sous éclairement. Si la recombinaison est lente devant le temps de transit, chaque photon fait circuler plusieurs charges : le photoconducteur a un **gain**, au prix d'une dynamique lente. Intrinsèques ou extrinsèques (dopés, pour l'infrarouge), ils sont peu coûteux, répandus et sensibles. En revanche, leur seuil de détection est élevé, leur réponse non linéaire, leur bande passante limitée et leurs performances dispersées."
+msgstr "The conductivity of the material increases under illumination. If recombination is slow compared with the transit time, each photon makes several charges flow: the photoconductor has a **gain**, at the cost of slow dynamics. Intrinsic or extrinsic (doped, for the infrared), they are cheap, widespread and sensitive. On the other hand, their detection threshold is high, their response non-linear, their bandwidth limited and their performance scattered."
+
+msgid "Photodiodes"
+msgstr "Photodiodes"
+
+msgid "Une jonction PN polarisée en inverse sépare les paires électron-trou créées dans la **zone de charge d'espace** (ZCE). Sa sensibilité est :math:`R = \\eta e/(h\\nu)`."
+msgstr "A reverse-biased PN junction separates the electron-hole pairs created in the **space-charge region** (SCR). Its responsivity is :math:`R = \\eta e/(h\\nu)`."
+
+msgid "Sa dynamique est limitée par la capacité de la jonction, :math:`C = A_d\\,\\varepsilon_0\\varepsilon_r/d`, où :math:`A_d` est l'aire de la ZCE et :math:`d` sa largeur. Avec la résistance de charge, la fréquence de coupure vaut :math:`f_c = 1/(2\\pi R_c C)`. Pour augmenter la bande passante, on élargit la ZCE."
+msgstr "Its speed is limited by the junction capacitance, :math:`C = A_d\\,\\varepsilon_0\\varepsilon_r/d`, where :math:`A_d` is the area of the SCR and :math:`d` its width. With the load resistance, the cut-off frequency is :math:`f_c = 1/(2\\pi R_c C)`. To increase the bandwidth, the SCR is widened."
+
+msgid "**Photodiode PIN** : une couche intrinsèque fixe la ZCE, que l'on peut élargir pour mieux absorber (:math:`\\alpha w \\gg 1`) et réduire la capacité. Les **hétérostructures** PIN évitent l'absorption hors de la ZCE."
+msgstr "**PIN photodiode**: an intrinsic layer sets the SCR, which can be widened to absorb better (:math:`\\alpha w \\gg 1`) and reduce the capacitance. PIN **heterostructures** avoid absorption outside the SCR."
+
+msgid "**Photodiode à avalanche (APD)** : une PIN sous fort champ, où les porteurs se multiplient par ionisation par impact. Le gain vaut :math:`M = 1/\\big(1 - (V/V_B)^n\\big)` et la sensibilité devient :math:`R = M\\eta e/(h\\nu)`."
+msgstr "**Avalanche photodiode (APD)**: a PIN under a strong field, where carriers multiply by impact ionisation. The gain is :math:`M = 1/\\big(1 - (V/V_B)^n\\big)` and the responsivity becomes :math:`R = M\\eta e/(h\\nu)`."
+
+msgid "**SPAD** (*single-photon avalanche diode*) : une APD polarisée au-delà du claquage détecte des photons uniques. Elle sert au comptage de photons corrélé en temps (durée de vie de fluorescence, tomographie optique) et à la mesure de temps de vol (LiDAR, imagerie 3D). En matrice, elle forme des imageurs pour les très faibles flux ou les très hautes cadences."
+msgstr "**SPAD** (single-photon avalanche diode): an APD biased beyond breakdown detects single photons. It is used for time-correlated single-photon counting (fluorescence lifetime, optical tomography) and time-of-flight measurement (LiDAR, 3D imaging). In arrays, it forms imagers for very low fluxes or very high frame rates."
+
+msgid "L'alliage **HgCdTe**, dont la bande interdite est ajustable, couvre tout l'infrarouge et sert aux détecteurs infrarouges de haute performance."
+msgstr "The **HgCdTe** alloy, whose band gap is tunable, covers the whole infrared and is used for high-performance infrared detectors."
+
+msgid "Sources de bruit"
+msgstr "Noise sources"
+
+msgid "Bruit"
+msgstr "Noise"
+
+msgid "Nature"
+msgstr "Nature"
+
+msgid "Origine"
+msgstr "Origin"
+
+msgid "bruit de photon"
+msgstr "photon noise"
+
+msgid "optique"
+msgstr "optical"
+
+msgid "arrivée aléatoire des photons (statistique de Poisson)"
+msgstr "random arrival of photons (Poisson statistics)"
+
+msgid "bruit de photoélectron"
+msgstr "photoelectron noise"
+
+msgid "conversion aléatoire, avec la probabilité :math:`\\eta`"
+msgstr "random conversion, with probability :math:`\\eta`"
+
+msgid "bruit de gain"
+msgstr "gain noise"
+
+msgid "électronique"
+msgstr "electronic"
+
+msgid "nombre aléatoire de porteurs créés par l'amplification interne (photoconducteur, APD)"
+msgstr "random number of carriers created by internal amplification (photoconductor, APD)"
+
+msgid "bruit de circuit"
+msgstr "circuit noise"
+
+msgid "composants du circuit de lecture (résistances, transistors)"
+msgstr "components of the readout circuit (resistors, transistors)"
+
+msgid "Bruit de grenaille"
+msgstr "Shot noise"
+
+msgid "Lié au caractère discret des charges, il ne dépend que du courant moyen :"
+msgstr "Related to the discrete nature of charges, it depends only on the mean current:"
+
+msgid "\\sigma_{I}^2 = G\\cdot 2e\\,\\langle I\\rangle\\,\\Delta\\nu,"
+msgstr ""
+
+msgid "avec :math:`G = 1` pour une photodiode et un facteur qui dépend du gain pour un photoconducteur ou une APD."
+msgstr "with :math:`G = 1` for a photodiode and a gain-dependent factor for a photoconductor or an APD."
+
+msgid "Bruit thermique (Johnson)"
+msgstr "Thermal (Johnson) noise"
+
+msgid "L'agitation thermique des électrons dans une résistance :math:`R` produit :math:`\\sigma_{I,J}^2 = 4k_BT\\,\\Delta\\nu/R`."
+msgstr "The thermal agitation of electrons in a resistor :math:`R` produces :math:`\\sigma_{I,J}^2 = 4k_BT\\,\\Delta\\nu/R`."
+
+msgid "Le **bruit en 1/f** (*flicker*) dépend fortement de la technologie (croissance, dopage, dépôts, polissage) et domine aux basses fréquences. Les sources de bruit indépendantes s'**ajoutent quadratiquement**, en tenant compte du photocourant, du courant d'obscurité :math:`I_d` et du courant de fond :math:`I_{bg}` :"
+msgstr "**1/f noise** (flicker) depends strongly on the technology (growth, doping, deposition, polishing) and dominates at low frequencies. Independent noise sources **add in quadrature**, taking into account the photocurrent, the dark current :math:`I_d` and the background current :math:`I_{bg}`:"
+
+msgid "\\sigma_I^2 = \\Big[G\\cdot 2e\\,\\langle I_{ph} + I_d + I_{bg}\\rangle + \\frac{4k_BT}{R}\\Big]\\Delta\\nu."
+msgstr ""
+
+msgid "Toutes ces contributions croissent avec la bande passante."
+msgstr "All these contributions grow with the bandwidth."
+
+msgid "Critères de performance"
+msgstr "Figures of merit"
+
+msgid "NEP et détectivité"
+msgstr "NEP and detectivity"
+
+msgid "La **puissance équivalente de bruit** (NEP) est la puissance de signal qui donne un SNR égal à 1 : :math:`R\\cdot\\mathrm{NEP} = \\sigma_I`. Un détecteur est d'autant meilleur que sa NEP est faible."
+msgstr "The **noise-equivalent power** (NEP) is the signal power that gives an SNR of 1: :math:`R\\cdot\\mathrm{NEP} = \\sigma_I`. The lower its NEP, the better the detector."
+
+msgid "La **détectivité** vaut :math:`D = 1/\\mathrm{NEP}` (W\\ :sup:`-1`)."
+msgstr "The **detectivity** is :math:`D = 1/\\mathrm{NEP}` (W\\ :sup:`-1`)."
+
+msgid "La NEP dépend de la bande passante et de l'aire du détecteur : :math:`\\mathrm{NEP} = \\mathrm{NEP}_0\\sqrt{\\Delta\\nu}\\sqrt{A_d}`. Pour comparer des détecteurs, on utilise la **détectivité spécifique**"
+msgstr "The NEP depends on the bandwidth and the area of the detector: :math:`\\mathrm{NEP} = \\mathrm{NEP}_0\\sqrt{\\Delta\\nu}\\sqrt{A_d}`. To compare detectors, the **specific detectivity** is used:"
+
+msgid ""
+"D^* = \\frac{\\sqrt{A_d\\,\\Delta\\nu}}{\\mathrm{NEP}}\n"
+"\\quad (\\mathrm{cm}\\cdot\\mathrm{Hz}^{1/2}\\cdot\\mathrm{W}^{-1})."
+msgstr ""
+
+msgid "Exercice 2.2"
+msgstr "Exercise 2.2"
+
+msgid "Une photodiode a une sensibilité de 0,5 A/W, un courant d'obscurité de 1 nA et une résistance de charge de 1 MΩ à 300 K. Pour une bande passante de 1 kHz, calculer les contributions du bruit de grenaille et du bruit thermique. Laquelle domine ? En déduire la NEP."
+msgstr "A photodiode has a responsivity of 0.5 A/W, a dark current of 1 nA and a load resistance of 1 MΩ at 300 K. For a bandwidth of 1 kHz, compute the contributions of shot noise and thermal noise. Which one dominates? Deduce the NEP."
+
+msgid "La cellule solaire"
+msgstr "The solar cell"
+
+msgid "La première « batterie solaire » en silicium a été présentée par les Bell Labs en 1954 (G. Pearson, D. Chapin, C. Fuller) ; le satellite Vanguard 1 (1958) fut le premier à utiliser des cellules photovoltaïques."
+msgstr "The first silicon \"solar battery\" was presented by Bell Labs in 1954 (G. Pearson, D. Chapin, C. Fuller); the Vanguard 1 satellite (1958) was the first to use photovoltaic cells."
+
+msgid "Un photodétecteur utilise un **champ électrique externe** pour séparer les paires électron-trou. Une cellule solaire fonctionne **sans polarisation** : la jonction PN (ou l'hétérostructure) collecte sélectivement les électrons d'un côté et les trous de l'autre. Le matériau doit absorber toute la lumière (:math:`L \\gtrsim 1/\\alpha_{\\min}`) et comporter le moins de défauts possible pour que la longueur de diffusion des porteurs (100 à 300 µm dans le silicium monocristallin) dépasse l'épaisseur. Les **contacts** jouent un rôle crucial : une vitesse de recombinaison de surface élevée dégrade la réponse spectrale."
+msgstr "A photodetector uses an **external electric field** to separate electron-hole pairs. A solar cell works **without bias**: the PN junction (or the heterostructure) selectively collects electrons on one side and holes on the other. The material must absorb all the light (:math:`L \\gtrsim 1/\\alpha_{\\min}`) and contain as few defects as possible so that the carrier diffusion length (100 to 300 µm in monocrystalline silicon) exceeds the thickness. The **contacts** play a crucial role: a high surface recombination velocity degrades the spectral response."
+
+msgid "Rendement de conversion"
+msgstr "Conversion efficiency"
+
+msgid "Sous un éclairement :math:`E` (W·m\\ :sup:`-2`), le rendement est"
+msgstr "Under an irradiance :math:`E` (W·m\\ :sup:`-2`), the efficiency is"
+
+msgid "\\mathrm{PCE} = \\frac{J_m V_m}{E} = \\frac{FF\\cdot J_{sc}V_{oc}}{E},"
+msgstr ""
+
+msgid "où :math:`J_{sc}` est la densité de courant de court-circuit, :math:`V_{oc}` la tension de circuit ouvert, :math:`FF` le facteur de forme et :math:`(J_m, V_m)` le point de puissance maximale."
+msgstr "where :math:`J_{sc}` is the short-circuit current density, :math:`V_{oc}` the open-circuit voltage, :math:`FF` the fill factor and :math:`(J_m, V_m)` the maximum power point."
+
+msgid "Le Soleil rayonne approximativement comme un corps noir à 5900 K. Les photons d'énergie inférieure à :math:`E_g` ne sont pas absorbés ; ceux d'énergie supérieure perdent leur excédent en chaleur (thermalisation). Ce compromis fixe la **limite de Shockley-Queisser**, d'environ 33 % pour une simple jonction, maximale vers :math:`E_g \\approx 1{,}3` eV. Les cellules **multijonctions** empilent plusieurs bandes interdites pour dépasser cette limite."
+msgstr "The Sun radiates approximately like a black body at 5900 K. Photons with energy below :math:`E_g` are not absorbed; those with higher energy lose their excess as heat (thermalisation). This trade-off sets the **Shockley-Queisser limit**, about 33 % for a single junction, with a maximum near :math:`E_g \\approx 1{,}3` eV. **Multi-junction** cells stack several band gaps to exceed this limit."
+
+msgid "Spectre d'un corps noir à 5900 K (en énergie de photon) et fraction utilisable par une cellule en silicium : les photons sous le gap (en rouge) sont perdus ; au-dessus du gap, seule l'énergie :math:`E_g` de chaque photon est utile (en bleu), l'excédent est thermalisé (en orange)."
+msgstr "Spectrum of a black body at 5900 K (in photon energy) and fraction usable by a silicon cell: sub-gap photons (red) are lost; above the gap, only the energy :math:`E_g` of each photon is useful (blue), the excess is thermalised (orange)."
+
+msgid "Exercice 2.3"
+msgstr "Exercise 2.3"
+
+msgid "À partir du spectre du corps noir, expliquer qualitativement pourquoi le rendement d'une cellule à simple jonction présente un maximum en fonction de :math:`E_g`."
+msgstr "Using the black-body spectrum, explain qualitatively why the efficiency of a single-junction cell has a maximum as a function of :math:`E_g`."
+
+msgid "À retenir"
+msgstr "Key points"
+
+msgid "Détecteur thermique : signal proportionnel à la puissance ; détecteur quantique : signal proportionnel au nombre de photons, coupure à :math:`\\lambda_g = hc/E_g`."
+msgstr "Thermal detector: signal proportional to the power; quantum detector: signal proportional to the number of photons, cut-off at :math:`\\lambda_g = hc/E_g`."
+
+msgid ":math:`R(\\lambda) = \\eta e\\lambda/(hc)`, multipliée par le gain pour un photoconducteur ou une APD."
+msgstr ":math:`R(\\lambda) = \\eta e\\lambda/(hc)`, multiplied by the gain for a photoconductor or an APD."
+
+msgid "Les bruits indépendants s'ajoutent quadratiquement ; la détectivité spécifique :math:`D^*` permet de comparer les détecteurs."
+msgstr "Independent noises add in quadrature; the specific detectivity :math:`D^*` makes it possible to compare detectors."

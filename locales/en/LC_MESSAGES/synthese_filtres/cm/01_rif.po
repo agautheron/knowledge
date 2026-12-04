@@ -1,0 +1,370 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Partie 1 · Synthèse de filtres RIF"
+msgstr "Part 1 · FIR filter design"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Relier réponse impulsionnelle, équation aux différences et fonction de transfert d'un filtre numérique."
+msgstr "Relate the impulse response, the difference equation and the transfer function of a digital filter."
+
+msgid "Expliquer l'intérêt de la phase linéaire et la relier à la symétrie de la réponse impulsionnelle."
+msgstr "Explain the benefit of linear phase and relate it to the symmetry of the impulse response."
+
+msgid "Synthétiser un filtre RIF par la méthode des fenêtres, par échantillonnage fréquentiel et par l'algorithme de Parks-McClellan."
+msgstr "Design an FIR filter by the window method, by frequency sampling and by the Parks-McClellan algorithm."
+
+msgid "Rappels"
+msgstr "Refresher"
+
+msgid "Filtrer, c'est modifier le contenu d'un signal. Le filtrage numérique s'applique à des séquences numériques, en entrée comme en sortie. Il est réalisé soit par un algorithme, soit par un circuit électronique numérique. Par rapport à l'analogique, il apporte précision, fiabilité, stabilité, adaptabilité et facilité de commande."
+msgstr "Filtering means modifying the content of a signal. Digital filtering applies to digital sequences, at the input as at the output. It is carried out either by an algorithm or by a digital electronic circuit. Compared with analog filtering, it brings precision, reliability, stability, adaptability and ease of control."
+
+msgid "Réponse impulsionnelle"
+msgstr "Impulse response"
+
+msgid "La sortie s'obtient par convolution : :math:`y[k] = (x * h)[k]`. La réponse impulsionnelle caractérise :"
+msgstr "The output is obtained by convolution: :math:`y[k] = (x * h)[k]`. The impulse response characterises:"
+
+msgid "la **causalité** : :math:`h[k] = 0` pour :math:`k < 0` ;"
+msgstr "**causality**: :math:`h[k] = 0` for :math:`k < 0`;"
+
+msgid "la **stabilité** : le filtre est stable si et seulement si :math:`\\sum_k |h[k]| < \\infty`."
+msgstr "**stability**: the filter is stable if and only if :math:`\\sum_k |h[k]| < \\infty`."
+
+msgid "Le calcul direct de la convolution n'est possible que pour un filtre à réponse impulsionnelle finie (RIF)."
+msgstr "Direct computation of the convolution is only possible for a finite impulse response (FIR) filter."
+
+msgid "Équation aux différences"
+msgstr "Difference equation"
+
+msgid "\\sum_{k=0}^{N} a_k\\, y[n-k] = \\sum_{l=0}^{M} b_l\\, x[n-l]."
+msgstr ""
+
+msgid "Connaissant les conditions initiales et sous hypothèse de causalité, elle permet d'implémenter les filtres RII comme RIF. Elle ne suffit pas, en revanche, à caractériser la causalité."
+msgstr "Given the initial conditions and assuming causality, it makes it possible to implement IIR as well as FIR filters. It is not enough, however, to characterise causality."
+
+msgid "Fonction de transfert"
+msgstr "Transfer function"
+
+msgid "La fonction de transfert est la transformée en :math:`z` de la réponse impulsionnelle. La TZ transformant la convolution en produit, :math:`Y(z) = H(z)\\,X(z)`. En prenant la TZ de l'équation aux différences :"
+msgstr "The transfer function is the :math:`z`-transform of the impulse response. Since the ZT turns convolution into a product, :math:`Y(z) = H(z)\\,X(z)`. Taking the ZT of the difference equation:"
+
+msgid "H(z) = \\frac{Y(z)}{X(z)} = \\frac{\\sum_{l=0}^{M} b_l\\, z^{-l}}{\\sum_{k=0}^{N} a_k\\, z^{-k}}."
+msgstr ""
+
+msgid "Exercice 1.1"
+msgstr "Exercise 1.1"
+
+msgid "Donner l'équation aux différences correspondant à la fonction de transfert :math:`H(z) = \\dfrac{z + 2}{z^2 - z - 1}`."
+msgstr "Give the difference equation corresponding to the transfer function :math:`H(z) = \\dfrac{z + 2}{z^2 - z - 1}`."
+
+msgid "Objectifs de la synthèse"
+msgstr "Goals of filter design"
+
+msgid "Synthétiser un filtre, c'est le construire à partir du **profil fréquentiel désiré** (le gabarit), c'est-à-dire obtenir les coefficients :math:`a_k` et :math:`b_l` de la fonction de transfert et de l'équation aux différences, écrite sous forme récursive (avec :math:`a_0 = 1`) :"
+msgstr "Designing a filter means building it from the **desired frequency profile** (the template), that is, obtaining the coefficients :math:`a_k` and :math:`b_l` of the transfer function and of the difference equation, written in recursive form (with :math:`a_0 = 1`):"
+
+msgid "y[n] = -\\sum_{k=1}^{N} a_k\\, y[n-k] + \\sum_{l=0}^{M} b_l\\, x[n-l]."
+msgstr ""
+
+msgid "On peut synthétiser un filtre **RIF** (:math:`a_k = 0` pour :math:`k \\ge 1`) ou **RII**. Les méthodes sont radicalement différentes ; le choix dépend de l'allure de phase souhaitée, de la complexité d'implémentation et de la sélectivité fréquentielle."
+msgstr "One can design an **FIR** filter (:math:`a_k = 0` for :math:`k \\ge 1`) or an **IIR** filter. The methods are radically different; the choice depends on the desired phase behaviour, the implementation complexity and the frequency selectivity."
+
+msgid "Filtres RIF à phase linéaire"
+msgstr "Linear-phase FIR filters"
+
+msgid "Intérêt de la phase linéaire"
+msgstr "Benefit of linear phase"
+
+msgid "On écrit le gain complexe sous la forme"
+msgstr "The complex gain is written as"
+
+msgid "H(f) = |H(f)|\\,e^{i\\Phi(f)} = H_r(f)\\,e^{i\\theta(f)},"
+msgstr ""
+
+msgid "où :math:`H_r(f)` est réel mais pas nécessairement positif. Autoriser des valeurs négatives permet d'éliminer les sauts de phase de :math:`\\pi` dans :math:`\\Phi(f)`."
+msgstr "where :math:`H_r(f)` is real but not necessarily positive. Allowing negative values removes the :math:`\\pi` phase jumps in :math:`\\Phi(f)`."
+
+msgid "Un filtre est **à phase linéaire** si :math:`\\theta(f) = 2\\pi\\alpha f`, avec :math:`\\alpha \\in \\mathbb{R}`. Alors :math:`Y(f) = X_r(f)\\,e^{2i\\pi\\alpha f}`, avec :math:`X_r = X\\,H_r`, et dans le domaine temporel :math:`y[n] = x_r[n + \\alpha]` : toutes les fréquences subissent le **même retard**. Dans la bande passante (:math:`H_r = 1`), le signal n'est pas déformé : :math:`y[n] = x[n + \\alpha]`. :math:`-\\alpha` est le **temps de propagation** du filtre."
+msgstr "A filter has **linear phase** if :math:`\\theta(f) = 2\\pi\\alpha f`, with :math:`\\alpha \\in \\mathbb{R}`. Then :math:`Y(f) = X_r(f)\\,e^{2i\\pi\\alpha f}`, with :math:`X_r = X\\,H_r`, and in the time domain :math:`y[n] = x_r[n + \\alpha]`: all frequencies undergo the **same delay**. In the passband (:math:`H_r = 1`), the signal is not distorted: :math:`y[n] = x[n + \\alpha]`. :math:`-\\alpha` is the **group delay** of the filter."
+
+msgid "Phase linéaire et symétrie"
+msgstr "Linear phase and symmetry"
+
+msgid "Phase linéaire et réponse impulsionnelle symétrique"
+msgstr "Linear phase and symmetric impulse response"
+
+msgid "Un filtre RIF de longueur :math:`M` est à phase linéaire si sa réponse impulsionnelle est **symétrique** ou **antisymétrique** :"
+msgstr "An FIR filter of length :math:`M` has linear phase if its impulse response is **symmetric** or **antisymmetric**:"
+
+msgid "h[n] = \\pm h[M - 1 - n]."
+msgstr ""
+
+msgid "Si :math:`M` est pair, l'axe de symétrie passe entre les deux échantillons centraux."
+msgstr "If :math:`M` is even, the axis of symmetry lies between the two central samples."
+
+msgid "Pour une RI symétrique de longueur paire, on regroupe les termes deux à deux, puis on pose :math:`z = e^{2i\\pi f}` :"
+msgstr "For a symmetric IR of even length, the terms are grouped in pairs, then :math:`z = e^{2i\\pi f}` is substituted:"
+
+msgid ""
+"H(z) &= z^{-\\frac{M-1}{2}}\\sum_{n=0}^{M/2-1} h[n]\\Big(z^{\\frac{M-1}{2}-n} + z^{-(\\frac{M-1}{2}-n)}\\Big),\\\\\n"
+"H(f) &= e^{-i\\pi f(M-1)}\\underbrace{\\sum_{n=0}^{M/2-1} 2h[n]\\cos\\Big(2\\pi f\\big(\\tfrac{M-1}{2} - n\\big)\\Big)}_{H_r(f)}."
+msgstr ""
+
+msgid "La phase est linéaire et le retard vaut :math:`(M-1)/2` échantillons. Le même calcul pour les autres symétries donne quatre familles, qui se distinguent par les valeurs imposées en :math:`f = 0` et :math:`f = 1/2` :"
+msgstr "The phase is linear and the delay is :math:`(M-1)/2` samples. The same computation for the other symmetries gives four families, which differ by the values imposed at :math:`f = 0` and :math:`f = 1/2`:"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Symétrie"
+msgstr "Symmetry"
+
+msgid "Longueur :math:`M`"
+msgstr "Length :math:`M`"
+
+msgid "Contraintes"
+msgstr "Constraints"
+
+msgid "Filtres possibles"
+msgstr "Possible filters"
+
+msgid "I"
+msgstr ""
+
+msgid "symétrique"
+msgstr "symmetric"
+
+msgid "impaire"
+msgstr "odd"
+
+msgid "aucune"
+msgstr "none"
+
+msgid "tous"
+msgstr "all"
+
+msgid "II"
+msgstr ""
+
+msgid "paire"
+msgstr "even"
+
+msgid ":math:`H_r(1/2) = 0`"
+msgstr ""
+
+msgid "pas de passe-haut"
+msgstr "no high-pass"
+
+msgid "III"
+msgstr ""
+
+msgid "antisymétrique"
+msgstr "antisymmetric"
+
+msgid ":math:`H_r(0) = H_r(1/2) = 0`"
+msgstr ""
+
+msgid "passe-bande uniquement"
+msgstr "band-pass only"
+
+msgid "IV"
+msgstr ""
+
+msgid ":math:`H_r(0) = 0`"
+msgstr ""
+
+msgid "pas de passe-bas"
+msgstr "no low-pass"
+
+msgid "Exercice 1.2"
+msgstr "Exercise 1.2"
+
+msgid "Retrouver les contraintes des types II, III et IV à partir de l'expression de :math:`H_r(f)` pour chaque symétrie."
+msgstr "Derive the constraints of types II, III and IV from the expression of :math:`H_r(f)` for each symmetry."
+
+msgid "Exemple · Synthèse simplifiée"
+msgstr "Example · Simplified design"
+
+msgid "On cherche un filtre RIF de longueur :math:`M = 4` tel que :math:`H_r(0) = 1` et :math:`H_r(1/4) = 1/2`. Comme :math:`M` est pair et :math:`H_r(0) \\ne 0`, la RI est nécessairement symétrique :"
+msgstr "We look for an FIR filter of length :math:`M = 4` such that :math:`H_r(0) = 1` and :math:`H_r(1/4) = 1/2`. Since :math:`M` is even and :math:`H_r(0) \\ne 0`, the IR is necessarily symmetric:"
+
+msgid "H_r(f) = 2\\sum_{n=0}^{1} h[n]\\cos\\Big(2\\pi f\\big(\\tfrac{3}{2} - n\\big)\\Big)."
+msgstr ""
+
+msgid "Les deux contraintes donnent un système de deux équations à deux inconnues :math:`h[0]` et :math:`h[1]` ; on en déduit :math:`h[2]` et :math:`h[3]` par symétrie."
+msgstr "The two constraints give a system of two equations in the two unknowns :math:`h[0]` and :math:`h[1]`; :math:`h[2]` and :math:`h[3]` follow by symmetry."
+
+msgid "Position des zéros"
+msgstr "Location of the zeros"
+
+msgid "Pour une RI symétrique de longueur paire, :math:`H(z^{-1}) = z^{M-1}H(z)` : si :math:`z_k` est un zéro, :math:`z_k^{-1}` l'est aussi. Ce résultat se généralise aux autres symétries."
+msgstr "For a symmetric IR of even length, :math:`H(z^{-1}) = z^{M-1}H(z)`: if :math:`z_k` is a zero, so is :math:`z_k^{-1}`. This result generalises to the other symmetries."
+
+msgid "À retenir · Zéros d'un RIF à phase linéaire"
+msgstr "Key points · Zeros of a linear-phase FIR filter"
+
+msgid "Les zéros réels vont par paires :math:`\\{z_k, z_k^{-1}\\}`."
+msgstr "Real zeros come in pairs :math:`\\{z_k, z_k^{-1}\\}`."
+
+msgid "La RI étant réelle, les conjugués des zéros complexes sont aussi des zéros. Les zéros complexes vont donc par quatre : :math:`\\{z_k, z_k^{-1}, z_k^*, (z_k^{-1})^*\\}`."
+msgstr "Since the IR is real, the conjugates of complex zeros are also zeros. Complex zeros therefore come in groups of four: :math:`\\{z_k, z_k^{-1}, z_k^*, (z_k^{-1})^*\\}`."
+
+msgid "Méthode des fenêtres"
+msgstr "Window method"
+
+msgid "Principe"
+msgstr "Principle"
+
+msgid "Définir le gain complexe idéal :math:`H_d(f)` (le gabarit)."
+msgstr "Define the ideal complex gain :math:`H_d(f)` (the template)."
+
+msgid "Calculer la RI idéale :math:`h_d[n]` par TFTD inverse."
+msgstr "Compute the ideal IR :math:`h_d[n]` by inverse DTFT."
+
+msgid "La tronquer par une fenêtre :math:`w[n]` de longueur :math:`M` :"
+msgstr "Truncate it with a window :math:`w[n]` of length :math:`M`:"
+
+msgid ""
+"h[n] = h_d[n]\\,w[n]\n"
+"\\quad\\Longleftrightarrow\\quad\n"
+"H(f) = (H_d * W)(f)."
+msgstr ""
+
+msgid "La convolution par :math:`W(f)` dégrade le profil idéal : le lobe principal élargit la transition, les lobes secondaires créent des oscillations."
+msgstr "Convolution with :math:`W(f)` degrades the ideal profile: the main lobe widens the transition, the side lobes create ripples."
+
+msgid "Pour la fenêtre rectangulaire, :math:`W(f) = e^{-i\\pi f(M-1)}\\dfrac{\\sin(\\pi fM)}{\\sin(\\pi f)}`. Les autres fenêtres (Hann, Blackman, Blackman-Harris, Kaiser…) réduisent les lobes secondaires au prix d'un lobe principal plus large."
+msgstr "For the rectangular window, :math:`W(f) = e^{-i\\pi f(M-1)}\\dfrac{\\sin(\\pi fM)}{\\sin(\\pi f)}`. Other windows (Hann, Blackman, Blackman-Harris, Kaiser…) reduce the side lobes at the cost of a wider main lobe."
+
+msgid "Quelques fenêtres de longueur :math:`M = 31` et le module de leur spectre (en dB)."
+msgstr "Some windows of length :math:`M = 31` and the magnitude of their spectrum (in dB)."
+
+msgid "Exemple · Passe-bas à phase linéaire"
+msgstr "Example · Linear-phase low-pass filter"
+
+msgid "On impose :math:`H_d(f) = e^{-i\\pi f(M-1)}` pour :math:`|f| < f_c`, et 0 ailleurs. La TFTD inverse donne :"
+msgstr "We impose :math:`H_d(f) = e^{-i\\pi f(M-1)}` for :math:`|f| < f_c`, and 0 elsewhere. The inverse DTFT gives:"
+
+msgid ""
+"h_d[n] = \\frac{\\sin\\big(2\\pi f_c\\,(n - \\frac{M-1}{2})\\big)}{\\pi\\,(n - \\frac{M-1}{2})},\n"
+"\\qquad\n"
+"h_d\\Big[\\frac{M-1}{2}\\Big] = 2f_c \\quad (M \\text{ impair})."
+msgstr ""
+"h_d[n] = \\frac{\\sin\\big(2\\pi f_c\\,(n - \\frac{M-1}{2})\\big)}{\\pi\\,(n - \\frac{M-1}{2})},\n"
+"\\qquad\n"
+"h_d\\Big[\\frac{M-1}{2}\\Big] = 2f_c \\quad (M \\text{ odd})."
+
+msgid "On obtient :math:`h[n]` en multipliant par une fenêtre de longueur :math:`M`."
+msgstr ":math:`h[n]` is obtained by multiplying by a window of length :math:`M`."
+
+msgid "Passe-bas synthétisé par la méthode des fenêtres (:math:`f_c = 0{,}15`). À gauche, effet de la longueur :math:`M` avec une fenêtre rectangulaire : la transition se raidit, mais l'oscillation près de la coupure (phénomène de Gibbs) ne diminue pas. À droite, effet de la forme de la fenêtre (:math:`M = 31`)."
+msgstr "Low-pass filter designed by the window method (:math:`f_c = 0{,}15`). Left, effect of the length :math:`M` with a rectangular window: the transition gets steeper, but the ripple near the cut-off (Gibbs phenomenon) does not decrease. Right, effect of the window shape (:math:`M = 31`)."
+
+msgid "Augmenter :math:`M` réduit la largeur de transition, pas l'amplitude des oscillations."
+msgstr "Increasing :math:`M` reduces the transition width, not the ripple amplitude."
+
+msgid "Changer de fenêtre réduit les oscillations, mais élargit la transition."
+msgstr "Changing the window reduces the ripples, but widens the transition."
+
+msgid "Échantillonnage fréquentiel"
+msgstr "Frequency sampling"
+
+msgid "On écrit :math:`H(f)` en fonction de :math:`h[n]`, puis on impose ses valeurs en :math:`M` fréquences régulièrement espacées :math:`f_k = (k + \\alpha)/M`, avec :math:`\\alpha = 0` ou :math:`1/2`. On obtient un système de :math:`M` équations à :math:`M` inconnues. Grâce à la symétrie, :math:`M/2` fréquences suffisent pour une RI symétrique de longueur paire. Entre les points imposés, le gain n'est pas contrôlé."
+msgstr ":math:`H(f)` is written in terms of :math:`h[n]`, then its values are imposed at :math:`M` evenly spaced frequencies :math:`f_k = (k + \\alpha)/M`, with :math:`\\alpha = 0` or :math:`1/2`. This gives a system of :math:`M` equations in :math:`M` unknowns. Thanks to symmetry, :math:`M/2` frequencies suffice for a symmetric IR of even length. Between the imposed points, the gain is not controlled."
+
+msgid "Synthèse à oscillations contrôlées (Parks-McClellan)"
+msgstr "Design with controlled ripples (Parks-McClellan)"
+
+msgid "Filtre équiondulation (*equiripple*)"
+msgstr "Equiripple filter"
+
+msgid "Proposé par J. H. McClellan et T. W. Parks en 1972, ce filtre minimise le **maximum de l'écart** au gabarit idéal (approximation minimax). Ses oscillations ont la **même amplitude** dans chaque bande."
+msgstr "Proposed by J. H. McClellan and T. W. Parks in 1972, this filter minimises the **maximum deviation** from the ideal template (minimax approximation). Its ripples have the **same amplitude** in each band."
+
+msgid "On spécifie :"
+msgstr "One specifies:"
+
+msgid "la longueur :math:`M` ;"
+msgstr "the length :math:`M`;"
+
+msgid "les bornes des bandes passantes (:math:`f_p`) et atténuées (:math:`f_a`), séparées par une bande de transition ;"
+msgstr "the edges of the passbands (:math:`f_p`) and stopbands (:math:`f_a`), separated by a transition band;"
+
+msgid "le gain désiré dans chaque bande (et éventuellement un poids)."
+msgstr "the desired gain in each band (and possibly a weight)."
+
+msgid "Tous les types de filtres peuvent être réalisés, avec un très bon contrôle des fréquences critiques. En revanche, l'amplitude des oscillations n'est pas contrôlée directement."
+msgstr "All filter types can be realised, with very good control of the critical frequencies. On the other hand, the ripple amplitude is not controlled directly."
+
+msgid "Théorème d'équioscillation de Tchebychev"
+msgstr "Chebyshev equioscillation theorem"
+
+msgid "Soit :math:`f` continue sur :math:`[a, b]`. Parmi les polynômes de degré au plus :math:`n`, :math:`g` minimise :math:`\\|f - g\\|_\\infty` si et seulement s'il existe :math:`n + 2` points :math:`a \\le x_0 < \\dots < x_{n+1} \\le b` tels que :math:`f(x_i) - g(x_i) = \\sigma(-1)^i\\|f - g\\|_\\infty`, avec :math:`\\sigma = \\pm 1`."
+msgstr "Let :math:`f` be continuous on :math:`[a, b]`. Among polynomials of degree at most :math:`n`, :math:`g` minimises :math:`\\|f - g\\|_\\infty` if and only if there exist :math:`n + 2` points :math:`a \\le x_0 < \\dots < x_{n+1} \\le b` such that :math:`f(x_i) - g(x_i) = \\sigma(-1)^i\\|f - g\\|_\\infty`, with :math:`\\sigma = \\pm 1`."
+
+msgid "Comme :math:`H_r(f)` est un polynôme en :math:`\\cos(2\\pi f)`, ce théorème garantit l'existence et l'unicité du filtre optimal. L'**algorithme de Remez** le calcule itérativement :"
+msgstr "Since :math:`H_r(f)` is a polynomial in :math:`\\cos(2\\pi f)`, this theorem guarantees the existence and uniqueness of the optimal filter. The **Remez algorithm** computes it iteratively:"
+
+msgid "choisir :math:`n + 2` fréquences initiales ;"
+msgstr "choose :math:`n + 2` initial frequencies;"
+
+msgid "calculer l'écart :math:`\\delta` et la fonction d'erreur pondérée :math:`E(f) = W(f)\\big(H(f) - D(f)\\big)` ;"
+msgstr "compute the deviation :math:`\\delta` and the weighted error function :math:`E(f) = W(f)\\big(H(f) - D(f)\\big)`;"
+
+msgid "remplacer les fréquences par les :math:`n + 2` extrema alternés les plus grands de :math:`E(f)` ;"
+msgstr "replace the frequencies by the :math:`n + 2` largest alternating extrema of :math:`E(f)`;"
+
+msgid "recommencer jusqu'à ce que le critère d'équioscillation soit vérifié, puis calculer les coefficients (par TFD inverse, ou par l'algorithme de Clenshaw pour évaluer les polynômes de Tchebychev de façon robuste)."
+msgstr "repeat until the equioscillation criterion is met, then compute the coefficients (by inverse DFT, or with the Clenshaw algorithm to evaluate the Chebyshev polynomials robustly)."
+
+msgid "Estimation de l'ordre (formule de Kaiser)"
+msgstr "Order estimation (Kaiser formula)"
+
+msgid "Pour un passe-bas d'oscillations :math:`\\delta_p` (bande passante) et :math:`\\delta_a` (bande atténuée) :"
+msgstr "For a low-pass filter with ripples :math:`\\delta_p` (passband) and :math:`\\delta_a` (stopband):"
+
+msgid "\\hat{M} = \\left\\lceil\\frac{-20\\log_{10}\\sqrt{\\delta_a\\delta_p} - 13}{14{,}6\\,|f_a - f_p|}\\right\\rceil + 1."
+msgstr ""
+
+msgid "La longueur nécessaire est inversement proportionnelle à la largeur de transition, et croît quand on réduit les oscillations."
+msgstr "The required length is inversely proportional to the transition width, and grows when the ripples are reduced."
+
+msgid "Exercice 1.3"
+msgstr "Exercise 1.3"
+
+msgid "On veut un passe-bas avec :math:`f_p = 0{,}20`, :math:`f_a = 0{,}23` et :math:`\\delta_p = \\delta_a = 0{,}01`. Estimer la longueur nécessaire. Que devient-elle si :math:`f_a = 0{,}26` ?"
+msgstr "We want a low-pass filter with :math:`f_p = 0{,}20`, :math:`f_a = 0{,}23` and :math:`\\delta_p = \\delta_a = 0{,}01`. Estimate the required length. What does it become if :math:`f_a = 0{,}26`?"
+
+msgid "Passe-bas équiondulation obtenu par l'algorithme de Parks-McClellan (``scipy.signal.remez``), avec :math:`f_p = 0{,}20` et :math:`f_a = 0{,}26`."
+msgstr "Equiripple low-pass filter obtained with the Parks-McClellan algorithm (``scipy.signal.remez``), with :math:`f_p = 0{,}20` and :math:`f_a = 0{,}26`."
+
+msgid "À retenir"
+msgstr "Key points"
+
+msgid "**Filtres RIF**"
+msgstr "**FIR filters**"
+
+msgid "Ils peuvent avoir une phase linéaire."
+msgstr "They can have linear phase."
+
+msgid "Ils sont toujours stables."
+msgstr "They are always stable."
+
+msgid "Sans récursivité, les erreurs numériques ne se propagent pas."
+msgstr "Without recursion, numerical errors do not propagate."
+
+msgid "Ils sont moins efficaces qu'un RII de mêmes caractéristiques (ordre plus élevé)."
+msgstr "They are less efficient than an IIR filter with the same characteristics (higher order)."
+
+msgid "**Méthodes de synthèse** : fenêtres, échantillonnage fréquentiel, Parks-McClellan (Remez)."
+msgstr "**Design methods**: windows, frequency sampling, Parks-McClellan (Remez)."

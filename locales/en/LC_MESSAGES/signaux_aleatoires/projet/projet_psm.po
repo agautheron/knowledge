@@ -1,0 +1,176 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Projet PSM · Détection d'oscillations de faible amplitude"
+msgstr "PSM project · Detection of small-amplitude oscillations"
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "En binôme, **4 séances de 4 heures**, en Python."
+msgstr "In pairs, **4 sessions of 4 hours**, in Python."
+
+msgid "Évaluation : un **QCM**, bonifiable par une évaluation par les pairs, et une **restitution orale de 10 minutes** au format imposé (une diapositive de contexte, une diapositive de synthèse sous forme de carte mentale, une ou deux diapositives par étape de la chaîne de traitement)."
+msgstr "Assessment: a **multiple-choice test**, which peer assessment can improve, and a **10-minute oral presentation** in a set format (one context slide, one summary slide as a mind map, one or two slides per step of the processing chain)."
+
+msgid "Le recours à des ressources externes (internet, outils d'intelligence artificielle) est autorisé, mais tout emprunt doit être identifié et référencé. L'évaluation porte sur la compréhension des notions et du code."
+msgstr "External resources (internet, artificial intelligence tools) may be used, but anything borrowed must be identified and referenced. The assessment focuses on understanding the concepts and the code."
+
+msgid "Contexte"
+msgstr "Context"
+
+msgid "L'interféromètre Virgo, en Italie, détecte les ondes gravitationnelles : deux bras perpendiculaires de 3 km, équipés de miroirs et de lasers, mesurent des variations de distance infimes. Le passage d'une onde déforme l'espace-temps et décale les franges d'interférence."
+msgstr "The Virgo interferometer, in Italy, detects gravitational waves: two perpendicular 3 km arms, fitted with mirrors and lasers, measure tiny changes in distance. A passing wave distorts space-time and shifts the interference fringes."
+
+msgid "Le projet consiste à **caractériser le bruit du circuit électronique de conditionnement** de la photodiode, puis à proposer une **méthode robuste de détection** d'oscillations de très faible amplitude. Une maquette électronique imite le signal de la photodiode et son conditionnement ; le signal est acquis par une carte Nucleo STM32-F401RE sous MicroPython."
+msgstr "The project consists in **characterising the noise of the electronic conditioning circuit** of the photodiode, then proposing a **robust method to detect** oscillations of very small amplitude. An electronic mock-up imitates the photodiode signal and its conditioning; the signal is acquired by a Nucleo STM32-F401RE board running MicroPython."
+
+msgid "La chaîne de traitement comprend trois étapes : conditionnement (qui ajoute le bruit), caractérisation de ce bruit, puis détection du signal utile."
+msgstr "The processing chain has three steps: conditioning (which adds the noise), characterisation of this noise, then detection of the useful signal."
+
+msgid "Méthodologie"
+msgstr "Methodology"
+
+msgid "Chaque étape suit la même démarche :"
+msgstr "Each step follows the same approach:"
+
+msgid "**validation in silico** sur un canal de test synthétique dont toutes les caractéristiques théoriques sont connues ;"
+msgstr "**in silico validation** on a synthetic test channel whose theoretical characteristics are all known;"
+
+msgid "**étude des hyperparamètres** de l'estimateur, en les faisant varier un à un et en comparant le résultat à la valeur théorique ;"
+msgstr "**study of the hyperparameters** of the estimator, varying them one at a time and comparing the result with the theoretical value;"
+
+msgid "**analyse in situ** sur le circuit réel, pour lequel on n'a plus accès aux valeurs théoriques."
+msgstr "**in situ analysis** on the real circuit, for which the theoretical values are no longer available."
+
+msgid "Les fonctions sont mises au point dans un notebook, puis intégrées dans un script d'acquisition et d'affichage temps réel."
+msgstr "The functions are developed in a notebook, then integrated into a real-time acquisition and display script."
+
+msgid "Étape 1 · Acquisition et estimation de la DDP"
+msgstr "Step 1 · Acquisition and estimation of the PDF"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "acquérir un signal avec une carte Nucleo et y flasher un programme ;"
+msgstr "acquire a signal with a Nucleo board and flash a program onto it;"
+
+msgid "mettre en œuvre l'histogramme normalisé comme estimateur de la DDP ;"
+msgstr "implement the normalised histogram as an estimator of the PDF;"
+
+msgid "étudier l'influence de ses hyperparamètres sur le biais et la variance ;"
+msgstr "study the influence of its hyperparameters on bias and variance;"
+
+msgid "caractériser statistiquement le bruit du circuit conditionneur."
+msgstr "statistically characterise the noise of the conditioning circuit."
+
+msgid "Étude théorique"
+msgstr "Theoretical study"
+
+msgid "On dispose de :math:`n` échantillons d'une réalisation de :math:`X`. Pour chaque classe de centre :math:`c_i` et de largeur :math:`\\Delta`, on compte l'effectif :math:`n_i` des échantillons qui y tombent."
+msgstr "We have :math:`n` samples of a realisation of :math:`X`. For each bin of centre :math:`c_i` and width :math:`\\Delta`, we count the number :math:`n_i` of samples falling into it."
+
+msgid "Calculer la probabilité que :math:`X` appartienne à la classe :math:`c_i`, en fonction de :math:`f_X(c_i)` et de :math:`\\Delta`."
+msgstr "Compute the probability that :math:`X` belongs to bin :math:`c_i`, as a function of :math:`f_X(c_i)` and :math:`\\Delta`."
+
+msgid "L'effectif est une variable aléatoire :math:`N_i`. Identifier sa loi (on pourra s'aider de la loi binomiale), son espérance et sa variance."
+msgstr "The count is a random variable :math:`N_i`. Identify its distribution (the binomial distribution may help), its expectation and its variance."
+
+msgid "En déduire le biais et la variance de l'estimateur :math:`H_i = N_i/(n\\Delta)`."
+msgstr "Deduce the bias and the variance of the estimator :math:`H_i = N_i/(n\\Delta)`."
+
+msgid "Étudier la précision d'estimation :math:`\\varepsilon^2 = V(H_i)/\\mathbb{E}(H_i)^2` et en déduire, si elle existe, la largeur :math:`\\Delta` réalisant le meilleur compromis biais/variance."
+msgstr "Study the estimation precision :math:`\\varepsilon^2 = V(H_i)/\\mathbb{E}(H_i)^2` and deduce, if it exists, the width :math:`\\Delta` giving the best bias/variance trade-off."
+
+msgid "Analyse in silico"
+msgstr "In silico analysis"
+
+msgid "Écrire une fonction ``histo(x, N=None, M=None)`` qui renvoie l'histogramme normalisé, les centres des classes et la largeur :math:`\\Delta`, en choisissant le :math:`\\Delta` optimal si le nombre de classes :math:`M` n'est pas imposé."
+msgstr "Write a function ``histo(x, N=None, M=None)`` that returns the normalised histogram, the bin centres and the width :math:`\\Delta`, choosing the optimal :math:`\\Delta` when the number of bins :math:`M` is not imposed."
+
+msgid "Tracer l'estimation, la DDP théorique du canal de test et l'intervalle de précision."
+msgstr "Plot the estimate, the theoretical PDF of the test channel and the precision interval."
+
+msgid "Étudier l'influence du nombre d'échantillons :math:`N` (à :math:`M` fixé), puis du nombre de classes :math:`M` (à :math:`N` fixé), et résumer dans un tableau biais/variance."
+msgstr "Study the influence of the number of samples :math:`N` (with :math:`M` fixed), then of the number of bins :math:`M` (with :math:`N` fixed), and summarise in a bias/variance table."
+
+msgid "Quelle propriété du signal, fondamentale mais difficile à vérifier, cette étude met-elle en évidence ? Quelle expérience faudrait-il mener pour mesurer rigoureusement biais et variance ?"
+msgstr "Which property of the signal, fundamental but hard to check, does this study reveal? Which experiment would be needed to measure bias and variance rigorously?"
+
+msgid "Analyse in situ"
+msgstr "In situ analysis"
+
+msgid "Caractériser le bruit du circuit conditionneur : forme de la densité, moments, puissance."
+msgstr "Characterise the noise of the conditioning circuit: shape of the density, moments, power."
+
+msgid "Étape 2 · Estimation de la DSP"
+msgstr "Step 2 · Estimation of the PSD"
+
+msgid "mettre en œuvre les estimateurs spectraux simple, moyenné et de Welch ;"
+msgstr "implement the simple, averaged and Welch spectral estimators;"
+
+msgid "étudier l'influence de leurs hyperparamètres ;"
+msgstr "study the influence of their hyperparameters;"
+
+msgid "choisir le meilleur estimateur et caractériser spectralement le bruit."
+msgstr "choose the best estimator and characterise the noise spectrally."
+
+msgid "Pour chaque estimateur, écrire une fonction renvoyant la DSP estimée sur l'axe des fréquences réduites, puis la comparer à la DSP théorique et à la DSP théorique biaisée (convoluée par le spectre de la fenêtre)."
+msgstr "For each estimator, write a function returning the estimated PSD on the normalised frequency axis, then compare it with the theoretical PSD and with the biased theoretical PSD (convolved with the window spectrum)."
+
+msgid "**Estimateur simple** : donner sa résolution spectrale, puis étudier l'effet du nombre d'échantillons :math:`N`, de la position de la séquence analysée et du nombre de points de TF."
+msgstr "**Simple estimator**: give its spectral resolution, then study the effect of the number of samples :math:`N`, of the position of the analysed sequence and of the number of FT points."
+
+msgid "**Estimateur moyenné** (à l'aide de ``scipy.signal.welch``) : donner sa résolution, étudier l'effet de la taille :math:`M` des segments à :math:`N` fixé, puis choisir une taille :math:`M^*` donnant un biais acceptable jusqu'à −30 dB et mesurer la variabilité de l'estimation."
+msgstr "**Averaged estimator** (using ``scipy.signal.welch``): give its resolution, study the effect of the segment size :math:`M` for a fixed :math:`N`, then choose a size :math:`M^*` giving an acceptable bias down to −30 dB and measure the variability of the estimate."
+
+msgid "**Estimateur de Welch** : à :math:`M^*` fixé, étudier l'effet du taux de recouvrement (25 %, 50 %, 75 %) et du choix de la fenêtre (largeur du lobe principal, niveau et décroissance des lobes secondaires). Quel serait le profil d'une fenêtre idéale ?"
+msgstr "**Welch estimator**: with :math:`M^*` fixed, study the effect of the overlap ratio (25 %, 50 %, 75 %) and of the window (main-lobe width, side-lobe level and decay). What would the profile of an ideal window be?"
+
+msgid "Conclure sur le paramétrage donnant les résultats les plus satisfaisants."
+msgstr "Conclude on the settings giving the most satisfactory results."
+
+msgid "Avec l'estimateur retenu, déterminer la bande passante, la nature et la puissance moyenne du bruit du circuit. Comparer à la FFT de l'oscilloscope : quelle estimation est la plus précise, et pourquoi ? Quel composant est à l'origine du bruit prédominant ?"
+msgstr "With the chosen estimator, determine the bandwidth, the nature and the mean power of the circuit noise. Compare with the FFT of the oscilloscope: which estimate is more accurate, and why? Which component causes the dominant noise?"
+
+msgid "Étape 3 · Détection d'un signal noyé dans le bruit"
+msgstr "Step 3 · Detection of a signal buried in noise"
+
+msgid "comprendre et implémenter un filtre adapté pour la détection ;"
+msgstr "understand and implement a matched filter for detection;"
+
+msgid "distinguer filtrage adapté et filtrage optimal ;"
+msgstr "distinguish matched filtering from optimal filtering;"
+
+msgid "mesurer les performances de détection en fonction du niveau de bruit."
+msgstr "measure the detection performance as a function of the noise level."
+
+msgid "Donner le schéma de principe de la détection et la réponse impulsionnelle du filtre adapté. Que doit-on obtenir en sortie ?"
+msgstr "Give the block diagram of the detection and the impulse response of the matched filter. What should be obtained at the output?"
+
+msgid "Quel effet la détection a-t-elle sur le signal reçu ?"
+msgstr "What effect does detection have on the received signal?"
+
+msgid "Quel critère quantifie la qualité d'un signal bruité ? De quelle caractéristique du bruit dépend-il ?"
+msgstr "Which criterion quantifies the quality of a noisy signal? On which characteristic of the noise does it depend?"
+
+msgid "Exprimer ce critère avant filtrage, en fonction de l'amplitude du signal utile et de la DSP du bruit, puis après filtrage."
+msgstr "Express this criterion before filtering, as a function of the amplitude of the useful signal and of the noise PSD, then after filtering."
+
+msgid "Mise en œuvre"
+msgstr "Implementation"
+
+msgid "Implémenter le filtre adapté et comparer sa sortie à un seuil au centre de chaque période du signal utile, pour décider de la présence ou non d'une oscillation."
+msgstr "Implement the matched filter and compare its output with a threshold at the centre of each period of the useful signal, to decide whether an oscillation is present."
+
+msgid "Faire varier le niveau de bruit du circuit (interrupteurs de la carte) et mesurer le taux d'erreur de détection pour chaque configuration."
+msgstr "Vary the noise level of the circuit (switches on the board) and measure the detection error rate for each configuration."
+
+msgid "Résumer le taux d'erreur en fonction du SNR. Ces résultats sont-ils cohérents avec le cours ?"
+msgstr "Summarise the error rate as a function of the SNR. Are these results consistent with the lecture?"

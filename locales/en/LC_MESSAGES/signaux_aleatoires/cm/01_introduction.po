@@ -1,0 +1,549 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Chapitre 1 · Introduction : signaux, bruit et rappels de probabilités"
+msgstr "Chapter 1 · Introduction: signals, noise and probability refresher"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Classer un signal selon sa morphologie, son énergie et sa nature (déterministe ou aléatoire)."
+msgstr "Classify a signal by its morphology, its energy and its nature (deterministic or random)."
+
+msgid "Énoncer l'origine physique des principales sources de bruit."
+msgstr "State the physical origin of the main noise sources."
+
+msgid "Manipuler les outils de probabilités continues utiles au cours : densité de probabilité, fonction de répartition, espérance, moments."
+msgstr "Handle the continuous probability tools used in the course: probability density, cumulative distribution function, expectation, moments."
+
+msgid "Qu'est-ce qu'un signal ?"
+msgstr "What is a signal?"
+
+msgid "Définition"
+msgstr "Definition"
+
+msgid "Un signal est l'**évolution d'une mesure physique** observée en sortie d'un système ; il modélise une information à transmettre."
+msgstr "A signal is the **evolution of a physical measurement** observed at the output of a system; it models information to be transmitted."
+
+msgid "Un signal peut être **temporel** (une tension enregistrée par un microphone, par exemple) ou **spatial** (une image, une carte de température)."
+msgstr "A signal can be **temporal** (for instance a voltage recorded by a microphone) or **spatial** (an image, a temperature map)."
+
+msgid "Classification morphologique"
+msgstr "Morphological classification"
+
+msgid "On distingue les signaux selon que le temps et l'amplitude sont continus ou discrets :"
+msgstr "Signals are distinguished according to whether time and amplitude are continuous or discrete:"
+
+msgid "Classification morphologique. Le passage du temps continu au temps discret est l'échantillonnage ; le passage de l'amplitude continue à l'amplitude discrète est la quantification."
+msgstr "Morphological classification. Going from continuous to discrete time is sampling; going from continuous to discrete amplitude is quantisation."
+
+msgid "**temps continu, amplitude continue** : signal analogique :math:`x(t)` ;"
+msgstr "**continuous time, continuous amplitude**: analog signal :math:`x(t)`;"
+
+msgid "**temps discret, amplitude continue** : signal échantillonné :math:`x[k]` ;"
+msgstr "**discrete time, continuous amplitude**: sampled signal :math:`x[k]`;"
+
+msgid "**temps continu, amplitude discrète** : signal quantifié :math:`x_q(t)` ;"
+msgstr "**continuous time, discrete amplitude**: quantised signal :math:`x_q(t)`;"
+
+msgid "**temps discret, amplitude discrète** : signal numérique :math:`x_q[k]`."
+msgstr "**discrete time, discrete amplitude**: digital signal :math:`x_q[k]`."
+
+msgid "Classification énergétique"
+msgstr "Energy classification"
+
+msgid "Énergie"
+msgstr "Energy"
+
+msgid "Puissance moyenne"
+msgstr "Mean power"
+
+msgid "Temps continu"
+msgstr "Continuous time"
+
+msgid ":math:`E_x = \\displaystyle\\int_{\\mathbb{R}} |x(t)|^2\\,\\mathrm{d}t`"
+msgstr ""
+
+msgid ":math:`\\bar{P}_x = \\displaystyle\\lim_{D\\to\\infty}\\frac{1}{2D}\\int_{-D}^{D}|x(t)|^2\\,\\mathrm{d}t`"
+msgstr ""
+
+msgid "Temps discret"
+msgstr "Discrete time"
+
+msgid ":math:`E_x = \\displaystyle\\sum_{k} |x[k]|^2`"
+msgstr ""
+
+msgid ":math:`\\bar{P}_x = \\displaystyle\\lim_{K\\to\\infty}\\frac{1}{2K+1}\\sum_{k=-K}^{K}|x[k]|^2`"
+msgstr ""
+
+msgid "On en déduit trois familles :"
+msgstr "Three families follow:"
+
+msgid "les signaux à **énergie finie**, donc à puissance moyenne nulle : signaux physiquement mesurés ou transitoires ;"
+msgstr "**finite-energy** signals, hence with zero mean power: physically measured or transient signals;"
+
+msgid "les signaux à énergie infinie et **puissance moyenne finie** : constante, échelon, signaux périodiques… ;"
+msgstr "signals with infinite energy and **finite mean power**: constant, step, periodic signals…;"
+
+msgid "les signaux à énergie infinie et puissance moyenne infinie : signaux divergents."
+msgstr "signals with infinite energy and infinite mean power: divergent signals."
+
+msgid "Les outils d'analyse diffèrent selon la famille :"
+msgstr "The analysis tools depend on the family:"
+
+msgid "Énergie finie"
+msgstr "Finite energy"
+
+msgid "Puissance moyenne finie"
+msgstr "Finite mean power"
+
+msgid "Autocorrélation (temps continu)"
+msgstr "Autocorrelation (continuous time)"
+
+msgid ":math:`\\gamma_x(\\tau) = \\displaystyle\\int_{\\mathbb{R}} x(t)\\,x^*(t-\\tau)\\,\\mathrm{d}t`"
+msgstr ""
+
+msgid ":math:`\\gamma_x(\\tau) = \\displaystyle\\lim_{D\\to\\infty}\\frac{1}{2D}\\int_{-D}^{D} x(t)\\,x^*(t-\\tau)\\,\\mathrm{d}t`"
+msgstr ""
+
+msgid "Autocorrélation (temps discret)"
+msgstr "Autocorrelation (discrete time)"
+
+msgid ":math:`\\gamma_x[n] = \\displaystyle\\sum_{k} x[k]\\,x^*[k-n]`"
+msgstr ""
+
+msgid ":math:`\\gamma_x[n] = \\displaystyle\\lim_{K\\to\\infty}\\frac{1}{2K+1}\\sum_{k=-K}^{K} x[k]\\,x^*[k-n]`"
+msgstr ""
+
+msgid "Valeur à l'origine"
+msgstr "Value at the origin"
+
+msgid ":math:`\\gamma_x(0) = E_x`"
+msgstr ""
+
+msgid ":math:`\\gamma_x(0) = \\bar{P}_x`"
+msgstr ""
+
+msgid "Densité spectrale"
+msgstr "Spectral density"
+
+msgid "densité spectrale d'énergie (DSE) :math:`\\Gamma_x(\\nu) = |X(\\nu)|^2`"
+msgstr "energy spectral density (ESD) :math:`\\Gamma_x(\\nu) = |X(\\nu)|^2`"
+
+msgid "densité spectrale de puissance (DSP) :math:`\\Gamma_x(\\nu) = \\mathrm{TF}\\left(\\gamma_x(\\tau)\\right)`"
+msgstr "power spectral density (PSD) :math:`\\Gamma_x(\\nu) = \\mathrm{TF}\\left(\\gamma_x(\\tau)\\right)`"
+
+msgid "Intercorrélation (temps continu)"
+msgstr "Cross-correlation (continuous time)"
+
+msgid ":math:`\\gamma_{xy}(\\tau) = \\displaystyle\\int_{\\mathbb{R}} x(t)\\,y^*(t-\\tau)\\,\\mathrm{d}t`"
+msgstr ""
+
+msgid ":math:`\\gamma_{xy}(\\tau) = \\displaystyle\\lim_{D\\to\\infty}\\frac{1}{2D}\\int_{-D}^{D} x(t)\\,y^*(t-\\tau)\\,\\mathrm{d}t`"
+msgstr ""
+
+msgid "Densité spectrale d'interaction"
+msgstr "Cross-spectral density"
+
+msgid "DSE :math:`\\Gamma_{xy}(\\nu) = X(\\nu)\\,Y^*(\\nu)`"
+msgstr "ESD :math:`\\Gamma_{xy}(\\nu) = X(\\nu)\\,Y^*(\\nu)`"
+
+msgid "DSP :math:`\\Gamma_{xy}(\\nu) = \\mathrm{TF}\\left(\\gamma_{xy}(\\tau)\\right)`"
+msgstr "PSD :math:`\\Gamma_{xy}(\\nu) = \\mathrm{TF}\\left(\\gamma_{xy}(\\tau)\\right)`"
+
+msgid "Pour un signal à puissance moyenne finie, la transformée de Fourier n'existe qu'au sens des distributions."
+msgstr "For a finite-mean-power signal, the Fourier transform exists only in the sense of distributions."
+
+msgid "Exercice 1.1"
+msgstr "Exercise 1.1"
+
+msgid "Calculer la fonction d'autocorrélation et l'énergie du signal"
+msgstr "Compute the autocorrelation function and the energy of the signal"
+
+msgid "x(t) = A\\sin(2\\pi\\nu_0 t)\\,\\Pi_T(t) \\qquad \\text{avec } \\nu_0 T \\gg 1,"
+msgstr "x(t) = A\\sin(2\\pi\\nu_0 t)\\,\\Pi_T(t) \\qquad \\text{with } \\nu_0 T \\gg 1,"
+
+msgid "où :math:`\\Pi_T` est la fonction porte de largeur :math:`T` centrée en 0."
+msgstr "where :math:`\\Pi_T` is the rectangular function of width :math:`T` centred at 0."
+
+msgid "Exercice 1.2"
+msgstr "Exercise 1.2"
+
+msgid "Calculer la fonction d'autocorrélation et la puissance moyenne du signal :math:`x(t) = A\\sin(2\\pi\\nu_0 t)`."
+msgstr "Compute the autocorrelation function and the mean power of the signal :math:`x(t) = A\\sin(2\\pi\\nu_0 t)`."
+
+msgid "Classification phénoménologique"
+msgstr "Phenomenological classification"
+
+msgid "Les signaux sont enfin classés selon leur nature :"
+msgstr "Finally, signals are classified according to their nature:"
+
+msgid "**déterministes** : périodiques, ou non périodiques (quasi-périodiques, transitoires) ;"
+msgstr "**deterministic**: periodic, or non-periodic (quasi-periodic, transient);"
+
+msgid "**aléatoires** : stationnaires (ergodiques ou non) ou non stationnaires."
+msgstr "**random**: stationary (ergodic or not) or non-stationary."
+
+msgid "Ces notions de stationnarité et d'ergodicité sont définies au :doc:`02_caracterisation`."
+msgstr "The notions of stationarity and ergodicity are defined in :doc:`02_caracterisation`."
+
+msgid "Du signal déterministe au signal aléatoire"
+msgstr "From deterministic to random signals"
+
+msgid "Considérons le signal :math:`s(t) = \\sin(2\\pi\\nu_0 t)` avec :math:`\\nu_0 = 5` Hz, enregistré pendant 1 s et échantillonné à :math:`\\nu_e = 100` Hz. Pour chaque situation ci-dessous, caractérisez le signal : nature (discret ou continu), durée, nombre de points, fréquence d'échantillonnage, caractère déterministe, signal utile, énergie, puissance moyenne, densité spectrale et bande spectrale."
+msgstr "Consider the signal :math:`s(t) = \\sin(2\\pi\\nu_0 t)` with :math:`\\nu_0 = 5` Hz, recorded for 1 s and sampled at :math:`\\nu_e = 100` Hz. For each situation below, characterise the signal: nature (discrete or continuous), duration, number of points, sampling frequency, deterministic character, useful signal, energy, mean power, spectral density and spectral band."
+
+msgid "**Signal déterministe.** Un enregistrement unique de :math:`s(t)`."
+msgstr "**Deterministic signal.** A single recording of :math:`s(t)`."
+
+msgid "**Signal certain à paramètre aléatoire.** On rallume l'oscilloscope et on refait plusieurs enregistrements : la **phase** à l'origine change d'un enregistrement à l'autre. Si l'amplificateur est défaillant, c'est l'**amplitude** qui change."
+msgstr "**Certain signal with a random parameter.** We switch the oscilloscope back on and make several recordings: the initial **phase** changes from one recording to the next. If the amplifier is faulty, it is the **amplitude** that changes."
+
+msgid "**Signal aléatoire.** Si le capteur est défectueux, chaque enregistrement est différent et imprévisible. En superposant de nombreux enregistrements, on voit cependant apparaître des **caractéristiques communes** : une valeur moyenne et une dispersion autour de celle-ci, qui évoluent avec le temps."
+msgstr "**Random signal.** If the sensor is defective, each recording is different and unpredictable. Overlaying many recordings, however, reveals **common characteristics**: a mean value and a spread around it, which evolve over time."
+
+msgid "Trente réalisations d'un signal aléatoire (sinusoïde bruitée). En noir, la moyenne statistique ; en tirets, la moyenne plus ou moins un écart type."
+msgstr "Thirty realisations of a random signal (noisy sine wave). In black, the statistical mean; dashed, the mean plus or minus one standard deviation."
+
+msgid "Signal déterministe"
+msgstr "Deterministic signal"
+
+msgid "Signal aléatoire"
+msgstr "Random signal"
+
+msgid "amplitude connue à tout instant"
+msgstr "amplitude known at every instant"
+
+msgid "imprévisible (**processus aléatoire**)"
+msgstr "unpredictable (**random process**)"
+
+msgid "prévisible"
+msgstr "predictable"
+
+msgid "une expérience donne une réalisation possible"
+msgstr "an experiment gives one possible realisation"
+
+msgid "reproductible"
+msgstr "reproducible"
+
+msgid "observations différentes, mais **caractéristiques communes**"
+msgstr "different observations, but **common characteristics**"
+
+msgid "Objectifs du module"
+msgstr "Objectives of the module"
+
+msgid "Le traitement des signaux aléatoires modélise et analyse les **phénomènes aléatoires**, en particulier le **bruit** : leurs amplitudes sont imprévisibles, mais ils présentent des **caractéristiques statistiques communes** d'une observation à l'autre. Le module vise à :"
+msgstr "Random signal processing models and analyses **random phenomena**, in particular **noise**: their amplitudes are unpredictable, but they share **common statistical characteristics** from one observation to the next. The module aims to:"
+
+msgid "énoncer l'origine physique des sources de bruit (chapitre 1) ;"
+msgstr "state the physical origin of noise sources (chapter 1);"
+
+msgid "définir les grandeurs qui permettent de **caractériser** un signal aléatoire (chapitre 2) ;"
+msgstr "define the quantities that **characterise** a random signal (chapter 2);"
+
+msgid "**estimer** ces caractéristiques lorsqu'elles sont inconnues (chapitre 3) ;"
+msgstr "**estimate** these characteristics when they are unknown (chapter 3);"
+
+msgid "**filtrer** les signaux aléatoires (chapitre 4)."
+msgstr "**filter** random signals (chapter 4)."
+
+msgid "Origines physiques du bruit"
+msgstr "Physical origins of noise"
+
+msgid "Le bruit peut être d'origine **externe**, agissant sur le phénomène observé :"
+msgstr "Noise can be **external**, acting on the observed phenomenon:"
+
+msgid "parasites « naturels » : perturbations atmosphériques, parasites solaires et cosmiques, bruit thermodynamique… ;"
+msgstr "\"natural\" interference: atmospheric disturbances, solar and cosmic interference, thermodynamic noise…;"
+
+msgid "parasites « artificiels » : décharges électriques de haute tension, moteurs électriques, systèmes d'allumage des moteurs à explosion, communications radiofréquences, tubes fluorescents d'éclairage…"
+msgstr "\"artificial\" interference: high-voltage electrical discharges, electric motors, ignition systems of combustion engines, radio-frequency communications, fluorescent lighting tubes…"
+
+msgid "Il peut aussi être d'origine **interne**, lié à l'appareil de mesure ou de génération du signal :"
+msgstr "It can also be **internal**, related to the device that measures or generates the signal:"
+
+msgid "Bruit"
+msgstr "Noise"
+
+msgid "Origine typique"
+msgstr "Typical origin"
+
+msgid "Thermique"
+msgstr "Thermal"
+
+msgid "résistances"
+msgstr "resistors"
+
+msgid "De grenaille"
+msgstr "Shot"
+
+msgid "jonctions, optique"
+msgstr "junctions, optics"
+
+msgid "De scintillation"
+msgstr "Flicker"
+
+msgid "défauts dans le matériau semi-conducteur"
+msgstr "defects in the semiconductor material"
+
+msgid "De quantification"
+msgstr "Quantisation"
+
+msgid "conversion analogique-numérique"
+msgstr "analog-to-digital conversion"
+
+msgid "Impulsionnel"
+msgstr "Impulse"
+
+msgid "disque vinyle, erreur de transmission"
+msgstr "vinyl record, transmission error"
+
+msgid "Bruit thermique"
+msgstr "Thermal noise"
+
+msgid "Le bruit thermique, ou bruit de **Johnson-Nyquist**, est produit par l'agitation thermique des électrons dans un conducteur : la chaleur agite les électrons, qui ont parfois assez d'énergie pour être comptés comme un signal."
+msgstr "Thermal noise, or **Johnson-Nyquist** noise, is produced by the thermal agitation of electrons in a conductor: heat agitates the electrons, which sometimes have enough energy to be counted as a signal."
+
+msgid "J. B. Johnson (Bell Labs) l'a mesuré en 1926-1928 : la tension de bruit quadratique moyenne est **proportionnelle à la résistance** :math:`R`, indépendamment de la nature de la résistance, et la puissance de bruit est **proportionnelle à la température** :math:`T`."
+msgstr "J. B. Johnson (Bell Labs) measured it in 1926-1928: the mean square noise voltage is **proportional to the resistance** :math:`R`, whatever the nature of the resistor, and the noise power is **proportional to the temperature** :math:`T`."
+
+msgid "H. Nyquist (Bell Labs) l'a interprété en 1928. Dans une bande de fréquence :math:`\\mathrm{d}\\nu`, la tension de bruit vérifie"
+msgstr "H. Nyquist (Bell Labs) explained it in 1928. In a frequency band :math:`\\mathrm{d}\\nu`, the noise voltage satisfies"
+
+msgid "\\overline{e^2}\\,\\mathrm{d}\\nu = 4 R k_B T\\,\\mathrm{d}\\nu,"
+msgstr ""
+
+msgid "où :math:`k_B` est la constante de Boltzmann."
+msgstr "where :math:`k_B` is the Boltzmann constant."
+
+msgid "Dans un capteur d'image, ce phénomène crée un niveau moyen qui s'accumule avec le temps de pose, d'autant plus vite que la température est élevée, et une fluctuation aléatoire autour de ce niveau : c'est le bruit temporel thermique. **Correction** : on réduit le bruit en refroidissant le capteur, et on retire le signal thermique moyen à l'aide d'images prises dans le noir (*darks*)."
+msgstr "In an image sensor, this phenomenon creates a mean level that builds up with exposure time, faster at higher temperature, and a random fluctuation around this level: this is thermal temporal noise. **Correction**: the noise is reduced by cooling the sensor, and the mean thermal signal is removed using images taken in the dark (*darks*)."
+
+msgid "Bruit de grenaille"
+msgstr "Shot noise"
+
+msgid "Le bruit de grenaille (bruit de **Schottky**, bruit quantique, *shot noise*) se modélise par un processus de Poisson. En électronique, il vient de ce que le courant n'est pas continu mais formé de porteurs de charge élémentaires : le bruit est dû à la fluctuation dans le temps du flux de porteurs qui traversent une jonction (:math:`I = \\mathrm{d}Q/\\mathrm{d}t`). Il existe aussi en optique, pour un flux lumineux formé de photons."
+msgstr "Shot noise (**Schottky** noise, quantum noise) is modelled by a Poisson process. In electronics, it arises because the current is not continuous but made of elementary charge carriers: the noise comes from the fluctuation over time of the flow of carriers crossing a junction (:math:`I = \\mathrm{d}Q/\\mathrm{d}t`). It also exists in optics, for a light flux made of photons."
+
+msgid "Ce bruit est proportionnel à la **racine carrée** du signal reçu : quand le signal est multiplié par 4, le bruit est multiplié par 2. Le rapport signal sur bruit d'une image posée 60 s est ainsi deux fois meilleur que celui d'une pose de 15 s. Il est d'autant plus visible que le flux est faible et que l'image doit être amplifiée. **Correction** : augmenter le temps de pose unitaire et empiler les images."
+msgstr "This noise is proportional to the **square root** of the received signal: when the signal is multiplied by 4, the noise is multiplied by 2. The signal-to-noise ratio of a 60 s exposure is thus twice as good as that of a 15 s exposure. It is all the more visible when the flux is low and the image must be amplified. **Correction**: increase the unit exposure time and stack the images."
+
+msgid "Bruits non fondamentaux"
+msgstr "Non-fundamental noise"
+
+msgid "D'autres bruits, dont l'interprétation prête parfois à controverse, existent : bruit de scintillation, bruit en créneaux et bruit d'avalanche (ces deux derniers ne sont pas traités dans ce cours)."
+msgstr "Other noises exist, whose interpretation is sometimes debated: flicker noise, burst noise and avalanche noise (the last two are not covered in this course)."
+
+msgid "**Bruit de scintillation** (bruit de scintillement, de papillotement, de basse fréquence ou *flicker noise*). Il est toujours présent dans les composants actifs et dans certains composants passifs. Il est surtout causé par des impuretés ou des défauts du semi-conducteur, qui capturent ou libèrent des électrons au hasard. Les semi-conducteurs de petite surface (par exemple les très petits pixels) y sont plus sensibles. Il est lié au passage d'un courant : sans courant, pas de bruit de scintillation. **Correction** : intégrer un grand nombre de poses et, dans une moindre mesure, soustraire des *darks*."
+msgstr "**Flicker noise** (low-frequency noise). It is always present in active components and in some passive components. It is mainly caused by impurities or defects in the semiconductor, which capture or release electrons at random. Small-area semiconductors (for instance very small pixels) are more sensitive to it. It is related to the flow of a current: without current, there is no flicker noise. **Correction**: integrate a large number of exposures and, to a lesser extent, subtract *darks*."
+
+msgid "**Bruit de quantification.** Il apparaît lors de la conversion analogique-numérique. L'amplitude du signal, continue, est convertie en une valeur codée sur un nombre fini de niveaux : c'est un arrondi, comme payer ses courses avec des pièces de 1 € alors que les prix sont donnés en centimes. Il se traduit par des dégradés en escalier et du grain dans les images. **Correction** : adapter le gain pour exploiter toute la dynamique, empiler les poses pour moyenner les erreurs d'arrondi ; le *dithering* réduit aussi ses effets."
+msgstr "**Quantisation noise.** It appears during analog-to-digital conversion. The continuous amplitude of the signal is converted into a value coded on a finite number of levels: it is a rounding, like paying for groceries with 1 € coins when prices are given in cents. It shows up as stepped gradients and grain in images. **Correction**: adapt the gain to use the full dynamic range, stack exposures to average out rounding errors; *dithering* also reduces its effects."
+
+msgid "Rappels de probabilités continues"
+msgstr "Continuous probability refresher"
+
+msgid "Variable aléatoire continue"
+msgstr "Continuous random variable"
+
+msgid "Une **variable aléatoire** (VA) est une expérience dont le résultat n'est pas prévisible, mais dont l'ensemble des résultats possibles est connu. Une variable aléatoire **continue** peut prendre une infinité non dénombrable de valeurs."
+msgstr "A **random variable** (RV) is an experiment whose outcome cannot be predicted, but whose set of possible outcomes is known. A **continuous** random variable can take an uncountably infinite number of values."
+
+msgid "Exemple : la taille d'un enfant à un âge donné. La loi d'une VA discrète (un dé, par exemple) se représente par un histogramme :math:`P(X = x_i)`. Pour une VA continue, l'histogramme devient infiniment fin : la probabilité d'une valeur précise est nulle, et on utilise une densité."
+msgstr "Example: the height of a child at a given age. The distribution of a discrete RV (a die, for instance) is represented by a histogram :math:`P(X = x_i)`. For a continuous RV, the histogram becomes infinitely fine: the probability of a precise value is zero, and a density is used instead."
+
+msgid "Densité de probabilité et fonction de répartition"
+msgstr "Probability density and cumulative distribution function"
+
+msgid "Densité de probabilité (DDP)"
+msgstr "Probability density function (PDF)"
+
+msgid "La densité de probabilité :math:`f_X` d'une VA continue :math:`X` vérifie :"
+msgstr "The probability density :math:`f_X` of a continuous RV :math:`X` satisfies:"
+
+msgid ":math:`f_X(x) \\geq 0` pour tout :math:`x \\in \\mathbb{R}` ;"
+msgstr ":math:`f_X(x) \\geq 0` for all :math:`x \\in \\mathbb{R}`;"
+
+msgid ":math:`f_X` est continue, sauf éventuellement en un nombre fini de points ;"
+msgstr ":math:`f_X` is continuous, except possibly at a finite number of points;"
+
+msgid ":math:`\\displaystyle\\int_{-\\infty}^{+\\infty} f_X(x)\\,\\mathrm{d}x = 1`."
+msgstr ""
+
+msgid "Dans la notation :math:`f_X(x)`, l'indice :math:`X` désigne la VA et :math:`x` la variable qui parcourt les valeurs possibles."
+msgstr "In the notation :math:`f_X(x)`, the subscript :math:`X` denotes the RV and :math:`x` the variable that runs over the possible values."
+
+msgid "Fonction de répartition"
+msgstr "Cumulative distribution function"
+
+msgid "La fonction de répartition de :math:`X` est :math:`F_X(x) = P(X \\leq x) = \\displaystyle\\int_{-\\infty}^{x} f_X(u)\\,\\mathrm{d}u` : c'est une primitive de :math:`f_X`. Elle est **croissante**, avec :math:`F_X(-\\infty) = 0`, :math:`F_X(+\\infty) = 1`, et"
+msgstr "The cumulative distribution function of :math:`X` is :math:`F_X(x) = P(X \\leq x) = \\displaystyle\\int_{-\\infty}^{x} f_X(u)\\,\\mathrm{d}u`: it is an antiderivative of :math:`f_X`. It is **non-decreasing**, with :math:`F_X(-\\infty) = 0`, :math:`F_X(+\\infty) = 1`, and"
+
+msgid "P(a \\leq X \\leq b) = \\int_a^b f_X(x)\\,\\mathrm{d}x = F_X(b) - F_X(a)."
+msgstr ""
+
+msgid "Variables indépendantes et loi conjointe"
+msgstr "Independent variables and joint distribution"
+
+msgid "Deux VA continues :math:`X` et :math:`Y` sont **indépendantes** si, pour tout couple :math:`(a, b)`, :math:`P\\left((X \\leq a) \\cap (Y \\leq b)\\right) = P(X \\leq a)\\,P(Y \\leq b)`."
+msgstr "Two continuous RVs :math:`X` and :math:`Y` are **independent** if, for every pair :math:`(a, b)`, :math:`P\\left((X \\leq a) \\cap (Y \\leq b)\\right) = P(X \\leq a)\\,P(Y \\leq b)`."
+
+msgid "La **densité conjointe** :math:`f_{X,Y}(x, y)` d'un couple de VA est positive et d'intégrale 1 sur :math:`\\mathbb{R}^2`. La fonction de répartition conjointe est"
+msgstr "The **joint density** :math:`f_{X,Y}(x, y)` of a pair of RVs is non-negative and integrates to 1 over :math:`\\mathbb{R}^2`. The joint cumulative distribution function is"
+
+msgid ""
+"F_{X,Y}(a, b) = P\\left((X \\leq a) \\cap (Y \\leq b)\\right)\n"
+"= \\int_{-\\infty}^{a}\\int_{-\\infty}^{b} f_{X,Y}(x, y)\\,\\mathrm{d}x\\,\\mathrm{d}y ."
+msgstr ""
+
+msgid "Si :math:`X` et :math:`Y` sont indépendantes, :math:`F_{X,Y}(x, y) = F_X(x)\\,F_Y(y)`."
+msgstr "If :math:`X` and :math:`Y` are independent, :math:`F_{X,Y}(x, y) = F_X(x)\\,F_Y(y)`."
+
+msgid "Changement de variable"
+msgstr "Change of variable"
+
+msgid "Théorème de transfert"
+msgstr "Transfer theorem"
+
+msgid "Soient :math:`X` une VA et :math:`g` une fonction dérivable. On pose :math:`Y = g(X)`. Alors"
+msgstr "Let :math:`X` be an RV and :math:`g` a differentiable function. Let :math:`Y = g(X)`. Then"
+
+msgid "f_Y(y) = \\sum_{i=1}^{N} \\frac{f_X(x_i)}{|g'(x_i)|},"
+msgstr ""
+
+msgid "où les :math:`x_i` sont les :math:`N` solutions de l'équation :math:`y = g(x)`."
+msgstr "where the :math:`x_i` are the :math:`N` solutions of the equation :math:`y = g(x)`."
+
+msgid "Caractéristiques statistiques"
+msgstr "Statistical characteristics"
+
+msgid "L'**espérance** (moyenne statistique) d'une VA continue est, sous réserve de convergence,"
+msgstr "The **expectation** (statistical mean) of a continuous RV is, provided it converges,"
+
+msgid "\\mathbb{E}(X) = \\int_{-\\infty}^{+\\infty} x\\,f_X(x)\\,\\mathrm{d}x ."
+msgstr ""
+
+msgid "Elle **localise** la distribution. Pour deux réels :math:`a, b` et deux VA :math:`X, Y` :"
+msgstr "It **locates** the distribution. For two real numbers :math:`a, b` and two RVs :math:`X, Y`:"
+
+msgid "linéarité : :math:`\\mathbb{E}(aX + bY) = a\\,\\mathbb{E}(X) + b\\,\\mathbb{E}(Y)` ;"
+msgstr "linearity: :math:`\\mathbb{E}(aX + bY) = a\\,\\mathbb{E}(X) + b\\,\\mathbb{E}(Y)`;"
+
+msgid "produit : si :math:`X` et :math:`Y` sont indépendantes, :math:`\\mathbb{E}(XY) = \\mathbb{E}(X)\\,\\mathbb{E}(Y)` ;"
+msgstr "product: if :math:`X` and :math:`Y` are independent, :math:`\\mathbb{E}(XY) = \\mathbb{E}(X)\\,\\mathbb{E}(Y)`;"
+
+msgid "transfert : pour :math:`Z = g(X)`, :math:`\\mathbb{E}(Z) = \\displaystyle\\int_{-\\infty}^{+\\infty} g(x)\\,f_X(x)\\,\\mathrm{d}x`."
+msgstr "transfer: for :math:`Z = g(X)`, :math:`\\mathbb{E}(Z) = \\displaystyle\\int_{-\\infty}^{+\\infty} g(x)\\,f_X(x)\\,\\mathrm{d}x`."
+
+msgid "La **variance** est l'espérance du carré de la variable centrée :"
+msgstr "The **variance** is the expectation of the square of the centred variable:"
+
+msgid ""
+"V(X) = \\mathbb{E}\\left((X - \\mathbb{E}(X))^2\\right)\n"
+"     = \\mathbb{E}(X^2) - \\mathbb{E}(X)^2\n"
+"\\quad\\text{(formule de Koenig-Huygens)}."
+msgstr ""
+
+msgid "Elle décrit l'**étalement** de la distribution, et :math:`V(aX + b) = a^2\\,V(X)`. L'**écart type** :math:`\\sigma = \\sqrt{V(X)}` a la dimension de :math:`X`, et :math:`\\sigma(aX + b) = |a|\\,\\sigma(X)`."
+msgstr "It describes the **spread** of the distribution, and :math:`V(aX + b) = a^2\\,V(X)`. The **standard deviation** :math:`\\sigma = \\sqrt{V(X)}` has the dimension of :math:`X`, and :math:`\\sigma(aX + b) = |a|\\,\\sigma(X)`."
+
+msgid "Une VA :math:`Y` est **centrée réduite** si :math:`\\mathbb{E}(Y) = 0` et :math:`V(Y) = 1`. Si :math:`\\mathbb{E}(X) = \\mu` et :math:`V(X) = \\sigma^2`, la variable :math:`Y = (X - \\mu)/\\sigma` est centrée réduite, et :math:`X = \\sigma Y + \\mu`. Cette opération ne modifie pas l'allure de la densité."
+msgstr "An RV :math:`Y` is **standardised** if :math:`\\mathbb{E}(Y) = 0` and :math:`V(Y) = 1`. If :math:`\\mathbb{E}(X) = \\mu` and :math:`V(X) = \\sigma^2`, the variable :math:`Y = (X - \\mu)/\\sigma` is standardised, and :math:`X = \\sigma Y + \\mu`. This operation does not change the shape of the density."
+
+msgid "Moments statistiques"
+msgstr "Statistical moments"
+
+msgid "Les moments décrivent la **forme** de la distribution :"
+msgstr "Moments describe the **shape** of the distribution:"
+
+msgid "moment ordinaire d'ordre :math:`n` : :math:`m_n = \\mathbb{E}(X^n) = \\displaystyle\\int_{\\mathbb{R}} x^n f_X(x)\\,\\mathrm{d}x` ; la moyenne (ordre 1) localise la distribution ;"
+msgstr "raw moment of order :math:`n`: :math:`m_n = \\mathbb{E}(X^n) = \\displaystyle\\int_{\\mathbb{R}} x^n f_X(x)\\,\\mathrm{d}x`; the mean (order 1) locates the distribution;"
+
+msgid "moment centré d'ordre :math:`n \\geq 2` : :math:`\\tilde{m}_n = \\mathbb{E}\\left((X - \\mu)^n\\right)`, avec :math:`\\mu = m_1` ; la variance (ordre 2) décrit l'étalement ;"
+msgstr "central moment of order :math:`n \\geq 2`: :math:`\\tilde{m}_n = \\mathbb{E}\\left((X - \\mu)^n\\right)`, with :math:`\\mu = m_1`; the variance (order 2) describes the spread;"
+
+msgid "moment centré réduit d'ordre :math:`n \\geq 3` : :math:`\\hat{m}_n = \\mathbb{E}\\left(\\left(\\frac{X - \\mu}{\\sigma}\\right)^n\\right)`, avec :math:`\\sigma = \\sqrt{\\tilde{m}_2}`. L'ordre 3 décrit l'**asymétrie** autour de la moyenne, l'ordre 4 (**kurtosis**) l'**aplatissement** relativement à la variance."
+msgstr "standardised moment of order :math:`n \\geq 3`: :math:`\\hat{m}_n = \\mathbb{E}\\left(\\left(\\frac{X - \\mu}{\\sigma}\\right)^n\\right)`, with :math:`\\sigma = \\sqrt{\\tilde{m}_2}`. Order 3 describes the **asymmetry** (skewness) around the mean, order 4 (**kurtosis**) the **flatness** relative to the variance."
+
+msgid "Lois usuelles continues"
+msgstr "Common continuous distributions"
+
+msgid "Loi"
+msgstr "Distribution"
+
+msgid "DDP :math:`f_X(x)`"
+msgstr "PDF :math:`f_X(x)`"
+
+msgid "Espérance"
+msgstr "Expectation"
+
+msgid "Variance"
+msgstr "Variance"
+
+msgid "Uniforme :math:`\\mathcal{U}(a, b)`"
+msgstr "Uniform :math:`\\mathcal{U}(a, b)`"
+
+msgid ":math:`\\frac{1}{b-a}\\,\\mathbb{1}_{[a,b]}(x)`"
+msgstr ""
+
+msgid ":math:`\\frac{a+b}{2}`"
+msgstr ""
+
+msgid ":math:`\\frac{(b-a)^2}{12}`"
+msgstr ""
+
+msgid "Normale :math:`\\mathcal{N}(\\mu, \\sigma)`"
+msgstr "Normal :math:`\\mathcal{N}(\\mu, \\sigma)`"
+
+msgid ":math:`\\frac{1}{\\sigma\\sqrt{2\\pi}}\\exp\\left(-\\frac{(x-\\mu)^2}{2\\sigma^2}\\right)`"
+msgstr ""
+
+msgid ":math:`\\mu`"
+msgstr ""
+
+msgid ":math:`\\sigma^2`"
+msgstr ""
+
+msgid "Exponentielle :math:`\\mathcal{E}(\\lambda)`"
+msgstr "Exponential :math:`\\mathcal{E}(\\lambda)`"
+
+msgid ":math:`\\lambda e^{-\\lambda x}\\,\\mathbb{1}_{\\mathbb{R}^+}(x)`"
+msgstr ""
+
+msgid ":math:`\\frac{1}{\\lambda}`"
+msgstr ""
+
+msgid ":math:`\\frac{1}{\\lambda^2}`"
+msgstr ""
+
+msgid "Un processus :math:`X` est dit **gaussien** si ses amplitudes suivent une loi normale :math:`\\mathcal{N}(\\mu, \\sigma)`. Environ 99,7 % des valeurs sont comprises entre :math:`\\mu - 3\\sigma` et :math:`\\mu + 3\\sigma`, et le kurtosis d'une VA gaussienne vaut 3."
+msgstr "A process :math:`X` is called **Gaussian** if its amplitudes follow a normal distribution :math:`\\mathcal{N}(\\mu, \\sigma)`. About 99.7 % of the values lie between :math:`\\mu - 3\\sigma` and :math:`\\mu + 3\\sigma`, and the kurtosis of a Gaussian RV equals 3."
+
+msgid "Densité de la loi normale : 99,7 % des valeurs sont dans l'intervalle :math:`[\\mu - 3\\sigma, \\mu + 3\\sigma]`."
+msgstr "Density of the normal distribution: 99.7 % of the values lie in the interval :math:`[\\mu - 3\\sigma, \\mu + 3\\sigma]`."
+
+msgid "Théorème central limite"
+msgstr "Central limit theorem"
+
+msgid "Soient :math:`X_1, \\dots, X_N` des VA **indépendantes et identiquement distribuées**, d'espérance :math:`\\mu` et d'écart type :math:`\\sigma`. Pour :math:`N` assez grand, :math:`S_N = \\sum_{n=1}^N X_n` et :math:`M_N = S_N/N` suivent approximativement des lois normales :"
+msgstr "Let :math:`X_1, \\dots, X_N` be **independent and identically distributed** RVs, with expectation :math:`\\mu` and standard deviation :math:`\\sigma`. For :math:`N` large enough, :math:`S_N = \\sum_{n=1}^N X_n` and :math:`M_N = S_N/N` approximately follow normal distributions:"
+
+msgid ""
+"S_N \\sim \\mathcal{N}\\left(N\\mu, \\sigma\\sqrt{N}\\right), \\qquad\n"
+"M_N \\sim \\mathcal{N}\\left(\\mu, \\frac{\\sigma}{\\sqrt{N}}\\right)."
+msgstr ""
+
+msgid "Il justifie l'emploi de la loi normale pour modéliser des phénomènes qui résultent de la superposition de très nombreux phénomènes individuels indépendants, comme le bruit."
+msgstr "It justifies the use of the normal distribution to model phenomena that result from the superposition of a very large number of independent individual phenomena, such as noise."
+
+msgid "À retenir"
+msgstr "Key points"
+
+msgid "Un signal aléatoire a des amplitudes **imprévisibles**, mais ses réalisations partagent des **caractéristiques statistiques communes**. La suite du module définit ces caractéristiques (chapitre 2), apprend à les estimer (chapitre 3) et à filtrer ces signaux (chapitre 4)."
+msgstr "A random signal has **unpredictable** amplitudes, but its realisations share **common statistical characteristics**. The rest of the module defines these characteristics (chapter 2), shows how to estimate them (chapter 3) and how to filter these signals (chapter 4)."
