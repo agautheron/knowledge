@@ -22,8 +22,8 @@ Capteurs et instrumentation
    tp/tp5_quatre_fils
 
 Unité d'enseignement *Capteurs et instrumentation* (EI8 GB002) du
-département Génie biomédical de Polytech Lyon (Université Claude Bernard
-Lyon 1), en 4\ :sup:`e` année.
+département Génie biomédical de Polytech Lyon (Lyon 1 Université), en
+4\ :sup:`e` année.
 
 Présentation
 ------------

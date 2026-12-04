@@ -22,8 +22,8 @@ msgstr "Ressources"
 msgid "Biomedical Optics"
 msgstr "Optique biomédicale"
 
-msgid "Course POL2068M, Master *Ingénierie de la santé*, Université Claude Bernard Lyon 1. Shared by three M2 tracks: *Conception et optimisation des produits de santé*, *Medical device engineering* and *Medical imaging, signals and systems*."
-msgstr "UE POL2068M, Master *Ingénierie de la santé*, Université Claude Bernard Lyon 1. Commune à trois parcours de M2 : *Conception et optimisation des produits de santé*, *Medical device engineering* et *Medical imaging, signals and systems*."
+msgid "Course POL2068M, Master *Ingénierie de la santé*, Lyon 1 Université. Shared by three M2 tracks: *Conception et optimisation des produits de santé*, *Medical device engineering* and *Medical imaging, signals and systems*."
+msgstr "UE POL2068M, Master *Ingénierie de la santé*, Lyon 1 Université. Commune à trois parcours de M2 : *Conception et optimisation des produits de santé*, *Medical device engineering* et *Medical imaging, signals and systems*."
 
 msgid "The main text is written in English, the language of the technical documents and of the literature of the field; a French version is available with the language button at the top of the page. The audience is mixed (health and engineering): the physics background is recalled along the sessions."
 msgstr "Le cours est rédigé en anglais, la langue des documents techniques et de la littérature du domaine ; cette version française est accessible avec le bouton de langue en haut de la page. Le public est mixte (santé et ingénierie) : les rappels de physique sont faits au fil des séances."

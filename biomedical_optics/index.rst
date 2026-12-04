@@ -36,8 +36,8 @@ Biomedical Optics
 
    resources
 
-Course POL2068M, Master *Ingénierie de la santé*, Université Claude Bernard
-Lyon 1. Shared by three M2 tracks: *Conception et optimisation des produits de
+Course POL2068M, Master *Ingénierie de la santé*, Lyon 1 Université. Shared
+by three M2 tracks: *Conception et optimisation des produits de
 santé*, *Medical device engineering* and *Medical imaging, signals and
 systems*.
 
