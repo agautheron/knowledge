@@ -19,9 +19,6 @@ msgstr "Appendices"
 msgid "Knowledge Hub"
 msgstr "Knowledge Hub"
 
-msgid "ISTR Lyon"
-msgstr "ISTR Lyon"
-
 msgid "Institut d'Optique Graduate School"
 msgstr "Institut d'Optique Graduate School"
 
