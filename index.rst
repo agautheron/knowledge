@@ -10,7 +10,7 @@ Knowledge Hub
 
 .. toctree::
    :hidden:
-   :caption: Lyon 1 Université · Master MISS et Génie Biomédical - Polytech Lyon
+   :caption: Lyon 1 Université
 
    biomedical_optics/index
    capteurs_instrumentation/index
@@ -57,13 +57,14 @@ Knowledge Hub
 
    .. raw:: html
 
-      <h2 class="course-group__title">Lyon 1 Université · Master MISS et Génie Biomédical - Polytech Lyon</h2>
+      <h2 class="course-group__title">Lyon 1 Université</h2>
 
       <div class="course-grid">
 
         <a class="course-card" href="biomedical_optics/index.html">
           <div class="course-card__header course-card__header--bo">
             <span class="course-card__badge">Optique biomédicale</span>
+            <span class="course-card__badge course-card__badge--program" title="Master Ingénierie de la santé, parcours Medical Imaging, Signals and Systems">MISS</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Biomedical Optics</h2>
@@ -84,6 +85,7 @@ Knowledge Hub
         <a class="course-card" href="capteurs_instrumentation/index.html">
           <div class="course-card__header course-card__header--ci">
             <span class="course-card__badge">Instrumentation</span>
+            <span class="course-card__badge course-card__badge--program" title="Département Génie biomédical, Polytech Lyon">GBM</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Capteurs et instrumentation</h2>
@@ -358,13 +360,14 @@ Knowledge Hub
 
    .. raw:: html
 
-      <h2 class="course-group__title">Lyon 1 Université · MISS Master and Biomedical Engineering - Polytech Lyon</h2>
+      <h2 class="course-group__title">Lyon 1 Université</h2>
 
       <div class="course-grid">
 
         <a class="course-card" href="biomedical_optics/index.html">
           <div class="course-card__header course-card__header--bo">
             <span class="course-card__badge">Biomedical optics</span>
+            <span class="course-card__badge course-card__badge--program" title="Master in Health Engineering, Medical Imaging, Signals and Systems track">MISS</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Biomedical Optics</h2>
@@ -385,6 +388,7 @@ Knowledge Hub
         <a class="course-card" href="capteurs_instrumentation/index.html">
           <div class="course-card__header course-card__header--ci">
             <span class="course-card__badge">Instrumentation</span>
+            <span class="course-card__badge course-card__badge--program" title="Biomedical Engineering department, Polytech Lyon">GBM</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Sensors and Instrumentation</h2>
