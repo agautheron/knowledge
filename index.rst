@@ -38,11 +38,6 @@ Knowledge Hub
    :caption: Institut d'Optique Graduate School
 
    light_scattering/index
-
-.. toctree::
-   :hidden:
-   :caption: Notes de cours
-
    transfert_radiatif/index
 
 .. toctree::
@@ -289,12 +284,6 @@ Knowledge Hub
             <span class="course-card__cta">Accéder au cours →</span>
           </div>
         </a>
-
-      </div>
-
-      <h2 class="course-group__title">Notes de cours</h2>
-
-      <div class="course-grid">
 
         <a class="course-card" href="transfert_radiatif/index.html">
           <div class="course-card__header course-card__header--rt">
@@ -596,12 +585,6 @@ Knowledge Hub
             <span class="course-card__cta">Open the course →</span>
           </div>
         </a>
-
-      </div>
-
-      <h2 class="course-group__title">Lecture notes</h2>
-
-      <div class="course-grid">
 
         <a class="course-card" href="transfert_radiatif/index.html">
           <div class="course-card__header course-card__header--rt">
