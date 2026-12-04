@@ -1,0 +1,279 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Lecture 3 · Internal reflections at flat interfaces of translucent layers"
+msgstr "Cours 3 · Réflexions internes aux interfaces planes de couches translucides"
+
+msgid "Learning objectives"
+msgstr "Objectifs"
+
+msgid "Situate the methods of resolution of the RTE."
+msgstr "Situer les méthodes de résolution de l'ETR."
+
+msgid "State the assumptions of the Kubelka-Munk model and of the Saunderson correction."
+msgstr "Énoncer les hypothèses du modèle de Kubelka-Munk et de la correction de Saunderson."
+
+msgid "Explain why the internal reflectance of an interface depends on the angular distribution of light, hence on the scattering regime."
+msgstr "Expliquer pourquoi la réflectance interne d'une interface dépend de la distribution angulaire de la lumière, donc du régime de diffusion."
+
+msgid "Validate a DOM implementation against Monte Carlo simulations and choose its hyper-parameter."
+msgstr "Valider une implémentation de la DOM par comparaison avec des simulations Monte Carlo et choisir son hyperparamètre."
+
+msgid "Methods of resolution of the RTE"
+msgstr "Méthodes de résolution de l'ETR"
+
+msgid "Light scattering is described by the radiative transfer equation (RTE). It has no analytical solution in general, and several families of methods exist:"
+msgstr "La diffusion de la lumière est décrite par l'équation du transfert radiatif (ETR). Celle-ci n'a pas de solution analytique en général, et plusieurs familles de méthodes existent :"
+
+msgid "Deterministic"
+msgstr "Déterministes"
+
+msgid "Stochastic"
+msgstr "Stochastiques"
+
+msgid "Exact methods"
+msgstr "Méthodes exactes"
+
+msgid "Discrete ordinates, spherical harmonics"
+msgstr "Ordonnées discrètes, harmoniques sphériques"
+
+msgid "Monte Carlo"
+msgstr ""
+
+msgid "Approximate methods"
+msgstr "Méthodes approchées"
+
+msgid "Kubelka-Munk (2 fluxes), 4 fluxes, diffusion approximation"
+msgstr "Kubelka-Munk (2 flux), 4 flux, approximation de la diffusion"
+
+msgid "Approximate methods are fast and easy to invert (to retrieve the optical properties from measurements), but rely on assumptions on the angular distribution of light. This lecture shows when these assumptions fail."
+msgstr "Les méthodes approchées sont rapides et faciles à inverser (pour retrouver les propriétés optiques à partir de mesures), mais reposent sur des hypothèses sur la distribution angulaire de la lumière. Ce cours montre quand ces hypothèses sont mises en défaut."
+
+msgid "Why study internal reflections?"
+msgstr "Pourquoi étudier les réflexions internes ?"
+
+msgid "Kubelka-Munk model"
+msgstr "Modèle de Kubelka-Munk"
+
+msgid "The **Kubelka-Munk** (KM) model describes the light in a layer of thickness :math:`h` by two diffuse fluxes: :math:`I` going down and :math:`J` going up. They are coupled by an absorption coefficient :math:`K` and a scattering coefficient :math:`S`:"
+msgstr "Le modèle de **Kubelka-Munk** (KM) décrit la lumière dans une couche d'épaisseur :math:`h` par deux flux diffus : :math:`I` descendant et :math:`J` montant. Ils sont couplés par un coefficient d'absorption :math:`K` et un coefficient de diffusion :math:`S` :"
+
+msgid ""
+"\\frac{\\mathrm{d}I}{\\mathrm{d}z} = -(K + S)\\,I + S\\,J, \\qquad\n"
+"-\\frac{\\mathrm{d}J}{\\mathrm{d}z} = -(K + S)\\,J + S\\,I ."
+msgstr ""
+
+msgid "The model is simple and easy to use in the inverse problem. It assumes that **all the light distributions are Lambertian**: the incident light, the light inside the layer and the light that leaves it. It also assumes that the layer and the surrounding media have the same refractive index (no reflection at the interfaces)."
+msgstr "Le modèle est simple et facile à utiliser pour le problème inverse. Il suppose que **toutes les distributions de lumière sont lambertiennes** : la lumière incidente, la lumière dans la couche et la lumière qui en sort. Il suppose aussi que la couche et les milieux environnants ont le même indice de réfraction (pas de réflexion aux interfaces)."
+
+msgid "These assumptions match the d:d measuring geometry recommended by the CIE (International Commission on Illumination): diffuse illumination and diffuse detection with integrating spheres. They are less valid in the common 8°:d geometry, where the illumination is collimated."
+msgstr "Ces hypothèses correspondent à la géométrie de mesure d:d recommandée par la CIE (Commission internationale de l'éclairage) : éclairage diffus et détection diffuse avec des sphères intégrantes. Elles sont moins valables dans la géométrie courante 8°:d, où l'éclairage est collimaté."
+
+msgid "Saunderson correction"
+msgstr "Correction de Saunderson"
+
+msgid "Real materials (paints, plastics, papers) have a refractive index :math:`n > 1`. Saunderson (1942) corrected the KM reflectance :math:`R` for the reflections at the interface. With :math:`r_e` the external reflectance for the incident light and :math:`r_i` the internal reflectance for the diffuse light coming from inside, the measured reflectance is"
+msgstr "Les matériaux réels (peintures, plastiques, papiers) ont un indice de réfraction :math:`n > 1`. Saunderson (1942) a corrigé la réflectance KM :math:`R` des réflexions à l'interface. Avec :math:`r_e` la réflectance externe pour la lumière incidente et :math:`r_i` la réflectance interne pour la lumière diffuse venant de l'intérieur, la réflectance mesurée vaut"
+
+msgid "R_m = r_e + \\frac{(1 - r_e)(1 - r_i)\\,R}{1 - r_i\\,R} ."
+msgstr ""
+
+msgid "The light coming from inside a highly scattering medium is assumed Lambertian, so that :math:`r_i` is the Fresnel reflectance averaged over a Lambertian distribution:"
+msgstr "La lumière qui vient de l'intérieur d'un milieu très diffusant est supposée lambertienne, de sorte que :math:`r_i` est la réflectance de Fresnel moyennée sur une distribution lambertienne :"
+
+msgid "r_i = 2\\int_0^1 R_{21}(\\mu)\\,\\mu\\,\\mathrm{d}\\mu ."
+msgstr ""
+
+msgid "For :math:`n = 1.5`, :math:`r_i \\approx 60\\,\\%`: most of the diffuse light is trapped by **total internal reflection** beyond the critical angle (:math:`41.8°`)."
+msgstr "Pour :math:`n = 1{,}5`, :math:`r_i \\approx 60\\,\\%` : la plus grande partie de la lumière diffuse est piégée par **réflexion totale interne** au-delà de l'angle critique (:math:`41{,}8°`)."
+
+msgid "Left: Fresnel reflectance seen from inside a medium of index :math:`n` towards air; total internal reflection occurs beyond the critical angle. Right: internal reflectance of the interface for a Lambertian flux and for a collimated flux at normal incidence. For :math:`n = 1.5`, it goes from 4 % to 60 %."
+msgstr "À gauche : réflectance de Fresnel vue de l'intérieur d'un milieu d'indice :math:`n` vers l'air ; la réflexion totale interne apparaît au-delà de l'angle critique. À droite : réflectance interne de l'interface pour un flux lambertien et pour un flux collimaté en incidence normale. Pour :math:`n = 1{,}5`, elle passe de 4 % à 60 %."
+
+msgid "Case of translucent materials"
+msgstr "Cas des matériaux translucides"
+
+msgid "In a **translucent** layer (weakly scattering, or thin), the light reaching the interfaces from inside is neither Lambertian nor collimated: its angular distribution depends on the optical properties, on the depth and on the illumination. The internal reflectances at the front (:math:`r_i`) and back (:math:`r_i'`) interfaces then lie somewhere between two extremes, for :math:`n = 1.5`:"
+msgstr "Dans une couche **translucide** (peu diffusante, ou mince), la lumière qui atteint les interfaces par l'intérieur n'est ni lambertienne ni collimatée : sa distribution angulaire dépend des propriétés optiques, de la profondeur et de l'éclairage. Les réflectances internes aux interfaces avant (:math:`r_i`) et arrière (:math:`r_i'`) se situent alors entre deux extrêmes, pour :math:`n = 1{,}5` :"
+
+msgid "Lambertian fluxes: :math:`r_i = r_i' \\approx 60\\,\\%` (assumption used for human dentin and enamel, for example);"
+msgstr "flux lambertiens : :math:`r_i = r_i' \\approx 60\\,\\%` (hypothèse utilisée par exemple pour la dentine et l'émail humains) ;"
+
+msgid "collimated fluxes: :math:`r_i = r_i' \\approx 4\\,\\%`."
+msgstr "flux collimatés : :math:`r_i = r_i' \\approx 4\\,\\%`."
+
+msgid "The question of the lecture is: **what are** :math:`r_i` **and** :math:`r_i'` **for a given translucent layer?** Answering it requires the angular distribution of the light at the interfaces, i.e. a solution of the full RTE."
+msgstr "La question du cours est : **que valent** :math:`r_i` **et** :math:`r_i'` **pour une couche translucide donnée ?** Pour y répondre, il faut la distribution angulaire de la lumière aux interfaces, donc une solution de l'ETR complète."
+
+msgid "How to compute internal reflections?"
+msgstr "Comment calculer les réflexions internes ?"
+
+msgid "Optical parameters"
+msgstr "Paramètres optiques"
+
+msgid "The layer is described by:"
+msgstr "La couche est décrite par :"
+
+msgid "the absorption coefficient :math:`\\mu_a` and the scattering coefficient :math:`\\mu_s`;"
+msgstr "le coefficient d'absorption :math:`\\mu_a` et le coefficient de diffusion :math:`\\mu_s` ;"
+
+msgid "the anisotropy factor :math:`g` of the Henyey-Greenstein phase function;"
+msgstr "le facteur d'anisotropie :math:`g` de la fonction de phase de Henyey-Greenstein ;"
+
+msgid "the relative refractive index :math:`n`;"
+msgstr "l'indice de réfraction relatif :math:`n` ;"
+
+msgid "two dimensionless quantities: the **albedo** :math:`\\omega_0 = \\mu_s/(\\mu_a + \\mu_s)` and the **optical thickness** :math:`\\tau_d = (\\mu_a + \\mu_s)\\,h`."
+msgstr "deux grandeurs sans dimension : l'**albédo** :math:`\\omega_0 = \\mu_s/(\\mu_a + \\mu_s)` et l'**épaisseur optique** :math:`\\tau_d = (\\mu_a + \\mu_s)\\,h`."
+
+msgid "Geometry"
+msgstr "Géométrie"
+
+msgid "The incident light is a directional flux at normal incidence over the whole surface. With the azimuthal symmetry, the problem is one-dimensional: all quantities depend only on :math:`z` and :math:`\\theta`. The DOM with Fresnel boundary conditions (see :doc:`02_discrete_ordinates_diffusion`) then gives the **angular distribution of the light at any depth**, in particular just below each interface. The internal reflectance of an interface is the ratio of the reflected flux to the incident flux, both seen from inside:"
+msgstr "La lumière incidente est un flux directionnel en incidence normale sur toute la surface. Avec la symétrie azimutale, le problème est unidimensionnel : toutes les grandeurs ne dépendent que de :math:`z` et :math:`\\theta`. La DOM avec des conditions aux limites de Fresnel (voir :doc:`02_discrete_ordinates_diffusion`) donne alors la **distribution angulaire de la lumière à toute profondeur**, en particulier juste sous chaque interface. La réflectance interne d'une interface est le rapport du flux réfléchi au flux incident, tous deux vus de l'intérieur :"
+
+msgid ""
+"r_i = \\frac{\\int_0^1 R_{21}(\\mu)\\,I_d(0, -\\mu)\\,\\mu\\,\\mathrm{d}\\mu}\n"
+"           {\\int_0^1 I_d(0, -\\mu)\\,\\mu\\,\\mathrm{d}\\mu} ."
+msgstr ""
+
+msgid "For a Lambertian distribution (:math:`I_d` independent of :math:`\\mu`), this gives back the Saunderson value."
+msgstr "Pour une distribution lambertienne (:math:`I_d` indépendante de :math:`\\mu`), on retrouve la valeur de Saunderson."
+
+msgid "Validation of the DOM implementation"
+msgstr "Validation de l'implémentation de la DOM"
+
+msgid "A code must be validated before it is used: in practice, validating a code takes much longer than writing it. The DOM is compared with a reference, here **Monte Carlo** simulations (MCX, MCML), on the angular distribution of the reflected and transmitted light. Typical validation cases are:"
+msgstr "Un code doit être validé avant d'être utilisé : en pratique, valider un code prend beaucoup plus de temps que l'écrire. La DOM est comparée à une référence, ici des simulations **Monte Carlo** (MCX, MCML), sur la distribution angulaire de la lumière réfléchie et transmise. Des cas de validation typiques sont :"
+
+msgid "Case"
+msgstr "Cas"
+
+msgid ":math:`\\mu_a`"
+msgstr ""
+
+msgid ":math:`\\mu_s`"
+msgstr ""
+
+msgid ":math:`g`"
+msgstr ""
+
+msgid ":math:`n`"
+msgstr ""
+
+msgid ":math:`d`"
+msgstr ""
+
+msgid "Semi-infinite, isotropic"
+msgstr "Semi-infini, isotrope"
+
+msgid "0.005"
+msgstr "0,005"
+
+msgid "1"
+msgstr ""
+
+msgid "0"
+msgstr ""
+
+msgid ":math:`\\infty`"
+msgstr ""
+
+msgid "Slab, highly absorbing"
+msgstr "Couche, très absorbante"
+
+msgid "4"
+msgstr ""
+
+msgid "1 / 1.5"
+msgstr "1 / 1,5"
+
+msgid "0.5"
+msgstr "0,5"
+
+msgid "Slab, highly scattering"
+msgstr "Couche, très diffusante"
+
+msgid "9"
+msgstr ""
+
+msgid "1.5"
+msgstr "1,5"
+
+msgid "Slab, anisotropic"
+msgstr "Couche, anisotrope"
+
+msgid "0.8"
+msgstr "0,8"
+
+msgid "0.2"
+msgstr "0,2"
+
+msgid "The surrounding medium is air (:math:`\\mu_a = \\mu_s = 0`, :math:`n = 1`). The coefficients are in units of an inverse length and :math:`d` in the corresponding length. Each case tests one ingredient: absorption, scattering, anisotropy, Fresnel boundary conditions. Results from the literature (van de Hulst, Giovanelli) provide further references."
+msgstr "Le milieu environnant est l'air (:math:`\\mu_a = \\mu_s = 0`, :math:`n = 1`). Les coefficients sont en unités d'inverse de longueur et :math:`d` dans la longueur correspondante. Chaque cas teste un ingrédient : absorption, diffusion, anisotropie, conditions aux limites de Fresnel. Des résultats de la littérature (van de Hulst, Giovanelli) fournissent d'autres références."
+
+msgid "Hyper-parameters and their influence"
+msgstr "Hyperparamètres et leur influence"
+
+msgid "A **hyper-parameter** is a parameter whose value changes the accuracy of the result without being a physical parameter. In the DOM, it is the **order** :math:`N_n` **of the Legendre polynomial**, i.e. the number of discrete directions."
+msgstr "Un **hyperparamètre** est un paramètre dont la valeur modifie la précision du résultat sans être un paramètre physique. Dans la DOM, c'est l'**ordre** :math:`N_n` **du polynôme de Legendre**, c'est-à-dire le nombre de directions discrètes."
+
+msgid "**Assumption**: when :math:`N_n` is large enough, the result no longer changes."
+msgstr "**Hypothèse** : quand :math:`N_n` est assez grand, le résultat ne change plus."
+
+msgid "**Criterion**: the relative change of the mean radiance between two successive orders falls below a threshold."
+msgstr "**Critère** : la variation relative de la luminance moyenne entre deux ordres successifs passe sous un seuil."
+
+msgid "**Warning**: a too large :math:`N_n` makes the matrix of the boundary conditions singular, so it can no longer be inverted."
+msgstr "**Attention** : un :math:`N_n` trop grand rend singulière la matrice des conditions aux limites, qui ne peut alors plus être inversée."
+
+msgid "The required order depends on the case:"
+msgstr "L'ordre nécessaire dépend du cas :"
+
+msgid "with index matching, :math:`N_n` depends only slightly on the anisotropy factor :math:`g`;"
+msgstr "avec adaptation d'indice, :math:`N_n` dépend peu du facteur d'anisotropie :math:`g` ;"
+
+msgid "without index matching, :math:`N_n` depends strongly on the relative index :math:`n`. The directions must sample the Fresnel reflectance finely, in particular near the critical angle where it jumps to 1."
+msgstr "sans adaptation d'indice, :math:`N_n` dépend fortement de l'indice relatif :math:`n`. Les directions doivent échantillonner finement la réflectance de Fresnel, en particulier près de l'angle critique où elle saute à 1."
+
+msgid "Results"
+msgstr "Résultats"
+
+msgid "The internal reflectances :math:`r_i` and :math:`r_i'` are computed as functions of the optical thickness :math:`\\tau_d` and of the anisotropy factor :math:`g`, for a translucent medium of index :math:`n = 1.5` in air:"
+msgstr "Les réflectances internes :math:`r_i` et :math:`r_i'` sont calculées en fonction de l'épaisseur optique :math:`\\tau_d` et du facteur d'anisotropie :math:`g`, pour un milieu translucide d'indice :math:`n = 1{,}5` dans l'air :"
+
+msgid "for a **non-absorbing** medium (:math:`\\omega_0 = 1`);"
+msgstr "pour un milieu **non absorbant** (:math:`\\omega_0 = 1`) ;"
+
+msgid "for an **absorbing** medium (:math:`\\omega_0 = 0.7`)."
+msgstr "pour un milieu **absorbant** (:math:`\\omega_0 = 0{,}7`)."
+
+msgid "Questions"
+msgstr "Questions"
+
+msgid "Which values do :math:`r_i` and :math:`r_i'` tend to for a very thin layer (:math:`\\tau_d \\to 0`)? For a very thick one?"
+msgstr "Vers quelles valeurs tendent :math:`r_i` et :math:`r_i'` pour une couche très mince (:math:`\\tau_d \\to 0`) ? Pour une couche très épaisse ?"
+
+msgid "How does the anisotropy factor :math:`g` change the angular distribution of the light reaching the back interface, and therefore :math:`r_i'`?"
+msgstr "Comment le facteur d'anisotropie :math:`g` modifie-t-il la distribution angulaire de la lumière qui atteint l'interface arrière, et donc :math:`r_i'` ?"
+
+msgid "Why does absorption move the internal reflectances away from the Lambertian value?"
+msgstr "Pourquoi l'absorption éloigne-t-elle les réflectances internes de la valeur lambertienne ?"
+
+msgid "In which conditions can the Saunderson correction with :math:`r_i = 60\\,\\%` be used safely?"
+msgstr "Dans quelles conditions peut-on utiliser sans risque la correction de Saunderson avec :math:`r_i = 60\\,\\%` ?"
+
+msgid "To take away"
+msgstr "À retenir"
+
+msgid "Validating a code takes about ten times longer than writing it."
+msgstr "Valider un code prend environ dix fois plus de temps que l'écrire."
+
+msgid "Be aware of the hyper-parameters and of the assumptions of the models."
+msgstr "Méfiez-vous des hyperparamètres et des hypothèses des modèles."

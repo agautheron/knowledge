@@ -1,0 +1,197 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Lecture 2 · Discrete ordinates and diffusion approximation"
+msgstr "Cours 2 · Ordonnées discrètes et approximation de la diffusion"
+
+msgid "Learning objectives"
+msgstr "Objectifs"
+
+msgid "Discretise the RTE with a Gauss quadrature and write it as a linear system of differential equations."
+msgstr "Discrétiser l'ETR par une quadrature de Gauss et l'écrire comme un système linéaire d'équations différentielles."
+
+msgid "Solve this system by an eigenvalue decomposition."
+msgstr "Résoudre ce système par une décomposition en valeurs propres."
+
+msgid "Set the boundary conditions with and without index matching."
+msgstr "Poser les conditions aux limites avec et sans adaptation d'indice."
+
+msgid "Know the assumptions and the boundary conditions of the diffusion approximation."
+msgstr "Connaître les hypothèses et les conditions aux limites de l'approximation de la diffusion."
+
+msgid "The starting point is the equation of the diffuse intensity in a slab (see :doc:`01_radiative_transfer`):"
+msgstr "Le point de départ est l'équation de l'intensité diffuse dans une couche (voir :doc:`01_radiative_transfer`) :"
+
+msgid ""
+"\\mu\\,\\frac{\\mathrm{d}I_d}{\\mathrm{d}\\tau} = -I_d\n"
+"+ \\frac{1}{2}\\int_{-1}^{1} p(\\mu, \\mu')\\,I_d(\\tau, \\mu')\\,\\mathrm{d}\\mu'\n"
+"+ \\frac{F_0}{4\\pi}\\,e^{-\\tau}\\,p(\\mu, 1)."
+msgstr ""
+
+msgid "For isotropic scattering, :math:`p(\\mu, \\mu') = \\omega_0`."
+msgstr "Pour une diffusion isotrope, :math:`p(\\mu, \\mu') = \\omega_0`."
+
+msgid "Discrete ordinates method"
+msgstr "Méthode des ordonnées discrètes"
+
+msgid "Gauss quadrature"
+msgstr "Quadrature de Gauss"
+
+msgid "The discrete ordinates method (DOM) represents :math:`I_d(\\tau, \\mu)` by its values at :math:`2N` directions :math:`\\mu_j`. They are chosen to evaluate the scattering integral as accurately as possible with few points: the **Gauss-Legendre quadrature**"
+msgstr "La méthode des ordonnées discrètes (DOM) représente :math:`I_d(\\tau, \\mu)` par ses valeurs en :math:`2N` directions :math:`\\mu_j`. Celles-ci sont choisies pour évaluer l'intégrale de diffusion le plus précisément possible avec peu de points : c'est la **quadrature de Gauss-Legendre**"
+
+msgid "\\int_{-1}^{1} f(x)\\,\\mathrm{d}x \\approx \\sum_{j} a_j\\,f(x_j),"
+msgstr ""
+
+msgid "where the :math:`x_j` are the :math:`2N` roots of the Legendre polynomial :math:`P_{2N}`, and the weights (Christoffel numbers) are"
+msgstr "où les :math:`x_j` sont les :math:`2N` racines du polynôme de Legendre :math:`P_{2N}`, et les poids (nombres de Christoffel) valent"
+
+msgid "a_j = \\frac{2}{(1 - x_j^2)\\,P_{2N}'(x_j)^2} ."
+msgstr ""
+
+msgid "The quadrature follows from the Lagrange interpolation of :math:`f` on the nodes :math:`x_j`. It is exact for polynomials of degree up to :math:`4N - 1`. The roots are symmetric, so the indices are taken from :math:`-N` to :math:`N` (without 0), with :math:`\\mu_{-j} = -\\mu_j`."
+msgstr "La quadrature découle de l'interpolation de Lagrange de :math:`f` sur les nœuds :math:`x_j`. Elle est exacte pour les polynômes de degré inférieur ou égal à :math:`4N - 1`. Les racines sont symétriques : les indices vont donc de :math:`-N` à :math:`N` (sans 0), avec :math:`\\mu_{-j} = -\\mu_j`."
+
+msgid "Matrix form"
+msgstr "Forme matricielle"
+
+msgid "Writing the RTE at each :math:`\\mu_i` gives :math:`2N` coupled ordinary differential equations:"
+msgstr "En écrivant l'ETR pour chaque :math:`\\mu_i`, on obtient :math:`2N` équations différentielles ordinaires couplées :"
+
+msgid ""
+"\\frac{\\mathrm{d}I_d(\\tau, \\mu_i)}{\\mathrm{d}\\tau}\n"
+"+ \\frac{I_d(\\tau, \\mu_i)}{\\mu_i}\n"
+"- \\sum_j \\frac{a_j\\,p(\\mu_i, \\mu_j)}{2\\mu_i}\\,I_d(\\tau, \\mu_j)\n"
+"= \\frac{F_0}{4\\pi}\\,\\frac{p(\\mu_i, 1)}{\\mu_i}\\,e^{-\\tau},"
+msgstr ""
+
+msgid "that is, in matrix form,"
+msgstr "soit, sous forme matricielle,"
+
+msgid ""
+"\\frac{\\mathrm{d}\\mathbf{I}}{\\mathrm{d}\\tau} + \\mathbf{S}\\,\\mathbf{I}\n"
+"= \\mathbf{B}\\,e^{-\\tau},"
+msgstr ""
+
+msgid "with"
+msgstr "avec"
+
+msgid ""
+"S_{ii} = \\frac{1}{\\mu_i} - \\frac{a_i\\,p(\\mu_i, \\mu_i)}{2\\mu_i}, \\qquad\n"
+"S_{ij} = -\\frac{a_j\\,p(\\mu_i, \\mu_j)}{2\\mu_i}, \\qquad\n"
+"B_i = \\frac{F_0}{4\\pi}\\,\\frac{p(\\mu_i, 1)}{\\mu_i} ."
+msgstr ""
+
+msgid "Solution"
+msgstr "Résolution"
+
+msgid "The system is linear with constant coefficients."
+msgstr "Le système est linéaire à coefficients constants."
+
+msgid "**Particular solution**: :math:`\\mathbf{I}_p = \\mathbf{A}\\,e^{-\\tau}`, with :math:`\\mathbf{A} = (\\mathbf{S} - \\mathbf{1})^{-1}\\mathbf{B}`."
+msgstr "**Solution particulière** : :math:`\\mathbf{I}_p = \\mathbf{A}\\,e^{-\\tau}`, avec :math:`\\mathbf{A} = (\\mathbf{S} - \\mathbf{1})^{-1}\\mathbf{B}`."
+
+msgid "**Homogeneous solution**: looking for :math:`\\mathbf{I}_c = \\mathbf{X}\\,e^{-\\lambda\\tau}` gives the eigenvalue problem :math:`\\mathbf{S}\\mathbf{X} = \\lambda\\mathbf{X}`. The homogeneous solution is a combination of the :math:`2N` eigenvectors :math:`\\mathbf{X}^{\\langle n\\rangle}`."
+msgstr "**Solution homogène** : en cherchant :math:`\\mathbf{I}_c = \\mathbf{X}\\,e^{-\\lambda\\tau}`, on obtient le problème aux valeurs propres :math:`\\mathbf{S}\\mathbf{X} = \\lambda\\mathbf{X}`. La solution homogène est une combinaison des :math:`2N` vecteurs propres :math:`\\mathbf{X}^{\\langle n\\rangle}`."
+
+msgid "The diffuse intensity is therefore"
+msgstr "L'intensité diffuse s'écrit donc"
+
+msgid ""
+"\\mathbf{I}(\\tau) = \\sum_{n} C_n\\,\\mathbf{X}^{\\langle n\\rangle}\n"
+"e^{-\\lambda_n\\tau} + \\mathbf{A}\\,e^{-\\tau},"
+msgstr ""
+
+msgid "and the :math:`2N` scalar coefficients :math:`C_n` are given by the boundary conditions."
+msgstr "et les :math:`2N` coefficients scalaires :math:`C_n` sont donnés par les conditions aux limites."
+
+msgid "Boundary conditions"
+msgstr "Conditions aux limites"
+
+msgid "Slab with index matching"
+msgstr "Couche avec adaptation d'indice"
+
+msgid "Without diffuse light entering the layer:"
+msgstr "Sans lumière diffuse entrant dans la couche :"
+
+msgid ""
+"\\sum_n C_n X_{i,n} + A_i = 0 \\quad (i > 0,\\ \\tau = 0), \\qquad\n"
+"\\sum_n C_n X_{i,n}\\,e^{-\\lambda_n\\tau_d} + A_i\\,e^{-\\tau_d} = 0\n"
+"\\quad (i < 0,\\ \\tau = \\tau_d)."
+msgstr ""
+
+msgid "These :math:`2N` equations form a single linear system whose unknown is the vector :math:`\\mathbf{C}`."
+msgstr "Ces :math:`2N` équations forment un seul système linéaire dont l'inconnue est le vecteur :math:`\\mathbf{C}`."
+
+msgid "Semi-infinite medium with index matching"
+msgstr "Milieu semi-infini avec adaptation d'indice"
+
+msgid "The intensity must remain bounded as :math:`\\tau \\to \\infty`: the eigenvectors with negative eigenvalues are removed. Only :math:`N` coefficients remain, given by the :math:`N` conditions at :math:`\\tau = 0`."
+msgstr "L'intensité doit rester bornée quand :math:`\\tau \\to \\infty` : les vecteurs propres associés aux valeurs propres négatives sont supprimés. Il ne reste que :math:`N` coefficients, donnés par les :math:`N` conditions en :math:`\\tau = 0`."
+
+msgid "Without index matching: Fresnel reflections"
+msgstr "Sans adaptation d'indice : réflexions de Fresnel"
+
+msgid "In general the scattering layer (medium 2) has a refractive index different from the media in front (1) and behind (3). Part of the diffuse light is reflected back into the layer at each interface:"
+msgstr "En général, la couche diffusante (milieu 2) a un indice de réfraction différent de ceux des milieux situés devant (1) et derrière (3). Une partie de la lumière diffuse est renvoyée dans la couche à chaque interface :"
+
+msgid ""
+"I_d(0, \\mu > 0) = R_{21}(\\mu)\\,I_d(0, -\\mu), \\qquad\n"
+"I_d(\\tau_d, \\mu < 0) = R_{23}(\\mu)\\,I_d(\\tau_d, -\\mu),"
+msgstr ""
+
+msgid "where :math:`R_{21}` and :math:`R_{23}` are the Fresnel reflectances seen from inside the layer. Note that :math:`R_{21}(\\mu) \\neq R_{12}(\\mu)`. When the layer has the higher index, **total internal reflection** occurs beyond the critical angle. At the front interface, for :math:`i > 0`, the condition becomes"
+msgstr "où :math:`R_{21}` et :math:`R_{23}` sont les réflectances de Fresnel vues de l'intérieur de la couche. Attention : :math:`R_{21}(\\mu) \\neq R_{12}(\\mu)`. Quand la couche a l'indice le plus élevé, il y a **réflexion totale interne** au-delà de l'angle critique. À l'interface avant, pour :math:`i > 0`, la condition devient"
+
+msgid ""
+"\\sum_n C_n \\left(X_{i,n} - R_{21}(\\mu_i)\\,X_{-i,n}\\right)\n"
+"= R_{21}(\\mu_i)\\,A_{-i} - A_i,"
+msgstr ""
+
+msgid "and similarly at the back interface. The reflection of the collimated beam at the back interface can also be included in the particular solution."
+msgstr "et de même à l'interface arrière. La réflexion du faisceau collimaté à l'interface arrière peut aussi être incluse dans la solution particulière."
+
+msgid "The DOM is implemented and compared with the diffusion approximation in the chapters :doc:`../../transfert_radiatif/dom/index` of the :doc:`../../transfert_radiatif/index` course (in French), with and without fluorescence."
+msgstr "La DOM est implémentée et comparée à l'approximation de la diffusion dans les chapitres :doc:`../../transfert_radiatif/dom/index` du cours :doc:`../../transfert_radiatif/index`, avec et sans fluorescence."
+
+msgid "Diffusion approximation"
+msgstr "Approximation de la diffusion"
+
+msgid "In a **highly scattering and weakly absorbing** medium (:math:`\\mu_a \\ll \\mu_s(1-g)`), far from sources and boundaries, the intensity is almost isotropic. It is then expanded to first order in :math:`\\mu`:"
+msgstr "Dans un milieu **très diffusant et peu absorbant** (:math:`\\mu_a \\ll \\mu_s(1-g)`), loin des sources et des bords, l'intensité est presque isotrope. On la développe alors au premier ordre en :math:`\\mu` :"
+
+msgid "I(z, \\mu) \\approx \\frac{1}{4\\pi}\\left(\\Phi(z) + 3\\,F(z)\\,\\mu\\right),"
+msgstr ""
+
+msgid "where :math:`\\Phi = 2\\pi\\int_{-1}^{1} I\\,\\mathrm{d}\\mu` is the fluence rate and :math:`F` the net flux. Taking the zeroth and first moments of the RTE gives Fick's law and a diffusion equation:"
+msgstr "où :math:`\\Phi = 2\\pi\\int_{-1}^{1} I\\,\\mathrm{d}\\mu` est le débit de fluence et :math:`F` le flux net. Les moments d'ordre zéro et un de l'ETR donnent la loi de Fick et une équation de diffusion :"
+
+msgid ""
+"F = -D\\,\\frac{\\mathrm{d}\\Phi}{\\mathrm{d}z}, \\qquad\n"
+"D = \\frac{1}{3(\\mu_a + \\mu_s')}, \\qquad\n"
+"D\\,\\frac{\\mathrm{d}^2\\Phi}{\\mathrm{d}z^2} - \\mu_a\\,\\Phi = -S,"
+msgstr ""
+
+msgid "with the reduced scattering coefficient :math:`\\mu_s' = \\mu_s(1-g)` and :math:`S` the source term due to the collimated beam."
+msgstr "avec le coefficient de diffusion réduit :math:`\\mu_s' = \\mu_s(1-g)` et :math:`S` le terme source dû au faisceau collimaté."
+
+msgid "The exact condition (no diffuse light entering the medium) cannot be met by an intensity linear in :math:`\\mu`. It is replaced by a condition on the **incoming flux**: at :math:`z = 0`,"
+msgstr "La condition exacte (aucune lumière diffuse n'entre dans le milieu) ne peut pas être satisfaite par une intensité linéaire en :math:`\\mu`. On la remplace par une condition sur le **flux entrant** : en :math:`z = 0`,"
+
+msgid ""
+"F^+(0) = 2\\pi\\int_0^1 I\\,\\mu\\,\\mathrm{d}\\mu\n"
+"= \\frac{\\Phi(0)}{4} + \\frac{F(0)}{2} = 0\n"
+"\\quad\\Longrightarrow\\quad \\Phi(0) - 2D\\,\\frac{\\mathrm{d}\\Phi}{\\mathrm{d}z}(0) = 0 ."
+msgstr ""
+
+msgid "Without index matching, the incoming flux equals the fraction of the outgoing flux reflected by the interface. The condition keeps the same form with :math:`2D` replaced by :math:`2AD`, where :math:`A \\geq 1` depends on the relative refractive index through the angular moments of the Fresnel reflectance. This condition is often approximated by a **Dirichlet** condition, :math:`\\Phi = 0`, on an *extrapolated boundary* located at :math:`z = -2AD`."
+msgstr "Sans adaptation d'indice, le flux entrant est égal à la fraction du flux sortant réfléchie par l'interface. La condition garde la même forme, avec :math:`2D` remplacé par :math:`2AD`, où :math:`A \\geq 1` dépend de l'indice relatif à travers les moments angulaires de la réflectance de Fresnel. Cette condition est souvent approchée par une condition de **Dirichlet**, :math:`\\Phi = 0`, sur une *frontière extrapolée* située en :math:`z = -2AD`."
+
+msgid "The derivation of the diffusion approximation, its solutions (dipole method, Kienle method) and its validity are detailed in :doc:`../../transfert_radiatif/da/index` (in French)."
+msgstr "L'établissement de l'approximation de la diffusion, ses solutions (méthode des dipôles, méthode de Kienle) et sa validité sont détaillés dans :doc:`../../transfert_radiatif/da/index`."

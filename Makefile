@@ -125,6 +125,18 @@ ELECTRONIQUE_IMAGES = $(addprefix $(EN_FIG)/, \
 $(ELECTRONIQUE_IMAGES) &: $(EN_FIG)/schemas.py
 	python3 $<
 
+TS_FIG = traitement_signal/figures
+SIGNAL_IMAGES = $(addprefix $(TS_FIG)/, \
+	examen1_s1.png examen1_s2_s3.png examen2_s1.png examen2_s2_s3.png)
+$(SIGNAL_IMAGES) &: $(TS_FIG)/spectres.py style.py
+	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
+
+LS_FIG = light_scattering/figures
+LIGHT_SCATTERING_IMAGES = $(addprefix $(LS_FIG)/, \
+	ls_phase_functions.png ls_internal_reflections.png ls_monte_carlo_pi.png)
+$(LIGHT_SCATTERING_IMAGES) &: $(LS_FIG)/figures.py style.py
+	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
+
 #-------------------------------------------------------------------------------
 
 IMAGES = \
@@ -135,7 +147,9 @@ IMAGES = \
 	$(QUANTIFICATION_IMAGES) \
 	$(BIOMEDICAL_OPTICS_IMAGES) \
 	$(CAPTEURS_IMAGES) \
-	$(ELECTRONIQUE_IMAGES)
+	$(ELECTRONIQUE_IMAGES) \
+	$(SIGNAL_IMAGES) \
+	$(LIGHT_SCATTERING_IMAGES)
 
 # Le site est construit deux fois : français à la racine de $(BUILDDIR),
 # anglais dans $(BUILDDIR)/en (traductions dans locales/).

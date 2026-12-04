@@ -1,0 +1,62 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Examen de TP"
+msgstr "Lab exam"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Écrire les commandes Octave de base sans aide extérieure."
+msgstr "Write the basic Octave commands without outside help."
+
+msgid "Lire un spectre : fréquences présentes, fréquence d'échantillonnage, résolution fréquentielle."
+msgstr "Read a spectrum: frequencies present, sampling frequency, frequency resolution."
+
+msgid "Relier convolution en temps et produit en fréquence."
+msgstr "Relate convolution in time and product in frequency."
+
+msgid "Deux sujets de même structure ont été proposés (examen de TP de décembre 2021). Les réponses se font directement sur le sujet."
+msgstr "Two papers with the same structure were set (lab exam of December 2021). The answers are written directly on the paper."
+
+msgid "Sujet 1"
+msgstr "Paper 1"
+
+msgid "Partie 1 · Compléter un script Octave"
+msgstr "Part 1 · Complete an Octave script"
+
+msgid "Complétez le script ci-dessous : écrivez la commande Octave demandée par chaque commentaire, et répondez aux questions posées dans les commentaires."
+msgstr "Complete the script below: write the Octave command requested by each comment, and answer the questions asked in the comments."
+
+msgid "Partie 2 · « Qui » se cache derrière ce spectre ?"
+msgstr "Part 2 · \"Who\" is hiding behind this spectrum?"
+
+msgid "Le code détaillé n'est pas demandé, mais justifiez vos réponses. La figure ci-dessous montre le module de la transformée de Fourier d'un unique signal temporel :math:`s_1(t)`."
+msgstr "The detailed code is not required, but justify your answers. The figure below shows the magnitude of the Fourier transform of a single time signal :math:`s_1(t)`."
+
+msgid "Module de la TFD de :math:`s_1(t)`."
+msgstr "Magnitude of the DFT of :math:`s_1(t)`."
+
+msgid "Quelles fréquences (physiques) le signal contient-il ?"
+msgstr "Which (physical) frequencies does the signal contain?"
+
+msgid "Quelle est la fréquence d'échantillonnage de :math:`s_1(t)` ?"
+msgstr "What is the sampling frequency of :math:`s_1(t)`?"
+
+msgid "Quel est le pas fréquentiel :math:`\\Delta f` du signal échantillonné :math:`s_1(t)` ?"
+msgstr "What is the frequency step :math:`\\Delta f` of the sampled signal :math:`s_1(t)`?"
+
+msgid "**Question bonus.** La figure de gauche ci-dessous montre le module de la transformée de Fourier d'un unique signal temporel :math:`s_2(t)`. On définit :math:`s_3(t) = s_1(t) * s_2(t)`, où :math:`*` est la convolution. Complétez la figure de droite avec le module de la transformée de Fourier de :math:`s_3(t)`."
+msgstr "**Bonus question.** The left figure below shows the magnitude of the Fourier transform of a single time signal :math:`s_2(t)`. Let :math:`s_3(t) = s_1(t) * s_2(t)`, where :math:`*` is the convolution. Complete the right figure with the magnitude of the Fourier transform of :math:`s_3(t)`."
+
+msgid "À gauche, module de la TFD de :math:`s_2(t)` ; à droite, axes à compléter pour :math:`s_3(t)`."
+msgstr "Left: magnitude of the DFT of :math:`s_2(t)`; right: axes to complete for :math:`s_3(t)`."
+
+msgid "Sujet 2"
+msgstr "Paper 2"

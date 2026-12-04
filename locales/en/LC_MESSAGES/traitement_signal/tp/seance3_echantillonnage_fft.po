@@ -1,0 +1,281 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Séance 3 · Échantillonnage et représentation spectrale"
+msgstr "Session 3 · Sampling and spectral representation"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid ""
+"Étudier l'influence des paramètres de génération d'un signal échantillonné."
+msgstr "Study the influence of the generation parameters of a sampled signal."
+
+msgid ""
+"Représenter un signal dans le domaine fréquentiel : transformée de Fourier "
+"discrète (TFD) et FFT."
+msgstr ""
+"Represent a signal in the frequency domain: discrete Fourier transform (DFT)"
+" and FFT."
+
+msgid ""
+"Comprendre l'effet du prolongement par des zéros, d'un retard, et lire un "
+"spectrogramme."
+msgstr ""
+"Understand the effect of zero-padding and of a delay, and read a "
+"spectrogram."
+
+msgid ""
+"Plusieurs types de signaux sont générés et observés en temps et en "
+"fréquence. Écrivez de préférence un programme Octave par partie "
+"indépendante."
+msgstr ""
+"Several types of signals are generated and observed in time and in "
+"frequency. Preferably write one Octave program per independent part."
+
+msgid "1 · Synthèse de signaux et échantillonnage"
+msgstr "1 · Signal synthesis and sampling"
+
+msgid "Signaux échantillonnés et paramètres associés"
+msgstr "Sampled signals and their parameters"
+
+msgid ""
+"Écrivez un programme qui génère les signaux sinusoïdaux suivants et affiche,"
+" sur une même figure, les 100 premiers échantillons de chacun en fonction du"
+" temps."
+msgstr ""
+"Write a program that generates the following sine signals and displays, in "
+"the same figure, the first 100 samples of each as a function of time."
+
+msgid "Signal"
+msgstr "Signal"
+
+msgid ":math:`F_e` (Hz)"
+msgstr ":math:`F_e` (Hz)"
+
+msgid "Fréquence (Hz)"
+msgstr "Frequency (Hz)"
+
+msgid "Nombre de points"
+msgstr "Number of points"
+
+msgid "1"
+msgstr ""
+
+msgid "1000"
+msgstr ""
+
+msgid "100"
+msgstr ""
+
+msgid "512"
+msgstr ""
+
+msgid "2"
+msgstr ""
+
+msgid "200"
+msgstr ""
+
+msgid "1024"
+msgstr ""
+
+msgid "3"
+msgstr ""
+
+msgid "2000"
+msgstr ""
+
+msgid "4"
+msgstr ""
+
+msgid "5"
+msgstr ""
+
+msgid "44 100"
+msgstr "44,100"
+
+msgid "50"
+msgstr ""
+
+msgid "6"
+msgstr ""
+
+msgid "20 000"
+msgstr "20,000"
+
+msgid "7"
+msgstr ""
+
+msgid "5000"
+msgstr ""
+
+msgid "4000"
+msgstr ""
+
+msgid "2048"
+msgstr ""
+
+msgid "Exécutez le programme et corrigez les éventuelles erreurs."
+msgstr "Run the program and fix any errors."
+
+msgid "Comparez les différents cas et concluez."
+msgstr "Compare the different cases and conclude."
+
+msgid ""
+"Écoutez les signaux 1 et 2 (commande ``sound``, ou ``wavplay`` selon la "
+"version). Faites varier la fréquence d'échantillonnage de lecture. Comparez "
+"le signal 1 écouté avec :math:`F_e = 1000` Hz et le signal 2 avec :math:`F_e"
+" = 2000` Hz. Concluez."
+msgstr ""
+"Listen to signals 1 and 2 (command ``sound``, or ``wavplay`` depending on "
+"the version). Vary the playback sampling frequency. Compare signal 1 played "
+"with :math:`F_e = 1000` Hz and signal 2 with :math:`F_e = 2000` Hz. "
+"Conclude."
+
+msgid "Signaux particuliers"
+msgstr "Particular signals"
+
+msgid ""
+"*Signal composite.* Écrivez un programme qui crée et affiche un signal formé"
+" de deux sinus de même amplitude, de fréquences :math:`F_1 = 100` Hz et "
+":math:`F_2 = 200` Hz (avec :math:`F_e = 1000` Hz). Exécutez-le et corrigez "
+"les éventuelles erreurs."
+msgstr ""
+"*Composite signal.* Write a program that creates and displays a signal made "
+"of two sines of the same amplitude, with frequencies :math:`F_1 = 100` Hz "
+"and :math:`F_2 = 200` Hz (with :math:`F_e = 1000` Hz). Run it and fix any "
+"errors."
+
+msgid ""
+"*Signal aléatoire.* Écrivez un programme qui crée et affiche un signal "
+"aléatoire d'amplitude comprise entre −1 et +1 (cherchez dans l'aide comment "
+"tirer un nombre aléatoire). Quelle est la fréquence d'échantillonnage "
+"correspondante ? Exécutez-le et corrigez les éventuelles erreurs."
+msgstr ""
+"*Random signal.* Write a program that creates and displays a random signal "
+"with an amplitude between −1 and +1 (look in the help for how to draw a "
+"random number). What is the corresponding sampling frequency? Run it and fix"
+" any errors."
+
+msgid "2 · Représentation spectrale : TFD et FFT"
+msgstr "2 · Spectral representation: DFT and FFT"
+
+msgid "Spectre d'un signal composite"
+msgstr "Spectrum of a composite signal"
+
+msgid ""
+"À l'aide des fonctions ``fft`` et ``abs``, affichez le module de la "
+"transformée de Fourier (le spectre) du signal composite précédent."
+msgstr ""
+"Using the functions ``fft`` and ``abs``, display the magnitude of the "
+"Fourier transform (the spectrum) of the previous composite signal."
+
+msgid "Où se situe la fréquence :math:`f = 0` ?"
+msgstr "Where is the frequency :math:`f = 0`?"
+
+msgid ""
+"Quel doit être l'axe des fréquences du spectre ? Créez-le et affichez le "
+"spectre en fonction de la fréquence. Comparez à la théorie."
+msgstr ""
+"What should the frequency axis of the spectrum be? Create it and display the"
+" spectrum as a function of frequency. Compare with theory."
+
+msgid ""
+"On peut retrouver « artificiellement » l'allure du cas continu : placez "
+":math:`f = 0` au centre de l'affichage avec la fonction ``fftshift``."
+msgstr ""
+"The shape of the continuous case can be recovered \"artificially\": put "
+":math:`f = 0` at the centre of the display with the function ``fftshift``."
+
+msgid "Prolongement par des zéros (*zero-padding*)"
+msgstr "Zero-padding"
+
+msgid ""
+"Reprenez les questions précédentes avec le même signal auquel on ajoute "
+":math:`M` valeurs nulles, par exemple de deux façons :"
+msgstr ""
+"Repeat the previous questions with the same signal to which :math:`M` zero "
+"values are added, for example in two ways:"
+
+msgid ""
+"\\text{(i)}\\quad\n"
+"\\Big[\\,\\underbrace{x_1 \\;\\cdots\\; x_N}_{\\text{vecteur initial}}\\;\n"
+"\\underbrace{0 \\;\\cdots\\; 0}_{M \\text{ zéros}}\\,\\Big]\n"
+"\\qquad\\qquad\n"
+"\\text{(ii)}\\quad\n"
+"\\Big[\\,\\underbrace{0 \\;\\cdots\\; 0}_{M/2 \\text{ zéros}}\\;\n"
+"\\underbrace{x_1 \\;\\cdots\\; x_N}_{\\text{vecteur initial}}\\;\n"
+"\\underbrace{0 \\;\\cdots\\; 0}_{M/2 \\text{ zéros}}\\,\\Big]"
+msgstr ""
+"\\text{(i)}\\quad\n"
+"\\Big[\\,\\underbrace{x_1 \\;\\cdots\\; x_N}_{\\text{initial vector}}\\;\n"
+"\\underbrace{0 \\;\\cdots\\; 0}_{M \\text{ zeros}}\\,\\Big]\n"
+"\\qquad\\qquad\n"
+"\\text{(ii)}\\quad\n"
+"\\Big[\\,\\underbrace{0 \\;\\cdots\\; 0}_{M/2 \\text{ zeros}}\\;\n"
+"\\underbrace{x_1 \\;\\cdots\\; x_N}_{\\text{initial vector}}\\;\n"
+"\\underbrace{0 \\;\\cdots\\; 0}_{M/2 \\text{ zeros}}\\,\\Big]"
+
+msgid "Commentez et analysez les résultats."
+msgstr "Comment on and analyse the results."
+
+msgid ""
+"Relancez les programmes (sans et avec zéros) avec :math:`F_1 = 180` Hz et "
+":math:`F_2` inchangée. Observez l'effet de la valeur de :math:`M`."
+msgstr ""
+"Run the programs again (without and with zeros) with :math:`F_1 = 180` Hz "
+"and :math:`F_2` unchanged. Observe the effect of the value of :math:`M`."
+
+msgid ""
+"Quels sont les avantages et les inconvénients du prolongement par des zéros "
+"?"
+msgstr "What are the advantages and drawbacks of zero-padding?"
+
+msgid "Signal porte"
+msgstr "Rectangular pulse signal"
+
+msgid ""
+"Créez un signal porte. Affichez ce signal, son spectre et sa phase (fonction"
+" ``angle``). Concluez."
+msgstr ""
+"Create a rectangular pulse signal. Display this signal, its spectrum and its"
+" phase (function ``angle``). Conclude."
+
+msgid ""
+"Créez un nouveau signal porte, retardé par rapport au précédent. Affichez ce"
+" signal, son spectre et sa phase. Concluez."
+msgstr ""
+"Create a new rectangular pulse signal, delayed with respect to the previous "
+"one. Display this signal, its spectrum and its phase. Conclude."
+
+msgid "Pour aller plus loin"
+msgstr "Going further"
+
+msgid ""
+"Représentez la transformée de Fourier discrète du signal ``song335.wav`` de "
+"la séance 1."
+msgstr ""
+"Plot the discrete Fourier transform of the signal ``song335.wav`` from "
+"session 1."
+
+msgid ""
+"Quelles sont les trois fréquences physiques les plus élevées contenues dans "
+"le signal ?"
+msgstr ""
+"What are the three highest physical frequencies contained in the signal?"
+
+msgid ""
+"Représentez le spectrogramme du signal :math:`s`, avec une FFT calculée par "
+"tranches de 256 échantillons et un recouvrement de 64 échantillons (fonction"
+" ``specgram`` d'Octave, ``spectrogram`` sous MATLAB). Commentez la figure."
+msgstr ""
+"Plot the spectrogram of the signal :math:`s`, with an FFT computed on slices"
+" of 256 samples and an overlap of 64 samples (Octave function ``specgram``, "
+"``spectrogram`` in MATLAB). Comment on the figure."
