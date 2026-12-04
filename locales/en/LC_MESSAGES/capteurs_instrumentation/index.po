@@ -16,8 +16,8 @@ msgstr "Lab sessions (TP)"
 msgid "Capteurs et instrumentation"
 msgstr "Sensors and Instrumentation"
 
-msgid "Unité d'enseignement *Capteurs et instrumentation* (EI8 GB002) du département Génie biomédical de Polytech Lyon (Université Claude Bernard Lyon 1), en 4\\ :sup:`e` année."
-msgstr "Course *Capteurs et instrumentation* (Sensors and Instrumentation, EI8 GB002) of the Biomedical Engineering department of Polytech Lyon (Université Claude Bernard Lyon 1), 4th year."
+msgid "Unité d'enseignement *Capteurs et instrumentation* (EI8 GB002) du département Génie biomédical de Polytech Lyon (Lyon 1 Université), en 4\\ :sup:`e` année."
+msgstr "Course *Capteurs et instrumentation* (Sensors and Instrumentation, EI8 GB002) of the Biomedical Engineering department of Polytech Lyon (Lyon 1 Université), 4th year."
 
 msgid "Présentation"
 msgstr "Overview"

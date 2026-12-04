@@ -10,7 +10,7 @@ Knowledge Hub
 
 .. toctree::
    :hidden:
-   :caption: Université Claude Bernard Lyon 1 · Master MISS et Polytech Lyon
+   :caption: Lyon 1 Université · Master MISS et Polytech Lyon
 
    biomedical_optics/index
    capteurs_instrumentation/index
@@ -57,7 +57,7 @@ Knowledge Hub
 
    .. raw:: html
 
-      <h2 class="course-group__title">Université Claude Bernard Lyon 1 · Master MISS et Polytech Lyon</h2>
+      <h2 class="course-group__title">Lyon 1 Université · Master MISS et Polytech Lyon</h2>
 
       <div class="course-grid">
 
@@ -358,7 +358,7 @@ Knowledge Hub
 
    .. raw:: html
 
-      <h2 class="course-group__title">Université Claude Bernard Lyon 1 · MISS Master and Polytech Lyon</h2>
+      <h2 class="course-group__title">Lyon 1 Université · MISS Master and Polytech Lyon</h2>
 
       <div class="course-grid">
 

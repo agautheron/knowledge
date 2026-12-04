@@ -11,8 +11,8 @@
    tp/tp4_cna
 
 Module d'électronique numérique du diplôme d'État d'audioprothésiste, à
-l'ISTR (Institut des sciences et techniques de la réadaptation, Université
-Claude Bernard Lyon 1).
+l'ISTR (Institut des sciences et techniques de la réadaptation, Lyon
+1 Université).
 
 Présentation
 ------------

@@ -13,8 +13,8 @@ msgstr "Lab sessions (TP)"
 msgid "Électronique numérique"
 msgstr "Digital Electronics"
 
-msgid "Module d'électronique numérique du diplôme d'État d'audioprothésiste, à l'ISTR (Institut des sciences et techniques de la réadaptation, Université Claude Bernard Lyon 1)."
-msgstr "Digital electronics module of the French state diploma for hearing-aid specialists (*diplôme d'État d'audioprothésiste*), at ISTR (Institut des sciences et techniques de la réadaptation, Université Claude Bernard Lyon 1)."
+msgid "Module d'électronique numérique du diplôme d'État d'audioprothésiste, à l'ISTR (Institut des sciences et techniques de la réadaptation, Lyon 1 Université)."
+msgstr "Digital electronics module of the French state diploma for hearing-aid specialists (*diplôme d'État d'audioprothésiste*), at ISTR (Institut des sciences et techniques de la réadaptation, Lyon 1 Université)."
 
 msgid "Présentation"
 msgstr "Overview"

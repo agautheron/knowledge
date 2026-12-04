@@ -11,8 +11,8 @@ Traitement du signal
    tp/examen
 
 Module de bases du traitement du signal du diplôme d'État
-d'audioprothésiste (1\ :sup:`re` année), à l'ISTR (Université Claude
-Bernard Lyon 1).
+d'audioprothésiste (1\ :sup:`re` année), à l'ISTR (Lyon 1
+Université).
 
 Présentation
 ------------

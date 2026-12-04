@@ -13,8 +13,8 @@ msgstr "Lab sessions (TP)"
 msgid "Traitement du signal"
 msgstr "Signal Processing"
 
-msgid "Module de bases du traitement du signal du diplôme d'État d'audioprothésiste (1\\ :sup:`re` année), à l'ISTR (Université Claude Bernard Lyon 1)."
-msgstr "Module on the basics of signal processing of the French state diploma of hearing aid specialist (1\\ :sup:`st` year), at ISTR (Université Claude Bernard Lyon 1)."
+msgid "Module de bases du traitement du signal du diplôme d'État d'audioprothésiste (1\\ :sup:`re` année), à l'ISTR (Lyon 1 Université)."
+msgstr "Module on the basics of signal processing of the French state diploma of hearing aid specialist (1\\ :sup:`st` year), at ISTR (Lyon 1 Université)."
 
 msgid "Présentation"
 msgstr "Presentation"
