@@ -280,25 +280,25 @@ Applications
      - CM2, TD1
    * - Near-infrared spectroscopy (NIRS, fNIRS)
      - Changes in diffuse light attenuation due to hemoglobin
-     - CM7
+     - CM6
    * - Diffuse optical tomography
      - Reconstruction of :math:`\mu_a` and :math:`\mu_s'` maps
-     - CM7
+     - CM6
    * - Diffuse reflectance spectroscopy
      - Measurement of :math:`\mu_a(\lambda)` and :math:`\mu_s'(\lambda)`
      - CM6
    * - Laser speckle contrast imaging
      - Blurring of speckle by moving red blood cells
-     - CM8, TP4
+     - CM7
    * - Optical coherence tomography
      - Low-coherence interferometry, depth-resolved reflectivity
-     - CM9, TP4
+     - CM8, TD4
    * - Photoacoustic imaging
      - Ultrasound emitted by absorbed light pulses
-     - CM10
+     - CM8
    * - Photodynamic therapy, laser surgery
      - Light dose delivered to a target volume
-     - CM5, CM10
+     - CM5, CM8
 
 Course roadmap
 --------------
@@ -306,8 +306,9 @@ Course roadmap
 1. **Optical properties** (CM2, CM3): what are :math:`\mu_a`,
    :math:`\mu_s` and :math:`g`, and where do they come from?
 2. **Propagation models** (CM4, CM5, CM6): how does light travel in tissue,
-   and how do we measure optical properties?
-3. **Imaging** (CM7 to CM10): how do we form images in the incoherent and
+   how do we measure optical properties, and how do we image with diffuse
+   light?
+3. **Imaging** (CM7, CM8): how do we form images in the incoherent and
    coherent cases, and what limits their resolution?
 
 Self-assessment questions

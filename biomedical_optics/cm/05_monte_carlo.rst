@@ -17,7 +17,7 @@ a large number of photons. It is the reference method of tissue optics: it
 is used to validate the other models, to design instruments and to plan
 light-based treatments. This session presents the algorithm used by most
 codes, from MCML (Wang and Jacques, 1995) to the GPU code MCX used in
-:doc:`../tp/tp3_monte_carlo_3d`.
+:doc:`../tp/tp2_monte_carlo_3d`.
 
 Principle
 ---------
@@ -240,7 +240,7 @@ Two approaches reduce this time:
   perfectly parallel. On a graphics card, **MCX** (Fang and Boas, 2009)
   propagates thousands of packets at once and is 100 to 1000 times faster
   than a CPU code. **MCX Cloud** runs MCX on remote GPUs from a web browser,
-  with no installation (:doc:`../tp/tp3_monte_carlo_3d`).
+  with no installation (:doc:`../tp/tp2_monte_carlo_3d`).
 - **Variance reduction** and **scaling**: photon weights, roulette, and
   "white" Monte Carlo, where one simulation without absorption is rescaled
   for any :math:`\mu_a` using the path length of each packet
@@ -248,6 +248,8 @@ Two approaches reduce this time:
 
 Validation
 ----------
+
+*Going further: this section is not covered in class.*
 
 A new Monte Carlo code is validated against:
 
@@ -261,6 +263,8 @@ A new Monte Carlo code is validated against:
 
 Reference codes
 ---------------
+
+*Going further: this section is not covered in class.*
 
 .. list-table::
    :header-rows: 1
@@ -287,8 +291,8 @@ Reference codes
        (MCXLAB) interfaces.
      - CUDA / OpenCL
 
-You will write a simple code in :doc:`../tp/tp2_monte_carlo` and use MCX
-Cloud in :doc:`../tp/tp3_monte_carlo_3d`.
+You will write a simple code in :doc:`../tp/tp1_monte_carlo` and use MCX
+Cloud in :doc:`../tp/tp2_monte_carlo_3d`.
 
 Summary
 -------
@@ -342,5 +346,5 @@ Further reading
   turbid media accelerated by graphics processing units", *Opt. Express*
   17, 20178 (2009).
 - mc321.c and tiny_mc.c on the OMLC website.
-- Lab sessions :doc:`../tp/tp2_monte_carlo` and
-  :doc:`../tp/tp3_monte_carlo_3d`.
+- Lab sessions :doc:`../tp/tp1_monte_carlo` and
+  :doc:`../tp/tp2_monte_carlo_3d`.

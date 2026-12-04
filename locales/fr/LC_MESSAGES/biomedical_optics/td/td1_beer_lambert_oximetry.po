@@ -166,9 +166,6 @@ msgstr ""
 msgid ":math:`\\mu_\\text{eff} = \\sqrt{3 \\times 0.1 \\times 10.1} = 1.74 \\text{cm}^{-1}`, so :math:`\\delta = 5.7` mm, about **17 times smaller** than without scattering. Scattering lengthens the photon paths, which increases the probability of absorption, and sends part of the light back towards the surface. The penetration depth in tissue is therefore not :math:`1/\\mu_a`."
 msgstr ":math:`\\mu_\\text{eff} = \\sqrt{3 \\times 0.1 \\times 10.1} = 1.74 \\text{cm}^{-1}`, donc :math:`\\delta = 5.7` mm, environ **17 fois moins** que sans diffusion. La diffusion allonge les trajets des photons, ce qui augmente la probabilité d'absorption, et renvoie une partie de la lumière vers la surface. La profondeur de pénétration dans les tissus n'est donc pas :math:`1/\\mu_a`."
 
-msgid "Exercise 3 · Absorption of blood"
-msgstr "Exercice 3 · Absorption du sang"
-
 msgid "Show that the molar concentration of hemoglobin in whole blood is :math:`c_\\text{HbT} \\approx 2.33` mM."
 msgstr "Montrer que la concentration molaire de l'hémoglobine dans le sang total vaut :math:`c_\\text{HbT} \\approx 2.33` mM."
 
@@ -265,9 +262,6 @@ msgstr "Les deux concentrations sont multipliées par 1,05 : :math:`[\\text{HbT}
 msgid "At 800 nm the two spectra are almost equal (isosbestic point): the matrix is nearly singular. Its condition number is about 12, against 3 for 750 / 850 nm, so measurement errors are amplified about 4 times more. The two wavelengths must be chosen on either side of the isosbestic point."
 msgstr "À 800 nm, les deux spectres sont presque égaux (point isobestique) : la matrice est presque singulière. Son conditionnement vaut environ 12, contre 3 pour 750 / 850 nm : les erreurs de mesure sont donc amplifiées environ 4 fois plus. Les deux longueurs d'onde doivent être choisies de part et d'autre du point isobestique."
 
-msgid "Exercise 5 · Pulse oximetry"
-msgstr "Exercice 5 · Oxymétrie de pouls"
-
 msgid "A pulse oximeter measures the light transmitted through a finger at 660 nm and 940 nm. At each heartbeat, the arterial blood volume increases, which increases absorption by :math:`\\Delta\\mu_a(\\lambda)` over an effective path length :math:`L`."
 msgstr "Un oxymètre de pouls mesure la lumière transmise à travers un doigt à 660 nm et à 940 nm. À chaque battement cardiaque, le volume de sang artériel augmente, ce qui augmente l'absorption de :math:`\\Delta\\mu_a(\\lambda)` sur une longueur de trajet effective :math:`L`."
 
@@ -325,3 +319,12 @@ msgstr "D'autres effets ne sont pas modélisés : variations pulsatiles de la g�
 
 msgid "The calibration is done on healthy volunteers, mostly between 70 and 100 % saturation. Studies have shown that pulse oximeters overestimate saturation more often in patients with darker skin, which has motivated new standards for calibration populations."
 msgstr "L'étalonnage est fait sur des volontaires sains, surtout entre 70 et 100 % de saturation. Des études ont montré que les oxymètres de pouls surestiment plus souvent la saturation chez les patients à la peau foncée, ce qui a motivé de nouvelles normes sur les populations d'étalonnage."
+
+msgid "The session lasts 1.5 h: exercises 1, 2 and 4 are done in class, exercises 3 and 5 are left for personal work."
+msgstr "La séance dure 1 h 30 : les exercices 1, 2 et 4 sont traités en séance, les exercices 3 et 5 sont laissés en travail personnel."
+
+msgid "Exercise 3 · Absorption of blood (optional)"
+msgstr "Exercice 3 · Absorption du sang (facultatif)"
+
+msgid "Exercise 5 · Pulse oximetry (optional)"
+msgstr "Exercice 5 · Oxymétrie de pouls (facultatif)"

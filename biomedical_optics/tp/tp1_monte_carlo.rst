@@ -1,4 +1,4 @@
-TP2 · Writing a Monte Carlo code (4 h)
+TP1 · Writing a Monte Carlo code (3 h)
 ======================================
 
 .. note::
@@ -11,7 +11,8 @@ TP2 · Writing a Monte Carlo code (4 h)
 
    - Write your own Monte Carlo code for photon transport.
    - Validate it against the Beer-Lambert law and the diffusion approximation.
-   - Extend it to a multilayer medium (skin: epidermis, dermis, hypodermis).
+   - If time allows, extend it to a multilayer medium (skin: epidermis,
+     dermis, hypodermis).
 
 Planned outline
 ---------------
@@ -27,14 +28,14 @@ Planned outline
    - Collimated beam; Fresnel reflection at the surface; diffuse reflectance
      :math:`R_d` and :math:`R(\rho)`.
 
-3. **Multilayer medium**
+3. **Multilayer medium** (optional)
 
    - Layer crossing; three-layer skin model; depth of the absorbed energy.
 
 4. **Analysis**
 
    - Statistical noise versus number of photons; computing time; comparison
-     with MCML and with the same geometry simulated in MCX Cloud (TP3).
+     with MCML and with the same geometry simulated in MCX Cloud (TP2).
 
 Resources
 ---------

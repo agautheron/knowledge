@@ -11,6 +11,9 @@ TD1 · Beer-Lambert law and oximetry
      measurements at two wavelengths.
    - Understand the principle of the pulse oximeter and its limits.
 
+The session lasts 1.5 h: exercises 1, 2 and 4 are done in class, exercises 3
+and 5 are left for personal work.
+
 **Data.** Molar extinction coefficients of hemoglobin (decimal logarithm,
 S. Prahl, OMLC), in :math:`\text{cm}^{-1}\,\text{M}^{-1}`:
 
@@ -114,8 +117,8 @@ Exercise 2 · Penetration depth
       back towards the surface. The penetration depth in tissue is therefore
       not :math:`1/\mu_a`.
 
-Exercise 3 · Absorption of blood
---------------------------------
+Exercise 3 · Absorption of blood (optional)
+-------------------------------------------
 
 1. Show that the molar concentration of hemoglobin in whole blood is
    :math:`c_\text{HbT} \approx 2.33` mM.
@@ -223,8 +226,8 @@ subtracted):
       more. The two wavelengths must be chosen on either side of the
       isosbestic point.
 
-Exercise 5 · Pulse oximetry
----------------------------
+Exercise 5 · Pulse oximetry (optional)
+--------------------------------------
 
 A pulse oximeter measures the light transmitted through a finger at 660 nm and
 940 nm. At each heartbeat, the arterial blood volume increases, which

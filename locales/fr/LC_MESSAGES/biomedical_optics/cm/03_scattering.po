@@ -236,9 +236,6 @@ msgstr "Pour des particules de taille comparable à la longueur d'onde (:math:`x
 msgid "Q_\\text{sca} = \\frac{\\sigma_s}{\\pi r^2}"
 msgstr ""
 
-msgid "and the anisotropy :math:`g`. Numerical codes are freely available, for instance the Python package `miepython <https://miepython.readthedocs.io/>`__ used in :doc:`../tp/tp1_mie`."
-msgstr "et l'anisotropie :math:`g`. Des codes numériques sont librement disponibles, par exemple le module Python `miepython <https://miepython.readthedocs.io/>`__ utilisé dans le :doc:`../tp/tp1_mie`."
-
 msgid "Phase functions computed with Mie theory for spheres of three diameters (logarithmic radial scale). The small sphere scatters almost isotropically (Rayleigh regime). As the size increases, scattering becomes strongly forward and the phase function shows lobes due to interference between waves scattered by different parts of the sphere."
 msgstr "Fonctions de phase calculées par la théorie de Mie pour des sphères de trois diamètres (échelle radiale logarithmique). La petite sphère diffuse de façon presque isotrope (régime de Rayleigh). Quand la taille augmente, la diffusion devient fortement orientée vers l'avant et la fonction de phase présente des lobes dus aux interférences entre les ondes diffusées par les différentes parties de la sphère."
 
@@ -328,3 +325,9 @@ msgstr "C. F. Bohren et D. R. Huffman, *Absorption and Scattering of Light by Sm
 
 msgid "S. L. Jacques, \"Optical properties of biological tissues: a review\", *Phys. Med. Biol.* 58, R37 (2013), section on scattering."
 msgstr "S. L. Jacques, « Optical properties of biological tissues: a review », *Phys. Med. Biol.* 58, R37 (2013), section sur la diffusion."
+
+msgid "and the anisotropy :math:`g`. Numerical codes are freely available, for instance the Python package `miepython <https://miepython.readthedocs.io/>`__ used in the optional exercise of :doc:`../td/td2_mie_anisotropy`."
+msgstr "et l'anisotropie :math:`g`. Des codes numériques sont librement disponibles, par exemple le module Python `miepython <https://miepython.readthedocs.io/>`__ utilisé dans l'exercice facultatif du :doc:`../td/td2_mie_anisotropy`."
+
+msgid "*Going further: this section is not covered in class.*"
+msgstr "*Pour aller plus loin : cette partie n'est pas traitée en séance.*"

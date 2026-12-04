@@ -39,9 +39,16 @@ Planned outline
      (2013) to compare skin, brain and breast; interpret :math:`b` in terms
      of scatterer size.
 
+5. **Exercise 5 · Mie computation** (personal work, optional)
+
+   - With miepython, compute :math:`Q_\text{sca}` and :math:`g` of a 1 µm
+     polystyrene sphere in water versus wavelength, and compare the Mie phase
+     function with a Henyey-Greenstein function of the same :math:`g`.
+
 Resources
 ---------
 
 - CM3 :doc:`../cm/03_scattering`.
 - Jacques 2013, tables 1 and 2 and online data.
 - Wang & Wu, problems of chapters 2 and 3.
+- miepython documentation.

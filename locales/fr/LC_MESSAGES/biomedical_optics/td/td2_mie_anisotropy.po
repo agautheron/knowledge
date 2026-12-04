@@ -63,3 +63,12 @@ msgstr "Jacques 2013, tableaux 1 et 2 et données en ligne."
 
 msgid "Wang & Wu, problems of chapters 2 and 3."
 msgstr "Wang & Wu, exercices des chapitres 2 et 3."
+
+msgid "**Exercise 5 · Mie computation** (personal work, optional)"
+msgstr "**Exercice 5 · Calcul de Mie** (travail personnel, facultatif)"
+
+msgid "With miepython, compute :math:`Q_\\text{sca}` and :math:`g` of a 1 µm polystyrene sphere in water versus wavelength, and compare the Mie phase function with a Henyey-Greenstein function of the same :math:`g`."
+msgstr "Avec miepython, calculer :math:`Q_\\text{sca}` et :math:`g` d'une sphère de polystyrène de 1 µm dans l'eau en fonction de la longueur d'onde, et comparer la fonction de phase de Mie à une fonction de Henyey-Greenstein de même :math:`g`."
+
+msgid "miepython documentation."
+msgstr "Documentation de miepython."

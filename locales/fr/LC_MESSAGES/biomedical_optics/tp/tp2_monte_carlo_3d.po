@@ -7,9 +7,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "TP3 · 3D Monte Carlo simulations with MCX Cloud (3 h)"
-msgstr "TP3 · Simulations de Monte Carlo 3D avec MCX Cloud (3 h)"
-
 msgid "Learning objectives"
 msgstr "Objectifs de la séance"
 
@@ -30,9 +27,6 @@ msgstr "L'analyse des résultats se fait en Python ou en MATLAB, au choix."
 
 msgid "Introduction"
 msgstr ""
-
-msgid "`MCX <https://mcx.space>`__ (Monte Carlo eXtreme, Q. Fang) is a GPU-accelerated Monte Carlo code for photon transport in 3D voxelised media. It implements the algorithm of :doc:`../cm/05_monte_carlo` (and of your own code in :doc:`tp2_monte_carlo`) with a Henyey-Greenstein phase function, Fresnel reflection at boundaries and Russian roulette."
-msgstr "`MCX <https://mcx.space>`__ (Monte Carlo eXtreme, Q. Fang) est un code de Monte Carlo accéléré sur GPU pour le transport de photons dans des milieux 3D voxélisés. Il met en œuvre l'algorithme du :doc:`../cm/05_monte_carlo` (et de votre propre code du :doc:`tp2_monte_carlo`) avec une fonction de phase de Henyey-Greenstein, la réflexion de Fresnel aux frontières et la roulette russe."
 
 msgid "`MCX Cloud <https://mcx.space/cloud>`__ runs MCX in a web browser: the simulation is described by a JSON file, sent to GPUs in the cloud, and the results can be viewed online or downloaded. No GPU and no installation are needed on the lab computers."
 msgstr "`MCX Cloud <https://mcx.space/cloud>`__ exécute MCX dans un navigateur web : la simulation est décrite par un fichier JSON, envoyée à des GPU dans le cloud, et les résultats peuvent être visualisés en ligne ou téléchargés. Aucun GPU ni aucune installation ne sont nécessaires sur les ordinateurs de la salle de TP."
@@ -355,5 +349,11 @@ msgstr "S. L. Jacques, mcxyz et le cas test skin-vessel, `OMLC <https://omlc.org
 msgid "Q. Fang, D. A. Boas, \"Monte Carlo simulation of photon migration in 3D turbid media accelerated by graphics processing units\", *Opt. Express* 17, 20178 (2009)."
 msgstr ""
 
-msgid "CM3 :doc:`../cm/03_scattering`, CM4 :doc:`../cm/04_rte_diffusion`, CM5 :doc:`../cm/05_monte_carlo`, CM7 :doc:`../cm/07_incoherent_imaging`."
+msgid "TP2 · 3D Monte Carlo simulations with MCX Cloud (3 h)"
+msgstr "TP2 · Simulations de Monte Carlo 3D avec MCX Cloud (3 h)"
+
+msgid "`MCX <https://mcx.space>`__ (Monte Carlo eXtreme, Q. Fang) is a GPU-accelerated Monte Carlo code for photon transport in 3D voxelised media. It implements the algorithm of :doc:`../cm/05_monte_carlo` (and of your own code in :doc:`tp1_monte_carlo`) with a Henyey-Greenstein phase function, Fresnel reflection at boundaries and Russian roulette."
+msgstr "`MCX <https://mcx.space>`__ (Monte Carlo eXtreme, Q. Fang) est un code de Monte Carlo accéléré sur GPU pour le transport de photons dans des milieux 3D voxélisés. Il met en œuvre l'algorithme du :doc:`../cm/05_monte_carlo` (et de votre propre code du :doc:`tp1_monte_carlo`) avec une fonction de phase de Henyey-Greenstein, la réflexion de Fresnel aux frontières et la roulette russe."
+
+msgid "CM3 :doc:`../cm/03_scattering`, CM4 :doc:`../cm/04_rte_diffusion`, CM5 :doc:`../cm/05_monte_carlo`, CM6 :doc:`../cm/06_optical_properties_measurement`."
 msgstr ""

@@ -1,0 +1,92 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "**Status: outline.** The detailed content of this session has not been written yet. The outline below is the plan to follow."
+msgstr "**Statut : plan.** Le contenu détaillé de cette séance n'est pas encore rédigé. Le plan ci-dessous est celui à suivre."
+
+msgid "Learning objectives"
+msgstr "Objectifs de la séance"
+
+msgid "Describe an incoherent imaging system by its PSF and its optical transfer function (OTF, MTF)."
+msgstr "Décrire un système d'imagerie incohérent par sa PSF et sa fonction de transfert optique (OTF, MTF)."
+
+msgid "Relate resolution, numerical aperture and wavelength."
+msgstr "Relier résolution, ouverture numérique et longueur d'onde."
+
+msgid "Planned outline"
+msgstr "Plan prévu"
+
+msgid "**Linear imaging systems**"
+msgstr "**Systèmes d'imagerie linéaires**"
+
+msgid "Point spread function, convolution, shift invariance."
+msgstr "Réponse impulsionnelle (PSF), convolution, invariance par translation."
+
+msgid "Incoherent imaging is linear in intensity."
+msgstr "L'imagerie incohérente est linéaire en intensité."
+
+msgid "**Optical transfer function**"
+msgstr "**Fonction de transfert optique**"
+
+msgid "OTF as Fourier transform of the intensity PSF; MTF and PTF."
+msgstr "OTF, transformée de Fourier de la PSF en intensité ; MTF et PTF."
+
+msgid "Diffraction-limited system: Airy pattern, cut-off frequency :math:`2\\,\\text{NA}/\\lambda`, Rayleigh criterion."
+msgstr "Système limité par la diffraction : tache d'Airy, fréquence de coupure :math:`2\\,\\text{NA}/\\lambda`, critère de Rayleigh."
+
+msgid "Resources"
+msgstr "Ressources"
+
+msgid "arXiv:1802.07161, Fourier optics: basic concepts."
+msgstr "arXiv:1802.07161, Fourier optics: basic concepts."
+
+msgid "MIT OCW 2.71, lecture on coherence."
+msgstr "MIT OCW 2.71, cours sur la cohérence."
+
+msgid "Tutorial :doc:`../td/td4_psf_otf_oct`."
+msgstr "TD :doc:`../td/td4_psf_otf_oct`."
+
+msgid "CM7 · Optical imaging: PSF, OTF and speckle"
+msgstr "CM7 · Imagerie optique : PSF, OTF et speckle"
+
+msgid "Understand the difference between coherent imaging (linear in amplitude) and incoherent imaging (linear in intensity)."
+msgstr "Comprendre la différence entre imagerie cohérente (linéaire en amplitude) et incohérente (linéaire en intensité)."
+
+msgid "Explain the origin of speckle and the principle of laser speckle contrast imaging (LSCI)."
+msgstr "Expliquer l'origine du speckle et le principe de l'imagerie de contraste de speckle laser (LSCI)."
+
+msgid "Imaging through scattering media: loss of contrast with depth."
+msgstr "Imagerie à travers les milieux diffusants : perte de contraste avec la profondeur."
+
+msgid "**Coherent imaging**"
+msgstr "**Imagerie cohérente**"
+
+msgid "Temporal and spatial coherence; coherence length :math:`\\ell_c \\approx \\lambda^2/\\Delta\\lambda`."
+msgstr "Cohérence temporelle et spatiale ; longueur de cohérence :math:`\\ell_c \\approx \\lambda^2/\\Delta\\lambda`."
+
+msgid "Coherent transfer function (pupil) versus OTF (pupil autocorrelation); comparison of cut-off frequencies."
+msgstr "Fonction de transfert cohérente (pupille) et OTF (autocorrélation de la pupille) ; comparaison des fréquences de coupure."
+
+msgid "**Speckle and laser speckle contrast imaging**"
+msgstr "**Speckle et imagerie de contraste de speckle laser**"
+
+msgid "Random phasor sum; exponential intensity statistics; contrast :math:`K = \\sigma_I/\\langle I\\rangle = 1` for fully developed speckle."
+msgstr "Somme de phaseurs aléatoires ; statistique exponentielle de l'intensité ; contraste :math:`K = \\sigma_I/\\langle I\\rangle = 1` pour un speckle pleinement développé."
+
+msgid "Blurring by moving scatterers; relation between contrast, exposure time and decorrelation time; clinical applications (skin perfusion, neurosurgery, burns)."
+msgstr "Flou dû aux diffuseurs en mouvement ; relation entre contraste, temps d'exposition et temps de décorrélation ; applications cliniques (perfusion cutanée, neurochirurgie, brûlures)."
+
+msgid "Fourier optics (angular spectrum, Fresnel and Fraunhofer propagation) is only used through its results: the lens as a Fourier transformer and the pupil as a filter."
+msgstr "L'optique de Fourier (spectre angulaire, propagation de Fresnel et de Fraunhofer) n'est utilisée qu'à travers ses résultats : la lentille comme transformateur de Fourier et la pupille comme filtre."
+
+msgid "Voelz, Computational Fourier Optics (MATLAB)."
+msgstr "Voelz, Computational Fourier Optics (MATLAB)."
+
+msgid "Clinical applications of LSCI: a review, J. Biomed. Opt. (2019), PMC6983474."
+msgstr "Clinical applications of LSCI: a review, J. Biomed. Opt. (2019), PMC6983474."

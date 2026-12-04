@@ -90,9 +90,6 @@ msgid ""
 "  + S(\\mathbf{r}, \\hat{\\mathbf{s}}, t),"
 msgstr ""
 
-msgid "with :math:`\\mu_t = \\mu_a + \\mu_s` and :math:`c` the speed of light in the tissue (:math:`c = c_0/n \\approx 0.21\\ \\text{mm/ps}` for :math:`n = 1.4`). This is the **radiative transfer equation**, also called the Boltzmann transport equation. It neglects wave effects (interference, polarisation), which is justified for the incoherent, multiply scattered light of interest here. Coherent effects come back in CM8 and CM9."
-msgstr "avec :math:`\\mu_t = \\mu_a + \\mu_s` et :math:`c` la vitesse de la lumière dans le tissu (:math:`c = c_0/n \\approx 0.21\\ \\text{mm/ps}` pour :math:`n = 1.4`). C'est l'**équation du transfert radiatif**, appelée aussi équation de transport de Boltzmann. Elle néglige les effets ondulatoires (interférences, polarisation), ce qui est justifié pour la lumière incohérente et multiplement diffusée qui nous intéresse ici. Les effets cohérents reviennent aux CM8 et CM9."
-
 msgid "Three forms are used, depending on the source:"
 msgstr "Trois formes sont utilisées, selon la source :"
 
@@ -339,3 +336,9 @@ msgstr "Le cours :doc:`../../transfert_radiatif/index` note la luminance :math:`
 
 msgid "Detailed derivations in the course :doc:`../../transfert_radiatif/index`: :doc:`../../transfert_radiatif/base/01_etablissement_etr`, :doc:`../../transfert_radiatif/da/03_approximation_diffusion`, :doc:`../../transfert_radiatif/da/06_da_2d_dipoles_sans_fluo`."
 msgstr "Démonstrations détaillées dans le cours :doc:`../../transfert_radiatif/index` : :doc:`../../transfert_radiatif/base/01_etablissement_etr`, :doc:`../../transfert_radiatif/da/03_approximation_diffusion`, :doc:`../../transfert_radiatif/da/06_da_2d_dipoles_sans_fluo`."
+
+msgid "with :math:`\\mu_t = \\mu_a + \\mu_s` and :math:`c` the speed of light in the tissue (:math:`c = c_0/n \\approx 0.21\\ \\text{mm/ps}` for :math:`n = 1.4`). This is the **radiative transfer equation**, also called the Boltzmann transport equation. It neglects wave effects (interference, polarisation), which is justified for the incoherent, multiply scattered light of interest here. Coherent effects come back in CM7 and CM8."
+msgstr "avec :math:`\\mu_t = \\mu_a + \\mu_s` et :math:`c` la vitesse de la lumière dans le tissu (:math:`c = c_0/n \\approx 0.21\\ \\text{mm/ps}` pour :math:`n = 1.4`). C'est l'**équation du transfert radiatif**, appelée aussi équation de transport de Boltzmann. Elle néglige les effets ondulatoires (interférences, polarisation), ce qui est justifié pour la lumière incohérente et multiplement diffusée qui nous intéresse ici. Les effets cohérents reviennent aux CM7 et CM8."
+
+msgid "*Going further: this section is not covered in class.*"
+msgstr "*Pour aller plus loin : cette partie n'est pas traitée en séance.*"

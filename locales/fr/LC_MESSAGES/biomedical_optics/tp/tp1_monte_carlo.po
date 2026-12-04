@@ -7,9 +7,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "TP2 · Writing a Monte Carlo code (4 h)"
-msgstr "TP2 · Écrire un code de Monte Carlo (4 h)"
-
 msgid "**Status: outline.** The detailed content of this session has not been written yet. The outline below is the plan to follow."
 msgstr "**Statut : plan.** Le contenu détaillé de cette séance n'est pas encore rédigé. Le plan ci-dessous est celui à suivre."
 
@@ -21,9 +18,6 @@ msgstr "Écrire soi-même un code de Monte Carlo pour le transport de photons."
 
 msgid "Validate it against the Beer-Lambert law and the diffusion approximation."
 msgstr "Le valider contre la loi de Beer-Lambert et l'approximation de la diffusion."
-
-msgid "Extend it to a multilayer medium (skin: epidermis, dermis, hypodermis)."
-msgstr "L'étendre à un milieu multicouche (peau : épiderme, derme, hypoderme)."
 
 msgid "Planned outline"
 msgstr "Plan prévu"
@@ -43,17 +37,11 @@ msgstr "**Milieu semi-infini**"
 msgid "Collimated beam; Fresnel reflection at the surface; diffuse reflectance :math:`R_d` and :math:`R(\\rho)`."
 msgstr "Faisceau collimaté ; réflexion de Fresnel à la surface ; réflectance diffuse :math:`R_d` et :math:`R(\\rho)`."
 
-msgid "**Multilayer medium**"
-msgstr "**Milieu multicouche**"
-
 msgid "Layer crossing; three-layer skin model; depth of the absorbed energy."
 msgstr "Passage d'une couche à l'autre ; modèle de peau à trois couches ; profondeur de l'énergie absorbée."
 
 msgid "**Analysis**"
 msgstr "**Analyse**"
-
-msgid "Statistical noise versus number of photons; computing time; comparison with MCML and with the same geometry simulated in MCX Cloud (TP3)."
-msgstr "Bruit statistique en fonction du nombre de photons ; temps de calcul ; comparaison avec MCML et avec la même géométrie simulée dans MCX Cloud (TP3)."
 
 msgid "Resources"
 msgstr "Ressources"
@@ -66,3 +54,15 @@ msgstr "Manuel de MCML."
 
 msgid "CM5 :doc:`../cm/05_monte_carlo`."
 msgstr ""
+
+msgid "TP1 · Writing a Monte Carlo code (3 h)"
+msgstr "TP1 · Écrire un code de Monte Carlo (3 h)"
+
+msgid "If time allows, extend it to a multilayer medium (skin: epidermis, dermis, hypodermis)."
+msgstr "Si le temps le permet, l'étendre à un milieu multicouche (peau : épiderme, derme, hypoderme)."
+
+msgid "**Multilayer medium** (optional)"
+msgstr "**Milieu multicouche** (facultatif)"
+
+msgid "Statistical noise versus number of photons; computing time; comparison with MCML and with the same geometry simulated in MCX Cloud (TP2)."
+msgstr "Bruit statistique en fonction du nombre de photons ; temps de calcul ; comparaison avec MCML et avec la même géométrie simulée dans MCX Cloud (TP2)."

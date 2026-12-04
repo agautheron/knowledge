@@ -230,7 +230,7 @@ computed from Bessel functions. The results are expressed by the
 
 and the anisotropy :math:`g`. Numerical codes are freely available, for
 instance the Python package `miepython <https://miepython.readthedocs.io/>`__
-used in :doc:`../tp/tp1_mie`.
+used in the optional exercise of :doc:`../td/td2_mie_anisotropy`.
 
 .. figure:: ../figures/cm03_mie_phase.png
    :width: 60%
@@ -307,6 +307,8 @@ are used in :doc:`../td/td2_mie_anisotropy`.
 
 Other aspects
 -------------
+
+*Going further: this section is not covered in class.*
 
 - **Polarisation.** Single scattering by small particles polarises light;
   multiple scattering depolarises it after a few transport mean free paths.
