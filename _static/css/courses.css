@@ -135,6 +135,14 @@
   border-radius: 99px;
 }
 
+/* Badge de formation (MISS, GBM…), aligné à droite du header */
+.course-card__badge--program {
+  margin-left: auto;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,.75);
+  letter-spacing: .1em;
+}
+
 /* Corps de la carte */
 .course-card__body {
   padding: 1.2rem 1.3rem 1.4rem;

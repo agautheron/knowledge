@@ -10,10 +10,12 @@ Knowledge Hub
 
 .. toctree::
    :hidden:
-   :caption: Lyon 1 Université · Master MISS et Génie Biomédical - Polytech Lyon
+   :caption: Lyon 1 Université
 
    biomedical_optics/index
    capteurs_instrumentation/index
+   electronique_numerique/index
+   traitement_signal/index
 
 .. toctree::
    :hidden:
@@ -25,13 +27,6 @@ Knowledge Hub
    python_avance/index
    detection_contours/index
    reconstruction_3d/index
-
-.. toctree::
-   :hidden:
-   :caption: ISTR Lyon
-
-   electronique_numerique/index
-   traitement_signal/index
 
 .. toctree::
    :hidden:
@@ -57,13 +52,14 @@ Knowledge Hub
 
    .. raw:: html
 
-      <h2 class="course-group__title">Lyon 1 Université · Master MISS et Génie Biomédical - Polytech Lyon</h2>
+      <h2 class="course-group__title">Lyon 1 Université</h2>
 
       <div class="course-grid">
 
         <a class="course-card" href="biomedical_optics/index.html">
           <div class="course-card__header course-card__header--bo">
             <span class="course-card__badge">Optique biomédicale</span>
+            <span class="course-card__badge course-card__badge--program" title="Master Ingénierie de la santé, parcours Medical Imaging, Signals and Systems">MISS</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Biomedical Optics</h2>
@@ -84,6 +80,7 @@ Knowledge Hub
         <a class="course-card" href="capteurs_instrumentation/index.html">
           <div class="course-card__header course-card__header--ci">
             <span class="course-card__badge">Instrumentation</span>
+            <span class="course-card__badge course-card__badge--program" title="Département Génie biomédical, Polytech Lyon">GBM</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Capteurs et instrumentation</h2>
@@ -101,129 +98,10 @@ Knowledge Hub
           </div>
         </a>
 
-      </div>
-
-      <h2 class="course-group__title">CPE Lyon</h2>
-
-      <div class="course-grid">
-
-        <a class="course-card" href="signaux_aleatoires/index.html">
-          <div class="course-card__header course-card__header--sa">
-            <span class="course-card__badge">Signal</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Signaux aléatoires</h2>
-            <p class="course-card__desc">
-              CPE Lyon, tronc commun ETI et PSM, S7. Caractérisation, estimation et détection des signaux aléatoires, avec un projet. Disponible en français et en anglais.
-            </p>
-            <ul class="course-card__topics">
-              <li>Stationnarité, ergodicité, DSP</li>
-              <li>Estimateurs, périodogramme, Welch</li>
-              <li>Filtrage adapté</li>
-            </ul>
-            <span class="course-card__cta">Accéder au cours →</span>
-          </div>
-        </a>
-
-        <a class="course-card" href="synthese_filtres/index.html">
-          <div class="course-card__header course-card__header--sf">
-            <span class="course-card__badge">Signal</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Filtrage numérique avancé</h2>
-            <p class="course-card__desc">
-              CPE Lyon, PSM, S8. Synthèse de filtres numériques à réponse impulsionnelle finie et infinie. Disponible en français et en anglais.
-            </p>
-            <ul class="course-card__topics">
-              <li>Phase linéaire, types I à IV</li>
-              <li>Fenêtres, Parks-McClellan</li>
-              <li>Butterworth, Tchebychev, bilinéaire</li>
-            </ul>
-            <span class="course-card__cta">Accéder au cours →</span>
-          </div>
-        </a>
-
-        <a class="course-card" href="opto_electronique/index.html">
-          <div class="course-card__header course-card__header--oe">
-            <span class="course-card__badge">Optique</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Opto-électronique</h2>
-            <p class="course-card__desc">
-              CPE Lyon, PSM, S7. Sources et détecteurs de lumière : LED, radiométrie, photodétecteurs et cellules solaires. Disponible en français et en anglais.
-            </p>
-            <ul class="course-card__topics">
-              <li>LED, radiométrie, photométrie</li>
-              <li>Photodiodes, PMT, bruits, NEP</li>
-              <li>Cellules solaires, Shockley-Queisser</li>
-            </ul>
-            <span class="course-card__cta">Accéder au cours →</span>
-          </div>
-        </a>
-
-        <a class="course-card" href="python_avance/index.html">
-          <div class="course-card__header course-card__header--py">
-            <span class="course-card__badge">Programmation</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Python avancé</h2>
-            <p class="course-card__desc">
-              CPE Lyon, PSM, 4<sup>e</sup> année. Programmation orientée objet, tests et interfaces graphiques Qt, avec un mini Pacman. Disponible en français et en anglais.
-            </p>
-            <ul class="course-card__topics">
-              <li>Classes, héritage, polymorphisme</li>
-              <li>Modules, pytest, MVC</li>
-              <li>PyQt : widgets, signaux et slots</li>
-            </ul>
-            <span class="course-card__cta">Accéder au cours →</span>
-          </div>
-        </a>
-
-        <a class="course-card" href="detection_contours/index.html">
-          <div class="course-card__header course-card__header--dc">
-            <span class="course-card__badge">Image</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Détection d'éléments géométriques</h2>
-            <p class="course-card__desc">
-              CPE Lyon, ETI majeure Image, S8. Détection de contours et transformée de Hough. Disponible en français et en anglais.
-            </p>
-            <ul class="course-card__topics">
-              <li>Filtres passe-haut</li>
-              <li>Détecteur de Canny</li>
-              <li>Hough : droites et cercles</li>
-            </ul>
-            <span class="course-card__cta">Accéder au cours →</span>
-          </div>
-        </a>
-
-        <a class="course-card" href="reconstruction_3d/index.html">
-          <div class="course-card__header course-card__header--r3d">
-            <span class="course-card__badge">Vision</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Reconstruction 3D</h2>
-            <p class="course-card__desc">
-              CPE Lyon, ETI majeure IMI, S9. Points d'intérêt, appariement robuste et géométrie épipolaire. Disponible en français et en anglais.
-            </p>
-            <ul class="course-card__topics">
-              <li>Harris, SIFT, appariement</li>
-              <li>RANSAC</li>
-              <li>Matrices E et F, rectification</li>
-            </ul>
-            <span class="course-card__cta">Accéder au cours →</span>
-          </div>
-        </a>
-
-      </div>
-
-      <h2 class="course-group__title">ISTR Lyon</h2>
-
-      <div class="course-grid">
-
         <a class="course-card" href="electronique_numerique/index.html">
           <div class="course-card__header course-card__header--en">
             <span class="course-card__badge">Électronique</span>
+            <span class="course-card__badge course-card__badge--program" title="Institut des sciences et techniques de la réadaptation, diplôme d'État d'audioprothésiste">ISTR</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Électronique numérique</h2>
@@ -244,6 +122,7 @@ Knowledge Hub
         <a class="course-card" href="traitement_signal/index.html">
           <div class="course-card__header course-card__header--ts">
             <span class="course-card__badge">Signal</span>
+            <span class="course-card__badge course-card__badge--program" title="Institut des sciences et techniques de la réadaptation, diplôme d'État d'audioprothésiste">ISTR</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Traitement du signal</h2>
@@ -255,6 +134,126 @@ Knowledge Hub
               <li>Prise en main d'Octave, signaux audio</li>
               <li>Convolution, filtrage</li>
               <li>Échantillonnage, FFT, spectrogramme</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <h2 class="course-group__title">CPE Lyon</h2>
+
+      <div class="course-grid">
+
+        <a class="course-card" href="signaux_aleatoires/index.html">
+          <div class="course-card__header course-card__header--sa">
+            <span class="course-card__badge">Signal</span>
+            <span class="course-card__badge course-card__badge--program" title="Tronc commun des filières PSM et ETI">PSM/ETI</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Signaux aléatoires</h2>
+            <p class="course-card__desc">
+              CPE Lyon, tronc commun ETI et PSM, S7. Caractérisation, estimation et détection des signaux aléatoires, avec un projet. Disponible en français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Stationnarité, ergodicité, DSP</li>
+              <li>Estimateurs, périodogramme, Welch</li>
+              <li>Filtrage adapté</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="synthese_filtres/index.html">
+          <div class="course-card__header course-card__header--sf">
+            <span class="course-card__badge">Signal</span>
+            <span class="course-card__badge course-card__badge--program" title="Filière PSM">PSM</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Filtrage numérique avancé</h2>
+            <p class="course-card__desc">
+              CPE Lyon, PSM, S8. Synthèse de filtres numériques à réponse impulsionnelle finie et infinie. Disponible en français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Phase linéaire, types I à IV</li>
+              <li>Fenêtres, Parks-McClellan</li>
+              <li>Butterworth, Tchebychev, bilinéaire</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="opto_electronique/index.html">
+          <div class="course-card__header course-card__header--oe">
+            <span class="course-card__badge">Optique</span>
+            <span class="course-card__badge course-card__badge--program" title="Filière PSM">PSM</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Opto-électronique</h2>
+            <p class="course-card__desc">
+              CPE Lyon, PSM, S7. Sources et détecteurs de lumière : LED, radiométrie, photodétecteurs et cellules solaires. Disponible en français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>LED, radiométrie, photométrie</li>
+              <li>Photodiodes, PMT, bruits, NEP</li>
+              <li>Cellules solaires, Shockley-Queisser</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="python_avance/index.html">
+          <div class="course-card__header course-card__header--py">
+            <span class="course-card__badge">Programmation</span>
+            <span class="course-card__badge course-card__badge--program" title="Filière PSM">PSM</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Python avancé</h2>
+            <p class="course-card__desc">
+              CPE Lyon, PSM, 4<sup>e</sup> année. Programmation orientée objet, tests et interfaces graphiques Qt, avec un mini Pacman. Disponible en français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Classes, héritage, polymorphisme</li>
+              <li>Modules, pytest, MVC</li>
+              <li>PyQt : widgets, signaux et slots</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="detection_contours/index.html">
+          <div class="course-card__header course-card__header--dc">
+            <span class="course-card__badge">Image</span>
+            <span class="course-card__badge course-card__badge--program" title="Filière ETI, majeure IMI">IMI</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Détection d'éléments géométriques</h2>
+            <p class="course-card__desc">
+              CPE Lyon, ETI majeure Image, S8. Détection de contours et transformée de Hough. Disponible en français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Filtres passe-haut</li>
+              <li>Détecteur de Canny</li>
+              <li>Hough : droites et cercles</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="reconstruction_3d/index.html">
+          <div class="course-card__header course-card__header--r3d">
+            <span class="course-card__badge">Vision</span>
+            <span class="course-card__badge course-card__badge--program" title="Filière ETI, majeure IMI">IMI</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Reconstruction 3D</h2>
+            <p class="course-card__desc">
+              CPE Lyon, ETI majeure IMI, S9. Points d'intérêt, appariement robuste et géométrie épipolaire. Disponible en français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Harris, SIFT, appariement</li>
+              <li>RANSAC</li>
+              <li>Matrices E et F, rectification</li>
             </ul>
             <span class="course-card__cta">Accéder au cours →</span>
           </div>
@@ -358,13 +357,14 @@ Knowledge Hub
 
    .. raw:: html
 
-      <h2 class="course-group__title">Lyon 1 Université · MISS Master and Biomedical Engineering - Polytech Lyon</h2>
+      <h2 class="course-group__title">Lyon 1 Université</h2>
 
       <div class="course-grid">
 
         <a class="course-card" href="biomedical_optics/index.html">
           <div class="course-card__header course-card__header--bo">
             <span class="course-card__badge">Biomedical optics</span>
+            <span class="course-card__badge course-card__badge--program" title="Master in Health Engineering, Medical Imaging, Signals and Systems track">MISS</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Biomedical Optics</h2>
@@ -385,6 +385,7 @@ Knowledge Hub
         <a class="course-card" href="capteurs_instrumentation/index.html">
           <div class="course-card__header course-card__header--ci">
             <span class="course-card__badge">Instrumentation</span>
+            <span class="course-card__badge course-card__badge--program" title="Biomedical Engineering department, Polytech Lyon">GBM</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Sensors and Instrumentation</h2>
@@ -402,129 +403,10 @@ Knowledge Hub
           </div>
         </a>
 
-      </div>
-
-      <h2 class="course-group__title">CPE Lyon</h2>
-
-      <div class="course-grid">
-
-        <a class="course-card" href="signaux_aleatoires/index.html">
-          <div class="course-card__header course-card__header--sa">
-            <span class="course-card__badge">Signal</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Random Signals</h2>
-            <p class="course-card__desc">
-              CPE Lyon, ETI and PSM common core, S7. Characterisation, estimation and detection of random signals, with a project. Available in French and English.
-            </p>
-            <ul class="course-card__topics">
-              <li>Stationarity, ergodicity, PSD</li>
-              <li>Estimators, periodogram, Welch</li>
-              <li>Matched filtering</li>
-            </ul>
-            <span class="course-card__cta">Open the course →</span>
-          </div>
-        </a>
-
-        <a class="course-card" href="synthese_filtres/index.html">
-          <div class="course-card__header course-card__header--sf">
-            <span class="course-card__badge">Signal</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Advanced Digital Filtering</h2>
-            <p class="course-card__desc">
-              CPE Lyon, PSM, S8. Design of finite and infinite impulse response digital filters. Available in French and English.
-            </p>
-            <ul class="course-card__topics">
-              <li>Linear phase, types I to IV</li>
-              <li>Windows, Parks-McClellan</li>
-              <li>Butterworth, Chebyshev, bilinear</li>
-            </ul>
-            <span class="course-card__cta">Open the course →</span>
-          </div>
-        </a>
-
-        <a class="course-card" href="opto_electronique/index.html">
-          <div class="course-card__header course-card__header--oe">
-            <span class="course-card__badge">Optics</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Optoelectronics</h2>
-            <p class="course-card__desc">
-              CPE Lyon, PSM, S7. Light sources and detectors: LEDs, radiometry, photodetectors and solar cells. Available in French and English.
-            </p>
-            <ul class="course-card__topics">
-              <li>LEDs, radiometry, photometry</li>
-              <li>Photodiodes, PMTs, noise, NEP</li>
-              <li>Solar cells, Shockley-Queisser</li>
-            </ul>
-            <span class="course-card__cta">Open the course →</span>
-          </div>
-        </a>
-
-        <a class="course-card" href="python_avance/index.html">
-          <div class="course-card__header course-card__header--py">
-            <span class="course-card__badge">Programming</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Advanced Python</h2>
-            <p class="course-card__desc">
-              CPE Lyon, PSM, 4th year. Object-oriented programming, testing and Qt graphical interfaces, with a mini Pacman. Available in French and English.
-            </p>
-            <ul class="course-card__topics">
-              <li>Classes, inheritance, polymorphism</li>
-              <li>Modules, pytest, MVC</li>
-              <li>PyQt: widgets, signals and slots</li>
-            </ul>
-            <span class="course-card__cta">Open the course →</span>
-          </div>
-        </a>
-
-        <a class="course-card" href="detection_contours/index.html">
-          <div class="course-card__header course-card__header--dc">
-            <span class="course-card__badge">Image</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">Geometric Feature Detection</h2>
-            <p class="course-card__desc">
-              CPE Lyon, ETI Image major, S8. Edge detection and the Hough transform. Available in French and English.
-            </p>
-            <ul class="course-card__topics">
-              <li>High-pass filters</li>
-              <li>Canny detector</li>
-              <li>Hough: lines and circles</li>
-            </ul>
-            <span class="course-card__cta">Open the course →</span>
-          </div>
-        </a>
-
-        <a class="course-card" href="reconstruction_3d/index.html">
-          <div class="course-card__header course-card__header--r3d">
-            <span class="course-card__badge">Vision</span>
-          </div>
-          <div class="course-card__body">
-            <h2 class="course-card__title">3D Reconstruction</h2>
-            <p class="course-card__desc">
-              CPE Lyon, ETI IMI major, S9. Interest points, robust matching and epipolar geometry. Available in French and English.
-            </p>
-            <ul class="course-card__topics">
-              <li>Harris, SIFT, matching</li>
-              <li>RANSAC</li>
-              <li>E and F matrices, rectification</li>
-            </ul>
-            <span class="course-card__cta">Open the course →</span>
-          </div>
-        </a>
-
-      </div>
-
-      <h2 class="course-group__title">ISTR Lyon</h2>
-
-      <div class="course-grid">
-
         <a class="course-card" href="electronique_numerique/index.html">
           <div class="course-card__header course-card__header--en">
             <span class="course-card__badge">Electronics</span>
+            <span class="course-card__badge course-card__badge--program" title="Institute of Rehabilitation Sciences and Techniques, French state diploma in audiology">ISTR</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Digital Electronics</h2>
@@ -545,6 +427,7 @@ Knowledge Hub
         <a class="course-card" href="traitement_signal/index.html">
           <div class="course-card__header course-card__header--ts">
             <span class="course-card__badge">Signal</span>
+            <span class="course-card__badge course-card__badge--program" title="Institute of Rehabilitation Sciences and Techniques, French state diploma in audiology">ISTR</span>
           </div>
           <div class="course-card__body">
             <h2 class="course-card__title">Signal Processing</h2>
@@ -556,6 +439,126 @@ Knowledge Hub
               <li>Getting started with Octave, audio signals</li>
               <li>Convolution, filtering</li>
               <li>Sampling, FFT, spectrogram</li>
+            </ul>
+            <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <h2 class="course-group__title">CPE Lyon</h2>
+
+      <div class="course-grid">
+
+        <a class="course-card" href="signaux_aleatoires/index.html">
+          <div class="course-card__header course-card__header--sa">
+            <span class="course-card__badge">Signal</span>
+            <span class="course-card__badge course-card__badge--program" title="Common core of the PSM and ETI programmes">PSM/ETI</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Random Signals</h2>
+            <p class="course-card__desc">
+              CPE Lyon, ETI and PSM common core, S7. Characterisation, estimation and detection of random signals, with a project. Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Stationarity, ergodicity, PSD</li>
+              <li>Estimators, periodogram, Welch</li>
+              <li>Matched filtering</li>
+            </ul>
+            <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="synthese_filtres/index.html">
+          <div class="course-card__header course-card__header--sf">
+            <span class="course-card__badge">Signal</span>
+            <span class="course-card__badge course-card__badge--program" title="PSM programme">PSM</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Advanced Digital Filtering</h2>
+            <p class="course-card__desc">
+              CPE Lyon, PSM, S8. Design of finite and infinite impulse response digital filters. Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Linear phase, types I to IV</li>
+              <li>Windows, Parks-McClellan</li>
+              <li>Butterworth, Chebyshev, bilinear</li>
+            </ul>
+            <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="opto_electronique/index.html">
+          <div class="course-card__header course-card__header--oe">
+            <span class="course-card__badge">Optics</span>
+            <span class="course-card__badge course-card__badge--program" title="PSM programme">PSM</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Optoelectronics</h2>
+            <p class="course-card__desc">
+              CPE Lyon, PSM, S7. Light sources and detectors: LEDs, radiometry, photodetectors and solar cells. Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>LEDs, radiometry, photometry</li>
+              <li>Photodiodes, PMTs, noise, NEP</li>
+              <li>Solar cells, Shockley-Queisser</li>
+            </ul>
+            <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="python_avance/index.html">
+          <div class="course-card__header course-card__header--py">
+            <span class="course-card__badge">Programming</span>
+            <span class="course-card__badge course-card__badge--program" title="PSM programme">PSM</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Advanced Python</h2>
+            <p class="course-card__desc">
+              CPE Lyon, PSM, 4th year. Object-oriented programming, testing and Qt graphical interfaces, with a mini Pacman. Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Classes, inheritance, polymorphism</li>
+              <li>Modules, pytest, MVC</li>
+              <li>PyQt: widgets, signals and slots</li>
+            </ul>
+            <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="detection_contours/index.html">
+          <div class="course-card__header course-card__header--dc">
+            <span class="course-card__badge">Image</span>
+            <span class="course-card__badge course-card__badge--program" title="ETI programme, IMI major">IMI</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Geometric Feature Detection</h2>
+            <p class="course-card__desc">
+              CPE Lyon, ETI Image major, S8. Edge detection and the Hough transform. Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>High-pass filters</li>
+              <li>Canny detector</li>
+              <li>Hough: lines and circles</li>
+            </ul>
+            <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="reconstruction_3d/index.html">
+          <div class="course-card__header course-card__header--r3d">
+            <span class="course-card__badge">Vision</span>
+            <span class="course-card__badge course-card__badge--program" title="ETI programme, IMI major">IMI</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">3D Reconstruction</h2>
+            <p class="course-card__desc">
+              CPE Lyon, ETI IMI major, S9. Interest points, robust matching and epipolar geometry. Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Harris, SIFT, matching</li>
+              <li>RANSAC</li>
+              <li>E and F matrices, rectification</li>
             </ul>
             <span class="course-card__cta">Open the course →</span>
           </div>
