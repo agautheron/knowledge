@@ -1,0 +1,206 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Décrire l'absorption, l'émission spontanée et l'émission stimulée, et expliquer la nécessité d'une inversion de population."
+msgstr "Describe absorption, spontaneous emission and stimulated emission, and explain why a population inversion is needed."
+
+msgid "Comparer les systèmes à 3 et 4 niveaux."
+msgstr "Compare 3-level and 4-level systems."
+
+msgid "Expliquer le rôle de la cavité : sélection spatiale (faisceau gaussien) et spectrale (modes longitudinaux), condition d'oscillation."
+msgstr "Explain the role of the cavity: spatial selection (Gaussian beam) and spectral selection (longitudinal modes), oscillation condition."
+
+msgid "Expliquer le principe des lasers déclenchés et à modes verrouillés et estimer leur puissance crête."
+msgstr "Explain the principle of Q-switched and mode-locked lasers and estimate their peak power."
+
+msgid "Citer les principaux types de lasers et leurs applications médicales."
+msgstr "List the main types of lasers and their medical applications."
+
+msgid "Le mot LASER signifie *Light Amplification by Stimulated Emission of Radiation*. Un laser associe trois éléments : un **milieu amplificateur**, un système de **pompage** et une **cavité** optique. Le premier laser (à rubis) a été réalisé par Maiman en 1960."
+msgstr "LASER stands for *Light Amplification by Stimulated Emission of Radiation*. A laser combines three elements: a **gain medium**, a **pumping** system and an optical **cavity**. The first laser (ruby) was built by Maiman in 1960."
+
+msgid "Principe"
+msgstr "Principle"
+
+msgid "Le milieu amplificateur : l'émission stimulée"
+msgstr "The gain medium: stimulated emission"
+
+msgid "Considérons deux niveaux d'énergie :math:`E_1 < E_2`, de populations :math:`N_1` et :math:`N_2`, et un photon d'énergie :math:`h\\nu = E_2 - E_1`. Trois processus sont en compétition :"
+msgstr "Consider two energy levels :math:`E_1 < E_2`, with populations :math:`N_1` and :math:`N_2`, and a photon of energy :math:`h\\nu = E_2 - E_1`. Three processes compete:"
+
+msgid "**absorption** : un atome du niveau bas absorbe le photon et passe dans le niveau haut ;"
+msgstr "**absorption**: an atom in the lower level absorbs the photon and moves to the upper level;"
+
+msgid "**émission spontanée** : un atome du niveau haut se désexcite en émettant un photon de direction et de phase aléatoires ;"
+msgstr "**spontaneous emission**: an atom in the upper level relaxes by emitting a photon with random direction and phase;"
+
+msgid "**émission stimulée** : un photon incident provoque la désexcitation d'un atome du niveau haut, qui émet un photon **identique** (même fréquence, même direction, même phase, même polarisation). La lumière est **amplifiée**."
+msgstr "**stimulated emission**: an incident photon triggers the relaxation of an atom in the upper level, which emits an **identical** photon (same frequency, direction, phase and polarisation). Light is **amplified**."
+
+msgid "Un photon a autant de chances d'être absorbé par un atome du niveau bas que d'être dupliqué par un atome du niveau haut : absorption et émission stimulée sont réciproques. Pour amplifier, il faut donc plus d'atomes dans le niveau haut que dans le niveau bas. De plus, l'émission stimulée est d'autant plus probable que le milieu contient beaucoup de photons semblables, alors que l'émission spontanée tend à vider le niveau haut."
+msgstr "A photon is as likely to be absorbed by an atom in the lower level as to be duplicated by an atom in the upper level: absorption and stimulated emission are reciprocal. Amplification therefore requires more atoms in the upper level than in the lower one. Moreover, stimulated emission becomes more likely as the medium contains more identical photons, whereas spontaneous emission tends to empty the upper level."
+
+msgid "L'inversion de population"
+msgstr "Population inversion"
+
+msgid "À l'équilibre thermodynamique, les populations suivent la loi de Boltzmann :"
+msgstr "At thermodynamic equilibrium, the populations follow Boltzmann's law:"
+
+msgid "N_2 = N_1\\, e^{-(E_2 - E_1)/kT} < N_1."
+msgstr ""
+
+msgid "Il faut donc créer une situation hors équilibre en apportant de l'énergie : c'est le **pompage**, optique (absorption de photons, lampe flash, diode) ou électrique (collisions dans une décharge, injection de courant). Il y a amplification si l'**inversion de population** :math:`\\Delta N = N_2 - N_1` est positive."
+msgstr "A non-equilibrium situation must therefore be created by supplying energy: this is **pumping**, either optical (absorption of photons, flash lamp, diode) or electrical (collisions in a discharge, current injection). Amplification occurs if the **population inversion** :math:`\\Delta N = N_2 - N_1` is positive."
+
+msgid "La cavité optique"
+msgstr "The optical cavity"
+
+msgid "Le milieu amplificateur est placé entre deux miroirs, dont l'un est partiellement transparent. La cavité **recycle les photons** : à chaque aller-retour, l'émission stimulée les multiplie (effet de cascade), et une partie sort par le miroir de sortie pour former le faisceau. La cavité est aussi un **filtre spatial** : seuls les rayons très proches de l'axe restent dans la cavité après de nombreux allers-retours."
+msgstr "The gain medium is placed between two mirrors, one of which is partially transmitting. The cavity **recycles the photons**: on each round trip, stimulated emission multiplies them (cascade effect), and part of them leaves through the output mirror to form the beam. The cavity is also a **spatial filter**: only rays very close to the axis remain in the cavity after many round trips."
+
+msgid "En résumé : (1) atomes dans le niveau fondamental ; (2) pompage, qui porte une majorité d'atomes dans le niveau excité ; (3) émissions spontanée puis stimulée ; (4) effet de cascade dû à la cavité ; (5) émission à travers le miroir de sortie."
+msgstr "In summary: (1) atoms in the ground state; (2) pumping, which brings a majority of atoms to the excited level; (3) spontaneous then stimulated emission; (4) cascade effect due to the cavity; (5) emission through the output mirror."
+
+msgid "Systèmes spectroscopiques"
+msgstr "Spectroscopic systems"
+
+msgid "Tous les atomes ne permettent pas un effet laser. Il faut des transitions purement radiatives et un ensemble de niveaux bien placés. Avec un pompage optique, il faut au minimum **trois niveaux**."
+msgstr "Not all atoms allow laser action. Purely radiative transitions and a suitable set of energy levels are needed. With optical pumping, at least **three levels** are required."
+
+msgid "**Système à 3 niveaux** (rubis) : pompage :math:`E_1 \\to E_3`, désexcitation rapide non radiative :math:`E_3 \\to E_2`, émission laser :math:`E_2 \\to E_1`. Le niveau :math:`E_2` doit être métastable (longue durée de vie) pour y stocker les atomes. Le niveau bas étant le fondamental, il faut porter plus de la moitié des atomes dans :math:`E_2` : le seuil est élevé."
+msgstr "**3-level system** (ruby): pumping :math:`E_1 \\to E_3`, fast non-radiative relaxation :math:`E_3 \\to E_2`, laser emission :math:`E_2 \\to E_1`. Level :math:`E_2` must be metastable (long lifetime) to store the atoms. Since the lower level is the ground state, more than half of the atoms must be brought to :math:`E_2`: the threshold is high."
+
+msgid "**Système à 4 niveaux** (Nd:YAG) : pompage :math:`E_0 \\to E_3`, transition laser :math:`E_2 \\to E_1`. Le niveau :math:`E_1` est assez loin du fondamental pour être quasi vide à l'équilibre, et se vide rapidement vers :math:`E_0`. L'inversion est obtenue dès qu'un atome atteint :math:`E_2` : le seuil est beaucoup plus bas."
+msgstr "**4-level system** (Nd:YAG): pumping :math:`E_0 \\to E_3`, laser transition :math:`E_2 \\to E_1`. Level :math:`E_1` is far enough from the ground state to be almost empty at equilibrium, and empties quickly to :math:`E_0`. Inversion is achieved as soon as an atom reaches :math:`E_2`: the threshold is much lower."
+
+msgid "Systèmes à 3 niveaux (gauche) et à 4 niveaux (droite) : pompage (bleu), désexcitations non radiatives rapides (tirets) et transition laser (orange)."
+msgstr "3-level (left) and 4-level (right) systems: pumping (blue), fast non-radiative relaxations (dashed) and laser transition (orange)."
+
+msgid "Propriétés des lasers"
+msgstr "Properties of lasers"
+
+msgid "Qualité spatiale : le faisceau gaussien"
+msgstr "Spatial quality: the Gaussian beam"
+
+msgid "En régime stationnaire, l'onde qui oscille dans la cavité garde la même structure spatiale à chaque aller-retour : c'est en général un **faisceau gaussien**, dont le profil d'intensité est :math:`I(r) \\propto e^{-2r^2/w^2}`. Son rayon :math:`w(z)` est minimal (:math:`w_0`) au **col** (*waist*) :"
+msgstr "In steady state, the wave oscillating in the cavity keeps the same spatial structure on every round trip: it is generally a **Gaussian beam**, with intensity profile :math:`I(r) \\propto e^{-2r^2/w^2}`. Its radius :math:`w(z)` is minimum (:math:`w_0`) at the **waist**:"
+
+msgid ""
+"w^2(z) = w_0^2\\left[1 + \\left(\\frac{z}{z_R}\\right)^2\\right], \\qquad\n"
+"z_R = \\frac{\\pi w_0^2}{\\lambda}, \\qquad\n"
+"\\theta = \\frac{\\lambda}{\\pi w_0}."
+msgstr ""
+
+msgid "Enveloppe d'un faisceau He-Ne (:math:`\\lambda = 632{,}8` nm) de col :math:`w_0 = 1` mm : au-delà de la distance de Rayleigh :math:`z_R`, le faisceau diverge avec un demi-angle :math:`\\theta` (tirets)."
+msgstr "Envelope of a He-Ne beam (:math:`\\lambda = 632.8` nm) with waist :math:`w_0 = 1` mm: beyond the Rayleigh range :math:`z_R`, the beam diverges with a half-angle :math:`\\theta` (dashed)."
+
+msgid "**Directivité** : pour un laser He-Ne de col 1 mm, la divergence est d'environ 0,2 mrad ; il faut se propager sur plusieurs mètres pour que le rayon du faisceau double."
+msgstr "**Directivity**: for a He-Ne laser with a 1 mm waist, the divergence is about 0.2 mrad; the beam must travel several metres for its radius to double."
+
+msgid "**Concentration spatiale** : focalisé par une lentille, le faisceau peut atteindre un rayon de l'ordre de :math:`\\lambda`. Un laser He-Ne de 1 mW focalisé par l'œil sur la rétine y produit un éclairement de plus de 100 W/cm², bien plus que le Soleil (au plus 10 W/cm²) : danger pour l'œil."
+msgstr "**Spatial concentration**: focused by a lens, the beam can reach a radius of the order of :math:`\\lambda`. A 1 mW He-Ne laser focused by the eye on the retina produces an irradiance of more than 100 W/cm² there, far more than the Sun (at most 10 W/cm²): a hazard for the eye."
+
+msgid "Applications médicales : assez de photons pour couper les tissus (scalpel optique) ou, à plus faible éclairement, pour les chauffer (cautérisation)."
+msgstr "Medical applications: enough photons to cut tissue (optical scalpel) or, at lower irradiance, to heat it (cauterisation)."
+
+msgid "Monochromaticité : les modes de la cavité"
+msgstr "Monochromaticity: the cavity modes"
+
+msgid "Une onde ne se maintient dans une cavité linéaire de longueur :math:`L` que si elle se reboucle en phase après un aller-retour : :math:`2L = q\\lambda`, soit des fréquences discrètes"
+msgstr "A wave can only be sustained in a linear cavity of length :math:`L` if it comes back in phase after a round trip: :math:`2L = q\\lambda`, i.e. discrete frequencies"
+
+msgid "\\nu_q = q\\,\\frac{c}{2L},"
+msgstr ""
+
+msgid "les **modes longitudinaux**, séparés de :math:`c/2L` (quelques centaines de MHz). Toute cavité bouclée fonctionne (cavité en anneau : :math:`2L` est remplacé par le périmètre). Un mode oscille s'il est dans la **courbe de gain** du milieu et si son gain dépasse les **pertes** de la cavité."
+msgstr "the **longitudinal modes**, spaced by :math:`c/2L` (a few hundred MHz). Any closed-loop cavity works (ring cavity: :math:`2L` is replaced by the perimeter). A mode oscillates if it lies within the **gain curve** of the medium and its gain exceeds the cavity **losses**."
+
+msgid "Modes longitudinaux de la cavité (traits verticaux) et courbe de gain du milieu (vert) : seuls les modes dont le gain dépasse les pertes P (orange) oscillent, ici 5 modes."
+msgstr "Longitudinal modes of the cavity (vertical lines) and gain curve of the medium (green): only the modes whose gain exceeds the losses P oscillate (orange), here 5 modes."
+
+msgid "Fonctionnement naturellement **multimode** : :math:`\\Delta\\nu \\sim 10^{10}` Hz, soit :math:`\\Delta\\lambda \\sim 0{,}01` nm."
+msgstr "Natural **multimode** operation: :math:`\\Delta\\nu \\sim 10^{10}` Hz, i.e. :math:`\\Delta\\lambda \\sim 0.01` nm."
+
+msgid "Fonctionnement **monomode** (pertes sélectives) : :math:`\\Delta\\nu \\sim 10^6` Hz, :math:`\\Delta\\lambda \\sim 10^{-6}` nm (métrologie, télécommunications)."
+msgstr "**Single-mode** operation (selective losses): :math:`\\Delta\\nu \\sim 10^6` Hz, :math:`\\Delta\\lambda \\sim 10^{-6}` nm (metrology, telecommunications)."
+
+msgid "Fonctionnement **fortement multimode** : laser titane-saphir, :math:`\\Delta\\nu = 4 \\times 10^{14}` Hz, :math:`\\Delta\\lambda \\sim 300` nm."
+msgstr "**Strongly multimode** operation: titanium-sapphire laser, :math:`\\Delta\\nu = 4 \\times 10^{14}` Hz, :math:`\\Delta\\lambda \\sim 300` nm."
+
+msgid "Les **lasers accordables** utilisent un niveau bas élargi en bande (Ti:Sa de 700 à 1100 nm, colorants dans le visible)."
+msgstr "**Tunable lasers** use a lower level broadened into a band (Ti:Sa from 700 to 1100 nm, dyes in the visible)."
+
+msgid "**Condition d'oscillation et saturation du gain.** Le gain :math:`G = P_s/P_e` est proportionnel à l'inversion de population. Pour que l'intensité se construise, il faut un gain supérieur aux pertes. Le nombre de photons stimulés étant limité par le pompage, le gain diminue quand la puissance intracavité augmente (**saturation**) et se stabilise à la valeur des pertes en régime permanent."
+msgstr "**Oscillation condition and gain saturation.** The gain :math:`G = P_s/P_e` is proportional to the population inversion. For the intensity to build up, the gain must exceed the losses. Since the number of stimulated photons is limited by pumping, the gain decreases as the intracavity power increases (**saturation**) and settles at the value of the losses in steady state."
+
+msgid "Les lasers impulsionnels"
+msgstr "Pulsed lasers"
+
+msgid "Laser déclenché (Q-switch) : impulsions nanosecondes"
+msgstr "Q-switched laser: nanosecond pulses"
+
+msgid "On maintient des pertes élevées dans la cavité pendant le pompage : l'inversion de population, donc le gain, devient très grande (le milieu stocke l'énergie). On abaisse brusquement les pertes : l'oscillation s'établit en quelques allers-retours et le niveau haut se vide en une **impulsion géante**, puis le gain retombe sous les pertes."
+msgstr "High losses are maintained in the cavity during pumping: the population inversion, and hence the gain, becomes very large (the medium stores energy). The losses are then suddenly lowered: oscillation builds up in a few round trips and the upper level empties in a **giant pulse**, after which the gain falls back below the losses."
+
+msgid "Le déclenchement actif utilise une **cellule de Pockels**, cristal électro-optique commandé en tension qui joue le rôle de « porte de polarisation ». Données typiques (Nd:YAG) : durée 1 à 100 ns (au minimum un aller-retour dans la cavité), cadence de quelques Hz à 100 kHz."
+msgstr "Active Q-switching uses a **Pockels cell**, a voltage-controlled electro-optic crystal acting as a \"polarisation gate\". Typical figures (Nd:YAG): duration 1 to 100 ns (at least one cavity round trip), repetition rate from a few Hz to 100 kHz."
+
+msgid "**Puissance crête** : pour une durée de 5 ns, une cadence de 10 Hz et une puissance moyenne de 10 W,"
+msgstr "**Peak power**: for a 5 ns duration, a 10 Hz repetition rate and a 10 W average power,"
+
+msgid "P_{\\text{crête}} = \\frac{P_{\\text{moy}}}{f\\,\\tau} = 200\\ \\mathrm{MW}."
+msgstr ""
+
+msgid "Applications : détatouage, ablation, spectroscopie de plasma induit par laser (LIBS)."
+msgstr "Applications: tattoo removal, ablation, laser-induced breakdown spectroscopy (LIBS)."
+
+msgid "Verrouillage de modes : impulsions femtosecondes"
+msgstr "Mode locking: femtosecond pulses"
+
+msgid "On laisse le laser osciller en continu, mais un modulateur rapide, ouvert une fois par aller-retour, n'autorise qu'un seul paquet de photons à circuler dans la cavité. Les modes longitudinaux sont alors **en phase**. La somme de :math:`N` modes de fréquences :math:`\\nu_0 + q\\,c/2L` en phase donne des impulsions répétées à la période :math:`2L/c`, d'autant plus brèves que :math:`N` est grand."
+msgstr "The laser is left oscillating continuously, but a fast modulator, open once per round trip, allows only a single packet of photons to circulate in the cavity. The longitudinal modes are then **in phase**. The sum of :math:`N` in-phase modes of frequencies :math:`\\nu_0 + q\\,c/2L` gives pulses repeated with period :math:`2L/c`, which are shorter as :math:`N` gets larger."
+
+msgid "Intensité résultant de la somme de 1, 2, 4 et 6 modes en phase : la période reste :math:`2L/c`, les impulsions s'affinent quand le nombre de modes augmente."
+msgstr "Intensity resulting from the sum of 1, 2, 4 and 6 in-phase modes: the period remains :math:`2L/c`, and the pulses get narrower as the number of modes increases."
+
+msgid "La durée d'impulsion ne dépend que de la largeur de la courbe de gain : :math:`\\tau \\approx 1/\\Delta\\nu` (environ 10 ps pour Nd:YAG, 10 fs pour Ti:Sa)."
+msgstr "The pulse duration depends only on the width of the gain curve: :math:`\\tau \\approx 1/\\Delta\\nu` (about 10 ps for Nd:YAG, 10 fs for Ti:Sa)."
+
+msgid "La cadence ne dépend que de la longueur de la cavité : :math:`f = c/2L`."
+msgstr "The repetition rate depends only on the cavity length: :math:`f = c/2L`."
+
+msgid "Il faut donc un matériau à très large bande de gain (titane-saphir, colorants, fibres dopées erbium)."
+msgstr "A material with a very broad gain band is therefore needed (titanium-sapphire, dyes, erbium-doped fibres)."
+
+msgid "Les différents types de lasers"
+msgstr "Types of lasers"
+
+msgid "**Lasers à gaz** : hélium-néon (premier laser à gaz, 1960, 632,8 nm, pompage par décharge et transfert d'énergie He → Ne) ; CO\\ :sub:`2` (infrarouge moyen, 9,6 et 10,6 µm, jusqu'à 100 kW en continu, découpe, soudure, chirurgie) ; lasers à gaz ionisé (argon : 488 et 514 nm ; krypton : 647 nm) ; **excimères** (ArF 193 nm, KrF 248 nm, XeCl 308 nm…), dont l'état fondamental instable garantit l'inversion, en régime impulsionnel, utilisés en chirurgie réfractive et en photolithographie."
+msgstr "**Gas lasers**: helium-neon (first gas laser, 1960, 632.8 nm, discharge pumping and He → Ne energy transfer); CO\\ :sub:`2` (mid-infrared, 9.6 and 10.6 µm, up to 100 kW continuous, cutting, welding, surgery); ion gas lasers (argon: 488 and 514 nm; krypton: 647 nm); **excimers** (ArF 193 nm, KrF 248 nm, XeCl 308 nm…), whose unstable ground state guarantees inversion, operated in pulsed mode, used in refractive surgery and photolithography."
+
+msgid "**Lasers solides** : cristal ou verre dopé par des ions (Nd\\ :sup:`3+`, Ti\\ :sup:`3+`, Yb\\ :sup:`3+`…). Le **Nd:YAG** est un système à 4 niveaux pompé à 808 nm (diode) ou par lampe flash, émettant à 1064 nm (durée de vie du niveau haut 240 µs)."
+msgstr "**Solid-state lasers**: crystal or glass doped with ions (Nd\\ :sup:`3+`, Ti\\ :sup:`3+`, Yb\\ :sup:`3+`…). **Nd:YAG** is a 4-level system pumped at 808 nm (diode) or by a flash lamp, emitting at 1064 nm (upper-level lifetime 240 µs)."
+
+msgid "**Diodes lasers** : recombinaisons électron-trou dans un semi-conducteur, pompage électrique avec un rendement jusqu'à 60 %, cavité formée par les faces clivées (≈ 1 mm). Ce sont les lasers les plus compacts et les plus efficaces."
+msgstr "**Laser diodes**: electron-hole recombination in a semiconductor, electrical pumping with an efficiency of up to 60 %, cavity formed by the cleaved facets (≈ 1 mm). They are the most compact and most efficient lasers."
+
+msgid "**Lasers à fibre** : fibre dopée erbium ou ytterbium ; compacts, robustes, de forte puissance avec une bonne qualité de faisceau."
+msgstr "**Fibre lasers**: erbium- or ytterbium-doped fibre; compact, robust, high power with good beam quality."
+
+msgid "**Optique non linéaire.** Sous un champ très intense, le nuage électronique des atomes n'oscille plus sinusoïdalement : de nouvelles fréquences apparaissent dans le rayonnement (doublage de fréquence, par exemple le Nd:YAG doublé à 532 nm)."
+msgstr "**Nonlinear optics.** Under a very intense field, the electron cloud of the atoms no longer oscillates sinusoidally: new frequencies appear in the radiation (frequency doubling, for example Nd:YAG doubled to 532 nm)."
+
+msgid "Chapitre IV · Les lasers"
+msgstr "Chapter IV · Lasers"
+
+msgid "**Applications** : chirurgie de la cornée (impulsions femtosecondes qui découpent la cornée à profondeur constante), dermatologie (laser CO\\ :sub:`2`), ophtalmologie, imagerie (microscopie confocale et multiphoton, OCT), mais aussi télécommunications, télémétrie Terre-Lune, nettoyage d'œuvres d'art, lecture optique."
+msgstr "**Applications**: corneal surgery (femtosecond pulses that cut the cornea at constant depth), dermatology (CO\\ :sub:`2` laser), ophthalmology, imaging (confocal and multiphoton microscopy, OCT), as well as telecommunications, Earth-Moon ranging, cleaning of works of art, optical reading."

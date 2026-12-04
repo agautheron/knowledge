@@ -1,0 +1,107 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Cours magistraux (CM)"
+msgstr "Lectures (CM)"
+
+msgid "Travaux dirigés (TD)"
+msgstr "Tutorials (TD)"
+
+msgid "DM Optique"
+msgstr "DM Optics"
+
+msgid "Module d'optique du **Master 2 Génie biomédical** (Lyon 1 Université, Polytech Lyon)."
+msgstr "Optics module of the **Master 2 in Biomedical Engineering** (Lyon 1 Université, Polytech Lyon)."
+
+msgid "Présentation"
+msgstr "Overview"
+
+msgid "Ce module pose les bases physiques de l'optique utiles à l'ingénieur biomédical. Il part de la nature de la lumière et des sources lumineuses, passe par l'optique géométrique (lois de Descartes, lentilles, œil, loupe et microscope), puis aborde l'optique ondulatoire (polarisation, interférences, diffraction) et se termine par le fonctionnement et les propriétés des lasers. Les exemples sont tirés de l'imagerie biomédicale : microscopie, tomographie par cohérence optique (OCT), interférométrie du film lacrymal, diffraction par les tissus, chirurgie laser."
+msgstr "This module lays the physical foundations of optics needed by biomedical engineers. It starts from the nature of light and light sources, goes through geometrical optics (Snell-Descartes laws, lenses, eye, magnifier and microscope), then covers wave optics (polarisation, interference, diffraction) and ends with the operation and properties of lasers. The examples come from biomedical imaging: microscopy, optical coherence tomography (OCT), tear film interferometry, diffraction by tissues, laser surgery."
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "À l'issue du module, vous saurez :"
+msgstr "By the end of the module, you will be able to:"
+
+msgid "décrire la lumière comme onde électromagnétique et comme flux de photons, et caractériser les principales sources (thermiques, luminescentes, lasers) ;"
+msgstr "describe light as an electromagnetic wave and as a flux of photons, and characterise the main sources (thermal, luminescent, lasers);"
+
+msgid "appliquer les lois de Descartes, construire l'image donnée par une lentille mince et calculer les grandeurs caractéristiques d'une loupe et d'un microscope ;"
+msgstr "apply the Snell-Descartes laws, construct the image formed by a thin lens and compute the characteristic quantities of a magnifier and of a microscope;"
+
+msgid "décrire les états de polarisation et les moyens de les produire et de les analyser (polariseur, loi de Malus, angle de Brewster) ;"
+msgstr "describe the polarisation states and the means of producing and analysing them (polariser, Malus's law, Brewster angle);"
+
+msgid "calculer une différence de marche et prévoir une figure d'interférences (fentes d'Young, lames, Michelson, réseau), y compris en lumière blanche (spectre cannelé) ;"
+msgstr "compute an optical path difference and predict an interference pattern (Young's slits, plates, Michelson, grating), including in white light (channelled spectrum);"
+
+msgid "calculer une figure de diffraction et la limite de résolution d'un instrument (critère de Rayleigh, ouverture numérique) ;"
+msgstr "compute a diffraction pattern and the resolution limit of an instrument (Rayleigh criterion, numerical aperture);"
+
+msgid "expliquer le principe d'un laser (émission stimulée, inversion de population, cavité) et relier ses propriétés (directivité, monochromaticité, impulsions) à ses applications médicales."
+msgstr "explain the principle of a laser (stimulated emission, population inversion, cavity) and relate its properties (directivity, monochromaticity, pulses) to its medical applications."
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "Séance"
+msgstr "Session"
+
+msgid "Contenu"
+msgstr "Content"
+
+msgid ":doc:`cm/01_introduction`"
+msgstr ""
+
+msgid "Histoire de l'optique, nature de la lumière, spectre électromagnétique, couleur, sources thermiques, luminescentes et lasers."
+msgstr "History of optics, nature of light, electromagnetic spectrum, colour, thermal, luminescent and laser sources."
+
+msgid ":doc:`cm/02_optique_geometrique`"
+msgstr ""
+
+msgid "Principes de l'optique géométrique, lois de Descartes, réflexion totale et fibres, prisme, lentilles minces, œil, loupe, microscope."
+msgstr "Principles of geometrical optics, Snell-Descartes laws, total internal reflection and fibres, prism, thin lenses, eye, magnifier, microscope."
+
+msgid ":doc:`cm/03_ondes_polarisation`"
+msgstr ""
+
+msgid "Onde électromagnétique, chemin optique, intensité, cohérence ; polarisation (dichroïsme, Brewster, biréfringence)."
+msgstr "Electromagnetic wave, optical path, intensity, coherence; polarisation (dichroism, Brewster, birefringence)."
+
+msgid ":doc:`cm/04_interferences`"
+msgstr ""
+
+msgid "Interférences à deux ondes, fentes d'Young, lames, Michelson, ondes multiples et réseau ; complément sur les spectres cannelés."
+msgstr "Two-wave interference, Young's slits, plates, Michelson, multiple-wave interference and grating; complement on channelled spectra."
+
+msgid ":doc:`cm/05_diffraction`"
+msgstr ""
+
+msgid "Principe de Huygens-Fresnel, diffraction par une fente, figure diffracto-interférentielle, critère de Rayleigh, résolution du microscope."
+msgstr "Huygens-Fresnel principle, diffraction by a slit, combined diffraction-interference pattern, Rayleigh criterion, microscope resolution."
+
+msgid ":doc:`cm/06_lasers`"
+msgstr ""
+
+msgid "Émission stimulée, inversion de population, cavité, faisceau gaussien, modes, lasers déclenchés et à modes verrouillés, types de lasers."
+msgstr "Stimulated emission, population inversion, cavity, Gaussian beam, modes, Q-switched and mode-locked lasers, types of lasers."
+
+msgid ":doc:`td/td_optique_ondulatoire`"
+msgstr ""
+
+msgid "TD de 3 h : interférences et diffraction appliquées à l'imagerie biomédicale (résolution, film lacrymal, OCT, fibre musculaire, hématies, dermoscopie)."
+msgstr "3-hour tutorial: interference and diffraction applied to biomedical imaging (resolution, tear film, OCT, muscle fibre, red blood cells, dermoscopy)."
+
+msgid "Prérequis"
+msgstr "Prerequisites"
+
+msgid "Trigonométrie, nombres complexes, notions d'électromagnétisme (champ électrique, onde plane)."
+msgstr "Trigonometry, complex numbers, basics of electromagnetism (electric field, plane wave)."

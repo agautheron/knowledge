@@ -1,0 +1,138 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Énoncer le principe de Huygens-Fresnel et l'utiliser pour calculer une figure de diffraction."
+msgstr "State the Huygens-Fresnel principle and use it to compute a diffraction pattern."
+
+msgid "Calculer la figure de diffraction à l'infini d'une fente et d'une ouverture rectangulaire."
+msgstr "Compute the far-field diffraction pattern of a slit and of a rectangular aperture."
+
+msgid "Interpréter la figure diffracto-interférentielle des fentes d'Young."
+msgstr "Interpret the combined diffraction-interference pattern of Young's slits."
+
+msgid "Appliquer le critère de Rayleigh et calculer la limite de résolution d'un microscope à partir de son ouverture numérique."
+msgstr "Apply the Rayleigh criterion and compute the resolution limit of a microscope from its numerical aperture."
+
+msgid "Le phénomène de diffraction"
+msgstr "The diffraction phenomenon"
+
+msgid "On éclaire une ouverture par une source ponctuelle et on observe la lumière transmise sur un écran. Quand l'ouverture devient petite (une fraction de millimètre), on n'obtient pas une tache nette (projection géométrique) mais une figure étalée, avec des anneaux ou des franges : c'est la **diffraction**. Elle se manifeste dès que l'obstacle a une taille comparable à la longueur d'onde, et s'interprète comme l'interférence des ondes diffusées par tous les points de l'ouverture."
+msgstr "An aperture is illuminated by a point source and the transmitted light is observed on a screen. When the aperture becomes small (a fraction of a millimetre), one does not get a sharp spot (geometrical projection) but a spread-out pattern with rings or fringes: this is **diffraction**. It occurs as soon as the obstacle has a size comparable to the wavelength, and is interpreted as the interference of the waves scattered by all the points of the aperture."
+
+msgid "Principe de Huygens-Fresnel"
+msgstr "Huygens-Fresnel principle"
+
+msgid "La lumière se propage de proche en proche. Chaque point d'une surface d'onde :math:`\\Sigma_1` atteinte à l'instant :math:`t_1` se comporte comme une **source secondaire** qui émet une ondelette sphérique. À l'instant :math:`t_2 = t_1 + \\mathrm{d}t`, l'enveloppe de ces ondelettes est la nouvelle surface d'onde :math:`\\Sigma_2` (Huygens). Fresnel ajoute que les sources secondaires sont **cohérentes** : l'amplitude en un point est la somme des amplitudes des ondelettes, qui **interfèrent**."
+msgstr "Light propagates step by step. Each point of a wavefront :math:`\\Sigma_1` reached at time :math:`t_1` behaves as a **secondary source** emitting a spherical wavelet. At time :math:`t_2 = t_1 + \\mathrm{d}t`, the envelope of these wavelets is the new wavefront :math:`\\Sigma_2` (Huygens). Fresnel added that the secondary sources are **coherent**: the amplitude at a point is the sum of the amplitudes of the wavelets, which **interfere**."
+
+msgid "Diffraction à l'infini par une fente"
+msgstr "Far-field diffraction by a slit"
+
+msgid "Une fente de largeur :math:`a` est éclairée sous incidence normale par une onde plane ; on observe dans le plan focal d'une lentille de focale :math:`f` (diffraction à l'infini). La source secondaire située à :math:`y` du centre de la fente émet dans la direction :math:`\\theta` avec un déphasage :math:`2\\pi y\\sin\\theta/\\lambda` par rapport au centre. En sommant sur toute la fente :"
+msgstr "A slit of width :math:`a` is illuminated at normal incidence by a plane wave; observation is made in the focal plane of a lens of focal length :math:`f` (far-field diffraction). The secondary source located at :math:`y` from the centre of the slit emits in the direction :math:`\\theta` with a phase shift :math:`2\\pi y\\sin\\theta/\\lambda` relative to the centre. Summing over the whole slit:"
+
+msgid ""
+"\\underline{E}(\\theta) \\propto \\int_{-a/2}^{a/2}\n"
+"e^{-2i\\pi y\\sin\\theta/\\lambda}\\,\\mathrm{d}y\n"
+"\\quad\\Longrightarrow\\quad\n"
+"I(\\theta) = I_0\\,\\frac{\\sin^2 u}{u^2}, \\qquad\n"
+"u = \\frac{\\pi a\\sin\\theta}{\\lambda}."
+msgstr ""
+
+msgid "La **frange centrale** est deux fois plus large que les franges latérales ; ses bords sont les premiers zéros, :math:`\\sin\\theta = \\pm\\lambda/a`."
+msgstr "The **central fringe** is twice as wide as the side fringes; its edges are the first zeros, :math:`\\sin\\theta = \\pm\\lambda/a`."
+
+msgid "Dans le plan focal, aux petits angles, sa largeur est"
+msgstr "In the focal plane, at small angles, its width is"
+
+msgid "\\Delta x = \\frac{2f\\lambda}{a}."
+msgstr ""
+
+msgid "L'intensité des franges latérales décroît rapidement."
+msgstr "The intensity of the side fringes decreases rapidly."
+
+msgid "Plus la fente est étroite, plus la figure est étalée."
+msgstr "The narrower the slit, the more spread out the pattern."
+
+msgid "Figure diffracto-interférentielle"
+msgstr "Combined diffraction-interference pattern"
+
+msgid "Dans l'expérience des fentes d'Young, chaque fente (largeur :math:`a`, pas :math:`d`) diffracte : les deux ondes qui interfèrent sont des ondes diffractées. L'intensité est le produit d'un **facteur de diffraction** (une fente) et d'un **facteur d'interférence** (deux fentes) :"
+msgstr "In Young's double-slit experiment, each slit (width :math:`a`, pitch :math:`d`) diffracts: the two interfering waves are diffracted waves. The intensity is the product of a **diffraction factor** (one slit) and an **interference factor** (two slits):"
+
+msgid ""
+"I(\\theta) = 4I_0 \\,\\frac{\\sin^2 u}{u^2}\\,\n"
+"\\cos^2\\left(\\frac{\\pi d\\sin\\theta}{\\lambda}\\right)."
+msgstr ""
+
+msgid "Diffraction par une fente (gauche) et figure diffracto-interférentielle de deux fentes avec :math:`d/a = 4` (droite) ; en tirets, l'enveloppe de diffraction."
+msgstr "Diffraction by one slit (left) and combined diffraction-interference pattern of two slits with :math:`d/a = 4` (right); dashed, the diffraction envelope."
+
+msgid "**Ouverture rectangulaire** :math:`a \\times b` : la figure est le produit des figures des deux fentes ; elle est plus étalée dans la direction la plus étroite (largeurs de tache centrale :math:`2f\\lambda/a` et :math:`2f\\lambda/b`)."
+msgstr "**Rectangular aperture** :math:`a \\times b`: the pattern is the product of the patterns of the two slits; it is more spread out in the narrower direction (central spot widths :math:`2f\\lambda/a` and :math:`2f\\lambda/b`)."
+
+msgid "**Ouverture circulaire** de diamètre :math:`D` : on obtient la **tache d'Airy**, un disque central entouré d'anneaux. Le premier anneau sombre est à"
+msgstr "**Circular aperture** of diameter :math:`D`: this gives the **Airy disc**, a central disc surrounded by rings. The first dark ring is at"
+
+msgid "\\sin\\theta = 1{,}22\\,\\frac{\\lambda}{D}."
+msgstr "\\sin\\theta = 1.22\\,\\frac{\\lambda}{D}."
+
+msgid "Le facteur 1,22 vient du premier zéro de la fonction de Bessel d'ordre 1."
+msgstr "The factor 1.22 comes from the first zero of the first-order Bessel function."
+
+msgid "Pouvoir de résolution"
+msgstr "Resolving power"
+
+msgid "Tout instrument (œil, télescope, microscope) comporte des ouvertures qui diffractent : l'image d'un point n'est pas un point mais une tache d'Airy. Deux sources ponctuelles incohérentes ne sont séparées que si leurs taches ne se chevauchent pas trop."
+msgstr "Every instrument (eye, telescope, microscope) has apertures that diffract: the image of a point is not a point but an Airy disc. Two incoherent point sources can only be separated if their discs do not overlap too much."
+
+msgid "**Critère de Rayleigh** : deux images sont tout juste séparées lorsque le maximum central de l'une coïncide avec le premier minimum de l'autre. La séparation angulaire critique est"
+msgstr "**Rayleigh criterion**: two images are just resolved when the central maximum of one coincides with the first minimum of the other. The critical angular separation is"
+
+msgid "\\theta_c = 1{,}22\\,\\frac{\\lambda}{D}."
+msgstr "\\theta_c = 1.22\\,\\frac{\\lambda}{D}."
+
+msgid "Profil d'intensité de deux taches d'Airy (en couleur) et de leur somme (en noir) : sources séparées, à la limite de Rayleigh, et non résolues."
+msgstr "Intensity profile of two Airy discs (in colour) and of their sum (in black): resolved sources, at the Rayleigh limit, and unresolved."
+
+msgid "**Exemple : l'œil.** Pour une pupille de 2,0 mm et :math:`\\lambda = 500` nm, :math:`\\theta_c = 3{,}05 \\times 10^{-4}` rad, soit environ une minute d'arc : la diffraction par la pupille explique l'ordre de grandeur du pouvoir séparateur de l'œil (:doc:`02_optique_geometrique`)."
+msgstr "**Example: the eye.** For a 2.0 mm pupil and :math:`\\lambda = 500` nm, :math:`\\theta_c = 3.05 \\times 10^{-4}` rad, about one arcminute: diffraction by the pupil explains the order of magnitude of the resolving power of the eye (:doc:`02_optique_geometrique`)."
+
+msgid "Application à la microscopie"
+msgstr "Application to microscopy"
+
+msgid "Dans un microscope, l'objet est presque au foyer de l'objectif. La résolution angulaire se convertit en résolution spatiale en multipliant par la focale :math:`f_{\\text{obj}}`. Si l'objet est dans un milieu d'indice :math:`n`, la longueur d'onde y vaut :math:`\\lambda/n`. Avec l'**ouverture numérique**"
+msgstr "In a microscope, the object is almost at the focal point of the objective. The angular resolution is converted into a spatial resolution by multiplying by the focal length :math:`f_{\\text{obj}}`. If the object is in a medium of index :math:`n`, the wavelength there is :math:`\\lambda/n`. With the **numerical aperture**"
+
+msgid "\\mathrm{NA} = n\\sin\\theta \\approx \\frac{nD}{2f_{\\text{obj}}},"
+msgstr ""
+
+msgid "le critère de Rayleigh donne la plus petite distance résolue :"
+msgstr "the Rayleigh criterion gives the smallest resolved distance:"
+
+msgid "\\Delta l = 0{,}61\\,\\frac{\\lambda}{\\mathrm{NA}}."
+msgstr "\\Delta l = 0.61\\,\\frac{\\lambda}{\\mathrm{NA}}."
+
+msgid "Exemple : :math:`\\lambda = 400` nm, NA = 1,1 donne :math:`\\Delta l \\approx 220` nm."
+msgstr "Example: :math:`\\lambda = 400` nm and NA = 1.1 give :math:`\\Delta l \\approx 220` nm."
+
+msgid "**Microscope à immersion** : en plongeant l'objet et la face avant de l'objectif dans une huile d'indice :math:`n \\approx 1{,}5`, on réduit la longueur d'onde à :math:`\\lambda/n` et on augmente l'ouverture numérique au-delà de 1 (un objectif sec est limité à NA ≈ 0,95). Exemple : :math:`\\lambda = 400` nm, NA = 1,32 donne :math:`\\Delta l \\approx 185` nm."
+msgstr "**Immersion microscope**: by immersing the object and the front face of the objective in an oil of index :math:`n \\approx 1.5`, the wavelength is reduced to :math:`\\lambda/n` and the numerical aperture is increased beyond 1 (a dry objective is limited to NA ≈ 0.95). Example: :math:`\\lambda = 400` nm and NA = 1.32 give :math:`\\Delta l \\approx 185` nm."
+
+msgid "La résolution d'un microscope optique classique est ainsi limitée à environ :math:`\\lambda/2`, soit 200 nm dans le visible."
+msgstr "The resolution of a conventional optical microscope is thus limited to about :math:`\\lambda/2`, i.e. 200 nm in the visible."
+
+msgid "Chapitre III · Optique physique (3) : diffraction"
+msgstr "Chapter III · Physical optics (3): diffraction"
+
+msgid "Les franges d'interférence sont modulées par l'enveloppe de diffraction ; les franges qui tombent sur un zéro de l'enveloppe disparaissent (pour :math:`d/a = 4`, les franges d'ordre 4, 8, …). Plus généralement, pour :math:`N` fentes, le facteur d'interférence est celui du :doc:`partie sur les interférences <04_interferences>`."
+msgstr "The interference fringes are modulated by the diffraction envelope; fringes falling on a zero of the envelope disappear (for :math:`d/a = 4`, the fringes of order 4, 8, …). More generally, for :math:`N` slits, the interference factor is the one of :doc:`section on interference <04_interferences>`."

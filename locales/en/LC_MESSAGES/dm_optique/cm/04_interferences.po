@@ -1,0 +1,317 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Établir la formule des interférences à deux ondes et définir le contraste."
+msgstr "Derive the two-wave interference formula and define the fringe contrast."
+
+msgid "Énoncer les conditions d'observation des interférences (cohérence, division du front d'onde ou de l'amplitude)."
+msgstr "State the conditions for observing interference (coherence, division of wavefront or of amplitude)."
+
+msgid "Calculer la différence de marche et l'interfrange pour les fentes d'Young, une lame à faces parallèles, un coin d'air et un interféromètre de Michelson."
+msgstr "Compute the optical path difference and the fringe spacing for Young's slits, a plate with parallel faces, an air wedge and a Michelson interferometer."
+
+msgid "Calculer l'intensité diffractée par N fentes et utiliser l'équation fondamentale du réseau."
+msgstr "Compute the intensity diffracted by N slits and use the grating equation."
+
+msgid "Exploiter un spectre cannelé pour mesurer une épaisseur."
+msgstr "Use a channelled spectrum to measure a thickness."
+
+msgid "Le phénomène d'interférence"
+msgstr "The interference phenomenon"
+
+msgid "On éclaire un écran percé de deux fentes fines avec une lumière monochromatique. Dans la zone où les deux faisceaux transmis se recouvrent, on n'observe pas un éclairement uniforme (comme le prévoit la projection géométrique) mais une alternance de **franges** brillantes et sombres."
+msgstr "A screen pierced with two thin slits is illuminated with monochromatic light. Where the two transmitted beams overlap, one does not observe uniform illumination (as geometrical projection would predict) but alternating bright and dark **fringes**."
+
+msgid "Superposition de deux ondes"
+msgstr "Superposition of two waves"
+
+msgid "Soient deux ondes de même pulsation, de champs complexes :math:`\\underline{E}_1 = E_1 e^{i(\\omega t - \\varphi_1)}` et :math:`\\underline{E}_2 = E_2 e^{i(\\omega t - \\varphi_2)}`. Ce sont **les champs qui s'ajoutent**, pas les intensités :"
+msgstr "Consider two waves of the same angular frequency, with complex fields :math:`\\underline{E}_1 = E_1 e^{i(\\omega t - \\varphi_1)}` and :math:`\\underline{E}_2 = E_2 e^{i(\\omega t - \\varphi_2)}`. It is **the fields that add up**, not the intensities:"
+
+msgid ""
+"I = |\\underline{E}_1 + \\underline{E}_2|^2\n"
+"  = I_1 + I_2 + 2\\sqrt{I_1 I_2}\\cos\\Delta\\varphi, \\qquad\n"
+"\\Delta\\varphi = \\varphi_2 - \\varphi_1 = \\frac{2\\pi\\delta}{\\lambda}."
+msgstr ""
+
+msgid "**Interférence constructive** (ondes en phase) : :math:`\\delta = p\\lambda`, :math:`p` entier, :math:`I_{\\max} = (\\sqrt{I_1} + \\sqrt{I_2})^2`."
+msgstr "**Constructive interference** (waves in phase): :math:`\\delta = p\\lambda`, :math:`p` an integer, :math:`I_{\\max} = (\\sqrt{I_1} + \\sqrt{I_2})^2`."
+
+msgid "**Interférence destructive** (opposition de phase) : :math:`\\delta = (p + \\tfrac12)\\lambda`, :math:`I_{\\min} = (\\sqrt{I_1} - \\sqrt{I_2})^2`."
+msgstr "**Destructive interference** (waves in antiphase): :math:`\\delta = (p + \\tfrac12)\\lambda`, :math:`I_{\\min} = (\\sqrt{I_1} - \\sqrt{I_2})^2`."
+
+msgid "Le nombre :math:`p = \\delta/\\lambda` est l'**ordre d'interférence**. Le **contraste** (ou visibilité) des franges est"
+msgstr "The number :math:`p = \\delta/\\lambda` is the **interference order**. The **contrast** (or visibility) of the fringes is"
+
+msgid ""
+"V = \\frac{I_{\\max} - I_{\\min}}{I_{\\max} + I_{\\min}}\n"
+"  = \\frac{2\\sqrt{I_1 I_2}}{I_1 + I_2}."
+msgstr ""
+
+msgid "Il vaut 1 pour deux ondes de même intensité. Le terme d'interférence est proportionnel à :math:`\\sqrt{I_2}` : une onde très faible produit des franges bien plus visibles que sa propre intensité (principe de la détection interférométrique, utilisé en OCT)."
+msgstr "It equals 1 for two waves of equal intensity. The interference term is proportional to :math:`\\sqrt{I_2}`: a very weak wave produces fringes much more visible than its own intensity (principle of interferometric detection, used in OCT)."
+
+msgid "On rencontre des interférences dans la nature : couleurs des bulles de savon, irisations d'une tache d'huile, reflets d'un disque compact."
+msgstr "Interference occurs in nature: colours of soap bubbles, iridescence of an oil film, reflections from a compact disc."
+
+msgid "Conditions d'observation"
+msgstr "Observation conditions"
+
+msgid "Deux ondes interfèrent si :"
+msgstr "Two waves interfere if:"
+
+msgid "elles ont la **même fréquence** ;"
+msgstr "they have the **same frequency**;"
+
+msgid "leurs polarisations ne sont **pas orthogonales** ;"
+msgstr "their polarisations are **not orthogonal**;"
+
+msgid "elles sont **cohérentes** : leur différence de phase est stable dans le temps, ce qui impose :math:`|\\delta| < \\ell_C`."
+msgstr "they are **coherent**: their phase difference is stable over time, which requires :math:`|\\delta| < \\ell_C`."
+
+msgid "Deux sources indépendantes ne sont jamais cohérentes. On obtient deux ondes cohérentes à partir d'une même source :"
+msgstr "Two independent sources are never coherent. Two coherent waves are obtained from a single source:"
+
+msgid "par **division du front d'onde** : deux sources secondaires prises sur une même surface d'onde (fentes d'Young) ;"
+msgstr "by **division of wavefront**: two secondary sources taken on the same wavefront (Young's slits);"
+
+msgid "par **division d'amplitude** : réflexions et transmissions successives d'un même rayon (lames, Michelson)."
+msgstr "by **division of amplitude**: successive reflections and transmissions of the same ray (plates, Michelson)."
+
+msgid "Interférences non localisées : les fentes d'Young"
+msgstr "Non-localised interference: Young's slits"
+
+msgid "Une source ponctuelle :math:`S_0` éclaire deux fentes fines :math:`F_1` et :math:`F_2` distantes de :math:`d`. On observe sur un écran à la distance :math:`D \\gg d`. Les interférences sont **non localisées** : on les observe partout où les deux ondes se recouvrent."
+msgstr "A point source :math:`S_0` illuminates two thin slits :math:`F_1` and :math:`F_2` separated by :math:`d`. Observation is made on a screen at distance :math:`D \\gg d`. The interference is **non-localised**: it is observed wherever the two waves overlap."
+
+msgid "Pour une source sur l'axe, dans l'air, en un point M d'abscisse :math:`x` (:math:`x \\ll D`) :"
+msgstr "For a source on the axis, in air, at a point M of abscissa :math:`x` (:math:`x \\ll D`):"
+
+msgid ""
+"\\delta = \\frac{d\\,x}{D}, \\qquad\n"
+"I(x) = 2I_0\\left[1 + \\cos\\left(\\frac{2\\pi d x}{\\lambda D}\\right)\\right]."
+msgstr ""
+
+msgid "Les franges sont rectilignes, équidistantes, d'**interfrange**"
+msgstr "The fringes are straight and equally spaced, with **fringe spacing**"
+
+msgid "i = \\frac{\\lambda D}{d}."
+msgstr ""
+
+msgid "Si la source est décalée de :math:`y` à la distance :math:`D'` des fentes, il s'ajoute la différence de marche :math:`d\\,y/D'` : la figure se décale."
+msgstr "If the source is offset by :math:`y` at distance :math:`D'` from the slits, the path difference :math:`d\\,y/D'` is added: the pattern shifts."
+
+msgid "**En lumière blanche**, l'interfrange dépend de :math:`\\lambda` (plus grand pour le rouge). La frange centrale (:math:`\\delta = 0`) est blanche pour toutes les longueurs d'onde ; de part et d'autre, quelques franges irisées, puis un brouillage (« blanc d'ordre supérieur ») dès que :math:`\\delta` dépasse la longueur de cohérence (~1 µm)."
+msgstr "**In white light**, the fringe spacing depends on :math:`\\lambda` (larger for red). The central fringe (:math:`\\delta = 0`) is white for all wavelengths; on either side there are a few coloured fringes, then the pattern washes out (\"higher-order white\") as soon as :math:`\\delta` exceeds the coherence length (~1 µm)."
+
+msgid "Franges d'Young simulées (:math:`d = 0{,}5` mm, :math:`D = 1` m) en lumière monochromatique (haut) et en lumière blanche (bas)."
+msgstr "Simulated Young's fringes (:math:`d = 0.5` mm, :math:`D = 1` m) in monochromatic light (top) and in white light (bottom)."
+
+msgid "Interférences localisées"
+msgstr "Localised interference"
+
+msgid "Lame à faces parallèles : franges d'égale inclinaison"
+msgstr "Plate with parallel faces: fringes of equal inclination"
+
+msgid "Une lame mince d'épaisseur :math:`e` et d'indice :math:`n`, éclairée par une source étendue, divise un rayon incident (angle :math:`i`, angle réfracté :math:`r`) en rayons réfléchis :math:`R_1, R_2` et transmis :math:`T_1, T_2`, parallèles et cohérents (division d'amplitude). Ils interfèrent à l'infini, ou dans le plan focal d'une lentille."
+msgstr "A thin plate of thickness :math:`e` and index :math:`n`, illuminated by an extended source, splits an incident ray (angle :math:`i`, refraction angle :math:`r`) into reflected rays :math:`R_1, R_2` and transmitted rays :math:`T_1, T_2`, which are parallel and coherent (division of amplitude). They interfere at infinity, or in the focal plane of a lens."
+
+msgid "En **réflexion** (lame dans l'air), la réflexion sur la face supérieure ajoute :math:`\\lambda/2` :"
+msgstr "In **reflection** (plate in air), the reflection on the upper face adds :math:`\\lambda/2`:"
+
+msgid "\\delta_R = 2ne\\cos r + \\frac{\\lambda}{2}."
+msgstr ""
+
+msgid "En **transmission** : :math:`\\delta_T = 2ne\\cos r`."
+msgstr "In **transmission**: :math:`\\delta_T = 2ne\\cos r`."
+
+msgid "**Règle de réflexion** : une réflexion sur un milieu plus réfringent introduit un déphasage :math:`\\pi` (retard :math:`\\lambda/2`) ; aucun sur un milieu moins réfringent."
+msgstr "**Reflection rule**: a reflection on a denser medium introduces a phase shift :math:`\\pi` (a delay of :math:`\\lambda/2`); none on a less dense medium."
+
+msgid "La différence de marche ne dépend que de l'inclinaison : ce sont des **franges d'égale inclinaison** (anneaux de Haidinger dans le plan focal d'une lentille). Les figures en réflexion et en transmission sont **complémentaires**."
+msgstr "The path difference depends only on the inclination: these are **fringes of equal inclination** (Haidinger rings in the focal plane of a lens). The patterns in reflection and in transmission are **complementary**."
+
+msgid "Coin d'air : franges d'égale épaisseur"
+msgstr "Air wedge: fringes of equal thickness"
+
+msgid "Deux lames de verre ayant une arête commune et faisant un très petit angle :math:`\\varepsilon` forment un coin d'air. Éclairé en incidence quasi normale, il donne des franges **localisées au voisinage du coin**, chaque frange correspondant à une épaisseur :math:`e(x) = \\varepsilon x` donnée : ce sont des **franges d'égale épaisseur** (de Fizeau), d'interfrange"
+msgstr "Two glass plates sharing an edge and making a very small angle :math:`\\varepsilon` form an air wedge. Illuminated at near-normal incidence, it gives fringes **localised near the wedge**, each fringe corresponding to a given thickness :math:`e(x) = \\varepsilon x`: these are **fringes of equal thickness** (Fizeau fringes), with spacing"
+
+msgid "i = \\frac{\\lambda}{2\\varepsilon}."
+msgstr ""
+
+msgid "Une bulle ou une lame de savon verticale, plus mince en haut qu'en bas, montre des franges d'égale épaisseur colorées en lumière blanche ; la zone la plus mince (:math:`e \\ll \\lambda`) apparaît noire en réflexion à cause du terme :math:`\\lambda/2`."
+msgstr "A vertical soap bubble or film, thinner at the top than at the bottom, shows coloured fringes of equal thickness in white light; the thinnest region (:math:`e \\ll \\lambda`) looks black in reflection because of the :math:`\\lambda/2` term."
+
+msgid "L'interféromètre de Michelson"
+msgstr "The Michelson interferometer"
+
+msgid "Deux miroirs plans perpendiculaires :math:`M_1` et :math:`M_2` et une **lame séparatrice** à 45°. L'un des miroirs et l'image de l'autre par la séparatrice forment une **lame d'air** d'épaisseur :math:`e` :"
+msgstr "Two perpendicular plane mirrors :math:`M_1` and :math:`M_2` and a **beam splitter** at 45°. One mirror and the image of the other through the beam splitter form an **air layer** of thickness :math:`e`:"
+
+msgid "\\delta = 2e\\cos i."
+msgstr ""
+
+msgid "Miroirs parallèles : **anneaux d'égale inclinaison**. Quand on augmente :math:`e`, les anneaux grandissent et de nouveaux anneaux apparaissent au centre ; quand on diminue :math:`e`, ils disparaissent au centre. Le défilement de :math:`N` anneaux correspond à un déplacement du miroir de :math:`N\\lambda/2` : on mesure des déplacements avec une précision d'une fraction de longueur d'onde."
+msgstr "Parallel mirrors: **rings of equal inclination**. When :math:`e` increases, the rings grow and new rings appear at the centre; when :math:`e` decreases, they vanish at the centre. The passing of :math:`N` rings corresponds to a mirror displacement of :math:`N\\lambda/2`: displacements are measured to a fraction of a wavelength."
+
+msgid "Miroir légèrement incliné : **coin d'air**, franges d'égale épaisseur."
+msgstr "Slightly tilted mirror: **air wedge**, fringes of equal thickness."
+
+msgid "Le Michelson est à la base de la **tomographie par cohérence optique** (OCT). Avec une source de faible cohérence, les franges n'apparaissent que si :math:`|\\delta| < \\ell_C` : la position du miroir de référence pour laquelle on voit des franges repère la profondeur d'un réflecteur dans le tissu, avec une résolution de l'ordre de :math:`\\ell_C`."
+msgstr "The Michelson is the basis of **optical coherence tomography** (OCT). With a low-coherence source, fringes appear only if :math:`|\\delta| < \\ell_C`: the position of the reference mirror at which fringes are seen locates the depth of a reflector in the tissue, with a resolution of the order of :math:`\\ell_C`."
+
+msgid "Intensité en sortie d'un Michelson en fonction de la différence de marche : avec une source très cohérente (haut), les franges existent pour tout :math:`\\delta` ; avec une source large bande (bas, diode superluminescente), elles n'existent que sur une longueur de cohérence."
+msgstr "Output intensity of a Michelson as a function of the path difference: with a highly coherent source (top), fringes exist for all :math:`\\delta`; with a broadband source (bottom, superluminescent diode), they exist only over one coherence length."
+
+msgid "Interférences à ondes multiples"
+msgstr "Multiple-wave interference"
+
+msgid "N fentes"
+msgstr "N slits"
+
+msgid "On généralise les fentes d'Young à :math:`N` fentes fines, de pas :math:`d`, observées à l'infini dans la direction :math:`\\theta`. Deux ondes voisines sont déphasées de :math:`\\Delta\\varphi = 2\\pi d\\sin\\theta/\\lambda` ; la somme d'une suite géométrique donne"
+msgstr "Young's slits are generalised to :math:`N` thin slits of pitch :math:`d`, observed at infinity in the direction :math:`\\theta`. Two neighbouring waves are out of phase by :math:`\\Delta\\varphi = 2\\pi d\\sin\\theta/\\lambda`; summing a geometric series gives"
+
+msgid ""
+"I(\\theta) = a^2 \\,\n"
+"\\frac{\\sin^2(N\\Delta\\varphi/2)}{\\sin^2(\\Delta\\varphi/2)}."
+msgstr ""
+
+msgid "**Franges principales** pour :math:`\\Delta\\varphi = 2p\\pi`, d'intensité :math:`N^2 a^2` ;"
+msgstr "**Principal maxima** for :math:`\\Delta\\varphi = 2p\\pi`, with intensity :math:`N^2 a^2`;"
+
+msgid "entre deux franges principales, :math:`N - 1` zéros et :math:`N - 2` **franges secondaires** de faible intensité ;"
+msgstr "between two principal maxima, :math:`N - 1` zeros and :math:`N - 2` weak **secondary maxima**;"
+
+msgid "les franges principales s'affinent quand :math:`N` augmente : le premier zéro est à :math:`\\Delta(\\sin\\theta) = \\lambda/(Nd)`."
+msgstr "the principal maxima get narrower as :math:`N` increases: the first zero is at :math:`\\Delta(\\sin\\theta) = \\lambda/(Nd)`."
+
+msgid "Intensité normalisée pour 2 et 7 fentes : les franges principales sont au même endroit, mais beaucoup plus fines pour N = 7, avec 5 franges secondaires entre elles."
+msgstr "Normalised intensity for 2 and 7 slits: the principal maxima are at the same place, but much narrower for N = 7, with 5 secondary maxima between them."
+
+msgid "Le réseau de diffraction"
+msgstr "The diffraction grating"
+
+msgid "Un **réseau** comporte un grand nombre de traits par millimètre (:math:`\\rho = 1/d`), chacun se comportant comme une fente. Pour un réseau, :math:`\\theta` est grand : on ne peut pas confondre :math:`\\sin\\theta` et :math:`\\theta`. Sous incidence normale, les maxima vérifient l'**équation fondamentale du réseau** :"
+msgstr "A **grating** has a large number of lines per millimetre (:math:`\\rho = 1/d`), each behaving as a slit. For a grating, :math:`\\theta` is large: :math:`\\sin\\theta` cannot be replaced by :math:`\\theta`. At normal incidence, the maxima satisfy the **grating equation**:"
+
+msgid "\\sin\\theta_p = p\\,\\rho\\,\\lambda, \\qquad p = 0, \\pm1, \\pm2, \\ldots"
+msgstr ""
+
+msgid "Pour :math:`p \\ne 0`, la direction dépend de :math:`\\lambda` : le réseau disperse la lumière. Sa **dispersion angulaire**"
+msgstr "For :math:`p \\ne 0`, the direction depends on :math:`\\lambda`: the grating disperses light. Its **angular dispersion**"
+
+msgid "\\frac{\\mathrm{d}\\theta}{\\mathrm{d}\\lambda} = \\frac{p\\,\\rho}{\\cos\\theta_p}"
+msgstr ""
+
+msgid "augmente avec la densité de traits et l'ordre : c'est l'élément dispersif des **spectromètres à réseau**."
+msgstr "increases with the line density and the order: it is the dispersive element of **grating spectrometers**."
+
+msgid "Complément : les spectres cannelés"
+msgstr "Complement: channelled spectra"
+
+msgid "Définition et origine"
+msgstr "Definition and origin"
+
+msgid "On éclaire un interféromètre à deux ondes (lame mince, Michelson, fentes d'Young observées en un point fixe) en lumière blanche et on analyse la lumière sortante avec un spectromètre. Le spectre présente une alternance de maxima et de minima en fonction de :math:`\\lambda` : ce sont les **cannelures**."
+msgstr "A two-wave interferometer (thin plate, Michelson, Young's slits observed at a fixed point) is illuminated with white light and the output light is analysed with a spectrometer. The spectrum shows alternating maxima and minima as a function of :math:`\\lambda`: these are the **channels** (fringes) of a channelled spectrum."
+
+msgid "La différence de marche :math:`\\delta` est fixée par la géométrie et ne dépend pas de :math:`\\lambda` (on néglige la dispersion). Le déphasage :math:`2\\pi\\delta/\\lambda`, lui, en dépend : chaque longueur d'onde interfère avec elle-même."
+msgstr "The path difference :math:`\\delta` is fixed by the geometry and does not depend on :math:`\\lambda` (dispersion neglected). The phase difference :math:`2\\pi\\delta/\\lambda`, however, does: each wavelength interferes with itself."
+
+msgid ""
+"I(\\lambda) = S(\\lambda)\\left[1 + V\\cos\\left(\\frac{2\\pi\\delta}{\\lambda}\n"
+"\\right)\\right], \\qquad p(\\lambda) = \\frac{\\delta}{\\lambda},"
+msgstr ""
+
+msgid "où :math:`S(\\lambda)` est le spectre de la source. L'ordre diminue quand :math:`\\lambda` augmente : deux maxima successifs ont des ordres entiers consécutifs."
+msgstr "where :math:`S(\\lambda)` is the source spectrum. The order decreases as :math:`\\lambda` increases: two successive maxima have consecutive integer orders."
+
+msgid "Position et espacement des cannelures"
+msgstr "Position and spacing of the channels"
+
+msgid "Cannelures brillantes : :math:`\\lambda_p = \\delta/p` ; sombres : :math:`\\lambda = \\delta/(p + \\tfrac12)`."
+msgstr "Bright channels: :math:`\\lambda_p = \\delta/p`; dark ones: :math:`\\lambda = \\delta/(p + \\tfrac12)`."
+
+msgid "Ne pas oublier le :math:`\\lambda/2` de réflexion, qui échange cannelures brillantes et sombres."
+msgstr "Do not forget the :math:`\\lambda/2` from reflection, which swaps bright and dark channels."
+
+msgid "Deux cannelures voisines (ordres :math:`p` et :math:`p+1`) :"
+msgstr "Two neighbouring channels (orders :math:`p` and :math:`p+1`):"
+
+msgid ""
+"\\Delta\\lambda = \\lambda_p - \\lambda_{p+1}\n"
+"= \\frac{\\lambda_p\\lambda_{p+1}}{\\delta} \\approx \\frac{\\lambda^2}{\\delta}."
+msgstr ""
+
+msgid "L'approximation commet une erreur relative d'environ :math:`1/p`. L'écart n'est **pas constant** en :math:`\\lambda` : il croît comme :math:`\\lambda^2`. Plus :math:`\\delta` est grand, plus les cannelures sont serrées."
+msgstr "The approximation has a relative error of about :math:`1/p`. The spacing is **not constant** in :math:`\\lambda`: it grows as :math:`\\lambda^2`. The larger :math:`\\delta`, the closer the channels."
+
+msgid "En **nombre d'onde** :math:`\\sigma = 1/\\lambda`, le spectre est strictement périodique, de période :math:`\\Delta\\sigma = 1/\\delta`."
+msgstr "In **wavenumber** :math:`\\sigma = 1/\\lambda`, the spectrum is strictly periodic, with period :math:`\\Delta\\sigma = 1/\\delta`."
+
+msgid "Spectre cannelé simulé pour :math:`\\delta = 17{,}5\\ \\mu`\\ m, (a) en fonction de :math:`\\lambda`, (b) en fonction de :math:`\\sigma`. Les points marquent les 11 maxima entre 500 et 700 nm."
+msgstr "Simulated channelled spectrum for :math:`\\delta = 17.5\\ \\mu`\\ m, (a) as a function of :math:`\\lambda`, (b) as a function of :math:`\\sigma`. The dots mark the 11 maxima between 500 and 700 nm."
+
+msgid "Mesure d'une épaisseur"
+msgstr "Measuring a thickness"
+
+msgid "Entre :math:`\\lambda_a` et :math:`\\lambda_b > \\lambda_a`, on compte :math:`N` **intervalles** entre maxima. En écrivant que :math:`\\delta` est le même aux deux bornes (:math:`p_a\\lambda_a = p_b\\lambda_b`) et que :math:`p_a - p_b = N` :"
+msgstr "Between :math:`\\lambda_a` and :math:`\\lambda_b > \\lambda_a`, count :math:`N` **intervals** between maxima. Writing that :math:`\\delta` is the same at both bounds (:math:`p_a\\lambda_a = p_b\\lambda_b`) and that :math:`p_a - p_b = N`:"
+
+msgid ""
+"\\delta = \\frac{N\\lambda_a\\lambda_b}{\\lambda_b - \\lambda_a}, \\qquad\n"
+"e = \\frac{\\delta}{2n}"
+msgstr ""
+
+msgid "pour une lame d'indice :math:`n` sous incidence normale. C'est une mesure d'épaisseur **sans contact**. Piège classique : 11 maxima correspondent à 10 intervalles."
+msgstr "for a plate of index :math:`n` at normal incidence. This is a **non-contact** thickness measurement. Classic pitfall: 11 maxima correspond to 10 intervals."
+
+msgid "Une **source à large spectre**, pour couvrir plusieurs cannelures ; une source monochromatique ne donne qu'un point du spectre."
+msgstr "A **broadband source**, to cover several channels; a monochromatic source gives only one point of the spectrum."
+
+msgid "Un **spectromètre assez résolu** : au moins deux pixels par cannelure, :math:`\\delta\\lambda_{\\text{pixel}} \\le \\lambda^2/(2\\delta)`. De façon équivalente, la lumière reçue par un pixel doit rester cohérente sur :math:`\\delta`."
+msgstr "A **spectrometer with sufficient resolution**: at least two pixels per channel, :math:`\\delta\\lambda_{\\text{pixel}} \\le \\lambda^2/(2\\delta)`. Equivalently, the light received by a pixel must remain coherent over :math:`\\delta`."
+
+msgid "En résumé : :math:`\\ell_C(\\text{source}) \\ll \\delta \\le \\ell_C(\\text{pixel})/2`."
+msgstr "In summary: :math:`\\ell_C(\\text{source}) \\ll \\delta \\le \\ell_C(\\text{pixel})/2`."
+
+msgid "**Pourquoi l'œil ne voit pas les cannelures** : l'œil intègre toute la bande 400–700 nm, de longueur de cohérence :math:`\\ell_C \\approx 1\\ \\mu`\\ m :math:`\\ll \\delta` ; les franges de toutes les couleurs se brouillent. Un pixel de spectromètre ne reçoit qu'une bande de 2 nm environ (:math:`\\ell_C \\approx 180\\ \\mu`\\ m :math:`> \\delta`) : les interférences subsistent dans chaque bande. Si :math:`\\delta` est petit (:math:`\\lesssim 1\\ \\mu`\\ m), il y a peu de cannelures dans le visible et l'œil voit des **couleurs interférentielles** (lame de savon, couche lipidique des larmes)."
+msgstr "**Why the eye does not see the channels**: the eye integrates the whole 400–700 nm band, whose coherence length is :math:`\\ell_C \\approx 1\\ \\mu`\\ m :math:`\\ll \\delta`; the fringes of all colours wash out. A spectrometer pixel receives only a band of about 2 nm (:math:`\\ell_C \\approx 180\\ \\mu`\\ m :math:`> \\delta`): interference survives within each band. If :math:`\\delta` is small (:math:`\\lesssim 1\\ \\mu`\\ m), there are few channels in the visible and the eye sees **interference colours** (soap film, lipid layer of tears)."
+
+msgid "Exemple : le film lacrymal"
+msgstr "Example: the tear film"
+
+msgid "La couche aqueuse des larmes (:math:`n_A = 1{,}337`) est comprise entre l'air et la cornée (:math:`n_C = 1{,}376`). Les deux réflexions se font sur un milieu plus réfringent : les deux déphasages :math:`\\pi` se compensent et :math:`\\delta = 2n_A e_A`. Le comptage des cannelures entre deux longueurs d'onde donne alors l'épaisseur de la couche aqueuse, par la méthode ci-dessus : c'est l'objet de l'exercice 2 du :doc:`TD <../td/td_optique_ondulatoire>`."
+msgstr "The aqueous layer of tears (:math:`n_A = 1.337`) lies between air and the cornea (:math:`n_C = 1.376`). Both reflections occur on a denser medium: the two :math:`\\pi` phase shifts cancel and :math:`\\delta = 2n_A e_A`. Counting the channels between two wavelengths then gives the thickness of the aqueous layer, using the method above: this is the subject of exercise 2 of the :doc:`tutorial <../td/td_optique_ondulatoire>`."
+
+msgid "Ouverture : l'OCT spectrale"
+msgstr "Going further: spectral-domain OCT"
+
+msgid "En OCT spectrale, un réflecteur situé à la profondeur :math:`z` joue le rôle de la lame : le spectre de l'interféromètre est cannelé avec :math:`\\delta = 2z`. Chaque profondeur donne une période de cannelures ; une transformée de Fourier du spectre (hors programme) sépare les réflecteurs et donne le profil en profondeur. La profondeur maximale est fixée par l'échantillonnage du spectromètre : :math:`z_{\\max} = \\lambda^2/(4\\,\\delta\\lambda_{\\text{pixel}})`."
+msgstr "In spectral-domain OCT, a reflector at depth :math:`z` plays the role of the plate: the interferometer spectrum is channelled with :math:`\\delta = 2z`. Each depth gives a channel period; a Fourier transform of the spectrum (beyond the syllabus) separates the reflectors and gives the depth profile. The maximum depth is set by the spectrometer sampling: :math:`z_{\\max} = \\lambda^2/(4\\,\\delta\\lambda_{\\text{pixel}})`."
+
+msgid "À retenir"
+msgstr "Key points"
+
+msgid ":math:`p = \\delta/\\lambda` varie avec :math:`\\lambda` ; :math:`\\Delta\\lambda \\approx \\lambda^2/\\delta` ; spectre périodique en :math:`\\sigma`, de période :math:`1/\\delta`."
+msgstr ":math:`p = \\delta/\\lambda` varies with :math:`\\lambda`; :math:`\\Delta\\lambda \\approx \\lambda^2/\\delta`; the spectrum is periodic in :math:`\\sigma`, with period :math:`1/\\delta`."
+
+msgid ":math:`\\delta = N\\lambda_a\\lambda_b/(\\lambda_b - \\lambda_a)` et :math:`e = \\delta/(2n)`."
+msgstr ":math:`\\delta = N\\lambda_a\\lambda_b/(\\lambda_b - \\lambda_a)` and :math:`e = \\delta/(2n)`."
+
+msgid "Pièges : oublier le :math:`\\lambda/2` de réflexion, compter les maxima au lieu des intervalles, croire l'écart constant en :math:`\\lambda`."
+msgstr "Pitfalls: forgetting the :math:`\\lambda/2` from reflection, counting maxima instead of intervals, believing the spacing is constant in :math:`\\lambda`."
+
+msgid "Chapitre III · Optique physique (2) : interférences"
+msgstr "Chapter III · Physical optics (2): interference"

@@ -1,0 +1,231 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Situer les grandes étapes de l'histoire de l'optique et le débat onde/corpuscule."
+msgstr "Outline the main stages in the history of optics and the wave/particle debate."
+
+msgid "Caractériser une onde lumineuse (fréquence, période, longueur d'onde, vitesse) et l'énergie du photon associé."
+msgstr "Characterise a light wave (frequency, period, wavelength, speed) and the energy of the associated photon."
+
+msgid "Situer le domaine visible dans le spectre électromagnétique et distinguer synthèse additive et soustractive des couleurs."
+msgstr "Place the visible range in the electromagnetic spectrum and distinguish additive and subtractive colour mixing."
+
+msgid "Comparer les sources thermiques, luminescentes et lasers (directivité, cohérence, largeur spectrale)."
+msgstr "Compare thermal, luminescent and laser sources (directivity, coherence, spectral width)."
+
+msgid "Petite histoire de l'optique"
+msgstr "A short history of optics"
+
+msgid "**Antiquité.** Les premières explications de la lumière sont mythiques ou religieuses. Les savants grecs proposent ensuite des modèles :"
+msgstr "**Antiquity.** The first explanations of light were mythical or religious. Greek scholars then proposed models:"
+
+msgid "Empédocle (−490/−435) : la lumière est une forme idéale du feu, l'un des quatre éléments ;"
+msgstr "Empedocles (−490/−435): light is an ideal form of fire, one of the four elements;"
+
+msgid "Pythagore et Euclide (−330/−270) : théorie du « feu visuel », l'œil émet un rayon qui permet la vision. Euclide établit pourtant, à partir de faits expérimentaux, les lois de la réflexion et introduit le **rayon lumineux** et la propagation rectiligne ;"
+msgstr "Pythagoras and Euclid (−330/−270): theory of \"visual fire\", the eye emits a ray that allows vision. Euclid nevertheless established, from experimental facts, the laws of reflection and introduced the **light ray** and rectilinear propagation;"
+
+msgid "Aristote (−384/−322) objecte que l'on verrait la nuit si l'œil émettait la lumière, et propose par analogie avec le son un « mouvement se propageant entre l'objet et l'œil au travers de l'éther » : c'est l'idée d'une théorie ondulatoire."
+msgstr "Aristotle (−384/−322) objected that we would see at night if the eye emitted light, and proposed, by analogy with sound, a \"motion propagating between the object and the eye through the ether\": this is the idea of a wave theory."
+
+msgid "**Ibn al-Haytham (Alhazen, 965–1039).** Il rejette les théories grecques et adopte une démarche expérimentale moderne : la lumière est matérielle, se propage très vite selon des rayons ; la modification de sa vitesse par les corps cause la **réfraction**, son choc sur les corps la **réflexion**. Il montre que l'œil est un instrument d'optique et décrit la chambre noire."
+msgstr "**Ibn al-Haytham (Alhazen, 965–1039).** He rejected the Greek theories and adopted a modern experimental approach: light is material and travels very fast along rays; the change of its speed in bodies causes **refraction**, its impact on bodies causes **reflection**. He showed that the eye is an optical instrument and described the camera obscura."
+
+msgid "**Onde ou corpuscule ?**"
+msgstr "**Wave or particle?**"
+
+msgid "Newton (1642–1727) décompose la lumière blanche avec un prisme et défend une théorie **corpusculaire** ;"
+msgstr "Newton (1642–1727) split white light with a prism and defended a **corpuscular** theory;"
+
+msgid "Huygens (1629–1695) défend une théorie **ondulatoire** : la lumière se propage comme le son, et des ondes peuvent se croiser sans se perturber ;"
+msgstr "Huygens (1629–1695) defended a **wave** theory: light propagates like sound, and waves can cross without disturbing each other;"
+
+msgid "Young (1773–1829), médecin et physicien, réalise l'expérience des **fentes** qui porte son nom et mesure pour la première fois une longueur d'onde ;"
+msgstr "Young (1773–1829), physician and physicist, performed the **double-slit** experiment that bears his name and measured a wavelength for the first time;"
+
+msgid "Fresnel (1788–1827) explique la **diffraction** par les interférences des ondelettes émises par chaque point d'une onde (principe de Huygens-Fresnel) et montre que la lumière est une onde **transverse**."
+msgstr "Fresnel (1788–1827) explained **diffraction** by the interference of the wavelets emitted by every point of a wave (Huygens-Fresnel principle) and showed that light is a **transverse** wave."
+
+msgid "**Vitesse de la lumière.** Rømer l'estime en observant les satellites de Jupiter ; Fizeau la mesure (315 000 km/s, 1849) et montre avec Foucault qu'elle est plus faible dans l'eau que dans l'air. Aujourd'hui :math:`c = 2{,}99792 \\times 10^8` m/s et, dans un milieu d'indice :math:`n`, :math:`v = c/n`."
+msgstr "**Speed of light.** Rømer estimated it by observing the moons of Jupiter; Fizeau measured it (315,000 km/s, 1849) and showed with Foucault that it is lower in water than in air. Today :math:`c = 2.99792 \\times 10^8` m/s and, in a medium of refractive index :math:`n`, :math:`v = c/n`."
+
+msgid "**Électromagnétisme et quanta.** Maxwell (1831–1879) montre que la lumière est une **onde électromagnétique**. Michelson ne détecte aucun « vent d'éther » avec son interféromètre : les ondes électromagnétiques se propagent sans support. Planck (1858–1947) introduit les **quanta** d'énergie pour expliquer le rayonnement du corps noir, Einstein explique l'effet photoélectrique, et les quanta de lumière sont nommés **photons** en 1926. De Broglie (1923) généralise la dualité onde/corpuscule à la matière (microscope électronique)."
+msgstr "**Electromagnetism and quanta.** Maxwell (1831–1879) showed that light is an **electromagnetic wave**. Michelson detected no \"ether wind\" with his interferometer: electromagnetic waves propagate without a medium. Planck (1858–1947) introduced energy **quanta** to explain black-body radiation, Einstein explained the photoelectric effect, and the quanta of light were named **photons** in 1926. De Broglie (1923) extended wave-particle duality to matter (electron microscope)."
+
+msgid "Qu'est-ce que la lumière ?"
+msgstr "What is light?"
+
+msgid "La lumière est à la fois :"
+msgstr "Light is both:"
+
+msgid "une **onde électromagnétique** : un champ électrique et un champ magnétique couplés qui se propagent sans support matériel. Elle est caractérisée par sa fréquence :math:`\\nu`, sa période :math:`T = 1/\\nu` et sa longueur d'onde :math:`\\lambda = vT = v/\\nu` ;"
+msgstr "an **electromagnetic wave**: coupled electric and magnetic fields that propagate without a material medium. It is characterised by its frequency :math:`\\nu`, its period :math:`T = 1/\\nu` and its wavelength :math:`\\lambda = vT = v/\\nu`;"
+
+msgid "un flux de **photons**, corpuscules de masse nulle dont l'énergie est"
+msgstr "a flux of **photons**, massless particles whose energy is"
+
+msgid ""
+"E = h\\nu = \\frac{hc}{\\lambda}, \\qquad h = 6{,}62 \\times 10^{-34}\n"
+"\\ \\mathrm{J\\,s}."
+msgstr ""
+"E = h\\nu = \\frac{hc}{\\lambda}, \\qquad h = 6.62 \\times 10^{-34}\n"
+"\\ \\mathrm{J\\,s}."
+
+msgid "L'aspect ondulatoire domine aux grandes longueurs d'onde (visible, infrarouge), l'aspect corpusculaire aux courtes (UV, rayons X)."
+msgstr "The wave aspect dominates at long wavelengths (visible, infrared), the particle aspect at short ones (UV, X-rays)."
+
+msgid "Le **spectre électromagnétique** s'étend des ondes radio (km) aux rayons gamma. Le domaine **visible** va d'environ 400 nm (violet) à 700 nm (rouge)."
+msgstr "The **electromagnetic spectrum** extends from radio waves (km) to gamma rays. The **visible** range spans about 400 nm (violet) to 700 nm (red)."
+
+msgid "Domaine"
+msgstr "Range"
+
+msgid "Application"
+msgstr "Application"
+
+msgid "Rayons X"
+msgstr "X-rays"
+
+msgid "Imagerie médicale (radiographie, scanner)"
+msgstr "Medical imaging (radiography, CT)"
+
+msgid "Visible"
+msgstr "Visible"
+
+msgid "Vision, photosynthèse, microscopie"
+msgstr "Vision, photosynthesis, microscopy"
+
+msgid "Infrarouge"
+msgstr "Infrared"
+
+msgid "Chauffage, imagerie thermique, optique des tissus"
+msgstr "Heating, thermal imaging, tissue optics"
+
+msgid "Hyperfréquences (EHF)"
+msgstr "Microwaves (EHF)"
+
+msgid "Radars, communications par satellite"
+msgstr "Radar, satellite communications"
+
+msgid "VHF"
+msgstr "VHF"
+
+msgid "Radio FM, télévision"
+msgstr "FM radio, television"
+
+msgid "L'**optique** est l'étude des phénomènes lumineux. Selon la taille :math:`a` des obstacles rencontrés :"
+msgstr "**Optics** is the study of light phenomena. Depending on the size :math:`a` of the obstacles encountered:"
+
+msgid "si :math:`a \\gg \\lambda`, l'**optique géométrique** (rayons lumineux) suffit (:doc:`02_optique_geometrique`) ;"
+msgstr "if :math:`a \\gg \\lambda`, **geometrical optics** (light rays) is enough (:doc:`02_optique_geometrique`);"
+
+msgid "La couleur"
+msgstr "Colour"
+
+msgid "**Synthèse additive** (sources, écrans, projecteurs) : on superpose des émissions ; les primaires sont rouge, vert, bleu."
+msgstr "**Additive mixing** (sources, screens, projectors): emissions are superimposed; the primaries are red, green and blue."
+
+msgid "**Synthèse soustractive** (peintures, teintures, impression) : un objet absorbe une partie du spectre et renvoie le reste. Un citron est jaune parce qu'il absorbe le bleu."
+msgstr "**Subtractive mixing** (paints, dyes, printing): an object absorbs part of the spectrum and returns the rest. A lemon is yellow because it absorbs blue."
+
+msgid "**Couleurs interférentielles** (bulles de savon, ailes de papillon) : la couleur vient d'interférences dans une couche mince (:doc:`04_interferences`)."
+msgstr "**Interference colours** (soap bubbles, butterfly wings): the colour comes from interference in a thin layer (:doc:`04_interferences`)."
+
+msgid "**La couleur du ciel.** Les molécules de l'air, bien plus petites que :math:`\\lambda`, diffusent la lumière avec une efficacité en :math:`1/\\lambda^4` (diffusion Rayleigh) : le bleu (450 nm) est environ 4 fois plus diffusé que le rouge (650 nm). Le ciel est bleu ; au coucher, le trajet dans l'atmosphère est plus long, le bleu est éliminé du faisceau direct et le Soleil paraît rouge."
+msgstr "**The colour of the sky.** Air molecules, much smaller than :math:`\\lambda`, scatter light with an efficiency proportional to :math:`1/\\lambda^4` (Rayleigh scattering): blue (450 nm) is scattered about 4 times more than red (650 nm). The sky is blue; at sunset the path through the atmosphere is longer, blue is removed from the direct beam and the Sun looks red."
+
+msgid "Les sources lumineuses"
+msgstr "Light sources"
+
+msgid "Sources thermiques"
+msgstr "Thermal sources"
+
+msgid "Un **corps noir** absorbe tout rayonnement qu'il reçoit et réémet son énergie thermique sous forme de rayonnement dont le spectre ne dépend que de sa température :math:`T` (loi de Planck). Le maximum suit la **loi de Wien** :"
+msgstr "A **black body** absorbs all the radiation it receives and re-emits its thermal energy as radiation whose spectrum depends only on its temperature :math:`T` (Planck's law). The maximum follows **Wien's law**:"
+
+msgid "\\lambda_{\\max}\\, T \\approx 2{,}9 \\times 10^{-3}\\ \\mathrm{m\\,K}."
+msgstr "\\lambda_{\\max}\\, T \\approx 2.9 \\times 10^{-3}\\ \\mathrm{m\\,K}."
+
+msgid "Spectres du corps noir (loi de Planck) à 5500 K (surface du Soleil), 4000 K et 2500 K (filament de tungstène). Les points marquent le maximum donné par la loi de Wien ; la bande grise est le visible."
+msgstr "Black-body spectra (Planck's law) at 5500 K (surface of the Sun), 4000 K and 2500 K (tungsten filament). The dots mark the maximum given by Wien's law; the grey band is the visible range."
+
+msgid "Exemples : Soleil (:math:`T \\approx 5500` K, maximum dans le visible), lampes à incandescence et halogènes (filament de tungstène vers 2500 K, :math:`\\lambda_{\\max} \\approx 1{,}1\\ \\mu`\\ m : l'essentiel de l'énergie est émis dans l'infrarouge), Terre (:math:`T \\approx 288` K, infrarouge lointain)."
+msgstr "Examples: the Sun (:math:`T \\approx 5500` K, maximum in the visible), incandescent and halogen lamps (tungsten filament around 2500 K, :math:`\\lambda_{\\max} \\approx 1.1\\ \\mu`\\ m: most of the energy is emitted in the infrared), the Earth (:math:`T \\approx 288` K, far infrared)."
+
+msgid "Sources luminescentes"
+msgstr "Luminescent sources"
+
+msgid "**Lampes à décharge** (néon, mercure, sodium) : une décharge électrique excite les atomes du gaz qui émettent des **raies** en se désexcitant. Les lampes à mercure émettent dans l'UV (lumière noire, photothérapie)."
+msgstr "**Discharge lamps** (neon, mercury, sodium): an electric discharge excites the gas atoms, which emit **spectral lines** as they relax. Mercury lamps emit in the UV (black light, phototherapy)."
+
+msgid "**Lampes fluorescentes** : un dépôt fluorescent convertit l'UV en lumière visible."
+msgstr "**Fluorescent lamps**: a fluorescent coating converts UV into visible light."
+
+msgid "**LED** : recombinaisons électron-trou dans un semi-conducteur."
+msgstr "**LEDs**: electron-hole recombination in a semiconductor."
+
+msgid "Sources lasers"
+msgstr "Laser sources"
+
+msgid "Le laser repose sur l'émission stimulée (:doc:`06_lasers`)."
+msgstr "Lasers rely on stimulated emission (:doc:`06_lasers`)."
+
+msgid "Thermiques"
+msgstr "Thermal"
+
+msgid "Luminescentes"
+msgstr "Luminescent"
+
+msgid "Lasers"
+msgstr "Lasers"
+
+msgid "Émission"
+msgstr "Emission"
+
+msgid "isotrope"
+msgstr "isotropic"
+
+msgid "directionnelle"
+msgstr "directional"
+
+msgid "Cohérence"
+msgstr "Coherence"
+
+msgid "incohérente"
+msgstr "incoherent"
+
+msgid "cohérente"
+msgstr "coherent"
+
+msgid "Spectre"
+msgstr "Spectrum"
+
+msgid "large (continu)"
+msgstr "broad (continuous)"
+
+msgid "large ou raies"
+msgstr "broad or lines"
+
+msgid "quasi monochromatique"
+msgstr "quasi-monochromatic"
+
+msgid "**Quelques applications des lasers** : chirurgie de la cornée par impulsions femtosecondes, dermatologie et chirurgie esthétique (laser CO\\ :sub:`2`), nettoyage d'œuvres d'art (laser excimère), mesure de la distance Terre-Lune au millimètre près, télécommunications, lecture optique (CD, DVD), etc."
+msgstr "**Some applications of lasers**: corneal surgery with femtosecond pulses, dermatology and cosmetic surgery (CO\\ :sub:`2` laser), cleaning of works of art (excimer laser), millimetre-accurate Earth-Moon distance measurement, telecommunications, optical reading (CD, DVD), etc."
+
+msgid "Chapitre I · Introduction : la lumière et ses sources"
+msgstr "Chapter I · Introduction: light and its sources"
+
+msgid "**Renaissance.** Les artisans fabriquent des lunettes correctrices (XV\\ :sup:`e` siècle) ; Galilée (1564–1642) construit l'une des premières lunettes astronomiques. Descartes (1596–1650) énonce la **loi des sinus** de la réfraction : les fondements de l'optique géométrique sont posés."
+msgstr "**Renaissance.** Craftsmen made corrective spectacles (15\\ :sup:`th` century); Galileo (1564–1642) built one of the first astronomical telescopes. Descartes (1596–1650) stated the **sine law** of refraction: the foundations of geometrical optics were laid."
+
+msgid "si :math:`a \\lesssim \\lambda`, il faut l'**optique ondulatoire** (interférences, diffraction, chapitre III)."
+msgstr "if :math:`a \\lesssim \\lambda`, **wave optics** is needed (interference, diffraction, chapter III)."

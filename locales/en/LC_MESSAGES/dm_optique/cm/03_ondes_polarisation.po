@@ -1,0 +1,191 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Écrire le champ d'une onde plane progressive et relier phase, chemin optique et différence de marche."
+msgstr "Write the field of a progressive plane wave and relate phase, optical path and optical path difference."
+
+msgid "Définir l'intensité lumineuse et utiliser la notation complexe."
+msgstr "Define light intensity and use complex notation."
+
+msgid "Définir le temps et la longueur de cohérence d'une source."
+msgstr "Define the coherence time and coherence length of a source."
+
+msgid "Décrire les états de polarisation rectiligne, circulaire et elliptique."
+msgstr "Describe linear, circular and elliptical polarisation states."
+
+msgid "Expliquer la production de lumière polarisée par dichroïsme, par réflexion (angle de Brewster) et par biréfringence, et appliquer la loi de Malus."
+msgstr "Explain the production of polarised light by dichroism, by reflection (Brewster angle) and by birefringence, and apply Malus's law."
+
+msgid "L'optique ondulatoire"
+msgstr "Wave optics"
+
+msgid "La lumière, onde électromagnétique"
+msgstr "Light, an electromagnetic wave"
+
+msgid "D'après Maxwell, la lumière est la propagation couplée d'un champ électrique et d'un champ magnétique. La plupart des interactions avec la matière ne font intervenir que le champ électrique, qui sert donc à décrire la lumière. Pour une **onde plane** se propageant selon :math:`Oz` dans un milieu d'indice :math:`n` :"
+msgstr "According to Maxwell, light is the coupled propagation of an electric field and a magnetic field. Most interactions with matter involve only the electric field, which is therefore used to describe light. For a **plane wave** propagating along :math:`Oz` in a medium of index :math:`n`:"
+
+msgid ""
+"\\vec E(z, t) = \\vec E_0 \\cos(\\omega t - kz + \\varphi_0), \\qquad\n"
+"k = \\frac{2\\pi n}{\\lambda} = \\frac{n\\omega}{c}."
+msgstr ""
+
+msgid "Les vecteurs :math:`(\\vec E, \\vec B, \\vec k)` forment un trièdre direct : l'onde est **transverse**, :math:`\\vec E` et :math:`\\vec B` oscillent dans le plan perpendiculaire à la direction de propagation. Dans le vide, :math:`c = 1/\\sqrt{\\varepsilon_0 \\mu_0}`."
+msgstr "The vectors :math:`(\\vec E, \\vec B, \\vec k)` form a right-handed trihedron: the wave is **transverse**, :math:`\\vec E` and :math:`\\vec B` oscillate in the plane perpendicular to the direction of propagation. In vacuum, :math:`c = 1/\\sqrt{\\varepsilon_0 \\mu_0}`."
+
+msgid "Phase, chemin optique et différence de marche"
+msgstr "Phase, optical path and optical path difference"
+
+msgid "Le long de :math:`Oz`, l'onde est retardée de la phase :math:`\\varphi(z) = 2\\pi n z/\\lambda = 2\\pi L/\\lambda`, où :math:`L = nz` est le **chemin optique** (ou marche optique). Pour deux ondes identiques issues de :math:`S_1` et :math:`S_2` qui se rencontrent en un point M, la **différence de marche** et le **déphasage** sont"
+msgstr "Along :math:`Oz`, the wave is delayed by the phase :math:`\\varphi(z) = 2\\pi n z/\\lambda = 2\\pi L/\\lambda`, where :math:`L = nz` is the **optical path length**. For two identical waves from :math:`S_1` and :math:`S_2` meeting at a point M, the **optical path difference** and the **phase difference** are"
+
+msgid "\\delta = L_2 - L_1, \\qquad \\Delta\\varphi = \\frac{2\\pi\\delta}{\\lambda}."
+msgstr ""
+
+msgid "Surfaces d'onde"
+msgstr "Wavefronts"
+
+msgid "Une **surface d'onde** est une surface de phase constante ; les vecteurs d'onde lui sont perpendiculaires. Une **onde plane** (faisceau parallèle) a des surfaces d'onde planes ; une **onde sphérique** (source ponctuelle), des surfaces d'onde sphériques, d'amplitude décroissant en :math:`1/r`."
+msgstr "A **wavefront** is a surface of constant phase; the wave vectors are perpendicular to it. A **plane wave** (parallel beam) has plane wavefronts; a **spherical wave** (point source) has spherical wavefronts, with an amplitude decreasing as :math:`1/r`."
+
+msgid "Intensité"
+msgstr "Intensity"
+
+msgid "Aucun détecteur ne suit les oscillations du champ (:math:`\\sim 10^{15}` Hz) : on mesure une **intensité** (ou éclairement, en W/cm²), puissance par unité de surface, proportionnelle à la moyenne temporelle de :math:`E^2`. En notation complexe :math:`\\underline{E} = E_0 e^{i(\\omega t - \\varphi)}`, et en omettant le facteur de proportionnalité :"
+msgstr "No detector can follow the field oscillations (:math:`\\sim 10^{15}` Hz): what is measured is an **intensity** (or irradiance, in W/cm²), a power per unit area, proportional to the time average of :math:`E^2`. In complex notation :math:`\\underline{E} = E_0 e^{i(\\omega t - \\varphi)}` and, omitting the proportionality factor:"
+
+msgid "I = \\underline{E}\\,\\underline{E}^* = E_0^2."
+msgstr ""
+
+msgid "Cohérence temporelle et spatiale"
+msgstr "Temporal and spatial coherence"
+
+msgid "Une source réelle émet des **trains d'onde** de durée moyenne :math:`\\tau_C`, le **temps de cohérence**, séparés par des sauts de phase aléatoires. Leur longueur moyenne est la **longueur de cohérence** :math:`\\ell_C = c\\,\\tau_C`. Ces trains d'onde viennent de la durée de vie finie (de l'ordre de la nanoseconde) des états excités des atomes : chaque nouvelle émission démarre avec une phase aléatoire."
+msgstr "A real source emits **wave trains** of mean duration :math:`\\tau_C`, the **coherence time**, separated by random phase jumps. Their mean length is the **coherence length** :math:`\\ell_C = c\\,\\tau_C`. These wave trains come from the finite lifetime (of the order of a nanosecond) of the excited states of atoms: each new emission starts with a random phase."
+
+msgid "Une source de largeur spectrale :math:`\\Delta\\lambda` centrée sur :math:`\\lambda_0` a une longueur de cohérence"
+msgstr "A source of spectral width :math:`\\Delta\\lambda` centred on :math:`\\lambda_0` has a coherence length"
+
+msgid "\\ell_C \\approx \\frac{\\lambda_0^2}{\\Delta\\lambda}."
+msgstr ""
+
+msgid "Une source peu cohérente émet donc un large spectre. Les sources naturelles ont :math:`\\ell_C` de l'ordre du micromètre (lumière blanche) au centimètre (raie spectrale) ; un laser peut atteindre des dizaines de mètres."
+msgstr "A source of low coherence therefore emits a broad spectrum. Natural sources have :math:`\\ell_C` ranging from about a micrometre (white light) to a centimetre (spectral line); a laser can reach tens of metres."
+
+msgid "Une source étendue est un ensemble de sources ponctuelles indépendantes. La **longueur de cohérence spatiale** est la distance maximale entre deux points de la source dont la différence de phase reste stable dans le temps."
+msgstr "An extended source is a set of independent point sources. The **spatial coherence length** is the maximum distance between two points of the source whose phase difference remains stable over time."
+
+msgid "La polarisation de la lumière"
+msgstr "Polarisation of light"
+
+msgid "Nature vectorielle de la lumière"
+msgstr "Vector nature of light"
+
+msgid "Le champ électrique et la direction de propagation définissent le **plan de polarisation**. Une lumière polarisée n'est pas symétrique par rotation autour de sa direction de propagation : par exemple, sa transmission par un polaroïd dépend de l'orientation de celui-ci."
+msgstr "The electric field and the direction of propagation define the **plane of polarisation**. Polarised light is not symmetric under rotation about its direction of propagation: for instance, its transmission through a Polaroid depends on the Polaroid's orientation."
+
+msgid "La **lumière naturelle** (Soleil, lampe) n'est pas polarisée : elle est formée de trains d'onde très courts (~ns) devant le temps de réponse des détecteurs, dont les plans de polarisation sont orientés au hasard."
+msgstr "**Natural light** (Sun, lamp) is unpolarised: it is made of wave trains that are very short (~ns) compared with the response time of detectors, with randomly oriented planes of polarisation."
+
+msgid "Dans la nature, la lumière du ciel bleu est partiellement polarisée (diffusion par les molécules), de même que la lumière réfléchie par la neige ou l'eau. Les filtres polarisants des appareils photo et les lunettes de glacier exploitent ces propriétés."
+msgstr "In nature, light from the blue sky is partially polarised (scattering by molecules), as is light reflected by snow or water. Camera polarising filters and glacier glasses exploit these properties."
+
+msgid "**Montage d'observation** : une source non polarisée, un **polariseur** :math:`P_1` qui produit une lumière polarisée selon son axe, puis un **analyseur** :math:`P_2` suivi d'un détecteur."
+msgstr "**Observation set-up**: an unpolarised source, a **polariser** :math:`P_1` that produces light polarised along its axis, then an **analyser** :math:`P_2` followed by a detector."
+
+msgid "Représentation des états de polarisation"
+msgstr "Representing polarisation states"
+
+msgid "Dans le plan perpendiculaire à :math:`\\vec k`, on décompose le champ selon deux axes :"
+msgstr "In the plane perpendicular to :math:`\\vec k`, the field is decomposed along two axes:"
+
+msgid ""
+"E_x = E_{0x}\\cos(\\omega t - kz), \\qquad\n"
+"E_y = E_{0y}\\cos(\\omega t - kz - \\varphi)."
+msgstr ""
+
+msgid ":math:`\\varphi = 0` (ou :math:`\\pi`) : les deux composantes sont en phase, le champ oscille dans un plan fixe : **polarisation rectiligne**."
+msgstr ":math:`\\varphi = 0` (or :math:`\\pi`): the two components are in phase and the field oscillates in a fixed plane: **linear polarisation**."
+
+msgid ":math:`\\varphi = \\pm\\pi/2` et :math:`E_{0x} = E_{0y}` : le module du champ est constant et son extrémité décrit un cercle : **polarisation circulaire** (droite ou gauche selon le sens de rotation)."
+msgstr ":math:`\\varphi = \\pm\\pi/2` and :math:`E_{0x} = E_{0y}`: the modulus of the field is constant and its tip describes a circle: **circular polarisation** (right- or left-handed depending on the direction of rotation)."
+
+msgid "cas général : l'extrémité du champ décrit une ellipse : **polarisation elliptique**."
+msgstr "general case: the tip of the field describes an ellipse: **elliptical polarisation**."
+
+msgid "Trajectoire de l'extrémité du champ électrique dans le plan :math:`(E_x, E_y)` pour différents déphasages et amplitudes : rectiligne, circulaire, elliptique, elliptique inclinée."
+msgstr "Trajectory of the tip of the electric field in the :math:`(E_x, E_y)` plane for various phase differences and amplitudes: linear, circular, elliptical, tilted elliptical."
+
+msgid "Produire de la lumière polarisée"
+msgstr "Producing polarised light"
+
+msgid "Dichroïsme : le polaroïd"
+msgstr "Dichroism: the Polaroid"
+
+msgid "Un matériau **dichroïque** absorbe davantage une direction de polarisation. Dans un polaroïd, des micro-cristaux dichroïques alignés définissent l'axe du polariseur : seule la composante du champ parallèle à cet axe est transmise."
+msgstr "A **dichroic** material absorbs one polarisation direction more than the other. In a Polaroid, aligned dichroic microcrystals define the axis of the polariser: only the field component parallel to this axis is transmitted."
+
+msgid "La lumière naturelle peut être vue comme la somme de deux ondes polarisées orthogonalement, de même intensité et sans relation de phase : un polariseur transmet donc :math:`I_0/2`, quelle que soit son orientation."
+msgstr "Natural light can be seen as the sum of two orthogonally polarised waves of equal intensity with no phase relation: a polariser therefore transmits :math:`I_0/2`, whatever its orientation."
+
+msgid "**Loi de Malus** : une lumière polarisée rectilignement d'intensité :math:`I_1` traverse un analyseur dont l'axe fait l'angle :math:`\\theta` avec sa direction de polarisation. Seule la composante :math:`E\\cos\\theta` est transmise :"
+msgstr "**Malus's law**: linearly polarised light of intensity :math:`I_1` passes through an analyser whose axis makes the angle :math:`\\theta` with its polarisation direction. Only the component :math:`E\\cos\\theta` is transmitted:"
+
+msgid "I = I_1 \\cos^2\\theta."
+msgstr ""
+
+msgid "Deux polariseurs **croisés** (:math:`\\theta = 90^\\circ`) éteignent la lumière."
+msgstr "Two **crossed** polarisers (:math:`\\theta = 90^\\circ`) extinguish the light."
+
+msgid "Réflexion sur un dioptre : l'angle de Brewster"
+msgstr "Reflection at an interface: the Brewster angle"
+
+msgid "La réflectivité d'un dioptre dépend de la polarisation : polarisation **p** (champ dans le plan d'incidence) ou **s** (perpendiculaire). Les **formules de Fresnel** donnent les coefficients de réflexion en amplitude (:math:`r` angle de réfraction) :"
+msgstr "The reflectivity of an interface depends on polarisation: **p** polarisation (field in the plane of incidence) or **s** (perpendicular). The **Fresnel equations** give the amplitude reflection coefficients (:math:`r` is the angle of refraction):"
+
+msgid ""
+"r_s = \\frac{n_1\\cos i - n_2\\cos r}{n_1\\cos i + n_2\\cos r}, \\qquad\n"
+"r_p = \\frac{n_2\\cos i - n_1\\cos r}{n_2\\cos i + n_1\\cos r}."
+msgstr ""
+
+msgid "Pour l'**angle de Brewster** :math:`i_B`, :math:`r_p = 0` : la lumière réfléchie est entièrement polarisée **s**. Les rayons réfléchi et réfracté sont alors perpendiculaires, et"
+msgstr "At the **Brewster angle** :math:`i_B`, :math:`r_p = 0`: reflected light is fully **s**-polarised. The reflected and refracted rays are then perpendicular, and"
+
+msgid "\\tan i_B = \\frac{n_2}{n_1}."
+msgstr ""
+
+msgid "Réflectivités en intensité :math:`R_s = r_s^2` et :math:`R_p = r_p^2` d'un dioptre air/verre. :math:`R_p` s'annule à l'angle de Brewster (56,3°)."
+msgstr "Intensity reflectances :math:`R_s = r_s^2` and :math:`R_p = r_p^2` of an air/glass interface. :math:`R_p` vanishes at the Brewster angle (56.3°)."
+
+msgid "Un filtre polarisant orienté pour bloquer la polarisation s élimine les reflets sur une vitrine ou sur l'eau."
+msgstr "A polarising filter oriented to block s polarisation removes reflections from a shop window or from water."
+
+msgid "Biréfringence"
+msgstr "Birefringence"
+
+msgid "Dans un milieu cristallin **anisotrope**, l'indice dépend de la direction de polarisation. Une lame à faces parallèles taillée dans un tel cristal dédouble un faisceau non polarisé :"
+msgstr "In an **anisotropic** crystalline medium, the index depends on the polarisation direction. A plate with parallel faces cut from such a crystal splits an unpolarised beam in two:"
+
+msgid "le **rayon ordinaire**, non dévié, polarisé perpendiculairement au plan de section principale ;"
+msgstr "the **ordinary ray**, not deviated, polarised perpendicular to the principal section plane;"
+
+msgid "le **rayon extraordinaire**, dévié, polarisé dans ce plan."
+msgstr "the **extraordinary ray**, deviated, polarised in that plane."
+
+msgid "Le plan de section principale contient l'**axe optique** du cristal et la normale à la face d'entrée. Pour un faisceau parallèle à l'axe optique, le cristal se comporte comme un milieu isotrope."
+msgstr "The principal section plane contains the **optic axis** of the crystal and the normal to the entrance face. For a beam parallel to the optic axis, the crystal behaves like an isotropic medium."
+
+msgid "Chapitre III · Optique physique (1) : onde lumineuse et polarisation"
+msgstr "Chapter III · Physical optics (1): light waves and polarisation"
+
+msgid "Les interférences d'Young (1801) ne s'expliquent que si la lumière est une onde. La lumière présente une **dualité onde-corpuscule** : l'aspect ondulatoire domine dans le visible, d'où l'optique ondulatoire étudiée dans le chapitre III."
+msgstr "Young's interference (1801) can only be explained if light is a wave. Light exhibits **wave-particle duality**: the wave aspect dominates in the visible, hence the wave optics studied in chapter III."
