@@ -35,6 +35,7 @@ Knowledge Hub
 
    light_scattering/index
    transfert_radiatif/index
+   radiometrie/index
 
 .. toctree::
    :hidden:
@@ -322,6 +323,27 @@ Knowledge Hub
               <li>Fondements : ETR et couple d'ETR de fluorescence</li>
               <li>Diffusion : dipôles 1D / 2D, méthode de Kienle</li>
               <li>Résolution exacte : méthode DOM 1D</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="radiometrie/index.html">
+          <div class="course-card__header course-card__header--rad">
+            <span class="course-card__badge">Physique</span>
+            <span class="course-card__badge course-card__badge--program" title="Notes de cours, niveau Master 2">Notes de cours</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Radiométrie</h2>
+            <p class="course-card__desc">
+              Notes de cours de niveau M2, illustrées de nombreux schémas :
+              de l'angle solide au bilan complet d'une chaîne de mesure.
+              Exercices corrigés. Disponible en français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Étendue, luminance et sa conservation</li>
+              <li>Corps noir, BRDF, photométrie</li>
+              <li>Détecteurs, bruit, étalonnage</li>
             </ul>
             <span class="course-card__cta">Accéder au cours →</span>
           </div>
@@ -650,6 +672,27 @@ Knowledge Hub
               <li>Exact solution: 1D DOM method</li>
             </ul>
             <span class="course-card__cta">Go to the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="radiometrie/index.html">
+          <div class="course-card__header course-card__header--rad">
+            <span class="course-card__badge">Physics</span>
+            <span class="course-card__badge course-card__badge--program" title="Lecture notes, Master 2 level">Lecture notes</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Radiometry</h2>
+            <p class="course-card__desc">
+              M2-level lecture notes, illustrated with many diagrams: from
+              the solid angle to the full budget of a measurement chain.
+              Worked exercises. Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Étendue, radiance and its conservation</li>
+              <li>Blackbody, BRDF, photometry</li>
+              <li>Detectors, noise, calibration</li>
+            </ul>
+            <span class="course-card__cta">Open the course →</span>
           </div>
         </a>
 

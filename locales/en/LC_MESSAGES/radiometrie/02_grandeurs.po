@@ -1,0 +1,299 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "2 · Les grandeurs radiométriques"
+msgstr "2 · Radiometric quantities"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Définir le flux, l'exitance, l'éclairement, l'intensité et la luminance, et savoir laquelle utiliser selon la situation."
+msgstr "Define flux, exitance, irradiance, intensity and radiance, and know which one to use in a given situation."
+
+msgid "Comprendre pourquoi la luminance est la grandeur fondamentale."
+msgstr "Understand why radiance is the fundamental quantity."
+
+msgid "Passer d'une grandeur à l'autre par intégration."
+msgstr "Go from one quantity to another by integration."
+
+msgid "Utiliser les grandeurs spectrales et les grandeurs photoniques."
+msgstr "Use spectral quantities and photon quantities."
+
+msgid "Le flux : une puissance"
+msgstr "Flux: a power"
+
+msgid "La grandeur de base est le **flux** (ou flux énergétique, puissance rayonnante) :"
+msgstr "The basic quantity is the **flux** (or radiant flux, radiant power):"
+
+msgid "\\Phi = \\frac{\\mathrm{d}Q}{\\mathrm{d}t} \\qquad \\text{(W)},"
+msgstr ""
+
+msgid "où :math:`Q` est l'énergie rayonnante transportée. Le flux répond à la question « combien de puissance ? », mais ne dit rien de la manière dont elle se répartit **dans l'espace** (sur une surface) ni **dans les directions** (dans un angle solide). Les quatre autres grandeurs sont des **densités** de flux, par unité de surface, d'angle solide, ou des deux."
+msgstr "where :math:`Q` is the radiant energy carried. Flux answers the question \"how much power?\", but says nothing about how it is distributed **in space** (over a surface) or **in direction** (within a solid angle). The four other quantities are flux **densities**, per unit area, per unit solid angle, or both."
+
+msgid "Les quatre densités de flux. De gauche à droite : l'exitance (flux **émis** par unité de surface, dans toutes les directions), l'éclairement (flux **reçu** par unité de surface, de toutes les directions), l'intensité (flux émis par une source ponctuelle par unité d'angle solide) et la luminance (flux par unité de surface projetée et par unité d'angle solide)."
+msgstr "The four flux densities. From left to right: exitance (flux **emitted** per unit area, in all directions), irradiance (flux **received** per unit area, from all directions), intensity (flux emitted by a point source per unit solid angle) and radiance (flux per unit projected area and per unit solid angle)."
+
+msgid "Densités surfaciques : exitance et éclairement"
+msgstr "Areal densities: exitance and irradiance"
+
+msgid "Une surface élémentaire :math:`\\mathrm{d}S` peut émettre ou recevoir le flux :math:`\\mathrm{d}\\Phi`, toutes directions confondues (un hémisphère)."
+msgstr "An elementary surface :math:`\\mathrm{d}S` can emit or receive the flux :math:`\\mathrm{d}\\Phi`, all directions included (a hemisphere)."
+
+msgid "L'**exitance** caractérise une source : :math:`M = \\mathrm{d}\\Phi/ \\mathrm{d}S`, en :math:`\\text{W}\\cdot\\text{m}^{-2}`."
+msgstr "**Exitance** characterises a source: :math:`M = \\mathrm{d}\\Phi/ \\mathrm{d}S`, in :math:`\\text{W}\\cdot\\text{m}^{-2}`."
+
+msgid "L'**éclairement** (ou irradiance) caractérise un récepteur : :math:`E = \\mathrm{d}\\Phi/\\mathrm{d}S`, en :math:`\\text{W}\\cdot\\text{m}^{-2}`."
+msgstr "**Irradiance** characterises a receiver: :math:`E = \\mathrm{d}\\Phi/ \\mathrm{d}S`, in :math:`\\text{W}\\cdot\\text{m}^{-2}`."
+
+msgid "Les deux ont la même unité et la même définition ; seul le sens du flux diffère. L'éclairement solaire au sol, par beau temps et Soleil au zénith, est d'environ :math:`1000\\ \\text{W}\\cdot\\text{m}^{-2}`."
+msgstr "Both have the same unit and the same definition; only the direction of the flux differs. The solar irradiance at ground level, in clear weather with the Sun at the zenith, is about :math:`1000\\ \\text{W}\\cdot\\text{m}^{-2}`."
+
+msgid "Densité angulaire : l'intensité"
+msgstr "Angular density: intensity"
+
+msgid "Pour une source **ponctuelle** (petite devant la distance d'observation), on ne peut pas définir de densité surfacique, mais on peut dire comment le flux se répartit selon les directions. L'**intensité** est le flux émis par unité d'angle solide dans une direction donnée :"
+msgstr "For a **point** source (small compared with the observation distance), no areal density can be defined, but we can say how the flux is distributed among directions. **Intensity** is the flux emitted per unit solid angle in a given direction:"
+
+msgid "I = \\frac{\\mathrm{d}\\Phi}{\\mathrm{d}\\Omega} \\qquad (\\text{W}\\cdot\\text{sr}^{-1})."
+msgstr ""
+
+msgid "Une source **isotrope** a la même intensité dans toutes les directions : :math:`\\Phi = 4\\pi I`. La notion d'intensité n'a de sens que loin de la source : de près, une ampoule n'est plus ponctuelle."
+msgstr "An **isotropic** source has the same intensity in all directions: :math:`\\Phi = 4\\pi I`. Intensity only makes sense far from the source: up close, a light bulb is no longer a point."
+
+msgid "En optique ondulatoire, on appelle souvent « intensité » la grandeur :math:`|E|^2`, qui est en fait un éclairement (en :math:`\\text{W}\\cdot\\text{m}^{-2}`). En radiométrie, l'intensité est toujours une puissance **par stéradian**."
+msgstr "In wave optics, the quantity :math:`|E|^2` is often called \"intensity\", whereas it is actually an irradiance (in :math:`\\text{W}\\cdot\\text{m}^{-2}`). In radiometry, intensity is always a power **per steradian**."
+
+msgid "La luminance, grandeur fondamentale"
+msgstr "Radiance, the fundamental quantity"
+
+msgid "Pour une source **étendue**, il faut décrire à la fois d'où part le flux (position sur la surface) et dans quelle direction il part. On définit la **luminance** :"
+msgstr "For an **extended** source, we must describe both where the flux leaves from (position on the surface) and in which direction it leaves. We define **radiance**:"
+
+msgid ""
+"L = \\frac{\\mathrm{d}^2\\Phi}{\\mathrm{d}S\\cos\\theta\\,\\mathrm{d}\\Omega}\n"
+"\\qquad (\\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1})."
+msgstr ""
+
+msgid "Définition de la luminance. Le flux :math:`\\mathrm{d}^2\\Phi` quitte l'élément :math:`\\mathrm{d}S` dans le petit cône :math:`\\mathrm{d}\\Omega` autour de la direction :math:`\\theta`. Vu de cette direction, l'élément n'a que l'aire **apparente** :math:`\\mathrm{d}S\\cos\\theta` (en vert)."
+msgstr "Definition of radiance. The flux :math:`\\mathrm{d}^2\\Phi` leaves the element :math:`\\mathrm{d}S` in the small cone :math:`\\mathrm{d}\\Omega` around the direction :math:`\\theta`. Seen from that direction, the element only has the **apparent** area :math:`\\mathrm{d}S\\cos\\theta` (in green)."
+
+msgid "Le facteur :math:`\\cos\\theta` est essentiel : la luminance est rapportée à l'aire **apparente**, celle que voit un observateur placé dans la direction :math:`\\theta`. Ce choix a deux conséquences remarquables :"
+msgstr "The factor :math:`\\cos\\theta` is essential: radiance refers to the **apparent** area, the one an observer placed in direction :math:`\\theta` sees. This choice has two remarkable consequences:"
+
+msgid "la luminance est ce que « voit » un œil ou une caméra : deux surfaces de même luminance paraissent également brillantes, quelle que soit leur distance (chapitre 3) ;"
+msgstr "radiance is what an eye or a camera \"sees\": two surfaces with the same radiance look equally bright, whatever their distance (chapter 3);"
+
+msgid "la luminance d'une source idéalement diffusante (lambertienne) ne dépend pas de la direction d'observation (chapitre 4)."
+msgstr "the radiance of an ideally diffusing (Lambertian) source does not depend on the viewing direction (chapter 4)."
+
+msgid "On retrouve toutes les autres grandeurs en intégrant la luminance :"
+msgstr "All the other quantities are recovered by integrating radiance:"
+
+msgid ""
+"M = \\int_{2\\pi} L\\cos\\theta\\,\\mathrm{d}\\Omega, \\qquad\n"
+"E = \\int_{2\\pi} L_{\\text{inc}}\\cos\\theta\\,\\mathrm{d}\\Omega, \\qquad\n"
+"I = \\int_S L\\cos\\theta\\,\\mathrm{d}S."
+msgstr ""
+
+msgid "Avec l'étendue :math:`\\mathrm{d}^2G = \\mathrm{d}S\\cos\\theta\\,\\mathrm{d}\\Omega` du chapitre 1, la définition se lit simplement :"
+msgstr "With the étendue :math:`\\mathrm{d}^2G = \\mathrm{d}S\\cos\\theta\\,\\mathrm{d}\\Omega` of chapter 1, the definition reads simply:"
+
+msgid "\\boxed{\\mathrm{d}^2\\Phi = L\\,\\mathrm{d}^2G}"
+msgstr ""
+
+msgid "**Le flux est le produit de la luminance par l'étendue.** C'est la relation la plus importante du cours : la luminance décrit la source, l'étendue décrit la géométrie de l'instrument."
+msgstr "**Flux is the product of radiance and étendue.** This is the most important relation of the course: radiance describes the source, étendue describes the geometry of the instrument."
+
+msgid "Pour choisir la bonne grandeur :"
+msgstr "To choose the right quantity:"
+
+msgid "source ponctuelle, on s'intéresse aux directions : **intensité** ;"
+msgstr "point source, we care about directions: **intensity**;"
+
+msgid "source étendue, flux total émis par unité de surface : **exitance** ;"
+msgstr "extended source, total flux emitted per unit area: **exitance**;"
+
+msgid "récepteur, flux reçu par unité de surface : **éclairement** ;"
+msgstr "receiver, flux received per unit area: **irradiance**;"
+
+msgid "tout le reste, et en particulier tout ce qui traverse un instrument d'optique : **luminance**."
+msgstr "everything else, and in particular anything going through an optical instrument: **radiance**."
+
+msgid "Grandeurs spectrales"
+msgstr "Spectral quantities"
+
+msgid "Le rayonnement réel est polychromatique. Chaque grandeur :math:`X` a une version **spectrale**, qui est sa densité par unité de longueur d'onde :"
+msgstr "Real radiation is polychromatic. Each quantity :math:`X` has a **spectral** version, its density per unit wavelength:"
+
+msgid ""
+"X_\\lambda = \\frac{\\mathrm{d}X}{\\mathrm{d}\\lambda}, \\qquad\n"
+"X = \\int_0^\\infty X_\\lambda\\,\\mathrm{d}\\lambda."
+msgstr ""
+
+msgid "Par exemple, la luminance spectrale :math:`L_\\lambda` s'exprime en :math:`\\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}\\cdot\\text{m}^{-1}`, et plus souvent, en pratique, par nanomètre ou par micromètre."
+msgstr "For example, spectral radiance :math:`L_\\lambda` is expressed in :math:`\\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}\\cdot\\text{m}^{-1}`, and more often, in practice, per nanometre or per micrometre."
+
+msgid "Luminance spectrale d'un corps noir à 3000 K. Une bande étroite :math:`\\mathrm{d}\\lambda` contient la luminance :math:`L_\\lambda\\,\\mathrm{d}\\lambda` (barre bleue) ; la luminance dans la bande visible est l'aire sous la courbe entre 400 et 700 nm (zone orange)."
+msgstr "Spectral radiance of a blackbody at 3000 K. A narrow band :math:`\\mathrm{d}\\lambda` contains the radiance :math:`L_\\lambda\\,\\mathrm{d}\\lambda` (blue bar); the radiance in the visible band is the area under the curve between 400 and 700 nm (orange area)."
+
+msgid "On peut aussi écrire les densités par unité de fréquence (:math:`X_\\nu`) ou de nombre d'onde (:math:`X_\\sigma`). Comme :math:`\\nu = c/\\lambda`, l'égalité :math:`X_\\nu\\,|\\mathrm{d}\\nu| = X_\\lambda\\,|\\mathrm{d}\\lambda|` donne :math:`X_\\nu = X_\\lambda\\, \\lambda^2/c`. Les deux courbes n'ont **pas** leur maximum au même endroit : le maximum d'un spectre dépend de la variable choisie."
+msgstr "Densities can also be written per unit frequency (:math:`X_\\nu`) or wavenumber (:math:`X_\\sigma`). Since :math:`\\nu = c/\\lambda`, the equality :math:`X_\\nu\\,|\\mathrm{d}\\nu| = X_\\lambda\\,|\\mathrm{d}\\lambda|` gives :math:`X_\\nu = X_\\lambda\\,\\lambda^2/c`. The two curves do **not** peak at the same place: the maximum of a spectrum depends on the chosen variable."
+
+msgid "Grandeurs photoniques"
+msgstr "Photon quantities"
+
+msgid "Les détecteurs quantiques (photodiodes, capteurs CCD et CMOS) comptent des photons, pas des joules. Un photon de longueur d'onde :math:`\\lambda` transporte l'énergie :math:`hc/\\lambda`, donc un flux spectral :math:`\\Phi_\\lambda` correspond au flux de photons"
+msgstr "Quantum detectors (photodiodes, CCD and CMOS sensors) count photons, not joules. A photon of wavelength :math:`\\lambda` carries the energy :math:`hc/\\lambda`, so a spectral flux :math:`\\Phi_\\lambda` corresponds to the photon flux"
+
+msgid ""
+"\\Phi_{p,\\lambda} = \\frac{\\lambda}{hc}\\,\\Phi_\\lambda\n"
+"\\qquad (\\text{photons}\\cdot\\text{s}^{-1}\\cdot\\text{m}^{-1})."
+msgstr ""
+
+msgid "Toutes les grandeurs ont ainsi un équivalent photonique (luminance photonique en :math:`\\text{photons}\\cdot\\text{s}^{-1}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}`, etc.), qu'on note avec l'indice :math:`p` (ou :math:`q`). À puissance égale, un faisceau infrarouge contient plus de photons qu'un faisceau bleu."
+msgstr "Every quantity thus has a photon equivalent (photon radiance in :math:`\\text{photons}\\cdot\\text{s}^{-1}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}`, etc.), denoted with the subscript :math:`p` (or :math:`q`). For the same power, an infrared beam contains more photons than a blue beam."
+
+msgid "Synthèse"
+msgstr "Summary"
+
+msgid "Grandeur"
+msgstr "Quantity"
+
+msgid "Symbole"
+msgstr "Symbol"
+
+msgid "Unité"
+msgstr "Unit"
+
+msgid "Usage"
+msgstr "Use"
+
+msgid "Flux"
+msgstr ""
+
+msgid ":math:`\\Phi`"
+msgstr ""
+
+msgid "W"
+msgstr ""
+
+msgid "puissance totale d'une source, reçue par un détecteur"
+msgstr "total power of a source, received by a detector"
+
+msgid "Exitance"
+msgstr ""
+
+msgid ":math:`M`"
+msgstr ""
+
+msgid ":math:`\\text{W}\\cdot\\text{m}^{-2}`"
+msgstr ""
+
+msgid "émission d'une surface (corps noir)"
+msgstr "emission of a surface (blackbody)"
+
+msgid "Éclairement"
+msgstr "Irradiance"
+
+msgid ":math:`E`"
+msgstr ""
+
+msgid "réception sur une surface (capteur, plan image)"
+msgstr "reception on a surface (sensor, image plane)"
+
+msgid "Intensité"
+msgstr "Intensity"
+
+msgid ":math:`I`"
+msgstr ""
+
+msgid ":math:`\\text{W}\\cdot\\text{sr}^{-1}`"
+msgstr ""
+
+msgid "source ponctuelle, diagramme d'émission"
+msgstr "point source, emission pattern"
+
+msgid "Luminance"
+msgstr "Radiance"
+
+msgid ":math:`L`"
+msgstr ""
+
+msgid ":math:`\\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}`"
+msgstr ""
+
+msgid "source étendue, propagation, imagerie"
+msgstr "extended source, propagation, imaging"
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 2.1 · Pointeur laser et Soleil"
+msgstr "Exercise 2.1 · Laser pointer and the Sun"
+
+msgid "Un pointeur laser émet 1 mW dans un faisceau de 1 mm de diamètre et de divergence (demi-angle) 0,5 mrad. On assimile le faisceau à un cône issu d'une surface de 1 mm de diamètre."
+msgstr "A laser pointer emits 1 mW in a beam 1 mm in diameter with a divergence (half-angle) of 0.5 mrad. The beam is modelled as a cone leaving a surface 1 mm in diameter."
+
+msgid "Calculer son intensité."
+msgstr "Compute its intensity."
+
+msgid "Calculer sa luminance."
+msgstr "Compute its radiance."
+
+msgid "Comparer avec la luminance du Soleil, :math:`L_\\odot \\approx 2 \\times 10^{7}\\ \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}`. Pourquoi ne faut-il jamais regarder un laser, même de faible puissance ?"
+msgstr "Compare with the radiance of the Sun, :math:`L_\\odot \\approx 2 \\times 10^{7}\\ \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}`. Why must one never look into a laser, even a low-power one?"
+
+msgid ":math:`\\Omega = \\pi\\theta^2 = \\pi (0{,}5 \\times 10^{-3})^2 = 7{,}9 \\times 10^{-7}` sr, d'où :math:`I = \\Phi/\\Omega = 1{,}3 \\times 10^{3} \\text{W}\\cdot\\text{sr}^{-1}`."
+msgstr ":math:`\\Omega = \\pi\\theta^2 = \\pi (0.5 \\times 10^{-3})^2 = 7.9 \\times 10^{-7}` sr, hence :math:`I = \\Phi/\\Omega = 1.3 \\times 10^{3} \\text{W}\\cdot\\text{sr}^{-1}`."
+
+msgid ":math:`S = \\pi (0{,}5 \\times 10^{-3})^2 = 7{,}9 \\times 10^{-7} \\text{m}^2` et :math:`L = \\Phi/(S\\,\\Omega) = 1{,}6 \\times 10^{9} \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}`."
+msgstr ":math:`S = \\pi (0.5 \\times 10^{-3})^2 = 7.9 \\times 10^{-7} \\text{m}^2` and :math:`L = \\Phi/(S\\,\\Omega) = 1.6 \\times 10^{9} \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}`."
+
+msgid "Le laser est environ 80 fois plus lumineux que le Soleil. L'œil forme sur la rétine une image dont l'éclairement est proportionnel à la **luminance** de la source (chapitre 3) : un milliwatt de laser, concentré dans une très petite étendue, produit sur la rétine un éclairement bien supérieur à celui du Soleil."
+msgstr "The laser is about 80 times brighter than the Sun. The eye forms on the retina an image whose irradiance is proportional to the **radiance** of the source (chapter 3): one milliwatt of laser light, concentrated in a very small étendue, produces on the retina an irradiance far higher than that of the Sun."
+
+msgid "Exercice 2.2 · Passer d'une grandeur à l'autre"
+msgstr "Exercise 2.2 · From one quantity to another"
+
+msgid "Une source plane de 1 cm² émet un flux total de 10 mW dans le demi-espace, avec une luminance :math:`L` indépendante de la direction."
+msgstr "A flat source of 1 cm² emits a total flux of 10 mW into the half-space, with a radiance :math:`L` independent of direction."
+
+msgid "Calculer son exitance."
+msgstr "Compute its exitance."
+
+msgid "Exprimer :math:`M` en fonction de :math:`L` en intégrant sur l'hémisphère, et en déduire :math:`L`."
+msgstr "Express :math:`M` as a function of :math:`L` by integrating over the hemisphere, and deduce :math:`L`."
+
+msgid "Calculer l'intensité :math:`I(\\theta)` de la source, vue de loin. Vérifier qu'en intégrant :math:`I(\\theta)` sur l'hémisphère on retrouve le flux total."
+msgstr "Compute the intensity :math:`I(\\theta)` of the source, seen from afar. Check that integrating :math:`I(\\theta)` over the hemisphere gives back the total flux."
+
+msgid ":math:`M = \\Phi/S = 10^{-2}/10^{-4} = 100\\ \\text{W}\\cdot\\text{m}^{-2}`."
+msgstr ""
+
+msgid ":math:`M = \\int_{2\\pi} L\\cos\\theta\\,\\mathrm{d}\\Omega = L\\,\\Omega_p = \\pi L` (angle solide projeté de l'hémisphère), donc :math:`L = M/\\pi = 31{,}8\\ \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}`."
+msgstr ":math:`M = \\int_{2\\pi} L\\cos\\theta\\,\\mathrm{d}\\Omega = L\\,\\Omega_p = \\pi L` (projected solid angle of the hemisphere), so :math:`L = M/\\pi = 31.8\\ \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}`."
+
+msgid ":math:`I(\\theta) = \\int_S L\\cos\\theta\\,\\mathrm{d}S = L S\\cos\\theta = I_0\\cos\\theta` avec :math:`I_0 = 3{,}18 \\times 10^{-3} \\text{W}\\cdot\\text{sr}^{-1}`. Alors :math:`\\int I_0\\cos\\theta\\,\\mathrm{d}\\Omega = \\pi I_0 = 10` mW."
+msgstr ":math:`I(\\theta) = \\int_S L\\cos\\theta\\,\\mathrm{d}S = L S\\cos\\theta = I_0\\cos\\theta` with :math:`I_0 = 3.18 \\times 10^{-3} \\text{W}\\cdot\\text{sr}^{-1}`. Then :math:`\\int I_0\\cos\\theta\\,\\mathrm{d}\\Omega = \\pi I_0 = 10` mW."
+
+msgid "Exercice 2.3 · Combien de photons ?"
+msgstr "Exercise 2.3 · How many photons?"
+
+msgid "Combien de photons par seconde émet un laser He-Ne de 1 mW (:math:`\\lambda = 633` nm) ?"
+msgstr "How many photons per second does a 1 mW He-Ne laser (:math:`\\lambda = 633` nm) emit?"
+
+msgid "Même question pour un laser de 1 mW à 1550 nm. Commenter."
+msgstr "Same question for a 1 mW laser at 1550 nm. Comment."
+
+msgid ":math:`hc/\\lambda = 3{,}14 \\times 10^{-19}` J, donc :math:`\\Phi_p = 10^{-3}/3{,}14 \\times 10^{-19} = 3{,}2 \\times 10^{15}` photons/s."
+msgstr ":math:`hc/\\lambda = 3.14 \\times 10^{-19}` J, so :math:`\\Phi_p = 10^{-3}/3.14 \\times 10^{-19} = 3.2 \\times 10^{15}` photons/s."
+
+msgid "Le nombre de photons est proportionnel à :math:`\\lambda` : :math:`3{,}2 \\times 10^{15} \\times 1550/633 = 7{,}8 \\times 10^{15}` photons/s. À puissance égale, un détecteur quantique de rendement donné délivre plus de courant dans l'infrarouge (chapitre 7)."
+msgstr "The number of photons is proportional to :math:`\\lambda`: :math:`3.2 \\times 10^{15} \\times 1550/633 = 7.8 \\times 10^{15}` photons/s. For the same power, a quantum detector of given efficiency delivers more current in the infrared (chapter 7)."

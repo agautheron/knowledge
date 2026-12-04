@@ -1,0 +1,258 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "3 · Transferts de flux"
+msgstr "3 · Flux transfer"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Démontrer et utiliser la conservation de la luminance le long d'un faisceau."
+msgstr "Prove and use the conservation of radiance along a beam."
+
+msgid "Calculer l'éclairement produit par une source ponctuelle (loi en inverse du carré et en :math:`\\cos^3\\theta`) et par une source étendue."
+msgstr "Compute the irradiance produced by a point source (inverse-square and :math:`\\cos^3\\theta` laws) and by an extended source."
+
+msgid "Savoir quand une source peut être considérée comme ponctuelle."
+msgstr "Know when a source can be treated as a point source."
+
+msgid "Utiliser le facteur de forme entre deux surfaces."
+msgstr "Use the view factor between two surfaces."
+
+msgid "Établir l'équation de la caméra et la chute d'éclairement en :math:`\\cos^4\\theta` dans le champ."
+msgstr "Derive the camera equation and the :math:`\\cos^4\\theta` irradiance fall-off across the field."
+
+msgid "Conservation de la luminance"
+msgstr "Conservation of radiance"
+
+msgid "Considérons un faisceau qui va de :math:`\\mathrm{d}S_1` à :math:`\\mathrm{d}S_2`, dans un milieu homogène, transparent et sans diffusion. Le flux qui quitte :math:`\\mathrm{d}S_1` vers :math:`\\mathrm{d}S_2` s'écrit avec la luminance :math:`L_1` de la source ; celui qui arrive sur :math:`\\mathrm{d}S_2` en provenance de :math:`\\mathrm{d}S_1` s'écrit avec la luminance :math:`L_2` mesurée au niveau du récepteur :"
+msgstr "Consider a beam going from :math:`\\mathrm{d}S_1` to :math:`\\mathrm{d}S_2`, in a homogeneous, transparent, non-scattering medium. The flux leaving :math:`\\mathrm{d}S_1` towards :math:`\\mathrm{d}S_2` is written with the radiance :math:`L_1` of the source; the flux reaching :math:`\\mathrm{d}S_2` from :math:`\\mathrm{d}S_1` is written with the radiance :math:`L_2` measured at the receiver:"
+
+msgid "\\mathrm{d}^2\\Phi = L_1\\,\\mathrm{d}^2G = L_2\\,\\mathrm{d}^2G."
+msgstr ""
+
+msgid "Comme le milieu ne perd pas d'énergie, les deux flux sont égaux ; et comme l'étendue :math:`\\mathrm{d}^2G` est la même vue des deux côtés (chapitre 1), on obtient :math:`L_1 = L_2`."
+msgstr "Since the medium loses no energy, both fluxes are equal; and since the étendue :math:`\\mathrm{d}^2G` is the same seen from both sides (chapter 1), we get :math:`L_1 = L_2`."
+
+msgid "À gauche, conservation de la luminance le long d'un tube de rayons : la même étendue relie les deux surfaces, donc la même luminance. À droite, à la traversée d'un dioptre, le faisceau réfracté est plus étroit angulairement dans le milieu le plus réfringent : c'est :math:`L/n^2` qui se conserve."
+msgstr "Left, conservation of radiance along a tube of rays: the same étendue links the two surfaces, hence the same radiance. Right, across an interface, the refracted beam is angularly narrower in the denser medium: it is :math:`L/n^2` that is conserved."
+
+msgid "**Dans un milieu homogène sans pertes, la luminance se conserve le long d'un rayon.** À la traversée d'un dioptre, c'est la **luminance basique** :math:`L/n^2` qui se conserve (aux pertes par réflexion près), comme l'étendue optique :math:`n^2G`."
+msgstr "**In a lossless homogeneous medium, radiance is conserved along a ray.** Across an interface, it is the **basic radiance** :math:`L/n^2` that is conserved (apart from reflection losses), like the optical étendue :math:`n^2G`."
+
+msgid "Cette propriété a une conséquence de la vie courante : **la brillance apparente d'une surface ne dépend pas de la distance**. Un mur blanc paraît aussi lumineux de près que de loin : en s'éloignant, l'œil reçoit moins de flux, mais l'image rétinienne du mur est plus petite dans la même proportion, et l'éclairement de la rétine (la sensation de luminosité) ne change pas."
+msgstr "This property has an everyday consequence: **the apparent brightness of a surface does not depend on distance**. A white wall looks as bright up close as from afar: moving away, the eye receives less flux, but the retinal image of the wall shrinks in the same proportion, and the irradiance of the retina (the sensation of brightness) does not change."
+
+msgid "Elle a aussi une conséquence fondamentale pour les instruments : **aucun système optique passif ne peut augmenter la luminance**. Une loupe concentre le flux solaire sur une petite tache, mais la luminance de cette tache, vue depuis la loupe, reste au plus celle du Soleil (exercice 3.4)."
+msgstr "It also has a fundamental consequence for instruments: **no passive optical system can increase radiance**. A magnifying glass concentrates the solar flux onto a small spot, but the radiance of that spot, seen from the lens, is at most that of the Sun (exercise 3.4)."
+
+msgid "Source ponctuelle : loi en inverse du carré"
+msgstr "Point source: inverse-square law"
+
+msgid "Une source ponctuelle d'intensité :math:`I` éclaire une petite surface :math:`\\mathrm{d}S` à la distance :math:`r`, dont la normale fait l'angle :math:`\\theta` avec la direction de la source. La surface est vue sous l'angle solide :math:`\\mathrm{d}\\Omega = \\mathrm{d}S\\cos\\theta/r^2` et reçoit :math:`\\mathrm{d}\\Phi = I\\,\\mathrm{d}\\Omega`, d'où :"
+msgstr "A point source of intensity :math:`I` illuminates a small surface :math:`\\mathrm{d}S` at distance :math:`r`, whose normal makes the angle :math:`\\theta` with the direction of the source. The surface is seen under the solid angle :math:`\\mathrm{d}\\Omega = \\mathrm{d}S\\cos\\theta/r^2` and receives :math:`\\mathrm{d}\\Phi = I\\,\\mathrm{d}\\Omega`, hence:"
+
+msgid "E = \\frac{I\\cos\\theta}{r^2}."
+msgstr ""
+
+msgid "C'est la **loi de Bouguer** : l'éclairement décroît comme l'inverse du carré de la distance, et il est maximal en incidence normale."
+msgstr "This is **Bouguer's law**: irradiance decreases as the inverse square of the distance, and it is maximum at normal incidence."
+
+msgid "Source ponctuelle à la hauteur :math:`h` au-dessus d'un plan. En un point décalé de :math:`x`, la distance augmente (:math:`r = h/\\cos\\theta`) et l'incidence devient oblique : les deux effets se combinent en :math:`\\cos^3\\theta`."
+msgstr "Point source at height :math:`h` above a plane. At a point shifted by :math:`x`, the distance increases (:math:`r = h/\\cos\\theta`) and the incidence becomes oblique: both effects combine into :math:`\\cos^3\\theta`."
+
+msgid "Pour un plan à la distance :math:`h` de la source, :math:`r = h/\\cos\\theta`, et l'éclairement varie le long du plan comme"
+msgstr "For a plane at distance :math:`h` from the source, :math:`r = h/\\cos\\theta`, and the irradiance varies along the plane as"
+
+msgid "E(x) = \\frac{I\\cos^3\\theta}{h^2}, \\qquad \\cos\\theta = \\frac{h}{\\sqrt{h^2+x^2}}."
+msgstr ""
+
+msgid "Si de plus la source est un petit élément plan parallèle au plan éclairé et lambertien (:math:`I(\\theta) = I_0\\cos\\theta`, chapitre 4), on obtient une décroissance en :math:`\\cos^4\\theta`, encore plus rapide."
+msgstr "If moreover the source is a small flat Lambertian element parallel to the illuminated plane (:math:`I(\\theta) = I_0\\cos\\theta`, chapter 4), the fall-off becomes :math:`\\cos^4\\theta`, even faster."
+
+msgid "Source étendue"
+msgstr "Extended source"
+
+msgid "Quand la source n'est plus petite devant la distance, il faut intégrer sa luminance sur l'angle solide sous lequel le récepteur la voit :"
+msgstr "When the source is no longer small compared with the distance, its radiance must be integrated over the solid angle under which the receiver sees it:"
+
+msgid "E = \\int_{\\text{source}} L\\cos\\theta\\,\\mathrm{d}\\Omega."
+msgstr ""
+
+msgid "Si la luminance :math:`L` est uniforme, :math:`E = L\\,\\Omega_p`, où :math:`\\Omega_p` est l'angle solide **projeté** sous lequel le récepteur voit la source. **L'éclairement ne dépend que de la luminance de la source et de sa taille apparente.**"
+msgstr "If the radiance :math:`L` is uniform, :math:`E = L\\,\\Omega_p`, where :math:`\\Omega_p` is the **projected** solid angle under which the receiver sees the source. **Irradiance only depends on the radiance of the source and on its apparent size.**"
+
+msgid "Disque lambertien"
+msgstr "Lambertian disc"
+
+msgid "Pour un disque de rayon :math:`R` et de luminance :math:`L` uniforme, vu depuis un point de son axe à la distance :math:`d` sous le demi-angle :math:`\\alpha`, le résultat de l'exercice 1.2 donne directement :"
+msgstr "For a disc of radius :math:`R` and uniform radiance :math:`L`, seen from a point on its axis at distance :math:`d` under the half-angle :math:`\\alpha`, the result of exercise 1.2 directly gives:"
+
+msgid "E = \\pi L\\sin^2\\alpha = \\pi L\\,\\frac{R^2}{R^2 + d^2}."
+msgstr ""
+
+msgid "Éclairement sur l'axe d'un disque de luminance uniforme. Loin du disque, on retrouve la loi en inverse du carré d'une source ponctuelle d'intensité :math:`I = \\pi R^2 L` (tirets). Tout près, l'éclairement tend vers :math:`\\pi L` : le récepteur voit un demi-espace entièrement lumineux."
+msgstr "Irradiance on the axis of a disc of uniform radiance. Far from the disc, we recover the inverse-square law of a point source of intensity :math:`I = \\pi R^2 L` (dashed). Very close, the irradiance tends to :math:`\\pi L`: the receiver sees a fully bright half-space."
+
+msgid "**Quand une source est-elle ponctuelle ?** L'écart relatif entre la formule exacte et l'approximation ponctuelle vaut :math:`(R/d)^2` : il est inférieur à 1 % dès que :math:`d > 10R`, c'est-à-dire à une distance supérieure à cinq fois le diamètre de la source. C'est la « règle des cinq diamètres » utilisée en métrologie."
+msgstr "**When is a source a point source?** The relative difference between the exact formula and the point-source approximation is :math:`(R/d)^2`: it is below 1 % as soon as :math:`d > 10R`, i.e. at a distance larger than five times the diameter of the source. This is the \"five-diameter rule\" used in metrology."
+
+msgid "Facteur de forme"
+msgstr "View factor"
+
+msgid "Pour deux surfaces finies :math:`S_1` et :math:`S_2`, si :math:`S_1` est lambertienne et de luminance uniforme, le flux qu'elle envoie sur :math:`S_2` s'écrit avec l'étendue totale :math:`G_{12}` du faisceau qui les relie :"
+msgstr "For two finite surfaces :math:`S_1` and :math:`S_2`, if :math:`S_1` is Lambertian with uniform radiance, the flux it sends onto :math:`S_2` is written with the total étendue :math:`G_{12}` of the beam that links them:"
+
+msgid ""
+"\\Phi_{1\\to 2} = L_1\\,G_{12}, \\qquad\n"
+"G_{12} = \\int_{S_1}\\!\\int_{S_2}\n"
+"\\frac{\\cos\\theta_1\\cos\\theta_2}{d^2}\\,\\mathrm{d}S_1\\,\\mathrm{d}S_2."
+msgstr ""
+
+msgid "Comme le flux total émis par :math:`S_1` vaut :math:`\\pi L_1 S_1`, la fraction de ce flux qui atteint :math:`S_2` est le **facteur de forme** :"
+msgstr "Since the total flux emitted by :math:`S_1` is :math:`\\pi L_1 S_1`, the fraction of this flux that reaches :math:`S_2` is the **view factor**:"
+
+msgid ""
+"F_{1\\to 2} = \\frac{G_{12}}{\\pi S_1}, \\qquad\n"
+"S_1 F_{1\\to 2} = S_2 F_{2\\to 1} \\quad\\text{(réciprocité)}."
+msgstr ""
+"F_{1\\to 2} = \\frac{G_{12}}{\\pi S_1}, \\qquad\n"
+"S_1 F_{1\\to 2} = S_2 F_{2\\to 1} \\quad\\text{(reciprocity)}."
+
+msgid "Il ne dépend que de la géométrie. Il est très utilisé en thermique (échanges radiatifs entre parois) et en éclairagisme."
+msgstr "It depends only on geometry. It is widely used in heat transfer (radiative exchange between walls) and in lighting design."
+
+msgid "Facteur de forme entre deux disques coaxiaux parallèles, en fonction de leur écartement :math:`h`. Il tend vers :math:`(R_2/R_1)^2` (ou 1 si :math:`R_2 \\ge R_1`) quand les disques se touchent, et décroît comme :math:`R_2^2/h^2` à grande distance."
+msgstr "View factor between two parallel coaxial discs, as a function of their separation :math:`h`. It tends to :math:`(R_2/R_1)^2` (or 1 if :math:`R_2 \\ge R_1`) when the discs touch, and decreases as :math:`R_2^2/h^2` at large distance."
+
+msgid "L'équation de la caméra"
+msgstr "The camera equation"
+
+msgid "Un objectif de diamètre :math:`D` et de focale :math:`f` forme l'image d'une scène lointaine de luminance :math:`L`. Quel est l'éclairement :math:`E'` dans le plan du capteur ?"
+msgstr "A lens of diameter :math:`D` and focal length :math:`f` forms the image of a distant scene of radiance :math:`L`. What is the irradiance :math:`E'` in the sensor plane?"
+
+msgid "Formation d'image par un objectif. Sur l'axe (en bleu), le capteur voit la pupille sous un cône de demi-angle :math:`u'` avec :math:`\\sin u' \\approx 1/(2N)`. Dans le champ (en vert), la pupille est vue de biais et plus loin : l'éclairement chute en :math:`\\cos^4\\theta` (à droite)."
+msgstr "Image formation by a lens. On axis (in blue), the sensor sees the pupil under a cone of half-angle :math:`u'` with :math:`\\sin u' \\approx 1/(2N)`. Off axis (in green), the pupil is seen obliquely and from further away: the irradiance falls off as :math:`\\cos^4\\theta` (right)."
+
+msgid "Par conservation de la luminance, chaque point de la pupille, vu depuis le capteur, a la luminance :math:`\\tau L` de la scène, où :math:`\\tau` est la transmission de l'objectif. Le capteur voit donc une source étendue (la pupille) de luminance :math:`\\tau L` sous l'angle solide projeté :math:`\\pi\\sin^2 u'`. Pour un objet lointain, :math:`\\sin u' \\approx D/(2f) = 1/(2N)` :"
+msgstr "By conservation of radiance, each point of the pupil, seen from the sensor, has the radiance :math:`\\tau L` of the scene, where :math:`\\tau` is the transmission of the lens. The sensor therefore sees an extended source (the pupil) of radiance :math:`\\tau L` under the projected solid angle :math:`\\pi\\sin^2 u'`. For a distant object, :math:`\\sin u' \\approx D/(2f) = 1/(2N)`:"
+
+msgid "\\boxed{E' = \\pi\\,\\tau\\,L\\sin^2 u' \\approx \\frac{\\pi\\,\\tau\\,L}{4N^2}}"
+msgstr ""
+
+msgid "C'est l'**équation de la caméra**. Elle appelle trois remarques :"
+msgstr "This is the **camera equation**. Three remarks:"
+
+msgid "l'éclairement de l'image ne dépend **pas de la distance** de l'objet, seulement de sa luminance (on retrouve la conservation de la luminance) ;"
+msgstr "the image irradiance does **not depend on the distance** of the object, only on its radiance (conservation of radiance again);"
+
+msgid "il varie comme :math:`1/N^2` : passer de :math:`N = 2{,}8` à :math:`N = 4` (un « diaphragme » de plus) divise l'éclairement par 2 ; c'est pour cela que la série des nombres d'ouverture progresse d'un facteur :math:`\\sqrt{2}` ;"
+msgstr "it varies as :math:`1/N^2`: going from :math:`N = 2.8` to :math:`N = 4` (one more \"stop\") halves the irradiance; this is why the series of f-numbers progresses by a factor :math:`\\sqrt{2}`;"
+
+msgid "elle ne dépend pas de la focale seule : à :math:`N` égal, un téléobjectif et un grand-angle donnent la même exposition."
+msgstr "it does not depend on the focal length alone: at equal :math:`N`, a telephoto and a wide-angle lens give the same exposure."
+
+msgid "Pour un point du champ vu sous l'angle :math:`\\theta`, trois effets réduisent l'éclairement : la pupille est vue de biais (:math:`\\cos\\theta`), elle est plus loin (:math:`\\cos^2\\theta`) et le capteur est éclairé obliquement (:math:`\\cos\\theta`). D'où la **loi en** :math:`\\cos^4\\theta`, appelée aussi vignettage naturel, à laquelle s'ajoute éventuellement le vignettage mécanique par les montures."
+msgstr "For a point of the field seen under the angle :math:`\\theta`, three effects reduce the irradiance: the pupil is seen obliquely (:math:`\\cos\\theta`), it is further away (:math:`\\cos^2\\theta`) and the sensor is illuminated obliquely (:math:`\\cos\\theta`). Hence the :math:`\\cos^4\\theta` **law**, also called natural vignetting, to which mechanical vignetting by the mounts may be added."
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 3.1 · Lampe au-dessus d'une table"
+msgstr "Exercise 3.1 · Lamp above a table"
+
+msgid "Une petite lampe isotrope d'intensité :math:`I = 2\\ \\text{W}\\cdot\\text{sr}^{-1}` est suspendue à 2 m au-dessus d'une table."
+msgstr "A small isotropic lamp of intensity :math:`I = 2\\ \\text{W}\\cdot\\text{sr}^{-1}` hangs 2 m above a table."
+
+msgid "Calculer l'éclairement sur la table, à la verticale de la lampe."
+msgstr "Compute the irradiance on the table, right below the lamp."
+
+msgid "Calculer l'éclairement en un point de la table situé à 2 m de cette verticale."
+msgstr "Compute the irradiance at a point of the table 2 m away from that vertical."
+
+msgid "Quel est le flux total émis par la lampe ?"
+msgstr "What is the total flux emitted by the lamp?"
+
+msgid ":math:`E_0 = I/h^2 = 2/4 = 0{,}5\\ \\text{W}\\cdot\\text{m}^{-2}`."
+msgstr ":math:`E_0 = I/h^2 = 2/4 = 0.5\\ \\text{W}\\cdot\\text{m}^{-2}`."
+
+msgid ":math:`\\theta = 45°`, donc :math:`E = E_0\\cos^3 45° = 0{,}5 \\times 0{,}354 = 0{,}18\\ \\text{W}\\cdot\\text{m}^{-2}`."
+msgstr ":math:`\\theta = 45°`, so :math:`E = E_0\\cos^3 45° = 0.5 \\times 0.354 = 0.18\\ \\text{W}\\cdot\\text{m}^{-2}`."
+
+msgid "Source isotrope : :math:`\\Phi = 4\\pi I = 25` W."
+msgstr "Isotropic source: :math:`\\Phi = 4\\pi I = 25` W."
+
+msgid "Exercice 3.2 · Quand une source est-elle ponctuelle ?"
+msgstr "Exercise 3.2 · When is a source a point source?"
+
+msgid "À partir de l'expression exacte de l'éclairement sur l'axe d'un disque lambertien, retrouver la loi en inverse du carré à grande distance et identifier l'intensité équivalente."
+msgstr "From the exact expression of the irradiance on the axis of a Lambertian disc, recover the inverse-square law at large distance and identify the equivalent intensity."
+
+msgid "À partir de quelle distance l'erreur commise en traitant le disque comme ponctuel est-elle inférieure à 1 % ?"
+msgstr "Beyond what distance is the error made by treating the disc as a point below 1 %?"
+
+msgid "Pour :math:`d \\gg R`, :math:`E = \\pi L R^2/(R^2+d^2) \\approx \\pi L R^2/d^2 = I/d^2` avec :math:`I = \\pi R^2 L = L S` : c'est bien l'intensité, dans l'axe, d'une source lambertienne de surface :math:`S`."
+msgstr "For :math:`d \\gg R`, :math:`E = \\pi L R^2/(R^2+d^2) \\approx \\pi L R^2/d^2 = I/d^2` with :math:`I = \\pi R^2 L = L S`: this is indeed the on-axis intensity of a Lambertian source of area :math:`S`."
+
+msgid "Le rapport exact/approché vaut :math:`d^2/(R^2+d^2) = 1/(1 + R^2/d^2)`. L'erreur est inférieure à 1 % si :math:`R^2/d^2 < 0{,}01`, soit :math:`d > 10R` (cinq diamètres)."
+msgstr "The exact/approximate ratio is :math:`d^2/(R^2+d^2) = 1/(1 + R^2/d^2)`. The error is below 1 % if :math:`R^2/d^2 < 0.01`, i.e. :math:`d > 10R` (five diameters)."
+
+msgid "Exercice 3.3 · Exposition d'un capteur"
+msgstr "Exercise 3.3 · Exposure of a sensor"
+
+msgid "Une feuille de papier blanc, lambertienne, de réflectance :math:`\\rho = 0{,}9`, est éclairée en incidence normale par le Soleil (:math:`E = 1000\\ \\text{W}\\cdot\\text{m}^{-2}`). On la photographie avec un objectif ouvert à :math:`N = 4`, de transmission :math:`\\tau = 0{,}9`. Pour une surface lambertienne, :math:`L = \\rho E/\\pi` (chapitre 5)."
+msgstr "A sheet of white paper, Lambertian, of reflectance :math:`\\rho = 0.9`, is illuminated at normal incidence by the Sun (:math:`E = 1000 \\text{W}\\cdot\\text{m}^{-2}`). It is photographed with a lens set to :math:`N = 4`, of transmission :math:`\\tau = 0.9`. For a Lambertian surface, :math:`L = \\rho E/\\pi` (chapter 5)."
+
+msgid "Calculer la luminance de la feuille."
+msgstr "Compute the radiance of the sheet."
+
+msgid "Calculer l'éclairement au centre du capteur."
+msgstr "Compute the irradiance at the centre of the sensor."
+
+msgid "Un pixel mesure :math:`4 \\times 4` µm². Calculer la puissance qu'il reçoit, puis le nombre de photons (à 550 nm) reçus pendant 1 ms. Sachant qu'un pixel sature vers 10 000 électrons, que faut-il faire ?"
+msgstr "A pixel measures :math:`4 \\times 4` µm². Compute the power it receives, then the number of photons (at 550 nm) received during 1 ms. Knowing that a pixel saturates at about 10,000 electrons, what should be done?"
+
+msgid "Quel est l'éclairement pour un point du champ vu à 30° de l'axe ?"
+msgstr "What is the irradiance at a point of the field seen 30° off axis?"
+
+msgid ":math:`L = 0{,}9 \\times 1000/\\pi = 286\\ \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}`."
+msgstr ":math:`L = 0.9 \\times 1000/\\pi = 286\\ \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}`."
+
+msgid ":math:`E' = \\pi\\tau L/(4N^2) = \\pi \\times 0{,}9 \\times 286/64 = 12{,}7\\ \\text{W}\\cdot\\text{m}^{-2}`."
+msgstr ":math:`E' = \\pi\\tau L/(4N^2) = \\pi \\times 0.9 \\times 286/64 = 12.7\\ \\text{W}\\cdot\\text{m}^{-2}`."
+
+msgid ":math:`P = E' A = 12{,}7 \\times 1{,}6 \\times 10^{-11} = 2{,}0 \\times 10^{-10}` W. En 1 ms : :math:`2{,}0 \\times 10^{-13}` J, soit :math:`2{,}0 \\times 10^{-13}/3{,}6 \\times 10^{-19} \\approx 5{,}6 \\times 10^5` photons. C'est 50 fois trop : il faut fermer le diaphragme (:math:`N = 16` divise par 16), raccourcir la pose (1/10 000 s), ou ajouter une densité neutre."
+msgstr ":math:`P = E' A = 12.7 \\times 1.6 \\times 10^{-11} = 2.0 \\times 10^{-10}` W. In 1 ms: :math:`2.0 \\times 10^{-13}` J, i.e. :math:`2.0 \\times 10^{-13}/3.6 \\times 10^{-19} \\approx 5.6 \\times 10^5` photons. This is 50 times too much: stop down the lens (:math:`N = 16` divides by 16), shorten the exposure (1/10,000 s), or add a neutral density filter."
+
+msgid ":math:`\\cos^4 30° = 0{,}56` : :math:`E' = 7{,}1\\ \\text{W}\\cdot\\text{m}^{-2}`."
+msgstr ":math:`\\cos^4 30° = 0.56`: :math:`E' = 7.1\\ \\text{W}\\cdot\\text{m}^{-2}`."
+
+msgid "Exercice 3.4 · Peut-on dépasser la température du Soleil avec une loupe ?"
+msgstr "Exercise 3.4 · Can a magnifying glass beat the temperature of the Sun?"
+
+msgid "Une loupe de diamètre :math:`D = 10` cm et de focale :math:`f = 10` cm forme l'image du Soleil (demi-angle apparent :math:`\\alpha_s = 4{,}65 \\times 10^{-3}` rad) ; l'éclairement solaire vaut :math:`1000\\ \\text{W}\\cdot\\text{m}^{-2}`."
+msgstr "A magnifying glass of diameter :math:`D = 10` cm and focal length :math:`f = 10` cm forms the image of the Sun (apparent half-angle :math:`\\alpha_s = 4.65 \\times 10^{-3}` rad); the solar irradiance is :math:`1000\\ \\text{W}\\cdot\\text{m}^{-2}`."
+
+msgid "Calculer le flux collecté et le diamètre de l'image du Soleil. En déduire l'éclairement moyen dans la tache."
+msgstr "Compute the collected flux and the diameter of the image of the Sun. Deduce the mean irradiance in the spot."
+
+msgid "Quelle température d'équilibre atteindrait un petit corps noir placé dans la tache, s'il ne perdait de l'énergie que par rayonnement (loi de Stefan-Boltzmann, :math:`M = \\sigma T^4`, chapitre 4) ?"
+msgstr "What equilibrium temperature would a small blackbody placed in the spot reach, if it lost energy only by radiation (Stefan-Boltzmann law, :math:`M = \\sigma T^4`, chapter 4)?"
+
+msgid "Montrer, avec la conservation de la luminance, qu'aucun système optique ne peut produire un éclairement supérieur à :math:`\\pi L_\\odot = \\sigma T_\\odot^4`. Conclure."
+msgstr "Using the conservation of radiance, show that no optical system can produce an irradiance higher than :math:`\\pi L_\\odot = \\sigma T_\\odot^4`. Conclude."
+
+msgid ":math:`\\Phi = 1000 \\times \\pi (0{,}05)^2 = 7{,}9` W. Diamètre de l'image : :math:`2 f\\alpha_s = 0{,}93` mm. Éclairement : :math:`E = \\Phi/(\\pi (0{,}465 \\times 10^{-3})^2) = 1{,}2 \\times 10^{7} \\text{W}\\cdot\\text{m}^{-2}`."
+msgstr ":math:`\\Phi = 1000 \\times \\pi (0.05)^2 = 7.9` W. Image diameter: :math:`2 f\\alpha_s = 0.93` mm. Irradiance: :math:`E = \\Phi/(\\pi (0.465 \\times 10^{-3})^2) = 1.2 \\times 10^{7} \\text{W}\\cdot\\text{m}^{-2}`."
+
+msgid "À l'équilibre, :math:`\\sigma T^4 = E` : :math:`T = (1{,}2 \\times 10^7/ 5{,}67 \\times 10^{-8})^{1/4} \\approx 3800` K."
+msgstr "At equilibrium, :math:`\\sigma T^4 = E`: :math:`T = (1.2 \\times 10^7/ 5.67 \\times 10^{-8})^{1/4} \\approx 3800` K."
+
+msgid "Vu depuis la tache, chaque point de la loupe a au plus la luminance du Soleil. Même si la loupe occupait tout le demi-espace, l'éclairement ne dépasserait pas :math:`\\pi L_\\odot = \\sigma T_\\odot^4`. Le corps placé dans la tache ne peut donc pas devenir plus chaud que la surface du Soleil (environ 5800 K) : c'est une forme du deuxième principe de la thermodynamique. Ici, :math:`\\sin^2 u' = 0{,}2` limite la température à environ 3900 K, en accord avec la question 2."
+msgstr "Seen from the spot, each point of the lens has at most the radiance of the Sun. Even if the lens filled the whole half-space, the irradiance would not exceed :math:`\\pi L_\\odot = \\sigma T_\\odot^4`. The body placed in the spot therefore cannot get hotter than the surface of the Sun (about 5800 K): this is a form of the second law of thermodynamics. Here, :math:`\\sin^2 u' = 0.2` limits the temperature to about 3900 K, in agreement with question 2."

@@ -1,0 +1,323 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Notations et unités"
+msgstr "Notation and units"
+
+msgid "Grandeurs radiométriques"
+msgstr "Radiometric quantities"
+
+msgid "Grandeur"
+msgstr "Quantity"
+
+msgid "Symbole"
+msgstr "Symbol"
+
+msgid "Unité SI"
+msgstr "SI unit"
+
+msgid "Définition"
+msgstr "Definition"
+
+msgid "Énergie rayonnante"
+msgstr "Radiant energy"
+
+msgid ":math:`Q`"
+msgstr ""
+
+msgid "J"
+msgstr ""
+
+msgid "Flux (puissance)"
+msgstr "Flux (power)"
+
+msgid ":math:`\\Phi`"
+msgstr ""
+
+msgid "W"
+msgstr ""
+
+msgid ":math:`\\Phi = \\mathrm{d}Q/\\mathrm{d}t`"
+msgstr ""
+
+msgid "Exitance"
+msgstr ""
+
+msgid ":math:`M`"
+msgstr ""
+
+msgid ":math:`\\text{W}\\cdot\\text{m}^{-2}`"
+msgstr ""
+
+msgid ":math:`M = \\mathrm{d}\\Phi/\\mathrm{d}S` (flux émis)"
+msgstr ":math:`M = \\mathrm{d}\\Phi/\\mathrm{d}S` (emitted flux)"
+
+msgid "Éclairement"
+msgstr "Irradiance"
+
+msgid ":math:`E`"
+msgstr ""
+
+msgid ":math:`E = \\mathrm{d}\\Phi/\\mathrm{d}S` (flux reçu)"
+msgstr ":math:`E = \\mathrm{d}\\Phi/\\mathrm{d}S` (received flux)"
+
+msgid "Intensité"
+msgstr "Intensity"
+
+msgid ":math:`I`"
+msgstr ""
+
+msgid ":math:`\\text{W}\\cdot\\text{sr}^{-1}`"
+msgstr ""
+
+msgid ":math:`I = \\mathrm{d}\\Phi/\\mathrm{d}\\Omega`"
+msgstr ""
+
+msgid "Luminance"
+msgstr "Radiance"
+
+msgid ":math:`L`"
+msgstr ""
+
+msgid ":math:`\\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{sr}^{-1}`"
+msgstr ""
+
+msgid ":math:`L = \\mathrm{d}^2\\Phi/(\\mathrm{d}S\\cos\\theta\\,\\mathrm{d}\\Omega)`"
+msgstr ""
+
+msgid "Grandeur spectrale"
+msgstr "Spectral quantity"
+
+msgid ":math:`X_\\lambda`"
+msgstr ""
+
+msgid "unité de :math:`X` par m (ou par nm, par µm)"
+msgstr "unit of :math:`X` per m (or per nm, per µm)"
+
+msgid ":math:`X_\\lambda = \\mathrm{d}X/\\mathrm{d}\\lambda`"
+msgstr ""
+
+msgid "Géométrie"
+msgstr "Geometry"
+
+msgid "Unité"
+msgstr "Unit"
+
+msgid "Angle solide"
+msgstr "Solid angle"
+
+msgid ":math:`\\Omega`"
+msgstr ""
+
+msgid "sr (stéradian)"
+msgstr "sr (steradian)"
+
+msgid "Angle solide projeté"
+msgstr "Projected solid angle"
+
+msgid ":math:`\\Omega_p`"
+msgstr ""
+
+msgid "sr"
+msgstr ""
+
+msgid "Étendue géométrique"
+msgstr "Geometric étendue"
+
+msgid ":math:`G`"
+msgstr ""
+
+msgid ":math:`\\text{m}^2\\cdot\\text{sr}`"
+msgstr ""
+
+msgid "Angle zénithal, angle azimutal"
+msgstr "Zenith angle, azimuth angle"
+
+msgid ":math:`\\theta`, :math:`\\varphi`"
+msgstr ""
+
+msgid "rad"
+msgstr ""
+
+msgid "Nombre d'ouverture"
+msgstr "F-number"
+
+msgid ":math:`N = f/D`"
+msgstr ""
+
+msgid "sans dimension"
+msgstr "dimensionless"
+
+msgid "Ouverture numérique"
+msgstr "Numerical aperture"
+
+msgid ":math:`\\mathrm{ON} = n\\sin u`"
+msgstr ":math:`\\mathrm{NA} = n\\sin u`"
+
+msgid "Propriétés des surfaces et des milieux"
+msgstr "Properties of surfaces and media"
+
+msgid "Réflectance, transmittance, absorptance"
+msgstr "Reflectance, transmittance, absorptance"
+
+msgid ":math:`\\rho`, :math:`\\tau`, :math:`\\alpha`"
+msgstr ""
+
+msgid "Émissivité"
+msgstr "Emissivity"
+
+msgid ":math:`\\varepsilon`"
+msgstr ""
+
+msgid "Fonction de distribution de la réflectance bidirectionnelle (BRDF)"
+msgstr "Bidirectional reflectance distribution function (BRDF)"
+
+msgid ":math:`f_r`"
+msgstr ""
+
+msgid ":math:`\\text{sr}^{-1}`"
+msgstr ""
+
+msgid "Indice de réfraction"
+msgstr "Refractive index"
+
+msgid ":math:`n`"
+msgstr ""
+
+msgid "Photométrie et détection"
+msgstr "Photometry and detection"
+
+msgid "Flux lumineux"
+msgstr "Luminous flux"
+
+msgid ":math:`\\Phi_v`"
+msgstr ""
+
+msgid "lm (lumen)"
+msgstr ""
+
+msgid "Intensité lumineuse"
+msgstr "Luminous intensity"
+
+msgid ":math:`I_v`"
+msgstr ""
+
+msgid "cd (candela) = lm/sr"
+msgstr ""
+
+msgid "Éclairement lumineux"
+msgstr "Illuminance"
+
+msgid ":math:`E_v`"
+msgstr ""
+
+msgid "lx (lux) = :math:`\\text{lm}\\cdot\\text{m}^{-2}`"
+msgstr ""
+
+msgid "Luminance lumineuse"
+msgstr "Luminance"
+
+msgid ":math:`L_v`"
+msgstr ""
+
+msgid ":math:`\\text{cd}\\cdot\\text{m}^{-2}`"
+msgstr ""
+
+msgid "Efficacité lumineuse relative"
+msgstr "Relative luminous efficiency"
+
+msgid ":math:`V(\\lambda)`"
+msgstr ""
+
+msgid "Sensibilité (réponse) d'un détecteur"
+msgstr "Detector responsivity"
+
+msgid ":math:`\\mathcal{R}`"
+msgstr ""
+
+msgid ":math:`\\text{A}\\cdot\\text{W}^{-1}`"
+msgstr ""
+
+msgid "Rendement quantique"
+msgstr "Quantum efficiency"
+
+msgid ":math:`\\eta`"
+msgstr ""
+
+msgid "Constantes"
+msgstr "Constants"
+
+msgid "Constante"
+msgstr "Constant"
+
+msgid "Valeur"
+msgstr "Value"
+
+msgid "Constante de Planck"
+msgstr "Planck constant"
+
+msgid ":math:`h`"
+msgstr ""
+
+msgid ":math:`6{,}626 \\times 10^{-34}` J·s"
+msgstr ":math:`6.626 \\times 10^{-34}` J·s"
+
+msgid "Vitesse de la lumière dans le vide"
+msgstr "Speed of light in vacuum"
+
+msgid ":math:`c`"
+msgstr ""
+
+msgid ":math:`2{,}998 \\times 10^{8}` m/s"
+msgstr ":math:`2.998 \\times 10^{8}` m/s"
+
+msgid "Constante de Boltzmann"
+msgstr "Boltzmann constant"
+
+msgid ":math:`k_B`"
+msgstr ""
+
+msgid ":math:`1{,}381 \\times 10^{-23}` J/K"
+msgstr ":math:`1.381 \\times 10^{-23}` J/K"
+
+msgid "Constante de Stefan-Boltzmann"
+msgstr "Stefan-Boltzmann constant"
+
+msgid ":math:`\\sigma`"
+msgstr ""
+
+msgid ":math:`5{,}670 \\times 10^{-8}\\ \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{K}^{-4}`"
+msgstr ":math:`5.670 \\times 10^{-8}\\ \\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{K}^{-4}`"
+
+msgid "Constante de Wien"
+msgstr "Wien constant"
+
+msgid ":math:`b`"
+msgstr ""
+
+msgid "2898 µm·K"
+msgstr ""
+
+msgid "Charge élémentaire"
+msgstr "Elementary charge"
+
+msgid ":math:`e`"
+msgstr ""
+
+msgid ":math:`1{,}602 \\times 10^{-19}` C"
+msgstr ":math:`1.602 \\times 10^{-19}` C"
+
+msgid "Efficacité lumineuse maximale (photopique)"
+msgstr "Maximum luminous efficacy (photopic)"
+
+msgid ":math:`K_m`"
+msgstr ""
+
+msgid "683 lm/W"
+msgstr ""
