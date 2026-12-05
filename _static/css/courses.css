@@ -524,3 +524,46 @@
 .course-group__title + .course-grid {
   margin-top: 1.25rem;
 }
+
+/* ==========================================================================
+   4. Accordéon de la barre latérale (voir _static/js/sidebar-accordion.js)
+   ========================================================================== */
+
+.sidebar-tree p.caption.sidebar-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  user-select: none;
+  border-radius: 0.25rem;
+}
+
+.sidebar-tree p.caption.sidebar-group:hover,
+.sidebar-tree p.caption.sidebar-group:focus-visible {
+  color: var(--color-sidebar-link-text--top-level);
+  background: var(--color-sidebar-item-background--hover);
+  outline: none;
+}
+
+.sidebar-group__icon {
+  flex: none;
+  width: 0.45rem;
+  height: 0.45rem;
+  margin-right: 0.6rem;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);              /* vers le bas, comme furo */
+  transition: transform 0.15s ease;
+}
+
+.sidebar-group--open .sidebar-group__icon {
+  transform: rotate(-135deg);            /* vers le haut une fois ouvert */
+}
+
+.sidebar-group .caption-text {
+  text-align: left;
+}
+
+.sidebar-tree ul[hidden] {
+  display: none;
+}

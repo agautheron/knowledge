@@ -328,7 +328,7 @@ Knowledge Hub
 
         <a class="course-card" href="transfert_radiatif/index.html">
           <div class="course-card__header course-card__header--rt">
-            <span class="course-card__badge">Physique</span>
+            <span class="course-card__badge">Modélisation</span>
             <span class="course-card__badge course-card__badge--program" title="Notes de cours, niveau Master 2">Notes de cours</span>
           </div>
           <div class="course-card__body">
@@ -350,7 +350,7 @@ Knowledge Hub
 
         <a class="course-card" href="radiometrie/index.html">
           <div class="course-card__header course-card__header--rad">
-            <span class="course-card__badge">Physique</span>
+            <span class="course-card__badge">Modélisation</span>
             <span class="course-card__badge course-card__badge--program" title="Notes de cours, niveau Master 2">Notes de cours</span>
           </div>
           <div class="course-card__body">
@@ -758,7 +758,7 @@ Knowledge Hub
 
         <a class="course-card" href="transfert_radiatif/index.html">
           <div class="course-card__header course-card__header--rt">
-            <span class="course-card__badge">Physics</span>
+            <span class="course-card__badge">Modelling</span>
             <span class="course-card__badge course-card__badge--program" title="Lecture notes, Master 2 level">Lecture notes</span>
           </div>
           <div class="course-card__body">
@@ -780,7 +780,7 @@ Knowledge Hub
 
         <a class="course-card" href="radiometrie/index.html">
           <div class="course-card__header course-card__header--rad">
-            <span class="course-card__badge">Physics</span>
+            <span class="course-card__badge">Modelling</span>
             <span class="course-card__badge course-card__badge--program" title="Lecture notes, Master 2 level">Lecture notes</span>
           </div>
           <div class="course-card__body">
