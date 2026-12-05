@@ -16,9 +16,6 @@ msgstr "In the time domain, one compares **TPSFs** (*temporal point spread funct
 msgid "Les portes temporelles de MCX"
 msgstr "MCX time gates"
 
-msgid "MCX enregistre la fluence dans des **portes** définies par ``tstart``, ``tend`` et ``tstep`` :"
-msgstr "MCX records the fluence in **gates** defined by ``tstart``, ``tend`` and ``tstep``:"
-
 msgid "la valeur correspond au **centre** de la porte, :math:`t_k = t_{\\text{start}} + (k + \\tfrac12)\\Delta t`, pas à son début : sinon la TPSF paraît en avance d'une demi-porte ;"
 msgstr "the value corresponds to the **centre** of the gate, :math:`t_k = t_{\\text{start}} + (k + \\tfrac12)\\Delta t`, not to its beginning: otherwise the TPSF appears half a gate early;"
 
@@ -33,9 +30,6 @@ msgstr "Truncation by ``tend``"
 
 msgid "MCX **arrête** chaque photon quand son temps de vol dépasse ``tend``. Ces photons sont perdus pour la fluence **et** pour les détecteurs. Or les photons tardifs sont ceux qui ont parcouru les plus longs chemins : ils comptent d'autant plus que l'absorption est faible et la distance grande."
 msgstr "MCX **stops** each photon when its time of flight exceeds ``tend``. These photons are lost for the fluence **and** for the detectors. Yet late photons are those that travelled the longest paths: they matter all the more as absorption is low and distance large."
-
-msgid "À gauche, TPSF de réflectance à 10 et 20 mm : Monte Carlo CPU (points) et diffusion (traits), normalisées par leur maximum. À droite, fraction du signal CW à 20 mm portée par les photons plus lents que :math:`t_{\\text{end}}`, pour trois absorptions. Le trait vertical marque 5 ns."
-msgstr "Left, reflectance TPSF at 10 and 20 mm: CPU Monte Carlo (dots) and diffusion (lines), normalised by their maximum. Right, fraction of the CW signal at 20 mm carried by photons slower than :math:`t_{\\text{end}}`, for three absorptions. The vertical line marks 5 ns."
 
 msgid "Une comparaison **CW** faite avec une seule porte trop courte sous-estime donc la fluence de MCX, de plus en plus loin de la source. À 20 mm, une fenêtre de 5 ns (valeur courante dans les exemples et les ponts entre les codes) perd moins de :math:`10^{-5}` du signal pour :math:`\\mu_a = 0.01`, :math:`3\\times 10^{-4}` pour :math:`0.005` et 0.7 % pour :math:`0.002` mm\\ :sup:`-1`. Une fenêtre de 2 ns perd 12 % à :math:`\\mu_a = 0.002`. Les pertes croissent vite avec la distance."
 msgstr "A **CW** comparison made with a single gate that is too short therefore underestimates the MCX fluence, increasingly so far from the source. At 20 mm, a 5 ns window (a common value in examples and in bridges between the codes) loses less than :math:`10^{-5}` of the signal for :math:`\\mu_a = 0.01`, :math:`3\\times 10^{-4}` for :math:`0.005` and 0.7 % for :math:`0.002` mm\\ :sup:`-1`. A 2 ns window loses 12 % at :math:`\\mu_a = 0.002`. Losses grow quickly with distance."
@@ -57,9 +51,6 @@ msgstr "``dettpsf`` adds the photons **outside the requested window** to the fir
 
 msgid "Redbird en temps"
 msgstr "Redbird in time"
-
-msgid "Si ``cfg`` contient ``tstart``, ``tstep`` et ``tend``, ``runforward`` appelle un solveur temporel (Crank-Nicolson). Le résultat a la forme :math:`N_{\\text{det}} \\times N_{\\text{src}} \\times N_t`, en mm\\ :sup:`-2` s\\ :sup:`-1`, et l'impulsion est appliquée à ``tstart``. Le pas de temps fixe la précision : avec 20 ps et des éléments de 1 mm, le pic est reproduit à 3 ou 4 % près et son instant à un pas près."
-msgstr "If ``cfg`` contains ``tstart``, ``tstep`` and ``tend``, ``runforward`` calls a time-domain solver (Crank-Nicolson). The result has shape :math:`N_{\\text{det}} \\times N_{\\text{src}} \\times N_t`, in mm\\ :sup:`-2` s\\ :sup:`-1`, and the impulse is applied at ``tstart``. The time step sets the accuracy: with 20 ps and 1 mm elements, the peak is reproduced within 3 or 4 % and its time within one step."
 
 msgid "Domaine fréquentiel"
 msgstr "Frequency domain"
@@ -128,11 +119,20 @@ msgstr "where :math:`G_k` is the gate of index :math:`k`, counted from 0. With `
 msgid "t = \\sum_j \\frac{n_j L_j}{c_0}."
 msgstr ""
 
-msgid "Les fonctions ``pmcx.dettime`` et ``mcxdettime`` font ce calcul. C'est ce qui permet de recalculer une TPSF avec d'autres portes que celles de la simulation, ou pour un autre :math:`\\mu_a` (en repondérant par :math:`e^{-\\mu_a L}`)."
-msgstr "The functions ``pmcx.dettime`` and ``mcxdettime`` do this computation. This is what makes it possible to recompute a TPSF with gates other than those of the simulation, or for another :math:`\\mu_a` (by reweighting with :math:`e^{-\\mu_a L}`)."
-
 msgid "les **pentes** :math:`d\\ln(\\rho^2 |\\tilde M|)/d\\rho` et :math:`d\\varphi/d\\rho`, qui ne dépendent que des propriétés optiques ;"
 msgstr "the **slopes** :math:`d\\ln(\\rho^2 |\\tilde M|)/d\\rho` and :math:`d\\varphi/d\\rho`, which only depend on the optical properties;"
 
 msgid "Avec :math:`\\mu_a = 0.002` mm\\ :sup:`-1`, :math:`n = 1.37`, la fluence CW de MCX (une porte de 2 ns) est 12 % plus faible que celle de Redbird à 20 mm, et l'écart est presque nul à 5 mm. Proposer une explication et un test."
 msgstr "With :math:`\\mu_a = 0.002` mm\\ :sup:`-1`, :math:`n = 1.37`, the MCX CW fluence (a single 2 ns gate) is 12 % lower than Redbird's at 20 mm, and the gap is almost zero at 5 mm. Suggest an explanation and a test."
+
+msgid "MCX enregistre la fluence dans des **portes** [MCXdoc]_ définies par ``tstart``, ``tend`` et ``tstep`` :"
+msgstr "MCX records the fluence in **gates** [MCXdoc]_ defined by ``tstart``, ``tend`` and ``tstep``:"
+
+msgid "À gauche, TPSF de réflectance à 10 et 20 mm : Monte Carlo CPU (points) et diffusion (traits, [Patterson1989]_ [Kienle1997]_), normalisées par leur maximum. À droite, fraction du signal CW à 20 mm portée par les photons plus lents que :math:`t_{\\text{end}}`, pour trois absorptions. Le trait vertical marque 5 ns."
+msgstr "Left, reflectance TPSF at 10 and 20 mm: CPU Monte Carlo (dots) and diffusion (lines, [Patterson1989]_ [Kienle1997]_), normalised by their maximum. Right, fraction of the CW signal at 20 mm carried by photons slower than :math:`t_{\\text{end}}`, for three absorptions. The vertical line marks 5 ns."
+
+msgid "Les fonctions ``pmcx.dettime`` et ``mcxdettime`` font ce calcul [pmcx]_. C'est ce qui permet de recalculer une TPSF avec d'autres portes que celles de la simulation, ou pour un autre :math:`\\mu_a` (en repondérant par :math:`e^{-\\mu_a L}`)."
+msgstr "The functions ``pmcx.dettime`` and ``mcxdettime`` do this computation [pmcx]_. This is what makes it possible to recompute a TPSF with gates other than those of the simulation, or for another :math:`\\mu_a` (by reweighting with :math:`e^{-\\mu_a L}`)."
+
+msgid "Si ``cfg`` contient ``tstart``, ``tstep`` et ``tend``, ``runforward`` appelle un solveur temporel (Crank-Nicolson) [redbirdpy]_. Le résultat a la forme :math:`N_{\\text{det}} \\times N_{\\text{src}} \\times N_t`, en mm\\ :sup:`-2` s\\ :sup:`-1`, et l'impulsion est appliquée à ``tstart``. Le pas de temps fixe la précision : avec 20 ps et des éléments de 1 mm, le pic est reproduit à 3 ou 4 % près et son instant à un pas près."
+msgstr "If ``cfg`` contains ``tstart``, ``tstep`` and ``tend``, ``runforward`` calls a time-domain solver (Crank-Nicolson) [redbirdpy]_. The result has shape :math:`N_{\\text{det}} \\times N_{\\text{src}} \\times N_t`, in mm\\ :sup:`-2` s\\ :sup:`-1`, and the impulse is applied at ``tstart``. The time step sets the accuracy: with 20 ps and 1 mm elements, the peak is reproduced within 3 or 4 % and its time within one step."

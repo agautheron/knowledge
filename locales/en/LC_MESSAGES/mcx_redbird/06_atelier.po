@@ -10,9 +10,6 @@ msgstr ""
 msgid "Atelier : une comparaison complète"
 msgstr "Workshop: a complete comparison"
 
-msgid "Ce chapitre assemble les précédents en une procédure, fournit les scripts complets et un tableau de dépannage."
-msgstr "This chapter assembles the previous ones into a procedure, provides the complete scripts and a troubleshooting table."
-
 msgid "Procédure"
 msgstr "Procedure"
 
@@ -216,3 +213,6 @@ msgstr "Constant ratio of 0.65 to 0.9"
 
 msgid "Écart qui ne diminue pas avec le nombre de photons"
 msgstr "Gap that does not decrease with the number of photons"
+
+msgid "Ce chapitre assemble les précédents en une procédure, fournit les scripts complets et un tableau de dépannage. Les scripts reposent sur [redbirdpy]_, [Redbird]_, [pmcx]_ et [MCXdoc]_."
+msgstr "This chapter assembles the previous ones into a procedure, provides the complete scripts and a troubleshooting table. The scripts rely on [redbirdpy]_, [Redbird]_, [pmcx]_ and [MCXdoc]_."

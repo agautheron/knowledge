@@ -11,7 +11,7 @@ et les **conventions de phase**.
 Les portes temporelles de MCX
 -----------------------------
 
-MCX enregistre la fluence dans des **portes** définies par ``tstart``,
+MCX enregistre la fluence dans des **portes** [MCXdoc]_ définies par ``tstart``,
 ``tend`` et ``tstep`` :
 
 .. math::
@@ -49,7 +49,8 @@ comptent d'autant plus que l'absorption est faible et la distance grande.
    :align: center
 
    À gauche, TPSF de réflectance à 10 et 20 mm : Monte Carlo CPU (points)
-   et diffusion (traits), normalisées par leur maximum. À droite, fraction
+   et diffusion (traits, [Patterson1989]_ [Kienle1997]_), normalisées par
+   leur maximum. À droite, fraction
    du signal CW à 20 mm portée par les photons plus lents que
    :math:`t_{\text{end}}`, pour trois absorptions. Le trait vertical marque
    5 ns.
@@ -87,7 +88,7 @@ partiels** :math:`L_j` dans chaque milieu. Le temps de vol vaut :
 
    t = \sum_j \frac{n_j L_j}{c_0}.
 
-Les fonctions ``pmcx.dettime`` et ``mcxdettime`` font ce calcul. C'est
+Les fonctions ``pmcx.dettime`` et ``mcxdettime`` font ce calcul [pmcx]_. C'est
 ce qui permet de recalculer une TPSF avec d'autres portes que celles de
 la simulation, ou pour un autre :math:`\mu_a` (en repondérant par
 :math:`e^{-\mu_a L}`).
@@ -102,7 +103,7 @@ Redbird en temps
 ----------------
 
 Si ``cfg`` contient ``tstart``, ``tstep`` et ``tend``, ``runforward``
-appelle un solveur temporel (Crank-Nicolson). Le résultat a la forme
+appelle un solveur temporel (Crank-Nicolson) [redbirdpy]_. Le résultat a la forme
 :math:`N_{\text{det}} \times N_{\text{src}} \times N_t`, en mm\ :sup:`-2`
 s\ :sup:`-1`, et l'impulsion est appliquée à ``tstart``. Le pas de temps
 fixe la précision : avec 20 ps et des éléments de 1 mm, le pic est

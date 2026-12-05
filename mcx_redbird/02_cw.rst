@@ -21,8 +21,8 @@ photons s'échappent par le bord.
    :align: center
 
    À gauche, fluence de Redbird (traits pleins) à la surface et à
-   :math:`z = \ell_{tr}`, et solution analytique semi-infinie aux mêmes
-   profondeurs (tirets). À droite, rapport entre ``detval`` et la solution
+   :math:`z = \ell_{tr}`, et solution analytique semi-infinie
+   [Farrell1992]_ aux mêmes profondeurs (tirets). À droite, rapport entre ``detval`` et la solution
    analytique : évaluée à :math:`z = \ell_{tr}` pour deux tailles de
    domaine, et à :math:`z = 0` (gris).
 

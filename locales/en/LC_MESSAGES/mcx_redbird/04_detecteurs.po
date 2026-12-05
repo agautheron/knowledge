@@ -49,9 +49,6 @@ msgstr "MCX detected photons"
 msgid "réflectance :math:`R` (flux sortant)"
 msgstr "reflectance :math:`R` (exiting flux)"
 
-msgid "``pmcx.cwdref`` / ``mcxcwdref``"
-msgstr ""
-
 msgid "Redbird"
 msgstr ""
 
@@ -67,14 +64,8 @@ msgstr "All three have the same unit, but they are not the same quantities: flue
 msgid "Fluence et réflectance en diffusion"
 msgstr "Fluence and reflectance in diffusion"
 
-msgid "En diffusion, le flux qui sort par la surface est :math:`J = -D\\, \\partial\\phi/\\partial z` (vers l'extérieur). La condition de Robin le relie à la fluence au bord :"
-msgstr "In diffusion, the flux exiting through the surface is :math:`J = -D\\, \\partial\\phi/\\partial z` (outwards). The Robin condition relates it to the fluence at the boundary:"
-
 msgid "J(\\rho) = \\frac{\\phi(\\rho, 0)}{2A}."
 msgstr ""
-
-msgid "C'est la formule à utiliser pour **Redbird** : on lit la fluence aux **nœuds de surface** (pas ``detval``) et on divise par :math:`2A`. La formule analytique de Kienle et Patterson (``semi_infinite_cw_flux``) calcule la même grandeur dans un milieu semi-infini ; elle combine dérivée normale et fluence à :math:`z = 0`."
-msgstr "This is the formula to use for **Redbird**: read the fluence at the **surface nodes** (not ``detval``) and divide by :math:`2A`. The analytical formula of Kienle and Patterson (``semi_infinite_cw_flux``) computes the same quantity in a semi-infinite medium; it combines the normal derivative and the fluence at :math:`z = 0`."
 
 msgid "À gauche, réflectance Monte Carlo (points, CPU) et formule de Kienle (traits) pour trois absorptions. À droite, rapport des deux, et rapport à :math:`\\phi(0)/(2A)` (carrés, :math:`\\mu_a = 0.01`). Au-delà de 4 mm, le Monte Carlo s'accorde avec Kienle à 3 à 8 % près ; près de la source, la diffusion est en défaut."
 msgstr "Left, Monte Carlo reflectance (dots, CPU) and Kienle's formula (lines) for three absorptions. Right, ratio of the two, and ratio to :math:`\\phi(0)/(2A)` (squares, :math:`\\mu_a = 0.01`). Beyond 4 mm, Monte Carlo agrees with Kienle within 3 to 8 %; near the source, diffusion fails."
@@ -160,9 +151,6 @@ msgstr "Averaging voxels"
 msgid "Lire la fluence de MCX dans **un seul voxel** sous le détecteur est possible, mais le voxel de surface est centré à :math:`z = 0.5` mm (avec des voxels de 1 mm), alors que ``detval`` est à :math:`z = \\ell_{tr} \\approx 1` mm. Près de la surface, :math:`\\phi` **augmente** avec la profondeur (de 30 % environ entre :math:`z = 0` et :math:`z = 1` mm) : le voxel de surface donne 10 à 15 % de moins que ``detval``."
 msgstr "Reading the MCX fluence in **a single voxel** below the detector is possible, but the surface voxel is centred at :math:`z = 0.5` mm (with 1 mm voxels), whereas ``detval`` is at :math:`z = \\ell_{tr} \\approx 1` mm. Near the surface, :math:`\\phi` **increases** with depth (by about 30 % between :math:`z = 0` and :math:`z = 1` mm): the surface voxel gives 10 to 15 % less than ``detval``."
 
-msgid "Les ponts entre les deux codes (Redbird appelle MCX lorsque ``cfg`` contient un volume ``vol`` au lieu d'un maillage) lisent la fluence de MCX par une **moyenne sur un petit cube de voxels** autour du détecteur (paramètre ``avgsize``, voir ``rbvoxelmean``). C'est robuste au bruit, mais :"
-msgstr "The bridges between the two codes (Redbird calls MCX when ``cfg`` contains a ``vol`` volume instead of a mesh) read the MCX fluence by an **average over a small cube of voxels** around the detector (``avgsize`` parameter, see ``rbvoxelmean``). This is robust to noise, but:"
-
 msgid "la moyenne mélange plusieurs profondeurs et plusieurs distances ; elle n'est pas égale à la fluence au point ;"
 msgstr "the average mixes several depths and several distances; it is not equal to the fluence at the point;"
 
@@ -209,3 +197,15 @@ msgstr "Exercise 4.1 · A factor of 9"
 
 msgid "``cwdref`` est une réflectance (flux sortant), ``detval`` une fluence à :math:`\\ell_{tr}`. Loin de la source, :math:`R \\approx \\phi(0)/(2A)` et, d'après la solution semi-infinie, :math:`\\phi(0)/\\phi(\\ell_{tr}) \\approx 0.7` pour :math:`\\rho` de 10 à 20 mm (la fluence croît sur le premier millimètre). Le rapport vaut donc :math:`0.7/(2A) = 0.7/5.5 \\approx 0.13`, et la formule de Kienle donne 0.11 à 0.12 : c'est bien l'écart observé. Il faut comparer des grandeurs identiques (:math:`\\phi(z{=}0)/(2A)` dans Redbird)."
 msgstr "``cwdref`` is a reflectance (exiting flux), ``detval`` a fluence at :math:`\\ell_{tr}`. Far from the source, :math:`R \\approx \\phi(0)/(2A)` and, from the semi-infinite solution, :math:`\\phi(0)/\\phi(\\ell_{tr}) \\approx 0.7` for :math:`\\rho` from 10 to 20 mm (the fluence increases over the first millimetre). The ratio is thus :math:`0.7/(2A) = 0.7/5.5 \\approx 0.13`, and Kienle's formula gives 0.11 to 0.12: this is indeed the observed gap. Identical quantities must be compared (:math:`\\phi(z{=}0)/(2A)` in Redbird)."
+
+msgid "``pmcx.cwdref`` / ``mcxcwdref`` [Yao2018]_"
+msgstr ""
+
+msgid "En diffusion, le flux qui sort par la surface est :math:`J = -D\\, \\partial\\phi/\\partial z` (vers l'extérieur). La condition de Robin le relie à la fluence au bord [Haskell1994]_ :"
+msgstr "In diffusion, the flux exiting through the surface is :math:`J = -D\\, \\partial\\phi/\\partial z` (outwards). The Robin condition relates it to the fluence at the boundary [Haskell1994]_:"
+
+msgid "C'est la formule à utiliser pour **Redbird** : on lit la fluence aux **nœuds de surface** (pas ``detval``) et on divise par :math:`2A`. La formule analytique de Kienle et Patterson [Kienle1997]_ (``semi_infinite_cw_flux``) calcule la même grandeur dans un milieu semi-infini ; elle combine dérivée normale et fluence à :math:`z = 0`."
+msgstr "This is the formula to use for **Redbird**: read the fluence at the **surface nodes** (not ``detval``) and divide by :math:`2A`. The analytical formula of Kienle and Patterson [Kienle1997]_ (``semi_infinite_cw_flux``) computes the same quantity in a semi-infinite medium; it combines the normal derivative and the fluence at :math:`z = 0`."
+
+msgid "Les ponts entre les deux codes (Redbird appelle MCX lorsque ``cfg`` contient un volume ``vol`` au lieu d'un maillage) lisent la fluence de MCX par une **moyenne sur un petit cube de voxels** autour du détecteur (paramètre ``avgsize``, voir ``rbvoxelmean`` [Redbird]_). C'est robuste au bruit, mais :"
+msgstr "The bridges between the two codes (Redbird calls MCX when ``cfg`` contains a ``vol`` volume instead of a mesh) read the MCX fluence by an **average over a small cube of voxels** around the detector (``avgsize`` parameter, see ``rbvoxelmean`` [Redbird]_). This is robust to noise, but:"

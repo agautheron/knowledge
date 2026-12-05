@@ -26,14 +26,8 @@ msgid ""
 "\\qquad\\text{(Rytov)}."
 msgstr ""
 
-msgid "En diffusion, la méthode adjointe donne :"
-msgstr "In diffusion, the adjoint method gives:"
-
 msgid "J(\\mathbf r) = -\\phi_s(\\mathbf r)\\,\\phi_d(\\mathbf r),"
 msgstr ""
-
-msgid "où :math:`\\phi_s` est la fluence créée par la source et :math:`\\phi_d` celle créée par une source placée au détecteur (réciprocité). En Monte Carlo, la même dérivée s'écrit avec les **chemins partiels** des photons détectés. Pour un photon :math:`i` de poids :math:`w_i = \\exp(-\\sum_j \\mu_{a,j} L_{ij})`, :math:`L_{ij}` étant la longueur parcourue dans le voxel :math:`j` :"
-msgstr "where :math:`\\phi_s` is the fluence created by the source and :math:`\\phi_d` the one created by a source placed at the detector (reciprocity). In Monte Carlo, the same derivative is written with the **partial path lengths** of the detected photons. For a photon :math:`i` of weight :math:`w_i = \\exp(-\\sum_j \\mu_{a,j} L_{ij})`, :math:`L_{ij}` being the length travelled in voxel :math:`j`:"
 
 msgid ""
 "\\frac{\\partial \\ln M}{\\partial \\mu_{a,j}}\n"
@@ -103,9 +97,6 @@ msgstr "The 1.5 % gap comes from the finite difference itself (:math:`\\ln M` is
 msgid "Pour la configuration des figures (une source, un détecteur à 15 mm, grille 50 × 50 × 25), Redbird donne :math:`-\\sum_k J_k/M = 98.7` mm et le Monte Carlo CPU :math:`\\langle L\\rangle = 98.4` mm : 0.3 % d'écart."
 msgstr "For the configuration of the figures (one source, one detector at 15 mm, 50 × 50 × 25 grid), Redbird gives :math:`-\\sum_k J_k/M = 98.7` mm and the CPU Monte Carlo :math:`\\langle L\\rangle = 98.4` mm: a 0.3 % gap."
 
-msgid "Le chemin moyen est aussi le **facteur de chemin différentiel** (DPF) multiplié par :math:`\\rho` : :math:`\\langle L\\rangle \\approx 6` × 10 mm ici. Si vous trouvez :math:`\\langle L\\rangle \\approx \\rho`, vous avez oublié la diffusion dans MCX (voir le chapitre 1)."
-msgstr "The mean path length is also the **differential pathlength factor** (DPF) times :math:`\\rho`: :math:`\\langle L\\rangle \\approx 6` × 10 mm here. If you find :math:`\\langle L\\rangle \\approx \\rho`, you forgot the scattering in MCX (see chapter 1)."
-
 msgid "Nœuds, éléments et voxels"
 msgstr "Nodes, elements and voxels"
 
@@ -156,9 +147,6 @@ msgstr "Replay or adjoint method in MCX"
 
 msgid "MCX propose deux façons de calculer un jacobien :"
 msgstr "MCX offers two ways to compute a Jacobian:"
-
-msgid "**Rejeu des photons détectés** (``replay``). On lance une première simulation en enregistrant les germes aléatoires des photons détectés (``issaveseed = 1``, ``savedetflag`` contenant ``'p'``), puis on relance **les mêmes photons** avec ``cfg.seed`` égal à ces germes et un ``outputtype`` de rejeu :"
-msgstr "**Replay of detected photons** (``replay``). A first simulation is run saving the random seeds of the detected photons (``issaveseed = 1``, ``savedetflag`` containing ``'p'``), then **the same photons** are relaunched with ``cfg.seed`` set to these seeds and a replay ``outputtype``:"
 
 msgid "``'jacobian'`` : jacobien en absorption ;"
 msgstr "``'jacobian'``: absorption Jacobian;"
@@ -234,3 +222,15 @@ msgstr "With two sources and three detectors, Redbird's sum rule gives :math:`-\
 
 msgid "Les chemins moyens croissent avec la distance : on apparie les valeurs les plus proches. MCX (détecteur le plus rapide) : (s1d1, s1d2, s1d3, s2d1, s2d2, s2d3). Redbird : 60.5 ↔ 61 (s1d1), 70.6 ↔ 71 (s2d1), 97.9 ↔ 99 (s1d2), 105.0 ↔ 106 (s2d2), 70.6 ↔ 71 (s1d3), 93.6 ↔ 95 (s2d3). Redbird suit donc l'ordre s1d1, s2d1, s1d2, s2d2, s1d3, s2d3 : la source est la plus rapide, comme dans redbirdpy. L'égalité 70.6 / 70.6 (deux paires symétriques à la même distance) montre pourquoi il faut des distances toutes différentes pour un test sans ambiguïté."
 msgstr "Mean path lengths increase with distance: match the closest values. MCX (detector fastest): (s1d1, s1d2, s1d3, s2d1, s2d2, s2d3). Redbird: 60.5 ↔ 61 (s1d1), 70.6 ↔ 71 (s2d1), 97.9 ↔ 99 (s1d2), 105.0 ↔ 106 (s2d2), 70.6 ↔ 71 (s1d3), 93.6 ↔ 95 (s2d3). Redbird thus follows the ordering s1d1, s2d1, s1d2, s2d2, s1d3, s2d3: the source is fastest, as in redbirdpy. The equality 70.6 / 70.6 (two symmetric pairs at the same distance) shows why all distances must differ for an unambiguous test."
+
+msgid "En diffusion, la méthode adjointe donne [Arridge1995]_ [Arridge1999]_ :"
+msgstr "In diffusion, the adjoint method gives [Arridge1995]_ [Arridge1999]_:"
+
+msgid "où :math:`\\phi_s` est la fluence créée par la source et :math:`\\phi_d` celle créée par une source placée au détecteur (réciprocité). En Monte Carlo, la même dérivée s'écrit avec les **chemins partiels** des photons détectés. Pour un photon :math:`i` de poids :math:`w_i = \\exp(-\\sum_j \\mu_{a,j} L_{ij})`, :math:`L_{ij}` étant la longueur parcourue dans le voxel :math:`j` [Hiraoka1993]_ :"
+msgstr "where :math:`\\phi_s` is the fluence created by the source and :math:`\\phi_d` the one created by a source placed at the detector (reciprocity). In Monte Carlo, the same derivative is written with the **partial path lengths** of the detected photons. For a photon :math:`i` of weight :math:`w_i = \\exp(-\\sum_j \\mu_{a,j} L_{ij})`, :math:`L_{ij}` being the length travelled in voxel :math:`j` [Hiraoka1993]_:"
+
+msgid "Le chemin moyen est aussi le **facteur de chemin différentiel** (DPF) [Delpy1988]_ multiplié par :math:`\\rho` : :math:`\\langle L\\rangle \\approx 6` × 10 mm ici. Si vous trouvez :math:`\\langle L\\rangle \\approx \\rho`, vous avez oublié la diffusion dans MCX (voir le chapitre 1)."
+msgstr "The mean path length is also the **differential pathlength factor** (DPF) [Delpy1988]_ times :math:`\\rho`: :math:`\\langle L\\rangle \\approx 6` × 10 mm here. If you find :math:`\\langle L\\rangle \\approx \\rho`, you forgot the scattering in MCX (see chapter 1)."
+
+msgid "**Rejeu des photons détectés** (``replay``) [Yao2018]_. On lance une première simulation en enregistrant les germes aléatoires des photons détectés (``issaveseed = 1``, ``savedetflag`` contenant ``'p'``), puis on relance **les mêmes photons** avec ``cfg.seed`` égal à ces germes et un ``outputtype`` de rejeu :"
+msgstr "**Replay of detected photons** (``replay``) [Yao2018]_. A first simulation is run saving the random seeds of the detected photons (``issaveseed = 1``, ``savedetflag`` containing ``'p'``), then **the same photons** are relaunched with ``cfg.seed`` set to these seeds and a replay ``outputtype``:"

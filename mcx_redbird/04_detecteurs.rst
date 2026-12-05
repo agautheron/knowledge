@@ -35,7 +35,7 @@ Trois façons de lire un détecteur
    * - (b) photons détectés MCX
      - réflectance :math:`R` (flux sortant)
      - mm\ :sup:`-2`
-     - ``pmcx.cwdref`` / ``mcxcwdref``
+     - ``pmcx.cwdref`` / ``mcxcwdref`` [Yao2018]_
    * - (c) Redbird
      - fluence :math:`\phi(\mathbf r_d + \ell_{tr}\hat{\mathbf n})`
      - mm\ :sup:`-2`
@@ -52,7 +52,7 @@ Fluence et réflectance en diffusion
 
 En diffusion, le flux qui sort par la surface est :math:`J = -D\,
 \partial\phi/\partial z` (vers l'extérieur). La condition de Robin le relie
-à la fluence au bord :
+à la fluence au bord [Haskell1994]_ :
 
 .. math::
 
@@ -60,7 +60,7 @@ En diffusion, le flux qui sort par la surface est :math:`J = -D\,
 
 C'est la formule à utiliser pour **Redbird** : on lit la fluence aux
 **nœuds de surface** (pas ``detval``) et on divise par :math:`2A`. La
-formule analytique de Kienle et Patterson (``semi_infinite_cw_flux``)
+formule analytique de Kienle et Patterson [Kienle1997]_ (``semi_infinite_cw_flux``)
 calcule la même grandeur dans un milieu semi-infini ; elle combine
 dérivée normale et fluence à :math:`z = 0`.
 
@@ -157,7 +157,7 @@ voxel de surface donne 10 à 15 % de moins que ``detval``.
 Les ponts entre les deux codes (Redbird appelle MCX lorsque ``cfg`` contient
 un volume ``vol`` au lieu d'un maillage) lisent la fluence de MCX par une
 **moyenne sur un petit cube de voxels** autour du détecteur (paramètre
-``avgsize``, voir ``rbvoxelmean``). C'est robuste au bruit, mais :
+``avgsize``, voir ``rbvoxelmean`` [Redbird]_). C'est robuste au bruit, mais :
 
 - la moyenne mélange plusieurs profondeurs et plusieurs distances ; elle
   n'est pas égale à la fluence au point ;

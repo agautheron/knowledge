@@ -2,7 +2,8 @@ Atelier : une comparaison complète
 ==================================
 
 Ce chapitre assemble les précédents en une procédure, fournit les scripts
-complets et un tableau de dépannage.
+complets et un tableau de dépannage. Les scripts reposent sur [redbirdpy]_,
+[Redbird]_, [pmcx]_ et [MCXdoc]_.
 
 Procédure
 ---------

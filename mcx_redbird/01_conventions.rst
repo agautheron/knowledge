@@ -25,14 +25,14 @@ statistique. Ses entrées sont :math:`\mu_a`, :math:`\mu_s`, :math:`g` et
 fluence) par voxel et par porte temporelle, et, si on le demande, la liste
 des photons détectés avec leurs chemins partiels.
 
-**Redbird** résout l'approximation de la diffusion :
+**Redbird** résout l'approximation de la diffusion [Arridge1999]_ :
 
 .. math::
 
    -\nabla\cdot\big(D\,\nabla\phi\big) + \Big(\mu_a + \frac{i\omega}{v}\Big)\phi
    = S, \qquad D = \frac{1}{3(\mu_a + \mu_s')}, \qquad v = \frac{c_0}{n},
 
-avec la condition de bord de Robin :
+avec la condition de bord de Robin [Haskell1994]_ :
 
 .. math::
 
@@ -163,7 +163,7 @@ Dans MCX, ``cfg.issrcfrom0`` fixe l'origine du repère :
 
 La solution la plus sûre : **construire le maillage de Redbird sur la
 grille de voxels**. Chaque coin de voxel devient un nœud, chaque voxel
-devient six tétraèdres. Avec ``issrcfrom0 = 1``, un point de coordonnées
+devient six tétraèdres (découpage de Freudenthal ou de Kuhn [Freudenthal1942]_). Avec ``issrcfrom0 = 1``, un point de coordonnées
 :math:`(x, y, z)` désigne le même endroit dans les deux codes. C'est ce que
 fait ``grille_tetra`` :
 
@@ -193,7 +193,7 @@ un millimètre.
 
 .. note::
 
-   Un maillage plus fin que la grille (``iso2mesh``, ``s2m``) est possible,
+   Un maillage plus fin que la grille (``iso2mesh`` [FangISBI2009]_, ``s2m``) est possible,
    mais il faut alors **interpoler** la solution de Redbird aux centres des
    voxels (``meshinterp`` ou ``tsearchn``) plutôt que moyenner des nœuds.
    La grille tétraédrique a aussi l'avantage de donner exactement les
@@ -239,7 +239,7 @@ Sources
 - **Redbird** place une **source ponctuelle isotrope** que ``meshprep``
   enfonce de :math:`\ell_{tr} = 1/(\mu_a + \mu_s')` le long de ``srcdir``
   (et fait de même pour les détecteurs, le long de ``detdir``). C'est le
-  modèle classique du faisceau collimaté en diffusion.
+  modèle classique du faisceau collimaté en diffusion [Farrell1992]_.
 
 Les deux sources sont équivalentes **loin de la source** seulement ; près
 d'elle, la diffusion surestime ou sous-estime la fluence selon la
@@ -254,7 +254,7 @@ profondeur (chapitre 2).
 Normalisation
 -------------
 
-Avec ``isnormalized = 1`` (défaut), MCX normalise la fluence par
+Avec ``isnormalized = 1`` (défaut), MCX [MCXdoc]_ normalise la fluence par
 l'énergie lancée : pour ``outputtype = 'flux'``, on obtient un taux de
 fluence en mm\ :sup:`-2` s\ :sup:`-1` par porte, pour une source
 d'énergie unité. La **fluence CW** est la somme sur les portes multipliée

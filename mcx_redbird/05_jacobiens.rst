@@ -20,7 +20,7 @@ Pour une perturbation :math:`\delta\mu_a(\mathbf r)`, au premier ordre :
    \delta \ln M = \int \frac{J(\mathbf r)}{M}\,\delta\mu_a(\mathbf r)\,d^3r
    \qquad\text{(Rytov)}.
 
-En diffusion, la méthode adjointe donne :
+En diffusion, la méthode adjointe donne [Arridge1995]_ [Arridge1999]_ :
 
 .. math::
 
@@ -31,7 +31,7 @@ celle créée par une source placée au détecteur (réciprocité). En Monte
 Carlo, la même dérivée s'écrit avec les **chemins partiels** des photons
 détectés. Pour un photon :math:`i` de poids :math:`w_i = \exp(-\sum_j
 \mu_{a,j} L_{ij})`, :math:`L_{ij}` étant la longueur parcourue dans le
-voxel :math:`j` :
+voxel :math:`j` [Hiraoka1993]_ :
 
 .. math::
 
@@ -93,7 +93,7 @@ Monte Carlo CPU :math:`\langle L\rangle = 98.4` mm : 0.3 % d'écart.
 .. tip::
 
    Le chemin moyen est aussi le **facteur de chemin différentiel** (DPF)
-   multiplié par :math:`\rho` : :math:`\langle L\rangle \approx 6` × 10 mm
+   [Delpy1988]_ multiplié par :math:`\rho` : :math:`\langle L\rangle \approx 6` × 10 mm
    ici. Si vous trouvez :math:`\langle L\rangle \approx \rho`, vous avez
    oublié la diffusion dans MCX (voir le chapitre 1).
 
@@ -139,7 +139,7 @@ Rejeu ou méthode adjointe dans MCX
 
 MCX propose deux façons de calculer un jacobien :
 
-**Rejeu des photons détectés** (``replay``). On lance une première
+**Rejeu des photons détectés** (``replay``) [Yao2018]_. On lance une première
 simulation en enregistrant les germes aléatoires des photons détectés
 (``issaveseed = 1``, ``savedetflag`` contenant ``'p'``), puis on relance
 **les mêmes photons** avec ``cfg.seed`` égal à ces germes et un

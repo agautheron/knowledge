@@ -11,13 +11,14 @@ Comparer MCX et Redbird
    04_detecteurs
    05_jacobiens
    06_atelier
+   references
 
 *Notes de cours : trucs et astuces.*
 
 `MCX <https://mcx.space>`_ (*Monte Carlo eXtreme*) suit des photons un par
-un dans une grille de voxels, sur GPU. `Redbird
+un dans une grille de voxels, sur GPU [Fang2009]_ [Yu2018]_. `Redbird
 <https://github.com/fangq/redbird>`_ résout l'équation de diffusion par
-éléments finis sur un maillage tétraédrique. Les deux codes sont du même
+éléments finis sur un maillage tétraédrique [Fang2008]_ [FangTMI2009]_. Les deux codes sont du même
 auteur, partagent le format des propriétés optiques et s'appellent l'un
 l'autre ; on les compare pourtant rarement du premier coup. Un écart de
 30 %, un facteur 2 ou une phase décalée viennent presque toujours d'une
@@ -28,6 +29,7 @@ des paires source-détecteur.
 Ces notes rassemblent ces pièges et la façon de les éviter. Elles
 supposent connus le principe du Monte Carlo et l'approximation de la
 diffusion (voir les cours *Radiative Transfer* et *Biomedical Optics*).
+Les sources sont rassemblées dans la page :doc:`references`.
 
 Règles d'or
 -----------
@@ -136,4 +138,5 @@ Les scripts sont fournis en Python (``redbirdpy``, ``pmcx``) et en MATLAB
    ``pmcx`` mais **n'ont pas été exécutées**. Les courbes « MC » des
    figures viennent d'un petit Monte Carlo CPU écrit pour l'occasion
    (``figures/mc_cpu.py`` : milieu semi-infini, diffusion isotrope,
-   réflexion de Fresnel), **pas de MCX**.
+   réflexion de Fresnel, sur le principe de MCML [Wang1995]_), **pas de
+   MCX**.
