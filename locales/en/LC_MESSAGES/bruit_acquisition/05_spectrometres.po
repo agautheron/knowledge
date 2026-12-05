@@ -87,9 +87,6 @@ msgstr ""
 msgid "Ce SNR est **limité par le plus faible des deux signaux**. Il est inutile de mesurer la référence avec beaucoup plus de précision que l'échantillon, mais une référence trop bruitée dégrade toutes les mesures qui l'utilisent : on la moyenne au moins autant que l'échantillon."
 msgstr "This SNR is **limited by the weaker of the two signals**. There is no point in measuring the reference much more precisely than the sample, but a reference that is too noisy degrades all the measurements that use it: it should be averaged at least as much as the sample."
 
-msgid "Le script ``spectro_snr`` effectue ce calcul pixel par pixel à partir de :math:`N` répétitions de chaque spectre, en utilisant les écarts-types **mesurés** plutôt que le modèle : on obtient une barre d'erreur honnête même si le modèle de bruit est imparfait."
-msgstr "The ``spectro_snr`` script performs this computation pixel by pixel from :math:`N` repetitions of each spectrum, using the **measured** standard deviations rather than the model: this gives an honest error bar even if the noise model is imperfect."
-
 msgid "Le gain d'un spectromètre sans source étalonnée"
 msgstr "Spectrometer gain without a calibrated source"
 
@@ -209,3 +206,6 @@ msgstr "The transmitted signal is :math:`10^{-3} + 10^{-3}` (relative to the ref
 
 msgid ":math:`A_{\\text{mes}} = -\\log_{10}(10^{-3} + p) = 3 - 0.01` donne :math:`10^{-3}+p = 10^{-2.99} = 1.023\\times10^{-3}`, soit :math:`p = 2.3\\times10^{-5}`. Il faut un spectromètre double ou un filtrage spectral très soigné."
 msgstr ":math:`A_{\\text{meas}} = -\\log_{10}(10^{-3} + p) = 3 - 0.01` gives :math:`10^{-3}+p = 10^{-2.99} = 1.023\\times10^{-3}`, i.e. :math:`p = 2.3\\times10^{-5}`. A double spectrometer or very careful spectral filtering is needed."
+
+msgid "Le script ``spectro_snr`` (fiche :doc:`/modes_operatoires/bruit_spectrometre`) effectue ce calcul pixel par pixel à partir de :math:`N` répétitions de chaque spectre, en utilisant les écarts-types **mesurés** plutôt que le modèle : on obtient une barre d'erreur honnête même si le modèle de bruit est imparfait."
+msgstr "The ``spectro_snr`` script (sheet :doc:`/modes_operatoires/bruit_spectrometre`) performs this computation pixel by pixel from :math:`N` repetitions of each spectrum, using the **measured** standard deviations rather than the model: this gives an honest error bar even if the noise model is imperfect."

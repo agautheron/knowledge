@@ -1,0 +1,95 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Caractérisation d'un détecteur à gain"
+msgstr "Characterisation of a gain detector"
+
+msgid "Objet"
+msgstr "Purpose"
+
+msgid "Mesurer le facteur d'excès de bruit d'un détecteur à multiplication (EMCCD, PMT en mode analogique), ou le taux d'obscurité, le temps mort et l'*afterpulsing* d'un détecteur en comptage de photons. Les modèles sont exposés au :doc:`chapitre 4 </bruit_acquisition/04_detecteurs_gain>` du cours sur le bruit."
+msgstr "Measure the excess noise factor of a multiplying detector (EMCCD, PMT in analogue mode), or the dark count rate, the dead time and the *afterpulsing* of a photon-counting detector. The models are presented in :doc:`chapter 4 </bruit_acquisition/04_detecteurs_gain>` of the noise lecture notes."
+
+msgid "Sécurité"
+msgstr "Safety"
+
+msgid "Un PMT sous haute tension ne doit **jamais** être exposé à la lumière ambiante : couper la haute tension avant d'ouvrir l'enceinte."
+msgstr "A PMT under high voltage must **never** be exposed to room light: switch off the high voltage before opening the enclosure."
+
+msgid "Respecter le flux maximal des SPAD et des EMCCD à fort gain : une surexposition les dégrade de façon permanente."
+msgstr "Respect the maximum flux of SPADs and of EMCCDs at high gain: overexposure degrades them permanently."
+
+msgid "Mode opératoire"
+msgstr "Procedure"
+
+msgid "**EMCCD et PMT en mode analogique.** La courbe de transfert photonique reste valable, avec une pente modifiée : :math:`\\sigma_y^2 - \\sigma_{y,d}^2 = K\\,G\\,F^2\\,(\\mu_y - \\mu_{y,d})`. On mesure d'abord :math:`K` sans multiplication, puis la pente à chaque gain : le rapport des deux donne :math:`G F^2`. Le gain seul se mesure par le rapport des signaux moyens avec et sans multiplication, à éclairement constant ; on en déduit :math:`F^2`."
+msgstr "**EMCCD and PMT in analogue mode.** The photon transfer curve remains valid, with a modified slope: :math:`\\sigma_y^2 - \\sigma_{y,d}^2 = K\\,G\\,F^2\\,(\\mu_y - \\mu_{y,d})`. First measure :math:`K` without multiplication, then the slope at each gain: the ratio of the two gives :math:`G F^2`. The gain alone is measured from the ratio of the mean signals with and without multiplication, at constant illumination; :math:`F^2` follows."
+
+msgid "**Comptage de photons.** On enregistre les instants d'arrivée (ou des comptages sur des fenêtres courtes) :"
+msgstr "**Photon counting.** Arrival times are recorded (or counts over short windows):"
+
+msgid "dans l'obscurité, pour obtenir le taux de coups d'obscurité ;"
+msgstr "in the dark, to obtain the dark count rate;"
+
+msgid "à plusieurs flux connus (densités neutres étalonnées), pour tracer le taux mesuré en fonction du taux attendu et ajuster le temps mort ;"
+msgstr "at several known fluxes (calibrated neutral densities), to plot the measured rate against the expected rate and fit the dead time;"
+
+msgid "l'histogramme des intervalles entre coups révèle le temps mort (zone vide aux courts intervalles) et l’*afterpulsing* (excès aux intervalles de quelques centaines de nanosecondes, au-dessus de l'exponentielle attendue) ;"
+msgstr "the histogram of inter-count intervals reveals the dead time (empty zone at short intervals) and afterpulsing (excess at intervals of a few hundred nanoseconds, above the expected exponential);"
+
+msgid "le rapport variance sur moyenne des comptages (facteur de Fano) vaut 1 pour une statistique de Poisson ; il est inférieur à 1 quand le temps mort intervient, supérieur quand l’*afterpulsing* ou la diaphonie dominent."
+msgstr "the variance-to-mean ratio of the counts (Fano factor) is 1 for Poisson statistics; it is below 1 when dead time matters, above 1 when afterpulsing or crosstalk dominate."
+
+msgid "Critères d'acceptation"
+msgstr "Acceptance criteria"
+
+msgid "Pente de la courbe de transfert sans multiplication conforme à la fiche caméra (:doc:`bruit_camera`)."
+msgstr "Slope of the transfer curve without multiplication consistent with the camera sheet (:doc:`bruit_camera`)."
+
+msgid ":math:`F^2` proche de 2 pour une EMCCD à fort gain, de 1.1 à 1.5 pour un PMT."
+msgstr ":math:`F^2` close to 2 for an EMCCD at high gain, 1.1 to 1.5 for a PMT."
+
+msgid "Facteur de Fano égal à 1 à 5 % près aux faibles flux en comptage de photons."
+msgstr "Fano factor equal to 1 within 5 % at low flux in photon counting."
+
+msgid "Fiche de résultats"
+msgstr "Record sheet"
+
+msgid "Grandeur"
+msgstr "Quantity"
+
+msgid "Valeur"
+msgstr "Value"
+
+msgid "Unité"
+msgstr "Unit"
+
+msgid "Gain de multiplication :math:`G` (à chaque réglage)"
+msgstr "Multiplication gain :math:`G` (at each setting)"
+
+msgid "Facteur d'excès de bruit :math:`F^2`"
+msgstr "Excess noise factor :math:`F^2`"
+
+msgid "Taux de coups d'obscurité"
+msgstr "Dark count rate"
+
+msgid "s\\ :sup:`-1`"
+msgstr ""
+
+msgid "Temps mort"
+msgstr "Dead time"
+
+msgid "ns"
+msgstr ""
+
+msgid "Probabilité d'*afterpulsing*"
+msgstr "*Afterpulsing* probability"
+
+msgid "%"
+msgstr ""

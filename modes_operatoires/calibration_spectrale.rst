@@ -16,7 +16,7 @@ résultat avec une raie indépendante. La fiche couvre :
 Elle ne traite pas l'étalonnage **radiométrique** (réponse absolue en
 W nm\ :sup:`-1` par coup), qui demande une source étalonnée en
 éclairement ou en luminance. Pour caractériser le **bruit**, aucune de ces
-deux calibrations n'est nécessaire (:doc:`/bruit_acquisition/06_protocole`).
+deux calibrations n'est nécessaire (:doc:`bruit_spectrometre`).
 
 Principe
 --------
@@ -327,7 +327,7 @@ Fiche de résultats
 Exercices
 ---------
 
-Exercice 1.1 · Un pic inconnu
+Exercice 5.1 · Un pic inconnu
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Avec une lampe Hg-Ar, sans filtre, un spectromètre 200–1000 nm montre un
@@ -342,7 +342,7 @@ faut-il l'utiliser pour la calibration ?
    507.304 nm, mais c'est risqué : un filtre d'ordre (ou un revêtement
    sur la barrette) l'atténue de façon variable. Mieux vaut l'exclure.
 
-Exercice 1.2 · Air ou vide
+Exercice 5.2 · Air ou vide
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 On calibre avec des longueurs d'onde dans le vide, puis on mesure la

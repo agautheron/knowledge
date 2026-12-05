@@ -90,7 +90,8 @@ de mesurer la référence avec beaucoup plus de précision que l'échantillon,
 mais une référence trop bruitée dégrade toutes les mesures qui
 l'utilisent : on la moyenne au moins autant que l'échantillon.
 
-Le script ``spectro_snr`` effectue ce calcul pixel par pixel à partir de
+Le script ``spectro_snr`` (fiche
+:doc:`/modes_operatoires/bruit_spectrometre`) effectue ce calcul pixel par pixel à partir de
 :math:`N` répétitions de chaque spectre, en utilisant les écarts-types
 **mesurés** plutôt que le modèle : on obtient une barre d'erreur honnête
 même si le modèle de bruit est imparfait.

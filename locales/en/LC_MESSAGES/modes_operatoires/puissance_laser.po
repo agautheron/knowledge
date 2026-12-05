@@ -449,9 +449,6 @@ msgstr "Criteria met?"
 msgid "Exercices"
 msgstr "Exercises"
 
-msgid "Exercice 2.1 · Un seuil trop bas"
-msgstr "Exercise 2.1 · A threshold too low"
-
 msgid "En ajustant une droite sur **tous** les points au-dessus de :math:`0.2\\,P_{\\max}`, on trouve un seuil de 26.4 mA, et 29.3 mA en se limitant à 10–50 % de :math:`P_{\\max}`. Lequel croire, et pourquoi ?"
 msgstr "Fitting a straight line to **all** the points above :math:`0.2\\,P_{\\max}` gives a threshold of 26.4 mA, and 29.3 mA when restricted to 10–50 % of :math:`P_{\\max}`. Which one should be trusted, and why?"
 
@@ -460,9 +457,6 @@ msgstr ""
 
 msgid "Le second. La courbe fléchit à fort courant (échauffement) : les points hauts tirent la pente vers le bas, et la droite, moins pentue, coupe l'axe plus tôt. Juste au-dessus du seuil, la courbe est linéaire et l'extrapolation fiable. Le résidu de la droite sur toute la gamme (6 % à 120 mA) montre que ce fléchissement est réel."
 msgstr "The second. The curve rolls over at high current (heating): the high points pull the slope down, and the less steep line crosses the axis earlier. Just above threshold, the curve is linear and the extrapolation reliable. The residual of the line over the whole range (6 % at 120 mA) shows that this roll-over is real."
-
-msgid "Exercice 2.2 · Mesurer plus souvent ?"
-msgstr "Exercise 2.2 · Measure more often?"
 
 msgid "Pour réduire l'incertitude de 5.5 % (k = 2), un collègue propose de prendre 100 lectures par consigne au lieu de 10. Qu'en pensez-vous ?"
 msgstr "To reduce the 5.5 % (k = 2) uncertainty, a colleague suggests taking 100 readings per set point instead of 10. What do you think?"
@@ -481,3 +475,9 @@ msgstr ""
 
 msgid "D. W. Allan, “Statistics of atomic frequency standards”, *Proceedings of the IEEE* **54**, 221–230 (1966)."
 msgstr ""
+
+msgid "Exercice 6.1 · Un seuil trop bas"
+msgstr "Exercise 6.1 · A threshold too low"
+
+msgid "Exercice 6.2 · Mesurer plus souvent ?"
+msgstr "Exercise 6.2 · Measure more often?"

@@ -5,6 +5,10 @@ Modes opératoires
    :hidden:
    :maxdepth: 2
 
+   bruit_camera
+   bruit_photodiode
+   bruit_spectrometre
+   bruit_detecteurs_gain
    calibration_spectrale
    puissance_laser
 
@@ -46,6 +50,19 @@ Fiches
 
    * - Fiche
      - Résultat
+   * - :doc:`bruit_camera`
+     - Gain de conversion, rendement quantique, bruit d'obscurité,
+       saturation, dynamique, DSNU et PRNU d'une caméra, sur un banc
+       inspiré d'EMVA 1288.
+   * - :doc:`bruit_photodiode`
+     - Densité spectrale de bruit d'un récepteur à photodiode et
+       amplificateur transimpédance, bruit de grenaille, stabilité.
+   * - :doc:`bruit_spectrometre`
+     - Gain, bruit d'obscurité, linéarité, lumière parasite et stabilité
+       d'un spectromètre ; incertitude d'une réflectance.
+   * - :doc:`bruit_detecteurs_gain`
+     - Facteur d'excès de bruit (EMCCD, PMT), taux d'obscurité, temps mort
+       et *afterpulsing* en comptage de photons.
    * - :doc:`calibration_spectrale`
      - Relation pixel :math:`\to \lambda` d'un spectromètre fibré
        compact ou d'un spectrographe imageur, résolution, contrôle par un
@@ -54,9 +71,11 @@ Fiches
      - Courbe consigne :math:`\to` puissance d'un laser, seuil, linéarité,
        hystérésis, stabilité et bilan d'incertitude.
 
-Ces fiches complètent le cours *Bruit d'un système d'acquisition optique*
-(:doc:`/bruit_acquisition/06_protocole`), qui caractérise le bruit d'un
-capteur ou d'un spectromètre sans avoir besoin de ces étalonnages.
+Les quatre premières fiches mettent en pratique le cours
+:doc:`/bruit_acquisition/index` ; elles n'ont besoin ni de la calibration
+spectrale ni d'une source étalonnée en puissance. Les deux dernières
+établissent ces étalonnages, utiles pour exprimer un résultat en longueur
+d'onde ou en unités physiques.
 
 .. note::
 

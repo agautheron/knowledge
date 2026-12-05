@@ -1,0 +1,128 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Caractérisation du bruit d'une photodiode et de son amplificateur"
+msgstr "Noise characterisation of a photodiode and its amplifier"
+
+msgid "Objet"
+msgstr "Purpose"
+
+msgid "Mesurer le bruit d'un récepteur à photodiode suivi d'un amplificateur transimpédance (TIA) : plancher de la chaîne d'acquisition, densité spectrale d'obscurité, bruit de grenaille, stabilité. Les modèles de bruit sont exposés au :doc:`chapitre 3 </bruit_acquisition/03_photodiodes>` du cours sur le bruit."
+msgstr "Measure the noise of a photodiode receiver followed by a transimpedance amplifier (TIA): floor of the acquisition chain, dark spectral density, shot noise, stability. The noise models are presented in :doc:`chapter 3 </bruit_acquisition/03_photodiodes>` of the noise lecture notes."
+
+msgid "Principe"
+msgstr "Principle"
+
+msgid "Pour un récepteur à photodiode, l'équivalent de la caméra est l'enregistrement de la tension de sortie avec une carte d'acquisition ou un oscilloscope. On compare la densité spectrale mesurée aux bruits attendus : Johnson de la résistance de contre-réaction :math:`R_f`, bruit de l'amplificateur, bruit de grenaille :math:`2qI_{ph}`."
+msgstr "For a photodiode receiver, the equivalent of the camera is the recording of the output voltage with an acquisition card or an oscilloscope. The measured spectral density is compared with the expected noises: Johnson noise of the feedback resistor :math:`R_f`, amplifier noise, shot noise :math:`2qI_{ph}`."
+
+msgid "Matériel"
+msgstr "Equipment"
+
+msgid "Le récepteur (photodiode et TIA), son alimentation, idéalement sur batterie."
+msgstr "The receiver (photodiode and TIA), its power supply, ideally on battery."
+
+msgid "Une carte d'acquisition ou un oscilloscope avec un filtre anti-repliement, des câbles blindés courts."
+msgstr "An acquisition card or an oscilloscope with an anti-aliasing filter, short shielded cables."
+
+msgid "Une LED alimentée en courant constant et des densités neutres."
+msgstr "An LED driven at constant current and neutral densities."
+
+msgid "Un cache opaque pour la photodiode."
+msgstr "An opaque cover for the photodiode."
+
+msgid "Sécurité"
+msgstr "Safety"
+
+msgid "Sans risque particulier aux niveaux utilisés ; respecter la tension d'alimentation maximale du TIA et ne pas polariser la photodiode en direct."
+msgstr "No particular hazard at the levels used; respect the maximum supply voltage of the TIA and do not forward-bias the photodiode."
+
+msgid "Mode opératoire"
+msgstr "Procedure"
+
+msgid "**Plancher de l'acquisition.** Court-circuiter l'entrée de la carte et enregistrer : c'est le bruit propre de la chaîne de mesure, qui doit rester inférieur à celui du récepteur."
+msgstr "**Acquisition floor.** Short-circuit the input of the card and record: this is the intrinsic noise of the measurement chain, which must remain below that of the receiver."
+
+msgid "**Obscurité.** Photodiode masquée, enregistrer quelques secondes à haute fréquence d'échantillonnage (au moins deux fois la bande passante du TIA, avec un filtre anti-repliement). Comparer la densité spectrale au bruit de Johnson de :math:`R_f` et au bruit en :math:`e_n C` attendu. Repérer les raies à 50 Hz et à leurs harmoniques."
+msgstr "**Dark.** With the photodiode masked, record a few seconds at a high sampling rate (at least twice the TIA bandwidth, with an anti-aliasing filter). Compare the spectral density with the Johnson noise of :math:`R_f` and the expected :math:`e_n C` noise. Identify the lines at 50 Hz and its harmonics."
+
+msgid "**Bruit de grenaille.** Pour plusieurs photocourants (densités neutres ou courant de LED), mesurer le niveau du plateau blanc. Le carré de la densité en courant doit croître linéairement avec :math:`I_{ph}`, avec une pente :math:`2q` : c'est la « courbe de transfert » de la photodiode, qui vérifie la valeur de :math:`R_f` et le gain de la chaîne."
+msgstr "**Shot noise.** For several photocurrents (neutral densities or LED current), measure the level of the white plateau. The square of the current density must grow linearly with :math:`I_{ph}`, with a slope :math:`2q`: this is the \"transfer curve\" of the photodiode, which checks the value of :math:`R_f` and the gain of the chain."
+
+msgid "**Stabilité.** Enregistrer longtemps (au moins dix fois le temps de mesure envisagé) à éclairement constant, et calculer la déviation d'Allan : on en déduit le temps d'intégration optimal et la période de recalibrage."
+msgstr "**Stability.** Record for a long time (at least ten times the intended measurement time) at constant illumination, and compute the Allan deviation: this gives the optimal integration time and the recalibration period."
+
+msgid "Conseils : alimenter le récepteur sur batterie pour isoler l'influence du secteur, utiliser des câbles blindés courts, éviter les boucles de masse."
+msgstr "Tips: power the receiver from a battery to isolate the influence of the mains, use short shielded cables, avoid ground loops."
+
+msgid "Analyse"
+msgstr "Analysis"
+
+msgid ":download:`psd_allan.py <scripts/psd_allan.py>`"
+msgstr ""
+
+msgid ":download:`psd_allan.m <scripts/psd_allan.m>`"
+msgstr ""
+
+msgid "Critères d'acceptation"
+msgstr "Acceptance criteria"
+
+msgid "Plancher de la chaîne d'acquisition au moins trois fois inférieur au bruit d'obscurité du récepteur."
+msgstr "Floor of the acquisition chain at least three times below the dark noise of the receiver."
+
+msgid "Plateau blanc d'obscurité à moins de 20 % du bruit attendu (Johnson de :math:`R_f` et amplificateur)."
+msgstr "White dark plateau within 20 % of the expected noise (Johnson noise of :math:`R_f` and amplifier)."
+
+msgid "Pente de la courbe :math:`S_I(I_{ph})` égale à :math:`2q` à 10 % près."
+msgstr "Slope of the :math:`S_I(I_{ph})` curve equal to :math:`2q` within 10 %."
+
+msgid "Raies du secteur identifiées et hors de la bande de mesure, ou filtrées."
+msgstr "Mains lines identified and outside the measurement band, or filtered."
+
+msgid "Fiche de résultats"
+msgstr "Record sheet"
+
+msgid "Grandeur"
+msgstr "Quantity"
+
+msgid "Valeur"
+msgstr "Value"
+
+msgid "Unité"
+msgstr "Unit"
+
+msgid "Plancher de la chaîne d'acquisition"
+msgstr "Floor of the acquisition chain"
+
+msgid "V/√Hz"
+msgstr ""
+
+msgid "Bruit d'obscurité ramené en courant (plateau)"
+msgstr "Dark noise referred to current (plateau)"
+
+msgid "A/√Hz"
+msgstr ""
+
+msgid "NEP"
+msgstr ""
+
+msgid "W/√Hz"
+msgstr ""
+
+msgid "Pente :math:`S_I / I_{ph}` (attendu :math:`2q`)"
+msgstr "Slope :math:`S_I / I_{ph}` (expected :math:`2q`)"
+
+msgid "C"
+msgstr ""
+
+msgid "Temps d'intégration optimal (Allan)"
+msgstr "Optimal integration time (Allan)"
+
+msgid "s"
+msgstr ""

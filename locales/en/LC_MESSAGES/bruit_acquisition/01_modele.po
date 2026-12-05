@@ -174,9 +174,6 @@ msgid ""
 "+ K\\,(\\mu_y - \\mu_{y,d})}"
 msgstr ""
 
-msgid "**La variance temporelle croît linéairement avec le signal, et la pente est le gain de conversion** :math:`K`. Cette droite, appelée **courbe de transfert photonique** (*photon transfer curve*, PTC), permet de mesurer :math:`K` sans connaître ni le nombre de photons ni le rendement quantique. Elle repose sur une seule hypothèse physique : la statistique de Poisson des électrons. C'est la mesure centrale du :doc:`06_protocole`."
-msgstr "**The temporal variance grows linearly with the signal, and the slope is the conversion gain** :math:`K`. This line, called the **photon transfer curve** (PTC), makes it possible to measure :math:`K` without knowing either the number of photons or the quantum efficiency. It relies on a single physical assumption: the Poisson statistics of the electrons. It is the central measurement of :doc:`06_protocole`."
-
 msgid "Une fois :math:`K` connu, tout s'exprime en électrons : on divise les signaux par :math:`K` et les variances par :math:`K^2`. Si de plus on connaît :math:`\\mu_p` (grâce à un éclairement mesuré), la pente de :math:`\\mu_y - \\mu_{y,d}` en fonction de :math:`\\mu_p` donne :math:`K\\eta`, donc le rendement quantique."
 msgstr "Once :math:`K` is known, everything can be expressed in electrons: signals are divided by :math:`K` and variances by :math:`K^2`. If, in addition, :math:`\\mu_p` is known (thanks to a measured irradiance), the slope of :math:`\\mu_y - \\mu_{y,d}` versus :math:`\\mu_p` gives :math:`K\\eta`, hence the quantum efficiency."
 
@@ -307,3 +304,6 @@ msgstr "Yes: :math:`K\\sigma_d = 2.9` DN, well above one step. Note that :math:`
 
 msgid "\\sigma_{y,\\text{temp}}^2 = \\tfrac12\\,\\mathrm{var}(y_A - y_B),"
 msgstr ""
+
+msgid "**La variance temporelle croît linéairement avec le signal, et la pente est le gain de conversion** :math:`K`. Cette droite, appelée **courbe de transfert photonique** (*photon transfer curve*, PTC), permet de mesurer :math:`K` sans connaître ni le nombre de photons ni le rendement quantique. Elle repose sur une seule hypothèse physique : la statistique de Poisson des électrons. C'est la mesure centrale de la fiche :doc:`/modes_operatoires/bruit_camera`."
+msgstr "**The temporal variance grows linearly with the signal, and the slope is the conversion gain** :math:`K`. This line, called the **photon transfer curve** (PTC), makes it possible to measure :math:`K` without knowing either the number of photons or the quantum efficiency. It relies on a single physical assumption: the Poisson statistics of the electrons. It is the central measurement of the sheet :doc:`/modes_operatoires/bruit_camera`."

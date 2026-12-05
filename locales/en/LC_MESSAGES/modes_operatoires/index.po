@@ -91,9 +91,6 @@ msgstr ""
 msgid "Courbe consigne :math:`\\to` puissance d'un laser, seuil, linéarité, hystérésis, stabilité et bilan d'incertitude."
 msgstr "Set point :math:`\\to` power curve of a laser, threshold, linearity, hysteresis, stability and uncertainty budget."
 
-msgid "Ces fiches complètent le cours *Bruit d'un système d'acquisition optique* (:doc:`/bruit_acquisition/06_protocole`), qui caractérise le bruit d'un capteur ou d'un spectromètre sans avoir besoin de ces étalonnages."
-msgstr "These sheets complement the lecture notes *Noise in an optical acquisition system* (:doc:`/bruit_acquisition/06_protocole`), which characterise the noise of a sensor or a spectrometer without needing these calibrations."
-
 msgid "Les valeurs numériques des exemples (coefficients, incertitudes du puissance-mètre) sont **simulées** ou typiques. Remplacez-les par celles de vos instruments : notice, certificat d'étalonnage, mémoire du spectromètre."
 msgstr "The numerical values in the examples (coefficients, power meter uncertainties) are **simulated** or typical. Replace them with those of your instruments: manual, calibration certificate, spectrometer memory."
 
@@ -108,3 +105,30 @@ msgstr "JCGM 200:2012, *International vocabulary of metrology – Basic and gene
 
 msgid "JCGM 100:2008, *Evaluation of measurement data – Guide to the expression of uncertainty in measurement (GUM)*."
 msgstr ""
+
+msgid ":doc:`bruit_camera`"
+msgstr ""
+
+msgid "Gain de conversion, rendement quantique, bruit d'obscurité, saturation, dynamique, DSNU et PRNU d'une caméra, sur un banc inspiré d'EMVA 1288."
+msgstr "Conversion gain, quantum efficiency, dark noise, saturation, dynamic range, DSNU and PRNU of a camera, on a bench inspired by EMVA 1288."
+
+msgid ":doc:`bruit_photodiode`"
+msgstr ""
+
+msgid "Densité spectrale de bruit d'un récepteur à photodiode et amplificateur transimpédance, bruit de grenaille, stabilité."
+msgstr "Noise spectral density of a photodiode receiver with a transimpedance amplifier, shot noise, stability."
+
+msgid ":doc:`bruit_spectrometre`"
+msgstr ""
+
+msgid "Gain, bruit d'obscurité, linéarité, lumière parasite et stabilité d'un spectromètre ; incertitude d'une réflectance."
+msgstr "Gain, dark noise, linearity, stray light and stability of a spectrometer; uncertainty of a reflectance."
+
+msgid ":doc:`bruit_detecteurs_gain`"
+msgstr ""
+
+msgid "Facteur d'excès de bruit (EMCCD, PMT), taux d'obscurité, temps mort et *afterpulsing* en comptage de photons."
+msgstr "Excess noise factor (EMCCD, PMT), dark count rate, dead time and *afterpulsing* in photon counting."
+
+msgid "Les quatre premières fiches mettent en pratique le cours :doc:`/bruit_acquisition/index` ; elles n'ont besoin ni de la calibration spectrale ni d'une source étalonnée en puissance. Les deux dernières établissent ces étalonnages, utiles pour exprimer un résultat en longueur d'onde ou en unités physiques."
+msgstr "The first four sheets put the lecture notes :doc:`/bruit_acquisition/index` into practice; they need neither the wavelength calibration nor a power-calibrated source. The last two establish these calibrations, which are needed to express a result in wavelength or in physical units."

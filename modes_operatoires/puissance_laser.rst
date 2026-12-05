@@ -365,7 +365,7 @@ Fiche de résultats
 Exercices
 ---------
 
-Exercice 2.1 · Un seuil trop bas
+Exercice 6.1 · Un seuil trop bas
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 En ajustant une droite sur **tous** les points au-dessus de
@@ -380,7 +380,7 @@ limitant à 10–50 % de :math:`P_{\max}`. Lequel croire, et pourquoi ?
    linéaire et l'extrapolation fiable. Le résidu de la droite sur toute
    la gamme (6 % à 120 mA) montre que ce fléchissement est réel.
 
-Exercice 2.2 · Mesurer plus souvent ?
+Exercice 6.2 · Mesurer plus souvent ?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Pour réduire l'incertitude de 5.5 % (k = 2), un collègue propose de

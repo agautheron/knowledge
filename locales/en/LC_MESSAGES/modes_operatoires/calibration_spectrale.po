@@ -25,9 +25,6 @@ msgstr "the **imaging spectrograph** (rotating grating, 2D camera), as a variant
 msgid "le **contrôle par laser de référence**."
 msgstr "the **check with a reference laser**."
 
-msgid "Elle ne traite pas l'étalonnage **radiométrique** (réponse absolue en W nm\\ :sup:`-1` par coup), qui demande une source étalonnée en éclairement ou en luminance. Pour caractériser le **bruit**, aucune de ces deux calibrations n'est nécessaire (:doc:`/bruit_acquisition/06_protocole`)."
-msgstr "It does not cover the **radiometric** calibration (absolute response in W nm\\ :sup:`-1` per count), which requires a source calibrated in irradiance or radiance. To characterise the **noise**, neither of these two calibrations is needed (:doc:`/bruit_acquisition/06_protocole`)."
-
 msgid "Principe"
 msgstr "Principle"
 
@@ -328,9 +325,6 @@ msgstr "Criteria met? Coefficients written into the instrument?"
 msgid "Exercices"
 msgstr "Exercises"
 
-msgid "Exercice 1.1 · Un pic inconnu"
-msgstr "Exercise 1.1 · An unknown peak"
-
 msgid "Avec une lampe Hg-Ar, sans filtre, un spectromètre 200–1000 nm montre un pic faible à 507.3 nm qui n'est dans aucune table. D'où vient-il, et faut-il l'utiliser pour la calibration ?"
 msgstr "With an Hg-Ar lamp and no filter, a 200–1000 nm spectrometer shows a weak peak at 507.3 nm that is in no table. Where does it come from, and should it be used for the calibration?"
 
@@ -340,14 +334,8 @@ msgstr ""
 msgid "C'est la raie Hg à 253.652 nm diffractée à l'ordre 2 : le réseau l'envoie au même angle que :math:`2 \\times 253.652 = 507.304` nm à l'ordre 1. On peut l'utiliser à condition de lui attribuer 507.304 nm, mais c'est risqué : un filtre d'ordre (ou un revêtement sur la barrette) l'atténue de façon variable. Mieux vaut l'exclure."
 msgstr "It is the Hg line at 253.652 nm diffracted in second order: the grating sends it at the same angle as :math:`2 \\times 253.652 = 507.304` nm in first order. It can be used if assigned 507.304 nm, but this is risky: an order filter (or a coating on the array) attenuates it by a variable amount. Better to exclude it."
 
-msgid "Exercice 1.2 · Air ou vide"
-msgstr "Exercise 1.2 · Air or vacuum"
-
 msgid "On calibre avec des longueurs d'onde dans le vide, puis on mesure la raie du He-Ne avec un logiciel qui l'attend dans l'air. Quel écart trouve-t-on, et en pixels pour une dispersion de 0.43 nm/pixel ?"
 msgstr "The calibration uses vacuum wavelengths, then the He-Ne line is measured with software that expects it in air. What difference is found, and in pixels for a dispersion of 0.43 nm/pixel?"
-
-msgid ":math:`\\lambda_{\\text{vide}} - \\lambda_{\\text{air}} = (n-1)\\lambda \\approx 2.77\\times 10^{-4} \\times 632.8 = 0.175` nm, soit 0.4 pixel : quatre fois le critère d'acceptation. L'écart, presque proportionnel à :math:`\\lambda`, ressemble à une erreur sur :math:`c_1` et passe inaperçu sans raie de contrôle dans la bonne convention."
-msgstr ":math:`\\lambda_{\\text{vac}} - \\lambda_{\\text{air}} = (n-1)\\lambda \\approx 2.77\\times 10^{-4} \\times 632.8 = 0.175` nm, that is 0.4 pixel: four times the acceptance criterion. The difference, almost proportional to :math:`\\lambda`, looks like an error on :math:`c_1` and goes unnoticed without a check line in the right convention."
 
 msgid "Références"
 msgstr "References"
@@ -357,3 +345,15 @@ msgstr "C. J. Sansonetti, M. L. Salit and J. Reader, “Wavelengths of spectral 
 
 msgid "P. E. Ciddor, “Refractive index of air: new equations for the visible and near infrared”, *Applied Optics* **35**, 1566–1573 (1996)."
 msgstr ""
+
+msgid "Elle ne traite pas l'étalonnage **radiométrique** (réponse absolue en W nm\\ :sup:`-1` par coup), qui demande une source étalonnée en éclairement ou en luminance. Pour caractériser le **bruit**, aucune de ces deux calibrations n'est nécessaire (:doc:`bruit_spectrometre`)."
+msgstr "It does not cover the **radiometric** calibration (absolute response in W nm\\ :sup:`-1` per count), which requires a source calibrated in irradiance or radiance. To characterise the **noise**, neither of these two calibrations is needed (:doc:`bruit_spectrometre`)."
+
+msgid "Exercice 5.1 · Un pic inconnu"
+msgstr "Exercise 5.1 · An unknown peak"
+
+msgid "Exercice 5.2 · Air ou vide"
+msgstr "Exercise 5.2 · Air or vacuum"
+
+msgid ":math:`\\lambda_{\\text{vac}} - \\lambda_{\\text{air}} = (n-1)\\lambda \\approx 2.77\\times 10^{-4} \\times 632.8 = 0.175` nm, soit 0.4 pixel : quatre fois le critère d'acceptation. L'écart, presque proportionnel à :math:`\\lambda`, ressemble à une erreur sur :math:`c_1` et passe inaperçu sans raie de contrôle dans la bonne convention."
+msgstr ":math:`\\lambda_{\\text{vac}} - \\lambda_{\\text{air}} = (n-1)\\lambda \\approx 2.77\\times 10^{-4} \\times 632.8 = 0.175` nm, that is 0.4 pixel: four times the acceptance criterion. The difference, almost proportional to :math:`\\lambda`, looks like an error on :math:`c_1` and goes unnoticed without a check line in the right convention."
