@@ -37,10 +37,10 @@ html_show_sphinx = False
 
 html_theme_options = {
     "sidebar_hide_name": False,
-    # Furo gère l'accordéon nativement, rien à ajouter
+    # Accordéon à deux niveaux : _static/js/sidebar-accordion.js
 }
 
-html_js_files = ["js/lang-switch.js"]
+html_js_files = ["js/lang-switch.js", "js/sidebar-accordion.js"]
 
 html_css_files = [
     "css/style.css",
@@ -107,6 +107,7 @@ def setup(app):
 # Sidebar furo : notre template remplace "sidebar-nav-bs.html"
 html_sidebars = {
     "**": [
+       "sidebar/search.html",       # barre de recherche (index propre à chaque langue)
        "sidebar/navigation.html",
 #        "search-field.html",
 #        "course-nav.html",           # navigation contextuelle par cours
