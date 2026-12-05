@@ -1,0 +1,110 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Modes opératoires"
+msgstr "Lab procedures"
+
+msgid "*Fiches de manipulation : instrumentation optique.*"
+msgstr "*Procedure sheets: optical instrumentation.*"
+
+msgid "Un mode opératoire (MOP) dit **quoi faire, dans quel ordre, et comment savoir que c'est réussi**. Chaque fiche suit le même plan :"
+msgstr "A lab procedure says **what to do, in which order, and how to know it worked**. Every sheet follows the same outline:"
+
+msgid "Rubrique"
+msgstr "Section"
+
+msgid "Contenu"
+msgstr "Content"
+
+msgid "Objet"
+msgstr "Purpose"
+
+msgid "Ce que la fiche permet d'obtenir, et ce qu'elle ne traite pas."
+msgstr "What the sheet delivers, and what it does not cover."
+
+msgid "Principe"
+msgstr "Principle"
+
+msgid "Le modèle que l'on ajuste et les grandeurs mesurées."
+msgstr "The model being fitted and the quantities measured."
+
+msgid "Matériel"
+msgstr "Equipment"
+
+msgid "Liste à vérifier avant de commencer."
+msgstr "Checklist before starting."
+
+msgid "Sécurité"
+msgstr "Safety"
+
+msgid "Risques propres à la manipulation (UV, laser, chaleur)."
+msgstr "Hazards specific to the procedure (UV, laser, heat)."
+
+msgid "Mode opératoire"
+msgstr "Procedure"
+
+msgid "Étapes numérotées, à suivre dans l'ordre."
+msgstr "Numbered steps, to be followed in order."
+
+msgid "Analyse"
+msgstr "Analysis"
+
+msgid "Scripts Python et MATLAB : ils tournent sur des données simulées sans argument, sur les vôtres avec des fichiers CSV."
+msgstr "Python and MATLAB scripts: without arguments they run on simulated data, on yours with CSV files."
+
+msgid "Critères d'acceptation"
+msgstr "Acceptance criteria"
+
+msgid "Les seuils au-delà desquels on recommence ou on corrige."
+msgstr "The thresholds beyond which you start again or correct."
+
+msgid "Fiche de résultats"
+msgstr "Record sheet"
+
+msgid "Le tableau à remplir et à archiver avec les données brutes."
+msgstr "The table to fill in and archive with the raw data."
+
+msgid "Fiches"
+msgstr "Sheets"
+
+msgid "Fiche"
+msgstr "Sheet"
+
+msgid "Résultat"
+msgstr "Result"
+
+msgid ":doc:`calibration_spectrale`"
+msgstr ""
+
+msgid "Relation pixel :math:`\\to \\lambda` d'un spectromètre fibré compact ou d'un spectrographe imageur, résolution, contrôle par un laser de référence."
+msgstr "Pixel :math:`\\to \\lambda` relation of a compact fibre-coupled spectrometer or of an imaging spectrograph, resolution, check with a reference laser."
+
+msgid ":doc:`puissance_laser`"
+msgstr ""
+
+msgid "Courbe consigne :math:`\\to` puissance d'un laser, seuil, linéarité, hystérésis, stabilité et bilan d'incertitude."
+msgstr "Set point :math:`\\to` power curve of a laser, threshold, linearity, hysteresis, stability and uncertainty budget."
+
+msgid "Ces fiches complètent le cours *Bruit d'un système d'acquisition optique* (:doc:`/bruit_acquisition/06_protocole`), qui caractérise le bruit d'un capteur ou d'un spectromètre sans avoir besoin de ces étalonnages."
+msgstr "These sheets complement the lecture notes *Noise in an optical acquisition system* (:doc:`/bruit_acquisition/06_protocole`), which characterise the noise of a sensor or a spectrometer without needing these calibrations."
+
+msgid "Les valeurs numériques des exemples (coefficients, incertitudes du puissance-mètre) sont **simulées** ou typiques. Remplacez-les par celles de vos instruments : notice, certificat d'étalonnage, mémoire du spectromètre."
+msgstr "The numerical values in the examples (coefficients, power meter uncertainties) are **simulated** or typical. Replace them with those of your instruments: manual, calibration certificate, spectrometer memory."
+
+msgid "Les longueurs d'onde des raies viennent de la base de données atomiques du NIST [NIST-ASD]_ ; le vocabulaire et le traitement des incertitudes suivent le VIM [VIM]_ et le GUM [GUM]_."
+msgstr "The line wavelengths come from the NIST atomic spectra database [NIST-ASD]_; the vocabulary and the treatment of uncertainties follow the VIM [VIM]_ and the GUM [GUM]_."
+
+msgid "A. Kramida, Yu. Ralchenko, J. Reader et NIST ASD Team, *NIST Atomic Spectra Database* (version 5), National Institute of Standards and Technology, Gaithersburg."
+msgstr "A. Kramida, Yu. Ralchenko, J. Reader and NIST ASD Team, *NIST Atomic Spectra Database* (version 5), National Institute of Standards and Technology, Gaithersburg."
+
+msgid "JCGM 200:2012, *International vocabulary of metrology – Basic and general concepts and associated terms (VIM)*, 3\\ :sup:`e` édition."
+msgstr "JCGM 200:2012, *International vocabulary of metrology – Basic and general concepts and associated terms (VIM)*, 3rd edition."
+
+msgid "JCGM 100:2008, *Evaluation of measurement data – Guide to the expression of uncertainty in measurement (GUM)*."
+msgstr ""

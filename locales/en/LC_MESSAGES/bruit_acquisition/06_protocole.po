@@ -304,21 +304,6 @@ msgstr ""
 msgid "Variante : spectromètre"
 msgstr "Variant: spectrometer"
 
-msgid "Laisser le spectromètre et la source se stabiliser (30 minutes au moins)."
-msgstr "Let the spectrometer and the source stabilise (at least 30 minutes)."
-
-msgid "Régler le temps d'intégration pour que le maximum du spectre de référence atteigne 70 à 85 % de la saturation."
-msgstr "Set the integration time so that the maximum of the reference spectrum reaches 70 to 85 % of saturation."
-
-msgid "Acquérir :math:`N` spectres d'obscurité, :math:`N` spectres de la référence, :math:`N` spectres de l'échantillon (:math:`N \\geq 16`), puis à nouveau l'obscurité et la référence pour contrôler la dérive."
-msgstr "Acquire :math:`N` dark spectra, :math:`N` reference spectra, :math:`N` sample spectra (:math:`N \\geq 16`), then the dark and the reference again to check for drift."
-
-msgid "Analyser avec ``spectro_snr`` : réflectance, incertitude pixel par pixel et gain :math:`K` du détecteur."
-msgstr "Analyse with ``spectro_snr``: reflectance, pixel-by-pixel uncertainty and gain :math:`K` of the detector."
-
-msgid "Contrôler la lumière parasite avec un filtre passe-haut placé devant l'entrée."
-msgstr "Check the stray light with a long-pass filter placed in front of the entrance."
-
 msgid ":download:`spectro_snr.py <scripts/spectro_snr.py>`"
 msgstr ""
 
@@ -435,3 +420,201 @@ msgstr "the histogram of inter-count intervals reveals the dead time (empty zone
 
 msgid "le rapport variance sur moyenne des comptages (facteur de Fano) vaut 1 pour une statistique de Poisson ; il est inférieur à 1 quand le temps mort intervient, supérieur quand l’*afterpulsing* ou la diaphonie dominent."
 msgstr "the variance-to-mean ratio of the counts (Fano factor) is 1 for Poisson statistics; it is below 1 when dead time matters, above 1 when afterpulsing or crosstalk dominate."
+
+msgid "Un spectromètre compact est une caméra linéaire placée derrière un réseau (:doc:`05_spectrometres`) : le protocole reprend les séries des caméras, pixel par pixel, en tirant parti du fait qu'un seul spectre contient déjà toute une gamme de signaux."
+msgstr "A compact spectrometer is a line camera placed behind a grating (:doc:`05_spectrometres`): the protocol repeats the camera series, pixel by pixel, taking advantage of the fact that a single spectrum already contains a whole range of signals."
+
+msgid "Quelle source faut-il ?"
+msgstr "Which source is needed?"
+
+msgid "Pour **caractériser le bruit**, il ne faut **ni source étalonnée en puissance, ni lampe à raies** : il faut une source **stable** et à large spectre. La méthode repose sur la statistique du signal (variance contre moyenne), pas sur sa valeur absolue. Les deux autres sources servent à deux étalonnages distincts, à faire **avant** si l'on veut exprimer les résultats en longueur d'onde ou en unités physiques :"
+msgstr "To **characterise the noise**, you need **neither a power-calibrated source nor a line lamp**: you need a **stable**, broadband source. The method relies on the statistics of the signal (variance against mean), not on its absolute value. The other two sources serve two separate calibrations, to be done **beforehand** if the results are to be expressed in wavelength or in physical units:"
+
+msgid "Source"
+msgstr ""
+
+msgid "Sert à"
+msgstr "Used for"
+
+msgid "Remarques"
+msgstr "Remarks"
+
+msgid "Halogène stabilisée, LED régulée"
+msgstr "Stabilised halogen, regulated LED"
+
+msgid "bruit, gain :math:`K`, linéarité, SNR, dérive"
+msgstr "noise, gain :math:`K`, linearity, SNR, drift"
+
+msgid "stabilité meilleure que 0.1 % sur la durée d'une série ; pas besoin d'étalonnage"
+msgstr "stability better than 0.1 % over the duration of a series; no calibration needed"
+
+msgid "Lampe à raies (Hg-Ar, Ne, Kr), laser à raie connue"
+msgstr "Line lamp (Hg-Ar, Ne, Kr), laser with a known line"
+
+msgid "**étalonnage spectral** : relation pixel :math:`\\to \\lambda`, résolution"
+msgstr "**wavelength calibration**: pixel :math:`\\to \\lambda` relation, resolution"
+
+msgid "voir :doc:`/modes_operatoires/calibration_spectrale`"
+msgstr "see :doc:`/modes_operatoires/calibration_spectrale`"
+
+msgid "Source étalonnée en éclairement ou en luminance (lampe FEL, sphère intégrante raccordée)"
+msgstr "Source calibrated in irradiance or radiance (FEL lamp, traceable integrating sphere)"
+
+msgid "**étalonnage radiométrique** : réponse spectrale absolue (W nm\\ :sup:`-1` par coup)"
+msgstr "**radiometric calibration**: absolute spectral response (W nm\\ :sup:`-1` per count)"
+
+msgid "indispensable seulement pour une mesure absolue ; une réflectance ou une transmittance n'en a pas besoin (rapport à une référence)"
+msgstr "needed only for an absolute measurement; a reflectance or a transmittance does not need it (ratio to a reference)"
+
+msgid "Le spectromètre, sa fibre d'entrée (fixée au banc : une fibre qui bouge change le couplage de quelques pourcents) et son logiciel, ou mieux un accès direct aux spectres bruts (``seabreeze``, SDK du fabricant)."
+msgstr "The spectrometer, its input fibre (clamped to the bench: a moving fibre changes the coupling by a few percent) and its software, or better, direct access to the raw spectra (``seabreeze``, manufacturer SDK)."
+
+msgid "Une lampe halogène stabilisée, allumée 30 minutes avant les mesures."
+msgstr "A stabilised halogen lamp, switched on 30 minutes before the measurements."
+
+msgid "Un bouchon opaque pour l'entrée de la fibre (ou l'obturateur interne)."
+msgstr "An opaque cap for the fibre input (or the internal shutter)."
+
+msgid "Des densités neutres ou un atténuateur fibré, pour faire varier le niveau sans changer le temps d'intégration."
+msgstr "Neutral densities or a fibre attenuator, to vary the level without changing the integration time."
+
+msgid "Un filtre passe-haut coupant (par exemple coupure vers 500 nm) pour la lumière parasite."
+msgstr "A sharp long-pass filter (for instance cutting at about 500 nm) for the stray light."
+
+msgid "La référence de réflectance (Spectralon) et l'échantillon, si l'on mesure une réflectance."
+msgstr "The reflectance reference (Spectralon) and the sample, if a reflectance is measured."
+
+msgid "Réglages"
+msgstr "Settings"
+
+msgid "**Désactiver tous les traitements automatiques** : correction d'obscurité électrique, correction de non-linéarité, lissage (*boxcar*), moyennage interne. On veut les comptes bruts ; on appliquera les corrections soi-même, en connaissance de cause."
+msgstr "**Disable all automatic processing**: electrical dark correction, nonlinearity correction, smoothing (*boxcar*), internal averaging. We want the raw counts; we will apply the corrections ourselves, knowing what they do."
+
+msgid "Noter le modèle, le numéro de série, la fente, le réseau, la température du détecteur (si elle est régulée), la version du logiciel et les coefficients d'étalonnage spectral en mémoire."
+msgstr "Write down the model, serial number, slit, grating, detector temperature (if regulated), software version and the wavelength calibration coefficients stored in memory."
+
+msgid "Laisser le spectromètre sous tension au moins 30 minutes : l'offset et le courant d'obscurité dérivent avec la température."
+msgstr "Leave the spectrometer powered for at least 30 minutes: the offset and the dark current drift with temperature."
+
+msgid "Régler le temps d'intégration :math:`t_{\\text{int}}` pour que le maximum du spectre de référence atteigne 70 à 85 % de la saturation, et vérifier qu'**aucun** pixel ne sature."
+msgstr "Set the integration time :math:`t_{\\text{int}}` so that the maximum of the reference spectrum reaches 70 to 85 % of saturation, and check that **no** pixel saturates."
+
+msgid "Séries d'acquisition"
+msgstr "Acquisition series"
+
+msgid "Acquisition"
+msgstr ""
+
+msgid "Ce qu'on en tire"
+msgstr "What it gives"
+
+msgid "Obscurité (entrée bouchée), :math:`N = 100` spectres, à 5 temps d'intégration de :math:`t_{\\min}` à :math:`t_{\\max}`"
+msgstr "Dark (input capped), :math:`N = 100` spectra, at 5 integration times from :math:`t_{\\min}` to :math:`t_{\\max}`"
+
+msgid "offset par pixel (ordonnée à l'origine), courant d'obscurité par pixel (pente), bruit de lecture :math:`\\sigma_{y,d}` (écart-type à :math:`t_{\\min}`), pixels chauds"
+msgstr "offset per pixel (intercept), dark current per pixel (slope), read noise :math:`\\sigma_{y,d}` (standard deviation at :math:`t_{\\min}`), hot pixels"
+
+msgid "Halogène, :math:`N = 100` spectres à :math:`t_{\\text{int}}`, puis la même chose à 3 ou 4 niveaux (densités neutres)"
+msgstr "Halogen, :math:`N = 100` spectra at :math:`t_{\\text{int}}`, then the same at 3 or 4 levels (neutral densities)"
+
+msgid "courbe de transfert photonique pixel par pixel : gain :math:`K`, vérification de la pente unique"
+msgstr "photon transfer curve pixel by pixel: gain :math:`K`, check of a single slope"
+
+msgid "Halogène à niveau fixe, 10 spectres à 8 temps d'intégration de 10 à 95 % de la saturation"
+msgstr "Halogen at fixed level, 10 spectra at 8 integration times from 10 to 95 % of saturation"
+
+msgid "linéarité : signal corrigé divisé par :math:`t_{\\text{int}}`, constant à 1 % près jusqu'à la limite de linéarité"
+msgstr "linearity: corrected signal divided by :math:`t_{\\text{int}}`, constant within 1 % up to the linearity limit"
+
+msgid "D"
+msgstr ""
+
+msgid "Séquence entrelacée : obscurité, référence, échantillon, référence, obscurité, :math:`N \\geq 16` spectres chacun"
+msgstr "Interleaved sequence: dark, reference, sample, reference, dark, :math:`N \\geq 16` spectra each"
+
+msgid "réflectance et incertitude pixel par pixel (``spectro_snr``) ; dérive entre les deux références"
+msgstr "reflectance and uncertainty pixel by pixel (``spectro_snr``); drift between the two references"
+
+msgid "E"
+msgstr ""
+
+msgid "Halogène avec, puis sans, le filtre passe-haut"
+msgstr "Halogen with, then without, the long-pass filter"
+
+msgid "lumière parasite : signal résiduel du côté coupé, rapporté au signal sans filtre"
+msgstr "stray light: residual signal on the blocked side, relative to the unfiltered signal"
+
+msgid "F"
+msgstr ""
+
+msgid "Halogène, un spectre toutes les 10 s pendant 1 h"
+msgstr "Halogen, one spectrum every 10 s for 1 h"
+
+msgid "dérive de la chaîne source + spectromètre, déviation d'Allan (``psd_allan`` appliqué à un pixel ou à une bande)"
+msgstr "drift of the source + spectrometer chain, Allan deviation (``psd_allan`` applied to one pixel or to a band)"
+
+msgid "**Série A.** Pour chaque pixel, régression du signal moyen sur :math:`t_{\\text{int}}` : l'ordonnée est l'offset, la pente le courant d'obscurité (DN/s). Les pixels dont le courant d'obscurité dépasse cinq fois la médiane sont marqués « chauds »."
+msgstr "**Series A.** For each pixel, regression of the mean signal on :math:`t_{\\text{int}}`: the intercept is the offset, the slope the dark current (DN/s). Pixels whose dark current exceeds five times the median are flagged “hot”."
+
+msgid "**Série B.** Pour chaque niveau, variance temporelle (sur les :math:`N` spectres, après soustraction de l'obscurité moyenne) contre signal moyen, tous pixels confondus : une droite de pente :math:`K` (DN/e⁻). Une courbure vers le haut signale un bruit de source (fluctuations corrélées entre pixels) : on le vérifie en calculant la variance de la **différence** de deux spectres successifs, divisée par deux, qui élimine les fluctuations lentes."
+msgstr "**Series B.** For each level, temporal variance (over the :math:`N` spectra, after subtracting the mean dark) against mean signal, all pixels together: a straight line of slope :math:`K` (DN/e⁻). An upward curvature signals source noise (fluctuations correlated between pixels): check it by computing the variance of the **difference** of two successive spectra, divided by two, which removes slow fluctuations."
+
+msgid "**Série C.** Le signal par unité de temps, normalisé à sa valeur aux faibles signaux, donne la courbe de non-linéarité ; on la compare au polynôme du fabricant."
+msgstr "**Series C.** The signal per unit time, normalised to its value at low signal, gives the nonlinearity curve; compare it with the manufacturer's polynomial."
+
+msgid "**Série D.** ``spectro_snr`` donne la réflectance, son incertitude et le SNR ; l'écart entre les deux références encadrant l'échantillon donne la dérive, à ajouter au bilan d'incertitude si elle dépasse l'incertitude statistique."
+msgstr "**Series D.** ``spectro_snr`` gives the reflectance, its uncertainty and the SNR; the difference between the two references bracketing the sample gives the drift, to be added to the uncertainty budget if it exceeds the statistical uncertainty."
+
+msgid "**Série E.** Rapport du signal résiduel (bande coupée) au signal non filtré : typiquement :math:`10^{-3}` à :math:`10^{-4}` pour un spectromètre compact."
+msgstr "**Series E.** Ratio of the residual signal (blocked band) to the unfiltered signal: typically :math:`10^{-3}` to :math:`10^{-4}` for a compact spectrometer."
+
+msgid "Critères d'acceptation"
+msgstr "Acceptance criteria"
+
+msgid "Courbe de transfert photonique linéaire (:math:`R^2 > 0.99`), même pente à tous les niveaux à 3 % près."
+msgstr "Linear photon transfer curve (:math:`R^2 > 0.99`), same slope at all levels within 3 %."
+
+msgid "Non-linéarité inférieure à 1 % sur la plage utilisée, ou corrigée."
+msgstr "Nonlinearity below 1 % over the range used, or corrected."
+
+msgid "Dérive entre deux références inférieure à l'incertitude statistique visée ; sinon, raccourcir la séquence ou remesurer la référence plus souvent."
+msgstr "Drift between two references below the target statistical uncertainty; otherwise shorten the sequence or measure the reference more often."
+
+msgid "Lumière parasite compatible avec la mesure : inférieure au centième du plus faible signal utile."
+msgstr "Stray light compatible with the measurement: below one hundredth of the weakest useful signal."
+
+msgid "Gain de conversion :math:`K`"
+msgstr "Conversion gain :math:`K`"
+
+msgid "DN/e⁻"
+msgstr ""
+
+msgid "Bruit de lecture :math:`\\sigma_{y,d}`"
+msgstr "Read noise :math:`\\sigma_{y,d}`"
+
+msgid "DN, e⁻"
+msgstr ""
+
+msgid "Courant d'obscurité (médiane, à la température notée)"
+msgstr "Dark current (median, at the recorded temperature)"
+
+msgid "Signal de saturation, limite de linéarité à 1 %"
+msgstr "Saturation signal, 1 % linearity limit"
+
+msgid "DN"
+msgstr ""
+
+msgid "Lumière parasite"
+msgstr "Stray light"
+
+msgid "—"
+msgstr ""
+
+msgid "Dérive sur 1 h, temps optimal de moyennage (Allan)"
+msgstr "Drift over 1 h, optimal averaging time (Allan)"
+
+msgid "%, s"
+msgstr ""
+
+msgid "Réflectance et incertitude à 3 longueurs d'onde"
+msgstr "Reflectance and uncertainty at 3 wavelengths"

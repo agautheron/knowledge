@@ -38,6 +38,7 @@ Knowledge Hub
    radiometrie/index
    bruit_acquisition/index
    mcx_redbird/index
+   modes_operatoires/index
 
 .. toctree::
    :hidden:
@@ -394,6 +395,28 @@ Knowledge Hub
               <li>Jacobiens, règle de somme, ordre des paires</li>
             </ul>
             <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="modes_operatoires/index.html">
+          <div class="course-card__header course-card__header--mop">
+            <span class="course-card__badge">Instrumentation</span>
+            <span class="course-card__badge course-card__badge--program" title="Fiches de manipulation">Modes opératoires</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Modes opératoires</h2>
+            <p class="course-card__desc">
+              Fiches de manipulation pas à pas : calibration spectrale d'un
+              spectromètre et calibration en puissance d'un laser. Critères
+              d'acceptation, fiche de résultats, scripts Python et MATLAB.
+              Disponible en français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Lampe Hg-Ar, polynôme pixel → λ, résolution</li>
+              <li>Courbe consigne → puissance, seuil, hystérésis</li>
+              <li>Stabilité et bilan d'incertitude</li>
+            </ul>
+            <span class="course-card__cta">Accéder aux fiches →</span>
           </div>
         </a>
 
@@ -786,6 +809,28 @@ Knowledge Hub
               <li>Jacobians, sum rule, pair ordering</li>
             </ul>
             <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="modes_operatoires/index.html">
+          <div class="course-card__header course-card__header--mop">
+            <span class="course-card__badge">Instrumentation</span>
+            <span class="course-card__badge course-card__badge--program" title="Laboratory procedure sheets">Lab procedures</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Lab procedures</h2>
+            <p class="course-card__desc">
+              Step-by-step procedure sheets: wavelength calibration of a
+              spectrometer and power calibration of a laser. Acceptance
+              criteria, record sheet, Python and MATLAB scripts. Available
+              in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Hg-Ar lamp, pixel → λ polynomial, resolution</li>
+              <li>Set point → power curve, threshold, hysteresis</li>
+              <li>Stability and uncertainty budget</li>
+            </ul>
+            <span class="course-card__cta">Open the procedures →</span>
           </div>
         </a>
 

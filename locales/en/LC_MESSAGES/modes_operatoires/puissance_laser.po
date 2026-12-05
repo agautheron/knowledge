@@ -1,0 +1,483 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Calibration en puissance d'un laser"
+msgstr "Power calibration of a laser"
+
+msgid "Objet"
+msgstr "Purpose"
+
+msgid "Mesurer la **courbe consigne → puissance** d'un laser continu : la puissance émise :math:`P` en fonction de la consigne :math:`x` de l'alimentation (courant d'une diode laser, pourcentage ou tension de commande d'un module). On en tire :"
+msgstr "Measure the **set point → power curve** of a continuous-wave laser: the emitted power :math:`P` as a function of the set point :math:`x` of the driver (current of a laser diode, percentage or control voltage of a module). From it we get:"
+
+msgid "la consigne qui donne une puissance voulue ;"
+msgstr "the set point that gives a desired power;"
+
+msgid "le seuil, la pente, l'écart à la linéarité et l'hystérésis ;"
+msgstr "the threshold, the slope, the deviation from linearity and the hysteresis;"
+
+msgid "la stabilité après mise en chauffe ;"
+msgstr "the stability after warm-up;"
+
+msgid "l'**incertitude** sur la puissance annoncée."
+msgstr "the **uncertainty** on the stated power."
+
+msgid "La fiche ne traite pas les lasers impulsionnels (énergie par impulsion, puissance crête), ni l'étalonnage du puissance-mètre lui-même, qui se fait dans un laboratoire accrédité. La démarche reprend celle de la norme ISO 11554 [ISO11554]_."
+msgstr "The sheet does not cover pulsed lasers (energy per pulse, peak power), nor the calibration of the power meter itself, which is done in an accredited laboratory. The approach follows that of the ISO 11554 standard [ISO11554]_."
+
+msgid "Principe"
+msgstr "Principle"
+
+msgid "Au-dessus du seuil, la puissance d'une diode laser croît linéairement avec le courant :"
+msgstr "Above threshold, the power of a laser diode grows linearly with the current:"
+
+msgid "P = \\eta\\,(x - x_{th}), \\qquad x > x_{th},"
+msgstr ""
+
+msgid "où :math:`\\eta` est la pente (mW/mA) et :math:`x_{th}` le seuil. Sous le seuil, seule l'émission spontanée sort, très faible. À fort courant, l'échauffement de la jonction fait **fléchir** la courbe ; un module commandé en pourcentage peut aussi avoir une électronique non linéaire. On ne suppose donc pas la relation : on la **mesure** point par point, et la droite ne sert qu'à résumer la partie basse et à repérer les écarts."
+msgstr "where :math:`\\eta` is the slope (mW/mA) and :math:`x_{th}` the threshold. Below threshold, only the spontaneous emission comes out, very weak. At high current, heating of the junction makes the curve **roll over**; a module controlled in percent may also have nonlinear electronics. So the relation is not assumed: it is **measured** point by point, and the straight line only summarises the lower part and reveals deviations."
+
+msgid "La mesure elle-même est simple : un capteur intercepte **tout** le faisceau et donne :math:`P`. Les difficultés sont ailleurs : choisir le capteur, l'aligner, régler sa longueur d'onde, attendre qu'il se stabilise, et estimer l'incertitude."
+msgstr "The measurement itself is simple: a sensor intercepts **the whole** beam and gives :math:`P`. The difficulties lie elsewhere: choosing the sensor, aligning it, setting its wavelength, waiting for it to settle, and estimating the uncertainty."
+
+msgid "Montage. La consigne :math:`x` commande le courant :math:`I` de la diode laser. Un iris coupe la lumière parasite ; le faisceau tombe en entier, presque à incidence normale, sur le capteur du puissance-mètre, réglé à la longueur d'onde du laser."
+msgstr "Setup. The set point :math:`x` controls the current :math:`I` of the laser diode. An iris blocks stray light; the whole beam falls, at near-normal incidence, on the power meter sensor, set to the laser wavelength."
+
+msgid "Choisir le capteur"
+msgstr "Choosing the sensor"
+
+msgid "Photodiode (Si, Ge, InGaAs)"
+msgstr ""
+
+msgid "Thermopile"
+msgstr ""
+
+msgid "Pyroélectrique"
+msgstr "Pyroelectric"
+
+msgid "Gamme"
+msgstr "Range"
+
+msgid "1 nW à 50 mW (avec atténuateur intégré : jusqu'à 1 W)"
+msgstr "1 nW to 50 mW (with built-in attenuator: up to 1 W)"
+
+msgid "100 µW à plusieurs kW"
+msgstr "100 µW to several kW"
+
+msgid "énergie d'impulsions (µJ à J)"
+msgstr "pulse energy (µJ to J)"
+
+msgid "Réponse spectrale"
+msgstr "Spectral response"
+
+msgid "forte variation avec :math:`\\lambda` : le réglage de longueur d'onde est **crucial**"
+msgstr "strong variation with :math:`\\lambda`: the wavelength setting is **crucial**"
+
+msgid "presque plate : le réglage de :math:`\\lambda` corrige quelques pourcents"
+msgstr "almost flat: the :math:`\\lambda` setting corrects a few percent"
+
+msgid "presque plate"
+msgstr "almost flat"
+
+msgid "Temps de réponse"
+msgstr "Response time"
+
+msgid "µs"
+msgstr ""
+
+msgid "1 à 10 s"
+msgstr "1 to 10 s"
+
+msgid "impulsionnel seulement"
+msgstr "pulsed only"
+
+msgid "Incertitude typique (k = 2)"
+msgstr "Typical uncertainty (k = 2)"
+
+msgid "3 à 5 %"
+msgstr "3 to 5 %"
+
+msgid "Pièges"
+msgstr "Pitfalls"
+
+msgid "saturation au-delà de quelques mW sans atténuateur, lumière ambiante, dépend de la polarisation sous incidence oblique"
+msgstr "saturation above a few mW without attenuator, ambient light, polarisation dependence at oblique incidence"
+
+msgid "dérive du zéro avec la température ambiante, courants d'air, lenteur"
+msgstr "zero drift with room temperature, air currents, slowness"
+
+msgid "ne mesure pas le continu"
+msgstr "does not measure CW"
+
+msgid "Le **seuil de dommage** se compare à la densité de puissance (W/cm²) et non à la puissance : un faisceau focalisé détruit un capteur qui supporterait la même puissance sur 5 mm. Le faisceau doit couvrir moins de 80 % de l'ouverture du capteur, sans être plus petit que le diamètre minimal indiqué par la notice."
+msgstr "The **damage threshold** must be compared with the power density (W/cm²), not with the power: a focused beam destroys a sensor that would withstand the same power spread over 5 mm. The beam must cover less than 80 % of the sensor aperture, without being smaller than the minimum diameter given in the manual."
+
+msgid "Matériel"
+msgstr "Equipment"
+
+msgid "Laser, son alimentation (avec régulation de température, TEC, si elle existe), son support fixé au banc."
+msgstr "Laser, its driver (with temperature control, TEC, if available), its mount clamped to the bench."
+
+msgid "Puissance-mètre et capteur adapté (tableau ci-dessus), **avec son certificat d'étalonnage** en cours de validité ; câble, logiciel ou sortie analogique pour enregistrer."
+msgstr "Power meter and suitable sensor (table above), **with its valid calibration certificate**; cable, software or analogue output for logging."
+
+msgid "Iris, écrans (*beam blocks*), support du capteur sur platine de translation."
+msgstr "Iris, beam blocks, sensor mount on a translation stage."
+
+msgid "Lunettes de protection laser de densité optique suffisante **à la longueur d'onde** du laser."
+msgstr "Laser safety goggles with sufficient optical density **at the wavelength** of the laser."
+
+msgid "Thermomètre ou capteur de température du banc."
+msgstr "Thermometer or bench temperature sensor."
+
+msgid "Sécurité"
+msgstr "Safety"
+
+msgid "Connaître la classe du laser (IEC 60825-1 [IEC60825]_). À partir de la classe 3B : zone signalée, accès contrôlé, lunettes adaptées pour toutes les personnes présentes, verrouillage de la porte si prévu."
+msgstr "Know the laser class (IEC 60825-1 [IEC60825]_). From class 3B onwards: signposted area, controlled access, suitable goggles for everyone present, door interlock if provided."
+
+msgid "Faisceau **horizontal**, sous le niveau des yeux ; écrans derrière le capteur et sur tous les trajets possibles des réflexions."
+msgstr "**Horizontal** beam, below eye level; beam blocks behind the sensor and on every possible path of the reflections."
+
+msgid "Retirer montres, bagues et outils réfléchissants ; ne pas se pencher au niveau du faisceau."
+msgstr "Remove watches, rings and reflective tools; do not lean down to beam level."
+
+msgid "**Aligner à faible puissance** (juste au-dessus du seuil), puis monter."
+msgstr "**Align at low power** (just above threshold), then increase."
+
+msgid "Le capteur réfléchit quelques pourcents : incliner légèrement sa face (2 à 5°) pour envoyer cette réflexion sur un écran, **pas** dans le laser (une rétroréflexion déstabilise une diode) ni vers l'opérateur."
+msgstr "The sensor reflects a few percent: tilt its face slightly (2 to 5°) to send this reflection onto a beam block, **not** into the laser (a back reflection destabilises a diode) nor towards the operator."
+
+msgid "Mode opératoire"
+msgstr "Procedure"
+
+msgid "**Mise en chauffe.** Allumer l'alimentation et la régulation de température ; laisser le laser émettre à une consigne moyenne pendant au moins 30 min (à vérifier avec la série de stabilité, étape 10). Allumer le puissance-mètre en même temps."
+msgstr "**Warm-up.** Switch on the driver and the temperature control; let the laser emit at a medium set point for at least 30 min (to be checked with the stability series, step 10). Switch the power meter on at the same time."
+
+msgid "**Noter la configuration** : laser, numéro de série, température de consigne, capteur, numéro du certificat, longueur d'onde réglée, température du banc."
+msgstr "**Record the configuration**: laser, serial number, temperature set point, sensor, certificate number, wavelength setting, bench temperature."
+
+msgid "**Régler la longueur d'onde** du puissance-mètre sur celle du laser (mesurée au spectromètre si elle est mal connue : :doc:`calibration_spectrale`). Une erreur de 10 nm coûte jusqu'à quelques pourcents avec une photodiode."
+msgstr "**Set the wavelength** of the power meter to that of the laser (measured with the spectrometer if poorly known: :doc:`calibration_spectrale`). A 10 nm error costs up to a few percent with a photodiode."
+
+msgid "**Zéro.** Faisceau coupé par un écran **en amont** du capteur, capteur en place : faire le zéro. Pour une thermopile, attendre qu'il soit stable (une à deux minutes)."
+msgstr "**Zero.** Beam blocked by a screen **upstream** of the sensor, sensor in place: zero the meter. For a thermopile, wait until it is stable (one to two minutes)."
+
+msgid "**Alignement.** À faible puissance, centrer le faisceau sur le capteur. Vérifier que **tout** le faisceau est capté : déplacer le capteur de ±1 mm dans chaque direction ; la lecture ne doit pas varier de plus que le bruit. Sinon, le faisceau est trop grand (ajouter une lentille, rapprocher le capteur) ou mal centré."
+msgstr "**Alignment.** At low power, centre the beam on the sensor. Check that **the whole** beam is collected: move the sensor by ±1 mm in each direction; the reading must not change by more than the noise. Otherwise the beam is too large (add a lens, move the sensor closer) or off-centre."
+
+msgid "**Balayage montant.** Du minimum au maximum de la consigne, en 15 à 25 pas (plus serrés près du seuil). À chaque pas, attendre la stabilisation (5 constantes de temps du capteur : 5 à 10 s pour une thermopile), puis enregistrer :math:`N = 10` lectures."
+msgstr "**Upward sweep.** From the minimum to the maximum set point, in 15 to 25 steps (closer together near threshold). At each step, wait for the reading to settle (5 time constants of the sensor: 5 to 10 s for a thermopile), then record :math:`N = 10` readings."
+
+msgid "**Balayage descendant**, mêmes consignes, même procédure."
+msgstr "**Downward sweep**, same set points, same procedure."
+
+msgid "**Contrôle du zéro** en fin de balayage (faisceau coupé). Une dérive supérieure à 0.5 % de la plus petite puissance utile impose de recommencer avec un zéro plus fréquent."
+msgstr "**Zero check** at the end of the sweep (beam blocked). A drift above 0.5 % of the smallest useful power means starting again with more frequent zeroing."
+
+msgid "**Mesure au plan d'utilisation.** Si la consigne doit fixer la puissance **sur l'échantillon**, refaire 3 points (bas, milieu, haut) après les optiques, au plan de l'échantillon : leur rapport à la puissance en sortie est la transmission du montage."
+msgstr "**Measurement at the plane of use.** If the set point is to fix the power **on the sample**, repeat 3 points (low, middle, high) after the optics, at the sample plane: their ratio to the output power is the transmission of the setup."
+
+msgid "**Stabilité.** À la consigne de travail, enregistrer une lecture par seconde pendant une heure (ou depuis l'allumage, pour mesurer la mise en chauffe)."
+msgstr "**Stability.** At the working set point, record one reading per second for one hour (or from switch-on, to measure the warm-up)."
+
+msgid "Enregistrer ``balayage.csv`` (colonnes ``consigne, sens, P_mW``, une ligne par lecture) et ``stabilite.csv`` (``t_s, P_mW``) ; analyser avec ``puissance_laser``."
+msgstr "Save ``balayage.csv`` (columns ``consigne, sens, P_mW``, one line per reading) and ``stabilite.csv`` (``t_s, P_mW``); analyse with ``puissance_laser``."
+
+msgid "Analyse"
+msgstr "Analysis"
+
+msgid "En haut, puissance en fonction de la consigne, en montée (points, barres à 2 écarts-types) et en descente (carrés) ; droite ajustée entre 10 et 50 % de :math:`P_{\\max}` (bande verte). En bas, écart à cette droite : l'échauffement fait fléchir la courbe de 6 % à 120 mA."
+msgstr "Top, power as a function of the set point, upward (dots, error bars at 2 standard deviations) and downward (squares); straight line fitted between 10 and 50 % of :math:`P_{\\max}` (green band). Bottom, deviation from that line: heating makes the curve roll over by 6 % at 120 mA."
+
+msgid "Le script :"
+msgstr "The script:"
+
+msgid "moyenne les :math:`N` lectures de chaque consigne et en donne l'écart-type ;"
+msgstr "averages the :math:`N` readings of each set point and gives their standard deviation;"
+
+msgid "ajuste la droite **juste au-dessus du seuil** (10 à 50 % de :math:`P_{\\max}`) : inclure les points hauts, où la courbe fléchit, biaiserait le seuil (26 mA au lieu de 30 mA sur les données simulées) ;"
+msgstr "fits the straight line **just above threshold** (10 to 50 % of :math:`P_{\\max}`): including the high points, where the curve rolls over, would bias the threshold (26 mA instead of 30 mA on the simulated data);"
+
+msgid "mesure l'hystérésis (écart entre montée et descente) ;"
+msgstr "measures the hysteresis (difference between up and down);"
+
+msgid "**inverse** la courbe mesurée, par interpolation, pour donner la consigne d'une puissance voulue : c'est la table à utiliser, pas la droite ;"
+msgstr "**inverts** the measured curve, by interpolation, to give the set point for a desired power: this is the table to use, not the straight line;"
+
+msgid "calcule la dérive et l'écart-type d'Allan [Allan1966]_ de la série de stabilité ;"
+msgstr "computes the drift and the Allan deviation [Allan1966]_ of the stability series;"
+
+msgid "assemble le bilan d'incertitude."
+msgstr "assembles the uncertainty budget."
+
+msgid "À gauche, puissance après l'allumage : 3 % de variation pendant la mise en chauffe (zone grise). À droite, écart-type d'Allan relatif après la mise en chauffe : il diminue comme :math:`\\tau^{-1/2}` (bruit blanc) jusqu'à une ou deux minutes, puis remonte (dérive). Une mesure moyennée sur 1 à 2 min est donc la plus stable."
+msgstr "Left, power after switch-on: 3 % variation during warm-up (grey area). Right, relative Allan deviation after warm-up: it decreases as :math:`\\tau^{-1/2}` (white noise) up to one or two minutes, then rises again (drift). A measurement averaged over 1 to 2 min is therefore the most stable."
+
+msgid "Sur les données simulées :"
+msgstr "On the simulated data:"
+
+msgid ":download:`puissance_laser.py <scripts/puissance_laser.py>`"
+msgstr ""
+
+msgid ":download:`puissance_laser.m <scripts/puissance_laser.m>`"
+msgstr ""
+
+msgid "Bilan d'incertitude"
+msgstr "Uncertainty budget"
+
+msgid "On combine les incertitudes types relatives (méthode du GUM [GUM]_, grandeurs indépendantes) :"
+msgstr "The relative standard uncertainties are combined (GUM method [GUM]_, independent quantities):"
+
+msgid ""
+"\\frac{u_c(P)}{P} = \\sqrt{u_{\\text{cal}}^2 + u_{\\lambda}^2\n"
+"+ u_{\\text{lin}}^2 + u_{\\text{rep}}^2 + u_{\\text{stab}}^2\n"
+"+ \\left(\\frac{u_0}{P}\\right)^2},\n"
+"\\qquad U = 2\\,u_c ."
+msgstr ""
+
+msgid "Exemple à 32 mW (thermopile)"
+msgstr "Example at 32 mW (thermopile)"
+
+msgid "Composante"
+msgstr "Component"
+
+msgid "Origine"
+msgstr "Origin"
+
+msgid ":math:`u` (k = 1)"
+msgstr ""
+
+msgid ":math:`u` (mW)"
+msgstr ""
+
+msgid "Étalonnage du capteur, :math:`u_{\\text{cal}}`"
+msgstr "Sensor calibration, :math:`u_{\\text{cal}}`"
+
+msgid "certificat : 5 % à k = 2"
+msgstr "certificate: 5 % at k = 2"
+
+msgid "2.5 %"
+msgstr ""
+
+msgid "0.80"
+msgstr ""
+
+msgid "Réglage de longueur d'onde, :math:`u_{\\lambda}`"
+msgstr "Wavelength setting, :math:`u_{\\lambda}`"
+
+msgid "notice, longueur d'onde connue à quelques nm"
+msgstr "manual, wavelength known to a few nm"
+
+msgid "1 %"
+msgstr ""
+
+msgid "0.32"
+msgstr ""
+
+msgid "Linéarité du capteur, :math:`u_{\\text{lin}}`"
+msgstr "Sensor linearity, :math:`u_{\\text{lin}}`"
+
+msgid "notice"
+msgstr "manual"
+
+msgid "0.5 %"
+msgstr ""
+
+msgid "0.16"
+msgstr ""
+
+msgid "Répétabilité, :math:`u_{\\text{rep}}`"
+msgstr "Repeatability, :math:`u_{\\text{rep}}`"
+
+msgid "écart-type de la moyenne des :math:`N` lectures"
+msgstr "standard deviation of the mean of the :math:`N` readings"
+
+msgid "0.09 %"
+msgstr ""
+
+msgid "0.03"
+msgstr ""
+
+msgid "Zéro, :math:`u_0`"
+msgstr "Zero, :math:`u_0`"
+
+msgid "dérive du zéro entre étapes 4 et 8"
+msgstr "zero drift between steps 4 and 8"
+
+msgid "3 µW"
+msgstr ""
+
+msgid "0.003"
+msgstr ""
+
+msgid "Stabilité du laser, :math:`u_{\\text{stab}}`"
+msgstr "Laser stability, :math:`u_{\\text{stab}}`"
+
+msgid "écart-type d'Allan à 60 s"
+msgstr "Allan deviation at 60 s"
+
+msgid "0.02 %"
+msgstr ""
+
+msgid "0.007"
+msgstr ""
+
+msgid "**Composée** :math:`u_c`"
+msgstr "**Combined** :math:`u_c`"
+
+msgid "**2.7 %**"
+msgstr ""
+
+msgid "**0.88**"
+msgstr ""
+
+msgid "**Élargie** :math:`U` (k = 2)"
+msgstr "**Expanded** :math:`U` (k = 2)"
+
+msgid "**5.5 %**"
+msgstr ""
+
+msgid "**1.76**"
+msgstr ""
+
+msgid "L'étalonnage du capteur domine presque toujours : répéter les lectures ne rend pas la mesure plus **exacte**, seulement plus **répétable**. Pour comparer deux puissances mesurées **avec le même capteur** (rapport, suivi dans le temps), l'étalonnage se simplifie et seules restent la répétabilité, la stabilité et la linéarité."
+msgstr "The sensor calibration almost always dominates: repeating the readings does not make the measurement more **accurate**, only more **repeatable**. To compare two powers measured **with the same sensor** (ratio, monitoring over time), the calibration cancels out and only repeatability, stability and linearity remain."
+
+msgid "**Faisceau plus grand que le capteur**, ou halo d'émission spontanée autour d'un faisceau de diode : la puissance est sous-estimée. Le test de l'étape 5 le détecte."
+msgstr "**Beam larger than the sensor**, or a halo of spontaneous emission around a diode beam: the power is underestimated. The test of step 5 detects it."
+
+msgid "**Température.** Le seuil d'une diode augmente avec la température (quelques dixièmes de mA par °C) : à courant fixe, la puissance change. La courbe n'est valable qu'à la température de consigne notée."
+msgstr "**Temperature.** The threshold of a diode increases with temperature (a few tenths of a mA per °C): at fixed current, the power changes. The curve is only valid at the recorded temperature set point."
+
+msgid "**Consigne modulée.** Certains modules pilotent la puissance par modulation de largeur d'impulsion : le puissance-mètre donne la moyenne, correcte, mais une photodiode rapide verra des créneaux."
+msgstr "**Modulated set point.** Some modules control the power by pulse-width modulation: the power meter gives the average, which is correct, but a fast photodiode will see square pulses."
+
+msgid "**Réflexion vers le laser.** Une rétroréflexion de quelques pourcents fait sauter de mode ou varier la puissance d'une diode : incliner le capteur, ajouter un isolateur si nécessaire."
+msgstr "**Reflection into the laser.** A back reflection of a few percent makes a diode mode-hop or change its power: tilt the sensor, add an isolator if necessary."
+
+msgid "**Thermopile et courants d'air.** Une porte qui s'ouvre change la lecture : protéger le capteur, faire le zéro souvent."
+msgstr "**Thermopile and air currents.** A door opening changes the reading: shield the sensor, zero often."
+
+msgid "Critères d'acceptation"
+msgstr "Acceptance criteria"
+
+msgid "Dérive du zéro (étape 8) inférieure à 0.5 % de la plus petite puissance utile."
+msgstr "Zero drift (step 8) below 0.5 % of the smallest useful power."
+
+msgid "Hystérésis inférieure à 1 % au-dessus de :math:`0.1\\,P_{\\max}`, sinon toujours approcher la consigne dans le même sens."
+msgstr "Hysteresis below 1 % above :math:`0.1\\,P_{\\max}`; otherwise always approach the set point from the same side."
+
+msgid "Courbe strictement croissante sur la gamme utile (l'inversion en dépend)."
+msgstr "Strictly increasing curve over the useful range (the inversion depends on it)."
+
+msgid "Écart-type d'Allan à la durée de mesure inférieur au dixième de l'incertitude visée."
+msgstr "Allan deviation at the measurement duration below one tenth of the target uncertainty."
+
+msgid "Seuil et pente à 10 % des valeurs de la notice, et comparables à la calibration précédente (un seuil qui augmente signale le vieillissement de la diode)."
+msgstr "Threshold and slope within 10 % of the manual values, and comparable to the previous calibration (a rising threshold signals ageing of the diode)."
+
+msgid "Fiche de résultats"
+msgstr "Record sheet"
+
+msgid "Grandeur"
+msgstr "Quantity"
+
+msgid "Valeur"
+msgstr "Value"
+
+msgid "Unité"
+msgstr "Unit"
+
+msgid "Laser, numéro de série, température de consigne"
+msgstr "Laser, serial number, temperature set point"
+
+msgid "°C"
+msgstr ""
+
+msgid "Capteur, numéro du certificat, date d'échéance"
+msgstr "Sensor, certificate number, expiry date"
+
+msgid "Longueur d'onde réglée sur le puissance-mètre"
+msgstr "Wavelength set on the power meter"
+
+msgid "nm"
+msgstr ""
+
+msgid "Date, opérateur, température du banc, durée de chauffe"
+msgstr "Date, operator, bench temperature, warm-up time"
+
+msgid "°C, min"
+msgstr ""
+
+msgid "Seuil :math:`x_{th}`, pente :math:`\\eta`"
+msgstr "Threshold :math:`x_{th}`, slope :math:`\\eta`"
+
+msgid "mA, mW/mA"
+msgstr ""
+
+msgid "Écart maximal à la droite, hystérésis maximale"
+msgstr "Maximum deviation from the line, maximum hysteresis"
+
+msgid "%"
+msgstr ""
+
+msgid "Table consigne → puissance (fichier joint)"
+msgstr "Set point → power table (attached file)"
+
+msgid "Transmission jusqu'au plan d'utilisation"
+msgstr "Transmission to the plane of use"
+
+msgid "Dérive (%/h), écart-type d'Allan à 1 s et 60 s"
+msgstr "Drift (%/h), Allan deviation at 1 s and 60 s"
+
+msgid "Incertitude élargie :math:`U` (k = 2) à la puissance de travail"
+msgstr "Expanded uncertainty :math:`U` (k = 2) at the working power"
+
+msgid "mW, %"
+msgstr ""
+
+msgid "Critères remplis ?"
+msgstr "Criteria met?"
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 2.1 · Un seuil trop bas"
+msgstr "Exercise 2.1 · A threshold too low"
+
+msgid "En ajustant une droite sur **tous** les points au-dessus de :math:`0.2\\,P_{\\max}`, on trouve un seuil de 26.4 mA, et 29.3 mA en se limitant à 10–50 % de :math:`P_{\\max}`. Lequel croire, et pourquoi ?"
+msgstr "Fitting a straight line to **all** the points above :math:`0.2\\,P_{\\max}` gives a threshold of 26.4 mA, and 29.3 mA when restricted to 10–50 % of :math:`P_{\\max}`. Which one should be trusted, and why?"
+
+msgid "Solution"
+msgstr ""
+
+msgid "Le second. La courbe fléchit à fort courant (échauffement) : les points hauts tirent la pente vers le bas, et la droite, moins pentue, coupe l'axe plus tôt. Juste au-dessus du seuil, la courbe est linéaire et l'extrapolation fiable. Le résidu de la droite sur toute la gamme (6 % à 120 mA) montre que ce fléchissement est réel."
+msgstr "The second. The curve rolls over at high current (heating): the high points pull the slope down, and the less steep line crosses the axis earlier. Just above threshold, the curve is linear and the extrapolation reliable. The residual of the line over the whole range (6 % at 120 mA) shows that this roll-over is real."
+
+msgid "Exercice 2.2 · Mesurer plus souvent ?"
+msgstr "Exercise 2.2 · Measure more often?"
+
+msgid "Pour réduire l'incertitude de 5.5 % (k = 2), un collègue propose de prendre 100 lectures par consigne au lieu de 10. Qu'en pensez-vous ?"
+msgstr "To reduce the 5.5 % (k = 2) uncertainty, a colleague suggests taking 100 readings per set point instead of 10. What do you think?"
+
+msgid "La répétabilité passerait de 0.09 % à 0.03 % : l'incertitude composée ne changerait pas (2.7 %), car elle est dominée par l'étalonnage du capteur (2.5 %). Il faut un capteur mieux étalonné, ou un raccordement direct à une référence. Au-delà d'une minute, la dérive du laser ferait même **augmenter** l'écart-type (écart-type d'Allan)."
+msgstr "The repeatability would go from 0.09 % to 0.03 %: the combined uncertainty would not change (2.7 %), because it is dominated by the sensor calibration (2.5 %). A better-calibrated sensor, or a direct comparison with a reference, is needed. Beyond one minute, the laser drift would even **increase** the standard deviation (Allan deviation)."
+
+msgid "Références"
+msgstr "References"
+
+msgid "IEC 60825-1:2014, *Safety of laser products – Part 1: Equipment classification and requirements*."
+msgstr ""
+
+msgid "ISO 11554:2017, *Optics and photonics – Lasers and laser-related equipment – Test methods for laser beam power, energy and temporal characteristics*."
+msgstr ""
+
+msgid "D. W. Allan, “Statistics of atomic frequency standards”, *Proceedings of the IEEE* **54**, 221–230 (1966)."
+msgstr ""

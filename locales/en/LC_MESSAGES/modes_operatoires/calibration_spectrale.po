@@ -1,0 +1,359 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Calibration spectrale d'un spectromètre"
+msgstr "Wavelength calibration of a spectrometer"
+
+msgid "Objet"
+msgstr "Purpose"
+
+msgid "Établir la relation entre le numéro de pixel :math:`p` et la longueur d'onde :math:`\\lambda`, mesurer la résolution spectrale, et vérifier le résultat avec une raie indépendante. La fiche couvre :"
+msgstr "Establish the relation between the pixel number :math:`p` and the wavelength :math:`\\lambda`, measure the spectral resolution, and check the result against an independent line. The sheet covers:"
+
+msgid "le **spectromètre compact fibré** (réseau fixe, barrette de 1024 à 4096 pixels), cas principal ;"
+msgstr "the **compact fibre-coupled spectrometer** (fixed grating, array of 1024 to 4096 pixels), the main case;"
+
+msgid "le **spectrographe imageur** (réseau tournant, caméra 2D), en variante ;"
+msgstr "the **imaging spectrograph** (rotating grating, 2D camera), as a variant;"
+
+msgid "le **contrôle par laser de référence**."
+msgstr "the **check with a reference laser**."
+
+msgid "Elle ne traite pas l'étalonnage **radiométrique** (réponse absolue en W nm\\ :sup:`-1` par coup), qui demande une source étalonnée en éclairement ou en luminance. Pour caractériser le **bruit**, aucune de ces deux calibrations n'est nécessaire (:doc:`/bruit_acquisition/06_protocole`)."
+msgstr "It does not cover the **radiometric** calibration (absolute response in W nm\\ :sup:`-1` per count), which requires a source calibrated in irradiance or radiance. To characterise the **noise**, neither of these two calibrations is needed (:doc:`/bruit_acquisition/06_protocole`)."
+
+msgid "Principe"
+msgstr "Principle"
+
+msgid "Le réseau envoie chaque longueur d'onde sur un pixel ; la relation est lisse mais pas linéaire (équation du réseau, aberrations). On la décrit par un polynôme :"
+msgstr "The grating sends each wavelength onto one pixel; the relation is smooth but not linear (grating equation, aberrations). It is described by a polynomial:"
+
+msgid "\\lambda(p) = c_0 + c_1 p + c_2 p^2 + c_3 p^3,"
+msgstr ""
+
+msgid "que le fabricant a mesuré et stocké dans la mémoire du spectromètre. Ces coefficients vieillissent : chocs, changement de température, démontage de la fente ou de la fibre décalent les raies de quelques dixièmes de nanomètre. On les remesure avec des **raies dont la longueur d'onde est connue à mieux que 1 pm** : celles d'une lampe à décharge."
+msgstr "which the manufacturer has measured and stored in the spectrometer's memory. These coefficients age: shocks, temperature changes, removing the slit or the fibre shift the lines by a few tenths of a nanometre. They are measured again with **lines whose wavelength is known to better than 1 pm**: those of a discharge lamp."
+
+msgid "Montage. La lampe à raies (ou le laser de contrôle) éclaire un diffuseur ou une densité neutre devant la fibre ; le spectromètre disperse la lumière sur la barrette. Le polynôme relie le pixel :math:`p` à :math:`\\lambda`."
+msgstr "Setup. The line lamp (or the check laser) illuminates a diffuser or a neutral density in front of the fibre; the spectrometer disperses the light onto the array. The polynomial relates the pixel :math:`p` to :math:`\\lambda`."
+
+msgid "Quelle source ?"
+msgstr "Which source?"
+
+msgid "Source"
+msgstr ""
+
+msgid "Raies utiles (nm, dans l'air)"
+msgstr "Useful lines (nm, in air)"
+
+msgid "Remarques"
+msgstr "Remarks"
+
+msgid "Lampe Hg-Ar (« crayon » ou fibrée)"
+msgstr "Hg-Ar lamp (“pencil” or fibre-coupled)"
+
+msgid "Hg : 253.652, 296.728, 365.015, 404.656, 435.833, 546.074, 576.960, 579.066 ; Ar : 696.543 à 922.450"
+msgstr "Hg: 253.652, 296.728, 365.015, 404.656, 435.833, 546.074, 576.960, 579.066; Ar: 696.543 to 922.450"
+
+msgid "couvre 250 à 950 nm : la source de référence des spectromètres compacts ; l'argon met 1 à 2 min à se stabiliser, le mercure 5 min [Sansonetti1996]_"
+msgstr "covers 250 to 950 nm: the reference source for compact spectrometers; argon takes 1 to 2 min to stabilise, mercury 5 min [Sansonetti1996]_"
+
+msgid "Lampe Ne, Kr, Xe"
+msgstr "Ne, Kr, Xe lamp"
+
+msgid "Ne : 585 à 750 ; Kr, Xe : 760 à 1000"
+msgstr "Ne: 585 to 750; Kr, Xe: 760 to 1000"
+
+msgid "complètent l'infrarouge proche ; utiles pour un réseau à haute résolution centré dans le rouge"
+msgstr "extend the near infrared; useful for a high-resolution grating centred in the red"
+
+msgid "Laser He-Ne"
+msgstr "He-Ne laser"
+
+msgid "632.816"
+msgstr ""
+
+msgid "raie unique, connue à :math:`10^{-6}` près : **contrôle** idéal, pas assez de raies pour un ajustement"
+msgstr "single line, known to :math:`10^{-6}`: an ideal **check**, not enough lines for a fit"
+
+msgid "Diode laser stabilisée, laser DPSS"
+msgstr "Stabilised laser diode, DPSS laser"
+
+msgid "405, 532, 785… (nominal)"
+msgstr ""
+
+msgid "longueur d'onde connue à 0.1 à 1 nm seulement, sauf mesure au lambdamètre : contrôle de résolution, pas d'exactitude"
+msgstr "wavelength known to 0.1 to 1 nm only, unless measured with a wavemeter: a resolution check, not an accuracy check"
+
+msgid "**Air ou vide.** Les tables donnent les longueurs d'onde dans l'air (:math:`\\lambda > 200` nm) ou dans le vide. L'écart vaut :math:`(n_{\\text{air}} - 1)\\lambda \\approx 2.8\\times 10^{-4}\\lambda`, soit 0.175 nm pour le He-Ne (632.816 nm dans l'air, 632.991 nm dans le vide) [Ciddor1996]_. Les spectromètres usuels affichent des longueurs d'onde **dans l'air** : utilisez la même convention partout, et notez-la sur la fiche."
+msgstr "**Air or vacuum.** Tables give wavelengths in air (:math:`\\lambda > 200` nm) or in vacuum. The difference is :math:`(n_{\\text{air}} - 1)\\lambda \\approx 2.8\\times 10^{-4}\\lambda`, that is 0.175 nm for the He-Ne (632.816 nm in air, 632.991 nm in vacuum) [Ciddor1996]_. Usual spectrometers display wavelengths **in air**: use the same convention everywhere, and write it on the sheet."
+
+msgid "Matériel"
+msgstr "Equipment"
+
+msgid "Spectromètre, fibre d'entrée (celle qui servira aux mesures : changer de fibre peut décaler les raies), logiciel donnant les comptes bruts."
+msgstr "Spectrometer, input fibre (the one that will be used for the measurements: changing fibre can shift the lines), software giving the raw counts."
+
+msgid "Lampe Hg-Ar avec son alimentation ; densité neutre ou diffuseur si la lampe sature le spectromètre."
+msgstr "Hg-Ar lamp with its power supply; neutral density or diffuser if the lamp saturates the spectrometer."
+
+msgid "Bouchon opaque pour l'obscurité."
+msgstr "Opaque cap for the dark."
+
+msgid "Laser He-Ne (ou autre raie connue) et diffuseur, pour le contrôle."
+msgstr "He-Ne laser (or another known line) and diffuser, for the check."
+
+msgid "Thermomètre (température du banc) ; tableau des raies (ci-dessus ou ``calib_spectrale.py``)."
+msgstr "Thermometer (bench temperature); table of lines (above or ``calib_spectrale.py``)."
+
+msgid "Sécurité"
+msgstr "Safety"
+
+msgid "La lampe Hg-Ar émet de l'**UV-C** (253.7 nm) : ne pas la regarder, porter des lunettes anti-UV si l'ampoule est nue, ne pas exposer la peau."
+msgstr "The Hg-Ar lamp emits **UV-C** (253.7 nm): do not look at it, wear UV goggles if the bulb is bare, do not expose the skin."
+
+msgid "L'ampoule chauffe : laisser refroidir avant de la manipuler."
+msgstr "The bulb gets hot: let it cool down before handling it."
+
+msgid "Le laser He-Ne de contrôle est de classe 2 ou 3R : ne pas regarder le faisceau, l'envoyer sur un diffuseur."
+msgstr "The He-Ne check laser is class 2 or 3R: do not look into the beam, send it onto a diffuser."
+
+msgid "Mode opératoire : spectromètre fibré compact"
+msgstr "Procedure: compact fibre-coupled spectrometer"
+
+msgid "**Mise en température.** Allumer le spectromètre 30 min avant, la lampe 5 min avant (le mercure doit être entièrement vaporisé)."
+msgstr "**Warm-up.** Switch the spectrometer on 30 min beforehand, the lamp 5 min beforehand (the mercury must be fully vaporised)."
+
+msgid "**Noter la configuration** : modèle, numéro de série, fente, réseau, fibre, température, coefficients :math:`c_0 \\dots c_3` en mémoire (ils servent à identifier les raies)."
+msgstr "**Record the configuration**: model, serial number, slit, grating, fibre, temperature, coefficients :math:`c_0 \\dots c_3` in memory (they are used to identify the lines)."
+
+msgid "**Désactiver les corrections** : lissage, moyennage interne, correction de non-linéarité ; garder la correction d'obscurité **désactivée**."
+msgstr "**Disable the corrections**: smoothing, internal averaging, nonlinearity correction; keep the dark correction **disabled**."
+
+msgid "**Obscurité.** Fibre bouchée, même temps d'intégration que la lampe, :math:`N = 50` spectres moyennés."
+msgstr "**Dark.** Fibre capped, same integration time as for the lamp, :math:`N = 50` averaged spectra."
+
+msgid "**Lampe.** Placer la fibre devant la lampe (ou la connecter). Régler le temps d'intégration pour que **la raie la plus intense** (546.07 nm en général) atteigne 60 à 80 % de la saturation. Les raies faibles seront alors à quelques centaines de coups : moyenner :math:`N = 50` spectres."
+msgstr "**Lamp.** Place the fibre in front of the lamp (or connect it). Set the integration time so that **the strongest line** (546.07 nm in general) reaches 60 to 80 % of saturation. Weak lines will then be at a few hundred counts: average :math:`N = 50` spectra."
+
+msgid "**Vérifier la saturation** : aucun pixel au-dessus de 95 % du maximum. Si l'on veut aussi les raies faibles, faire une seconde acquisition à un temps plus long et **ne garder** de celle-ci que les raies non saturées."
+msgstr "**Check for saturation**: no pixel above 95 % of the maximum. If the weak lines are also wanted, make a second acquisition with a longer time and **keep** from it only the unsaturated lines."
+
+msgid "**Contrôle.** Remplacer la lampe par le laser He-Ne sur un diffuseur, même fibre, :math:`N = 50` spectres, plus une obscurité."
+msgstr "**Check.** Replace the lamp with the He-Ne laser on a diffuser, same fibre, :math:`N = 50` spectra, plus a dark."
+
+msgid "**Enregistrer** les spectres moyens (une colonne par pixel) en CSV : ``lampe.csv``, ``noir.csv``, ``helium_neon.csv``."
+msgstr "**Save** the mean spectra (one column per pixel) as CSV: ``lampe.csv``, ``noir.csv``, ``helium_neon.csv``."
+
+msgid "**Analyser** avec ``calib_spectrale`` (ci-dessous) ; reporter les résultats sur la fiche."
+msgstr "**Analyse** with ``calib_spectrale`` (below); report the results on the sheet."
+
+msgid "**Écrire** les nouveaux coefficients dans le spectromètre (ou dans le fichier de traitement) **seulement** si les critères d'acceptation sont remplis, et garder les anciens sur la fiche."
+msgstr "**Write** the new coefficients into the spectrometer (or into the processing file) **only** if the acceptance criteria are met, and keep the old ones on the sheet."
+
+msgid "Variante : spectrographe imageur"
+msgstr "Variant: imaging spectrograph"
+
+msgid "Un spectrographe imageur (Czerny-Turner de 150 à 500 mm de focale, réseau tournant, caméra CCD ou sCMOS) se calibre de la même façon, avec trois différences."
+msgstr "An imaging spectrograph (Czerny-Turner of 150 to 500 mm focal length, rotating grating, CCD or sCMOS camera) is calibrated in the same way, with three differences."
+
+msgid "**Une calibration par position du réseau.** La relation :math:`\\lambda(p)` dépend de la longueur d'onde centrale choisie et du réseau. Calibrer **chaque configuration utilisée** ; la calibration « automatique » du logiciel, qui extrapole à partir d'une seule position, se trompe de 0.1 à 1 nm."
+msgstr "**One calibration per grating position.** The relation :math:`\\lambda(p)` depends on the chosen centre wavelength and on the grating. Calibrate **every configuration used**; the software's “automatic” calibration, which extrapolates from a single position, is off by 0.1 to 1 nm."
+
+msgid "**Jeu mécanique de la tourelle.** Le réseau revient à une position un peu différente selon le sens de rotation. Toujours **approcher la position dans le même sens** (par exemple depuis les petites longueurs d'onde), et vérifier la reproductibilité : trois allers-retours donnent des positions de raie identiques à mieux que 0.1 pixel."
+msgstr "**Mechanical backlash of the turret.** The grating returns to a slightly different position depending on the direction of rotation. Always **approach the position from the same side** (for instance from short wavelengths), and check the reproducibility: three round trips give line positions identical to better than 0.1 pixel."
+
+msgid "**Courbure des raies le long de la fente.** L'image d'une raie n'est pas une droite sur le capteur (*smile*) : sa position varie de quelques pixels entre le centre et le bord de la fente. Soit l'on utilise une seule bande de lignes (*binning* vertical restreint), soit l'on calibre **chaque bande** séparément."
+msgstr "**Line curvature along the slit.** The image of a line is not a straight line on the sensor (*smile*): its position varies by a few pixels between the centre and the edge of the slit. Either use a single band of rows (restricted vertical *binning*), or calibrate **each band** separately."
+
+msgid "Le reste suit les étapes 1 à 10. Avec une bande spectrale étroite (20 à 50 nm), il n'y a souvent que deux à quatre raies : on se limite alors à un polynôme de degré 1 ou 2, et on ajoute une lampe (Ne, Kr) pour avoir plus de raies."
+msgstr "The rest follows steps 1 to 10. With a narrow spectral band (20 to 50 nm), there are often only two to four lines: then restrict the fit to a polynomial of degree 1 or 2, and add a lamp (Ne, Kr) to get more lines."
+
+msgid "Analyse"
+msgstr "Analysis"
+
+msgid "Le script :"
+msgstr "The script:"
+
+msgid "soustrait l'obscurité et le fond continu, puis détecte les pics au-dessus de :math:`10\\,\\sigma` ;"
+msgstr "subtracts the dark and the continuous background, then detects the peaks above :math:`10\\,\\sigma`;"
+
+msgid "localise chaque pic au sous-pixel (sommet d'une gaussienne passant par les trois pixels les plus hauts) et mesure sa largeur à mi-hauteur ;"
+msgstr "locates each peak to sub-pixel accuracy (top of a Gaussian through the three highest pixels) and measures its full width at half maximum;"
+
+msgid "identifie les raies grâce aux coefficients nominaux, en **rejetant** les pics saturés et les raies mélangées (une autre raie du catalogue à moins de deux largeurs) ;"
+msgstr "identifies the lines from the nominal coefficients, **rejecting** saturated peaks and blended lines (another catalogue line within two widths);"
+
+msgid "ajuste le polynôme et choisit son degré par **validation croisée** : on retire une raie, on ajuste sur les autres, on la prédit ;"
+msgstr "fits the polynomial and chooses its degree by **cross-validation**: leave one line out, fit the others, predict it;"
+
+msgid "compare la raie du He-Ne à 632.816 nm."
+msgstr "compares the He-Ne line with 632.816 nm."
+
+msgid "Spectre Hg-Ar simulé (2048 pixels, résolution 1.2 nm). Triangles : raies retenues ; croix : pics rejetés (doublet Hg à 577/579 nm et raies d'argon trop proches les unes des autres). Tirets : seuil de détection."
+msgstr "Simulated Hg-Ar spectrum (2048 pixels, resolution 1.2 nm). Triangles: lines kept; crosses: rejected peaks (Hg doublet at 577/579 nm and argon lines too close to each other). Dashed: detection threshold."
+
+msgid "À gauche, résidus :math:`\\lambda_{\\text{NIST}} - \\lambda(p)` pour des polynômes de degré 1 à 3. À droite, erreur de prédiction en validation croisée : elle cesse de diminuer au degré 3, qui est retenu."
+msgstr "Left, residuals :math:`\\lambda_{\\text{NIST}} - \\lambda(p)` for polynomials of degree 1 to 3. Right, cross-validation prediction error: it stops decreasing at degree 3, which is chosen."
+
+msgid "Sur les données simulées, le script donne :"
+msgstr "On the simulated data, the script prints:"
+
+msgid "Les 22 pm d'écart quadratique moyen représentent 0.05 pixel : c'est la précision typique du pointé d'une raie à fort rapport signal sur bruit. L'écart au polynôme vrai est encore plus petit (11 pm au plus sur la barrette), car l'ajustement moyenne les erreurs de pointé."
+msgstr "The 22 pm root-mean-square residual is 0.05 pixel: the typical precision of locating a line with a high signal-to-noise ratio. The deviation from the true polynomial is even smaller (at most 11 pm across the array), because the fit averages out the location errors."
+
+msgid ":download:`calib_spectrale.py <scripts/calib_spectrale.py>`"
+msgstr ""
+
+msgid ":download:`calib_spectrale.m <scripts/calib_spectrale.m>`"
+msgstr ""
+
+msgid "Résolution"
+msgstr "Resolution"
+
+msgid "La largeur à mi-hauteur d'une raie isolée **est** la résolution :math:`\\delta\\lambda` du spectromètre (la largeur naturelle des raies d'une lampe basse pression est de quelques picomètres). Elle dépend de la fente (ou du cœur de la fibre), du réseau et de la position sur la barrette. Le doublet du mercure à 576.96 et 579.07 nm (2.1 nm d'écart) est un test visuel commode."
+msgstr "The full width at half maximum of an isolated line **is** the resolution :math:`\\delta\\lambda` of the spectrometer (the natural width of the lines of a low-pressure lamp is a few picometres). It depends on the slit (or the fibre core), the grating and the position on the array. The mercury doublet at 576.96 and 579.07 nm (2.1 nm apart) is a convenient visual test."
+
+msgid "Doublet Hg 576.96 / 579.07 nm vu avec trois résolutions. Au-delà de 2 nm environ, il ne forme plus qu'un pic, que l'identification doit rejeter."
+msgstr "Hg doublet 576.96 / 579.07 nm seen at three resolutions. Beyond about 2 nm, it forms a single peak, which the identification must reject."
+
+msgid "Pièges"
+msgstr "Pitfalls"
+
+msgid "**Ordre 2.** Sans filtre de tri des ordres, une raie UV réapparaît au double de sa longueur d'onde : 253.65 nm à 507.30 nm, 365.02 nm à 730.03 nm, 404.66 nm à 809.31 nm. Ces pics « fantômes » ne sont pas dans le catalogue ; s'ils tombent près d'une vraie raie, ils faussent son pointé."
+msgstr "**Second order.** Without an order-sorting filter, a UV line reappears at twice its wavelength: 253.65 nm at 507.30 nm, 365.02 nm at 730.03 nm, 404.66 nm at 809.31 nm. These “ghost” peaks are not in the catalogue; if they fall near a real line, they bias its location."
+
+msgid "**Saturation.** Une raie saturée a un sommet plat : son centre est biaisé vers le flanc le plus raide. Le script la rejette."
+msgstr "**Saturation.** A saturated line has a flat top: its centre is biased towards the steeper side. The script rejects it."
+
+msgid "**Mélanges.** Deux raies plus proches que :math:`2\\,\\delta\\lambda` forment un pic unique au barycentre de leurs intensités, qui varient d'une lampe à l'autre. Les retirer."
+msgstr "**Blends.** Two lines closer than :math:`2\\,\\delta\\lambda` form a single peak at the barycentre of their intensities, which vary from one lamp to the next. Remove them."
+
+msgid "**Peu de raies aux extrémités.** Le polynôme de degré 3 extrapole mal : ne pas faire confiance à la calibration au-delà de la première et de la dernière raie retenues."
+msgstr "**Few lines at the ends.** The degree-3 polynomial extrapolates poorly: do not trust the calibration beyond the first and the last line kept."
+
+msgid "**Température.** Un écart de 10 °C décale les raies de 0.05 à 0.3 nm sur un spectromètre compact. Calibrer à la température d'usage."
+msgstr "**Temperature.** A 10 °C change shifts the lines by 0.05 to 0.3 nm on a compact spectrometer. Calibrate at the operating temperature."
+
+msgid "Critères d'acceptation"
+msgstr "Acceptance criteria"
+
+msgid "Au moins 8 raies retenues, réparties sur toute la gamme utile (pour un polynôme de degré 3)."
+msgstr "At least 8 lines kept, spread over the whole useful range (for a degree-3 polynomial)."
+
+msgid "Écart quadratique moyen des résidus inférieur à 0.1 pixel, aucun résidu supérieur à 0.3 pixel."
+msgstr "Root-mean-square residual below 0.1 pixel, no residual above 0.3 pixel."
+
+msgid "Erreur de validation croisée du degré retenu inférieure à 1.5 fois l'écart quadratique moyen des résidus (sinon, le polynôme suit le bruit)."
+msgstr "Cross-validation error of the chosen degree below 1.5 times the root-mean-square residual (otherwise the polynomial follows the noise)."
+
+msgid "Raie de contrôle (He-Ne) à moins de 0.1 pixel de sa valeur."
+msgstr "Check line (He-Ne) within 0.1 pixel of its value."
+
+msgid "Résolution conforme à la notice (fente, réseau) à 20 % près."
+msgstr "Resolution consistent with the manual (slit, grating) within 20 %."
+
+msgid "Fiche de résultats"
+msgstr "Record sheet"
+
+msgid "Grandeur"
+msgstr "Quantity"
+
+msgid "Valeur"
+msgstr "Value"
+
+msgid "Unité"
+msgstr "Unit"
+
+msgid "Spectromètre, numéro de série, fente, réseau, fibre"
+msgstr "Spectrometer, serial number, slit, grating, fibre"
+
+msgid "Date, opérateur, température du banc"
+msgstr "Date, operator, bench temperature"
+
+msgid "°C"
+msgstr ""
+
+msgid "Lampe, temps d'intégration, nombre de spectres moyennés"
+msgstr "Lamp, integration time, number of averaged spectra"
+
+msgid "ms"
+msgstr ""
+
+msgid "Coefficients en mémoire :math:`c_0 \\dots c_3` (avant)"
+msgstr "Coefficients in memory :math:`c_0 \\dots c_3` (before)"
+
+msgid "nm, nm/pixel…"
+msgstr ""
+
+msgid "Nombre de raies retenues, gamme couverte"
+msgstr "Number of lines kept, range covered"
+
+msgid "nm"
+msgstr ""
+
+msgid "Degré retenu, erreur de validation croisée"
+msgstr "Chosen degree, cross-validation error"
+
+msgid "pm"
+msgstr ""
+
+msgid "Nouveaux coefficients :math:`c_0 \\dots c_3`"
+msgstr "New coefficients :math:`c_0 \\dots c_3`"
+
+msgid "Écart quadratique moyen et maximum des résidus"
+msgstr "Root-mean-square and maximum residual"
+
+msgid "pm, pixel"
+msgstr ""
+
+msgid "Résolution (médiane, min, max)"
+msgstr "Resolution (median, min, max)"
+
+msgid "Écart de la raie de contrôle (He-Ne)"
+msgstr "Deviation of the check line (He-Ne)"
+
+msgid "Convention de longueur d'onde (air ou vide)"
+msgstr "Wavelength convention (air or vacuum)"
+
+msgid "Critères remplis ? Coefficients écrits dans l'instrument ?"
+msgstr "Criteria met? Coefficients written into the instrument?"
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 1.1 · Un pic inconnu"
+msgstr "Exercise 1.1 · An unknown peak"
+
+msgid "Avec une lampe Hg-Ar, sans filtre, un spectromètre 200–1000 nm montre un pic faible à 507.3 nm qui n'est dans aucune table. D'où vient-il, et faut-il l'utiliser pour la calibration ?"
+msgstr "With an Hg-Ar lamp and no filter, a 200–1000 nm spectrometer shows a weak peak at 507.3 nm that is in no table. Where does it come from, and should it be used for the calibration?"
+
+msgid "Solution"
+msgstr ""
+
+msgid "C'est la raie Hg à 253.652 nm diffractée à l'ordre 2 : le réseau l'envoie au même angle que :math:`2 \\times 253.652 = 507.304` nm à l'ordre 1. On peut l'utiliser à condition de lui attribuer 507.304 nm, mais c'est risqué : un filtre d'ordre (ou un revêtement sur la barrette) l'atténue de façon variable. Mieux vaut l'exclure."
+msgstr "It is the Hg line at 253.652 nm diffracted in second order: the grating sends it at the same angle as :math:`2 \\times 253.652 = 507.304` nm in first order. It can be used if assigned 507.304 nm, but this is risky: an order filter (or a coating on the array) attenuates it by a variable amount. Better to exclude it."
+
+msgid "Exercice 1.2 · Air ou vide"
+msgstr "Exercise 1.2 · Air or vacuum"
+
+msgid "On calibre avec des longueurs d'onde dans le vide, puis on mesure la raie du He-Ne avec un logiciel qui l'attend dans l'air. Quel écart trouve-t-on, et en pixels pour une dispersion de 0.43 nm/pixel ?"
+msgstr "The calibration uses vacuum wavelengths, then the He-Ne line is measured with software that expects it in air. What difference is found, and in pixels for a dispersion of 0.43 nm/pixel?"
+
+msgid ":math:`\\lambda_{\\text{vide}} - \\lambda_{\\text{air}} = (n-1)\\lambda \\approx 2.77\\times 10^{-4} \\times 632.8 = 0.175` nm, soit 0.4 pixel : quatre fois le critère d'acceptation. L'écart, presque proportionnel à :math:`\\lambda`, ressemble à une erreur sur :math:`c_1` et passe inaperçu sans raie de contrôle dans la bonne convention."
+msgstr ":math:`\\lambda_{\\text{vac}} - \\lambda_{\\text{air}} = (n-1)\\lambda \\approx 2.77\\times 10^{-4} \\times 632.8 = 0.175` nm, that is 0.4 pixel: four times the acceptance criterion. The difference, almost proportional to :math:`\\lambda`, looks like an error on :math:`c_1` and goes unnoticed without a check line in the right convention."
+
+msgid "Références"
+msgstr "References"
+
+msgid "C. J. Sansonetti, M. L. Salit et J. Reader, “Wavelengths of spectral lines in mercury pencil lamps”, *Applied Optics* **35**, 74–77 (1996)."
+msgstr "C. J. Sansonetti, M. L. Salit and J. Reader, “Wavelengths of spectral lines in mercury pencil lamps”, *Applied Optics* **35**, 74–77 (1996)."
+
+msgid "P. E. Ciddor, “Refractive index of air: new equations for the visible and near infrared”, *Applied Optics* **35**, 1566–1573 (1996)."
+msgstr ""
