@@ -217,6 +217,16 @@ MCXRB_IMAGES = $(addprefix $(MR_FIG)/, \
 $(MCXRB_IMAGES) &: $(MR_FIG)/figures.py $(MR_FIG)/donnees.json style.py
 	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
 
+MOP_FIG = modes_operatoires/figures
+MOP_SCRIPTS = modes_operatoires/scripts
+MOP_IMAGES = $(addprefix $(MOP_FIG)/, \
+	mop_montage_spectro.png mop_spectre_hgar.png mop_residus.png \
+	mop_resolution.png mop_montage_laser.png mop_courbe_pi.png \
+	mop_stabilite.png)
+$(MOP_IMAGES) &: $(MOP_FIG)/figures.py $(MOP_SCRIPTS)/calib_spectrale.py \
+		$(MOP_SCRIPTS)/puissance_laser.py style.py
+	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
+
 #-------------------------------------------------------------------------------
 
 IMAGES = \
@@ -238,7 +248,8 @@ IMAGES = \
 	$(DM_OPTIQUE_IMAGES) \
 	$(RADIOMETRIE_IMAGES) \
 	$(BRUIT_IMAGES) \
-	$(MCXRB_IMAGES)
+	$(MCXRB_IMAGES) \
+	$(MOP_IMAGES)
 
 # Le site est construit deux fois : français à la racine de $(BUILDDIR),
 # anglais dans $(BUILDDIR)/en (traductions dans locales/).

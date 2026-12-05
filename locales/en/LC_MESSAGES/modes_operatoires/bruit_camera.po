@@ -7,26 +7,41 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "6 · Protocole de caractérisation"
-msgstr "6 · Characterisation protocol"
+msgid "Caractérisation du bruit d'une caméra (EMVA 1288)"
+msgstr "Noise characterisation of a camera (EMVA 1288)"
 
-msgid "Objectifs"
-msgstr "Objectives"
+msgid "Objet"
+msgstr "Purpose"
 
-msgid "Monter un banc de caractérisation inspiré de la norme EMVA 1288 avec un matériel de salle de TP."
-msgstr "Build a characterisation bench inspired by the EMVA 1288 standard with teaching-lab equipment."
-
-msgid "Acquérir les séries d'images nécessaires, dans le bon ordre et avec les bons réglages."
-msgstr "Acquire the necessary image series, in the right order and with the right settings."
-
-msgid "Analyser les données avec les scripts fournis et vérifier la cohérence des résultats."
-msgstr "Analyse the data with the scripts provided and check the consistency of the results."
-
-msgid "Adapter le protocole à une photodiode, à un spectromètre et à un détecteur à gain."
-msgstr "Adapt the protocol to a photodiode, a spectrometer and a gain detector."
+msgid "Mesurer le gain de conversion :math:`K`, le rendement quantique, le bruit d'obscurité, la saturation, la dynamique, le courant d'obscurité et les non-uniformités (DSNU, PRNU) d'une caméra, avec un banc inspiré de la norme EMVA 1288 [EMVA1288]_ et un matériel de salle de TP. Les notions utilisées (modèle linéaire, courbe de transfert photonique) sont exposées dans le cours :doc:`/bruit_acquisition/index`, chapitres :doc:`1 </bruit_acquisition/01_modele>` et :doc:`2 </bruit_acquisition/02_cameras>`."
+msgstr "Measure the conversion gain :math:`K`, the quantum efficiency, the dark noise, the saturation, the dynamic range, the dark current and the non-uniformities (DSNU, PRNU) of a camera, with a bench inspired by the EMVA 1288 standard [EMVA1288]_ and teaching-lab equipment. The concepts used (linear model, photon transfer curve) are presented in the lecture notes :doc:`/bruit_acquisition/index`, chapters :doc:`1 </bruit_acquisition/01_modele>` and :doc:`2 </bruit_acquisition/02_cameras>`."
 
 msgid "Ce protocole suit l'esprit de la norme EMVA 1288 : mêmes grandeurs, même méthode (paires d'images, courbe de transfert photonique, moyennage pour les non-uniformités). Il s'en écarte sur quelques points pour rester réalisable en une demi-journée, avec moins de niveaux d'éclairement et une mesure d'éclairement moins exigeante. Les résultats ne sont donc pas « certifiés EMVA 1288 », mais ils sont comparables aux fiches publiées par les fabricants."
 msgstr "This protocol follows the spirit of the EMVA 1288 standard: same quantities, same method (frame pairs, photon transfer curve, averaging for non-uniformities). It departs from it on a few points to remain feasible in half a day, with fewer illumination levels and a less demanding irradiance measurement. The results are therefore not \"EMVA 1288 certified\", but they are comparable with the datasheets published by manufacturers."
+
+msgid "Principe"
+msgstr "Principle"
+
+msgid "Banc de caractérisation. Une LED éclaire un diffuseur de diamètre :math:`D`, placé à une distance :math:`d \\gg D` du capteur. L'ensemble est enfermé dans une enceinte noire. La photodiode de référence, placée dans le plan du capteur, mesure l'éclairement :math:`E`. Le nombre de photons par pixel s'en déduit par l'aire :math:`A` d'un pixel et le temps de pose."
+msgstr "Characterisation bench. An LED illuminates a diffuser of diameter :math:`D`, placed at a distance :math:`d \\gg D` from the sensor. The whole is enclosed in a dark enclosure. The reference photodiode, placed in the sensor plane, measures the irradiance :math:`E`. The number of photons per pixel follows from the area :math:`A` of a pixel and the exposure time."
+
+msgid "Le diffuseur, vu depuis le capteur, est une source **sans optique** qui éclaire le capteur sous un nombre d'ouverture :math:`f_\\# = d/D`. La norme impose :math:`f_\\# = 8` : l'éclairement est alors uniforme à mieux que quelques pourcents sur un capteur de taille courante (il décroît en :math:`\\cos^4\\theta` du centre au bord, voir le :doc:`chapitre 3 </radiometrie/03_transferts>` des notes de radiométrie), et les microlentilles reçoivent la lumière sous des angles représentatifs d'un usage réel."
+msgstr "Seen from the sensor, the diffuser is a source **without optics** that illuminates the sensor with an f-number :math:`f_\\# = d/D`. The standard requires :math:`f_\\# = 8`: the irradiance is then uniform to better than a few percent over a sensor of common size (it decreases as :math:`\\cos^4\\theta` from the centre to the edge, see :doc:`chapter 3 </radiometrie/03_transferts>` of the radiometry notes), and the microlenses receive light at angles representative of real use."
+
+msgid "Le nombre moyen de photons par pixel vaut"
+msgstr "The mean number of photons per pixel is"
+
+msgid ""
+"\\mu_p = \\frac{A\\,E\\,t_{\\text{exp}}\\,\\lambda_0}{hc},\n"
+"\\qquad E = \\frac{I_{\\text{ref}}}{\\mathcal{R}_{\\text{ref}}(\\lambda_0)\\,\n"
+"A_{\\text{ref}}},"
+msgstr ""
+
+msgid "où :math:`I_{\\text{ref}}` est le photocourant de la photodiode de référence placée à l'endroit du capteur. On mesure :math:`E` **avant et après** la série d'acquisitions, pour vérifier la stabilité de la source."
+msgstr "where :math:`I_{\\text{ref}}` is the photocurrent of the reference photodiode placed at the location of the sensor. :math:`E` is measured **before and after** the series of acquisitions, to check the stability of the source."
+
+msgid "Si l'on ne dispose d'aucun détecteur étalonné, on peut tout de même mesurer :math:`K`, :math:`\\sigma_d`, :math:`\\mu_{e,\\text{sat}}`, la dynamique, la DSNU, la PRNU et le courant d'obscurité : seule la courbe de transfert photonique est nécessaire. Seuls le rendement quantique et le seuil de détection en photons demandent :math:`\\mu_p`."
+msgstr "Without any calibrated detector, one can still measure :math:`K`, :math:`\\sigma_d`, :math:`\\mu_{e,\\text{sat}}`, the dynamic range, the DSNU, the PRNU and the dark current: only the photon transfer curve is needed. Only the quantum efficiency and the detection threshold in photons require :math:`\\mu_p`."
 
 msgid "Matériel"
 msgstr "Equipment"
@@ -49,29 +64,17 @@ msgstr "A calibrated reference detector: photodiode with known responsivity :mat
 msgid "Un thermomètre (la température du capteur, si la caméra la fournit)."
 msgstr "A thermometer (the sensor temperature, if the camera provides it)."
 
-msgid "Le montage"
-msgstr "The set-up"
+msgid "Sécurité"
+msgstr "Safety"
 
-msgid "Banc de caractérisation. Une LED éclaire un diffuseur de diamètre :math:`D`, placé à une distance :math:`d \\gg D` du capteur. L'ensemble est enfermé dans une enceinte noire. La photodiode de référence, placée dans le plan du capteur, mesure l'éclairement :math:`E`. Le nombre de photons par pixel s'en déduit par l'aire :math:`A` d'un pixel et le temps de pose."
-msgstr "Characterisation bench. An LED illuminates a diffuser of diameter :math:`D`, placed at a distance :math:`d \\gg D` from the sensor. The whole is enclosed in a dark enclosure. The reference photodiode, placed in the sensor plane, measures the irradiance :math:`E`. The number of photons per pixel follows from the area :math:`A` of a pixel and the exposure time."
+msgid "La LED est sans danger à ces niveaux, mais une LED UV ou bleue de forte puissance se regarde à travers le diffuseur, jamais directement."
+msgstr "The LED is harmless at these levels, but a high-power UV or blue LED must be viewed through the diffuser, never directly."
 
-msgid "Le diffuseur, vu depuis le capteur, est une source **sans optique** qui éclaire le capteur sous un nombre d'ouverture :math:`f_\\# = d/D`. La norme impose :math:`f_\\# = 8` : l'éclairement est alors uniforme à mieux que quelques pourcents sur un capteur de taille courante (il décroît en :math:`\\cos^4\\theta` du centre au bord, voir le :doc:`chapitre 3 <../radiometrie/03_transferts>` des notes de radiométrie), et les microlentilles reçoivent la lumière sous des angles représentatifs d'un usage réel."
-msgstr "Seen from the sensor, the diffuser is a source **without optics** that illuminates the sensor with an f-number :math:`f_\\# = d/D`. The standard requires :math:`f_\\# = 8`: the irradiance is then uniform to better than a few percent over a sensor of common size (it decreases as :math:`\\cos^4\\theta` from the centre to the edge, see :doc:`chapter 3 <../radiometrie/03_transferts>` of the radiometry notes), and the microlenses receive light at angles representative of real use."
+msgid "Ne pas laisser le capteur nu exposé à la poussière : remettre le bouchon dès que possible."
+msgstr "Do not leave the bare sensor exposed to dust: put the cap back as soon as possible."
 
-msgid "Le nombre moyen de photons par pixel vaut"
-msgstr "The mean number of photons per pixel is"
-
-msgid ""
-"\\mu_p = \\frac{A\\,E\\,t_{\\text{exp}}\\,\\lambda_0}{hc},\n"
-"\\qquad E = \\frac{I_{\\text{ref}}}{\\mathcal{R}_{\\text{ref}}(\\lambda_0)\\,\n"
-"A_{\\text{ref}}},"
-msgstr ""
-
-msgid "où :math:`I_{\\text{ref}}` est le photocourant de la photodiode de référence placée à l'endroit du capteur. On mesure :math:`E` **avant et après** la série d'acquisitions, pour vérifier la stabilité de la source."
-msgstr "where :math:`I_{\\text{ref}}` is the photocurrent of the reference photodiode placed at the location of the sensor. :math:`E` is measured **before and after** the series of acquisitions, to check the stability of the source."
-
-msgid "Si l'on ne dispose d'aucun détecteur étalonné, on peut tout de même mesurer :math:`K`, :math:`\\sigma_d`, :math:`\\mu_{e,\\text{sat}}`, la dynamique, la DSNU, la PRNU et le courant d'obscurité : seule la courbe de transfert photonique est nécessaire. Seuls le rendement quantique et le seuil de détection en photons demandent :math:`\\mu_p`."
-msgstr "Without any calibrated detector, one can still measure :math:`K`, :math:`\\sigma_d`, :math:`\\mu_{e,\\text{sat}}`, the dynamic range, the DSNU, the PRNU and the dark current: only the photon transfer curve is needed. Only the quantum efficiency and the detection threshold in photons require :math:`\\mu_p`."
+msgid "Mode opératoire"
+msgstr "Procedure"
 
 msgid "Réglages de la caméra"
 msgstr "Camera settings"
@@ -90,6 +93,9 @@ msgstr "choose the **raw format** with the largest bit depth (``Mono12``, ``Mono
 
 msgid "fixer le **gain analogique** (la caractérisation n'est valable que pour ce gain ; on la refait pour chaque gain utilisé) ;"
 msgstr "fix the **analogue gain** (the characterisation is only valid for this gain; it is repeated for each gain used);"
+
+msgid "régler l’**offset** (*black level*) pour que l'histogramme d'une image d'obscurité ne touche pas zéro : un histogramme tronqué fausse la moyenne et la variance d'obscurité ;"
+msgstr "set the **offset** (*black level*) so that the histogram of a dark frame does not touch zero: a truncated histogram biases the dark mean and variance;"
 
 msgid "laisser la caméra **chauffer** au moins 30 minutes, jusqu'à ce que la température du capteur soit stable, et la noter."
 msgstr "let the camera **warm up** for at least 30 minutes, until the sensor temperature is stable, and write it down."
@@ -187,14 +193,17 @@ msgstr ""
 msgid "Pour la série C, on trace :math:`\\mu_{y,d}` et :math:`\\sigma_{y,d}^2` en fonction du temps de pose. Les pentes, divisées respectivement par :math:`K` et par :math:`K^2`, donnent deux estimations du courant d'obscurité :math:`\\mu_I` en e⁻/s."
 msgstr "For series C, :math:`\\mu_{y,d}` and :math:`\\sigma_{y,d}^2` are plotted against exposure time. The slopes, divided by :math:`K` and by :math:`K^2` respectively, give two estimates of the dark current :math:`\\mu_I` in e⁻/s."
 
-msgid "Vérifications"
-msgstr "Checks"
+msgid "Critères d'acceptation"
+msgstr "Acceptance criteria"
 
 msgid "Un résultat de caractérisation se juge à sa **cohérence**. Avant de l'annoncer, vérifier que :"
 msgstr "A characterisation result is judged by its **consistency**. Before reporting it, check that:"
 
 msgid "la courbe de transfert photonique est bien une droite jusqu'à environ 70 % de la saturation, et que les résidus de l'ajustement ne présentent pas de courbure ;"
 msgstr "the photon transfer curve is a straight line up to about 70 % of saturation, and that the fit residuals show no curvature;"
+
+msgid "la réponse :math:`\\mu_y - \\mu_{y,d}` est linéaire en :math:`\\mu_p` : la norme définit l’**erreur de linéarité** comme l'écart relatif maximal à la droite ajustée entre 5 % et 95 % de la saturation ; elle est typiquement inférieure à 1 % ;"
+msgstr "the response :math:`\\mu_y - \\mu_{y,d}` is linear in :math:`\\mu_p`: the standard defines the **linearity error** as the maximum relative deviation from the fitted line between 5 % and 95 % of saturation; it is typically below 1 %;"
 
 msgid "les deux estimations du courant d'obscurité (moyenne et variance) concordent à 20 % près ;"
 msgstr "the two estimates of the dark current (mean and variance) agree to within 20 %;"
@@ -209,7 +218,7 @@ msgid "les valeurs sont du même ordre que celles de la fiche du fabricant."
 msgstr "the values are of the same order as those of the manufacturer's datasheet."
 
 msgid "Fiche de résultats"
-msgstr "Results sheet"
+msgstr "Record sheet"
 
 msgid "Grandeur"
 msgstr "Quantity"
@@ -274,72 +283,6 @@ msgstr ""
 msgid "PRNU"
 msgstr ""
 
-msgid "Variante : photodiode et amplificateur"
-msgstr "Variant: photodiode and amplifier"
-
-msgid "Pour un récepteur à photodiode, l'équivalent de la caméra simulée est l'enregistrement de la tension de sortie avec une carte d'acquisition ou un oscilloscope."
-msgstr "For a photodiode receiver, the equivalent of the simulated camera is the recording of the output voltage with an acquisition card or an oscilloscope."
-
-msgid "**Plancher de l'acquisition.** Court-circuiter l'entrée de la carte et enregistrer : c'est le bruit propre de la chaîne de mesure, qui doit rester inférieur à celui du récepteur."
-msgstr "**Acquisition floor.** Short-circuit the input of the card and record: this is the intrinsic noise of the measurement chain, which must remain below that of the receiver."
-
-msgid "**Obscurité.** Photodiode masquée, enregistrer quelques secondes à haute fréquence d'échantillonnage (au moins deux fois la bande passante du TIA, avec un filtre anti-repliement). Comparer la densité spectrale au bruit de Johnson de :math:`R_f` et au bruit en :math:`e_n C` attendu. Repérer les raies à 50 Hz et à leurs harmoniques."
-msgstr "**Dark.** With the photodiode masked, record a few seconds at a high sampling rate (at least twice the TIA bandwidth, with an anti-aliasing filter). Compare the spectral density with the Johnson noise of :math:`R_f` and the expected :math:`e_n C` noise. Identify the lines at 50 Hz and its harmonics."
-
-msgid "**Bruit de grenaille.** Pour plusieurs photocourants (densités neutres ou courant de LED), mesurer le niveau du plateau blanc. Le carré de la densité en courant doit croître linéairement avec :math:`I_{ph}`, avec une pente :math:`2q` : c'est la « courbe de transfert » de la photodiode, qui vérifie la valeur de :math:`R_f` et le gain de la chaîne."
-msgstr "**Shot noise.** For several photocurrents (neutral densities or LED current), measure the level of the white plateau. The square of the current density must grow linearly with :math:`I_{ph}`, with a slope :math:`2q`: this is the \"transfer curve\" of the photodiode, which checks the value of :math:`R_f` and the gain of the chain."
-
-msgid "**Stabilité.** Enregistrer longtemps (au moins dix fois le temps de mesure envisagé) à éclairement constant, et calculer la déviation d'Allan : on en déduit le temps d'intégration optimal et la période de recalibrage."
-msgstr "**Stability.** Record for a long time (at least ten times the intended measurement time) at constant illumination, and compute the Allan deviation: this gives the optimal integration time and the recalibration period."
-
-msgid "Conseils : alimenter le récepteur sur batterie pour isoler l'influence du secteur, utiliser des câbles blindés courts, éviter les boucles de masse."
-msgstr "Tips: power the receiver from a battery to isolate the influence of the mains, use short shielded cables, avoid ground loops."
-
-msgid ":download:`psd_allan.py <scripts/psd_allan.py>`"
-msgstr ""
-
-msgid ":download:`psd_allan.m <scripts/psd_allan.m>`"
-msgstr ""
-
-msgid "Variante : spectromètre"
-msgstr "Variant: spectrometer"
-
-msgid "Laisser le spectromètre et la source se stabiliser (30 minutes au moins)."
-msgstr "Let the spectrometer and the source stabilise (at least 30 minutes)."
-
-msgid "Régler le temps d'intégration pour que le maximum du spectre de référence atteigne 70 à 85 % de la saturation."
-msgstr "Set the integration time so that the maximum of the reference spectrum reaches 70 to 85 % of saturation."
-
-msgid "Acquérir :math:`N` spectres d'obscurité, :math:`N` spectres de la référence, :math:`N` spectres de l'échantillon (:math:`N \\geq 16`), puis à nouveau l'obscurité et la référence pour contrôler la dérive."
-msgstr "Acquire :math:`N` dark spectra, :math:`N` reference spectra, :math:`N` sample spectra (:math:`N \\geq 16`), then the dark and the reference again to check for drift."
-
-msgid "Analyser avec ``spectro_snr`` : réflectance, incertitude pixel par pixel et gain :math:`K` du détecteur."
-msgstr "Analyse with ``spectro_snr``: reflectance, pixel-by-pixel uncertainty and gain :math:`K` of the detector."
-
-msgid "Contrôler la lumière parasite avec un filtre passe-haut placé devant l'entrée."
-msgstr "Check the stray light with a long-pass filter placed in front of the entrance."
-
-msgid ":download:`spectro_snr.py <scripts/spectro_snr.py>`"
-msgstr ""
-
-msgid ":download:`spectro_snr.m <scripts/spectro_snr.m>`"
-msgstr ""
-
-msgid "Variante : détecteurs à gain"
-msgstr "Variant: gain detectors"
-
-msgid "**EMCCD et PMT en mode analogique.** La courbe de transfert photonique reste valable, avec une pente modifiée : :math:`\\sigma_y^2 - \\sigma_{y,d}^2 = K\\,G\\,F^2\\,(\\mu_y - \\mu_{y,d})`. On mesure d'abord :math:`K` sans multiplication, puis la pente à chaque gain : le rapport des deux donne :math:`G F^2`. Le gain seul se mesure par le rapport des signaux moyens avec et sans multiplication, à éclairement constant ; on en déduit :math:`F^2`."
-msgstr "**EMCCD and PMT in analogue mode.** The photon transfer curve remains valid, with a modified slope: :math:`\\sigma_y^2 - \\sigma_{y,d}^2 = K\\,G\\,F^2\\,(\\mu_y - \\mu_{y,d})`. First measure :math:`K` without multiplication, then the slope at each gain: the ratio of the two gives :math:`G F^2`. The gain alone is measured from the ratio of the mean signals with and without multiplication, at constant illumination; :math:`F^2` follows."
-
-msgid "**Comptage de photons.** On enregistre les instants d'arrivée (ou des comptages sur des fenêtres courtes) :"
-msgstr "**Photon counting.** Arrival times are recorded (or counts over short windows):"
-
-msgid "dans l'obscurité, pour obtenir le taux de coups d'obscurité ;"
-msgstr "in the dark, to obtain the dark count rate;"
-
-msgid "à plusieurs flux connus (densités neutres étalonnées), pour tracer le taux mesuré en fonction du taux attendu et ajuster le temps mort ;"
-msgstr "at several known fluxes (calibrated neutral densities), to plot the measured rate against the expected rate and fit the dead time;"
-
 msgid "Liste de contrôle"
 msgstr "Checklist"
 
@@ -370,8 +313,8 @@ msgstr "The analysis of the simulated data gives back the expected parameters."
 msgid "Exercices"
 msgstr "Exercises"
 
-msgid "Exercice 6.1 · Nombre de photons"
-msgstr "Exercise 6.1 · Number of photons"
+msgid "Exercice 1.1 · Nombre de photons"
+msgstr "Exercise 1.1 · Number of photons"
 
 msgid "Une photodiode de référence de :math:`1\\ \\text{cm}^2` et de sensibilité 0.30 A/W à 525 nm, placée dans le plan du capteur, délivre 85 nA. Les pixels font :math:`3.45\\ \\mu\\text{m}` de côté."
 msgstr "A :math:`1\\ \\text{cm}^2` reference photodiode with a responsivity of 0.30 A/W at 525 nm, placed in the sensor plane, delivers 85 nA. The pixels are :math:`3.45\\ \\mu\\text{m}` wide."
@@ -394,8 +337,8 @@ msgstr ":math:`A = 1.19\\times10^{-11}\\ \\text{m}^2`; :math:`\\mu_p = 1.19\\tim
 msgid "Il faut :math:`10\\,500/0.65 = 16\\,200` photons, soit :math:`t_{\\text{exp}} = 10 \\times 16\\,200/890 = 182` ms. Une série de 30 pas ira donc de 0 à environ 200 ms, par pas d'environ 7 ms."
 msgstr ":math:`10\\,500/0.65 = 16\\,200` photons are needed, i.e. :math:`t_{\\text{exp}} = 10 \\times 16\\,200/890 = 182` ms. A series of 30 steps will therefore go from 0 to about 200 ms, in steps of about 7 ms."
 
-msgid "Exercice 6.2 · Diagnostic"
-msgstr "Exercise 6.2 · Diagnosis"
+msgid "Exercice 1.2 · Diagnostic"
+msgstr "Exercise 1.2 · Diagnosis"
 
 msgid "Pour chacune des observations suivantes, proposer une cause et un remède."
 msgstr "For each of the following observations, suggest a cause and a remedy."
@@ -424,14 +367,8 @@ msgstr "Some pixels saturate before the others: non-uniform illumination (diffus
 msgid "La non-uniformité de l'éclairement a été comptée comme PRNU. Retirer la tendance de basse fréquence de l'image moyenne (ajustement d'une surface de bas degré) ou améliorer l'homogénéité du montage."
 msgstr "The non-uniformity of the illumination was counted as PRNU. Remove the low-frequency trend from the mean frame (fit of a low-order surface) or improve the homogeneity of the set-up."
 
-msgid "régler l’**offset** (*black level*) pour que l'histogramme d'une image d'obscurité ne touche pas zéro : un histogramme tronqué fausse la moyenne et la variance d'obscurité ;"
-msgstr "set the **offset** (*black level*) so that the histogram of a dark frame does not touch zero: a truncated histogram biases the dark mean and variance;"
+msgid "Références"
+msgstr "References"
 
-msgid "la réponse :math:`\\mu_y - \\mu_{y,d}` est linéaire en :math:`\\mu_p` : la norme définit l’**erreur de linéarité** comme l'écart relatif maximal à la droite ajustée entre 5 % et 95 % de la saturation ; elle est typiquement inférieure à 1 % ;"
-msgstr "the response :math:`\\mu_y - \\mu_{y,d}` is linear in :math:`\\mu_p`: the standard defines the **linearity error** as the maximum relative deviation from the fitted line between 5 % and 95 % of saturation; it is typically below 1 %;"
-
-msgid "l'histogramme des intervalles entre coups révèle le temps mort (zone vide aux courts intervalles) et l’*afterpulsing* (excès aux intervalles de quelques centaines de nanosecondes, au-dessus de l'exponentielle attendue) ;"
-msgstr "the histogram of inter-count intervals reveals the dead time (empty zone at short intervals) and afterpulsing (excess at intervals of a few hundred nanoseconds, above the expected exponential);"
-
-msgid "le rapport variance sur moyenne des comptages (facteur de Fano) vaut 1 pour une statistique de Poisson ; il est inférieur à 1 quand le temps mort intervient, supérieur quand l’*afterpulsing* ou la diaphonie dominent."
-msgstr "the variance-to-mean ratio of the counts (Fano factor) is 1 for Poisson statistics; it is below 1 when dead time matters, above 1 when afterpulsing or crosstalk dominate."
+msgid "European Machine Vision Association, *EMVA Standard 1288: Standard for characterization of image sensors and cameras*, version 4.0 (2021)."
+msgstr ""

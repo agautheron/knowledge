@@ -38,6 +38,7 @@ Knowledge Hub
    radiometrie/index
    bruit_acquisition/index
    mcx_redbird/index
+   modes_operatoires/index
 
 .. toctree::
    :hidden:
@@ -369,7 +370,7 @@ Knowledge Hub
             <ul class="course-card__topics">
               <li>Modèle linéaire, SNR, courbe de transfert photonique</li>
               <li>TIA, NEP, déviation d'Allan, facteur d'excès</li>
-              <li>Protocole de caractérisation pas à pas</li>
+              <li>Protocoles dans les Modes opératoires</li>
             </ul>
             <span class="course-card__cta">Accéder au cours →</span>
           </div>
@@ -394,6 +395,31 @@ Knowledge Hub
               <li>Jacobiens, règle de somme, ordre des paires</li>
             </ul>
             <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="modes_operatoires/index.html">
+          <div class="course-card__header course-card__header--mop">
+            <span class="course-card__badge">Instrumentation</span>
+            <span class="course-card__badge course-card__badge--program" title="Fiches de manipulation">Modes opératoires</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Modes opératoires</h2>
+            <p class="course-card__desc">
+              Fiches de manipulation pas à pas : caractérisation du bruit
+              (caméra, photodiode, spectromètre, détecteurs à gain),
+              calibration spectrale d'un spectromètre et calibration en
+              puissance d'un laser. Critères d'acceptation, fiche de
+              résultats, scripts Python et MATLAB. Disponible en français et
+              en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Bruit : banc EMVA 1288, TIA, spectromètre</li>
+              <li>Lampe Hg-Ar, polynôme pixel → λ, résolution</li>
+              <li>Courbe consigne → puissance, seuil, hystérésis</li>
+              <li>Stabilité et bilan d'incertitude</li>
+            </ul>
+            <span class="course-card__cta">Accéder aux fiches →</span>
           </div>
         </a>
 
@@ -761,7 +787,7 @@ Knowledge Hub
             <ul class="course-card__topics">
               <li>Linear model, SNR, photon transfer curve</li>
               <li>TIA, NEP, Allan deviation, excess noise</li>
-              <li>Step-by-step characterisation protocol</li>
+              <li>Protocols in the Lab procedures</li>
             </ul>
             <span class="course-card__cta">Open the course →</span>
           </div>
@@ -786,6 +812,30 @@ Knowledge Hub
               <li>Jacobians, sum rule, pair ordering</li>
             </ul>
             <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="modes_operatoires/index.html">
+          <div class="course-card__header course-card__header--mop">
+            <span class="course-card__badge">Instrumentation</span>
+            <span class="course-card__badge course-card__badge--program" title="Laboratory procedure sheets">Lab procedures</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Lab procedures</h2>
+            <p class="course-card__desc">
+              Step-by-step procedure sheets: noise characterisation
+              (camera, photodiode, spectrometer, gain detectors), wavelength
+              calibration of a spectrometer and power calibration of a
+              laser. Acceptance criteria, record sheet, Python and MATLAB
+              scripts. Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Noise: EMVA 1288 bench, TIA, spectrometer</li>
+              <li>Hg-Ar lamp, pixel → λ polynomial, resolution</li>
+              <li>Set point → power curve, threshold, hysteresis</li>
+              <li>Stability and uncertainty budget</li>
+            </ul>
+            <span class="course-card__cta">Open the procedures →</span>
           </div>
         </a>
 

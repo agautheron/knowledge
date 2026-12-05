@@ -1,17 +1,17 @@
-6 · Protocole de caractérisation
-================================
+Caractérisation du bruit d'une caméra (EMVA 1288)
+=================================================
 
-.. admonition:: Objectifs
-   :class: objectives
+Objet
+-----
 
-   - Monter un banc de caractérisation inspiré de la norme EMVA 1288 avec
-     un matériel de salle de TP.
-   - Acquérir les séries d'images nécessaires, dans le bon ordre et avec
-     les bons réglages.
-   - Analyser les données avec les scripts fournis et vérifier la
-     cohérence des résultats.
-   - Adapter le protocole à une photodiode, à un spectromètre et à un
-     détecteur à gain.
+Mesurer le gain de conversion :math:`K`, le rendement quantique, le bruit
+d'obscurité, la saturation, la dynamique, le courant d'obscurité et les
+non-uniformités (DSNU, PRNU) d'une caméra, avec un banc inspiré de la norme
+EMVA 1288 [EMVA1288]_ et un matériel de salle de TP. Les notions utilisées
+(modèle linéaire, courbe de transfert photonique) sont exposées dans le
+cours :doc:`/bruit_acquisition/index`, chapitres
+:doc:`1 </bruit_acquisition/01_modele>` et
+:doc:`2 </bruit_acquisition/02_cameras>`.
 
 Ce protocole suit l'esprit de la norme EMVA 1288 : mêmes grandeurs, même
 méthode (paires d'images, courbe de transfert photonique, moyennage pour
@@ -21,24 +21,10 @@ mesure d'éclairement moins exigeante. Les résultats ne sont donc pas
 « certifiés EMVA 1288 », mais ils sont comparables aux fiches publiées par
 les fabricants.
 
-Matériel
+Principe
 --------
 
-- La caméra à caractériser, **sans objectif**.
-- Une source quasi monochromatique et stable : une LED de largeur
-  spectrale inférieure à 50 nm, alimentée en **courant constant**.
-- Un diffuseur (verre dépoli, opale) de diamètre :math:`D`, éclairé par la
-  LED, qui joue le rôle de source étendue homogène.
-- Une enceinte noire (boîte, tube, tissu noir) enfermant le tout.
-- Un détecteur de référence étalonné : photodiode de sensibilité
-  :math:`\mathcal{R}_{\text{ref}}` connue et de surface
-  :math:`A_{\text{ref}}`, ou puissance-mètre.
-- Un thermomètre (la température du capteur, si la caméra la fournit).
-
-Le montage
-----------
-
-.. figure:: figures/bru_montage.png
+.. figure:: /bruit_acquisition/figures/bru_montage.png
    :width: 100%
    :align: center
 
@@ -54,7 +40,7 @@ Le diffuseur, vu depuis le capteur, est une source **sans optique** qui
 norme impose :math:`f_\# = 8` : l'éclairement est alors uniforme à mieux
 que quelques pourcents sur un capteur de taille courante (il décroît en
 :math:`\cos^4\theta` du centre au bord, voir le
-:doc:`chapitre 3 <../radiometrie/03_transferts>` des notes de
+:doc:`chapitre 3 </radiometrie/03_transferts>` des notes de
 radiométrie), et les microlentilles reçoivent la lumière sous des angles
 représentatifs d'un usage réel.
 
@@ -78,8 +64,33 @@ après** la série d'acquisitions, pour vérifier la stabilité de la source.
    courbe de transfert photonique est nécessaire. Seuls le rendement
    quantique et le seuil de détection en photons demandent :math:`\mu_p`.
 
+Matériel
+--------
+
+- La caméra à caractériser, **sans objectif**.
+- Une source quasi monochromatique et stable : une LED de largeur
+  spectrale inférieure à 50 nm, alimentée en **courant constant**.
+- Un diffuseur (verre dépoli, opale) de diamètre :math:`D`, éclairé par la
+  LED, qui joue le rôle de source étendue homogène.
+- Une enceinte noire (boîte, tube, tissu noir) enfermant le tout.
+- Un détecteur de référence étalonné : photodiode de sensibilité
+  :math:`\mathcal{R}_{\text{ref}}` connue et de surface
+  :math:`A_{\text{ref}}`, ou puissance-mètre.
+- Un thermomètre (la température du capteur, si la caméra la fournit).
+
+Sécurité
+--------
+
+- La LED est sans danger à ces niveaux, mais une LED UV ou bleue de forte
+  puissance se regarde à travers le diffuseur, jamais directement.
+- Ne pas laisser le capteur nu exposé à la poussière : remettre le
+  bouchon dès que possible.
+
+Mode opératoire
+---------------
+
 Réglages de la caméra
----------------------
+~~~~~~~~~~~~~~~~~~~~~
 
 Ces réglages sont la première source d'erreur. Avant toute mesure :
 
@@ -100,7 +111,7 @@ Ces réglages sont la première source d'erreur. Avant toute mesure :
   température du capteur soit stable, et la noter.
 
 Les acquisitions
-----------------
+~~~~~~~~~~~~~~~~
 
 .. list-table::
    :header-rows: 1
@@ -180,8 +191,8 @@ fonction du temps de pose. Les pentes, divisées respectivement par
 :math:`K` et par :math:`K^2`, donnent deux estimations du courant
 d'obscurité :math:`\mu_I` en e⁻/s.
 
-Vérifications
-~~~~~~~~~~~~~
+Critères d'acceptation
+----------------------
 
 Un résultat de caractérisation se juge à sa **cohérence**. Avant de
 l'annoncer, vérifier que :
@@ -203,7 +214,7 @@ l'annoncer, vérifier que :
 - les valeurs sont du même ordre que celles de la fiche du fabricant.
 
 Fiche de résultats
-~~~~~~~~~~~~~~~~~~
+------------------
 
 .. list-table::
    :header-rows: 1
@@ -249,104 +260,6 @@ Fiche de résultats
      - %
      -
 
-Variante : photodiode et amplificateur
---------------------------------------
-
-Pour un récepteur à photodiode, l'équivalent de la caméra simulée est
-l'enregistrement de la tension de sortie avec une carte d'acquisition ou
-un oscilloscope.
-
-1. **Plancher de l'acquisition.** Court-circuiter l'entrée de la carte et
-   enregistrer : c'est le bruit propre de la chaîne de mesure, qui doit
-   rester inférieur à celui du récepteur.
-2. **Obscurité.** Photodiode masquée, enregistrer quelques secondes à
-   haute fréquence d'échantillonnage (au moins deux fois la bande passante
-   du TIA, avec un filtre anti-repliement). Comparer la densité spectrale
-   au bruit de Johnson de :math:`R_f` et au bruit en :math:`e_n C`
-   attendu. Repérer les raies à 50 Hz et à leurs harmoniques.
-3. **Bruit de grenaille.** Pour plusieurs photocourants (densités neutres
-   ou courant de LED), mesurer le niveau du plateau blanc. Le carré de la
-   densité en courant doit croître linéairement avec :math:`I_{ph}`, avec
-   une pente :math:`2q` : c'est la « courbe de transfert » de la
-   photodiode, qui vérifie la valeur de :math:`R_f` et le gain de la
-   chaîne.
-4. **Stabilité.** Enregistrer longtemps (au moins dix fois le temps de
-   mesure envisagé) à éclairement constant, et calculer la déviation
-   d'Allan : on en déduit le temps d'intégration optimal et la période de
-   recalibrage.
-
-Conseils : alimenter le récepteur sur batterie pour isoler l'influence du
-secteur, utiliser des câbles blindés courts, éviter les boucles de masse.
-
-.. tab:: Python
-
-   :download:`psd_allan.py <scripts/psd_allan.py>`
-
-   .. literalinclude:: scripts/psd_allan.py
-      :language: python
-
-.. tab:: MATLAB
-
-   :download:`psd_allan.m <scripts/psd_allan.m>`
-
-   .. literalinclude:: scripts/psd_allan.m
-      :language: matlab
-
-Variante : spectromètre
------------------------
-
-1. Laisser le spectromètre et la source se stabiliser (30 minutes au
-   moins).
-2. Régler le temps d'intégration pour que le maximum du spectre de
-   référence atteigne 70 à 85 % de la saturation.
-3. Acquérir :math:`N` spectres d'obscurité, :math:`N` spectres de la
-   référence, :math:`N` spectres de l'échantillon (:math:`N \geq 16`),
-   puis à nouveau l'obscurité et la référence pour contrôler la dérive.
-4. Analyser avec ``spectro_snr`` : réflectance, incertitude pixel par
-   pixel et gain :math:`K` du détecteur.
-5. Contrôler la lumière parasite avec un filtre passe-haut placé devant
-   l'entrée.
-
-.. tab:: Python
-
-   :download:`spectro_snr.py <scripts/spectro_snr.py>`
-
-   .. literalinclude:: scripts/spectro_snr.py
-      :language: python
-
-.. tab:: MATLAB
-
-   :download:`spectro_snr.m <scripts/spectro_snr.m>`
-
-   .. literalinclude:: scripts/spectro_snr.m
-      :language: matlab
-
-Variante : détecteurs à gain
-----------------------------
-
-**EMCCD et PMT en mode analogique.** La courbe de transfert photonique
-reste valable, avec une pente modifiée :
-:math:`\sigma_y^2 - \sigma_{y,d}^2 = K\,G\,F^2\,(\mu_y - \mu_{y,d})`. On
-mesure d'abord :math:`K` sans multiplication, puis la pente à chaque gain :
-le rapport des deux donne :math:`G F^2`. Le gain seul se mesure par le
-rapport des signaux moyens avec et sans multiplication, à éclairement
-constant ; on en déduit :math:`F^2`.
-
-**Comptage de photons.** On enregistre les instants d'arrivée (ou des
-comptages sur des fenêtres courtes) :
-
-- dans l'obscurité, pour obtenir le taux de coups d'obscurité ;
-- à plusieurs flux connus (densités neutres étalonnées), pour tracer le
-  taux mesuré en fonction du taux attendu et ajuster le temps mort ;
-- l'histogramme des intervalles entre coups révèle le temps mort (zone
-  vide aux courts intervalles) et l’*afterpulsing* (excès aux intervalles
-  de quelques centaines de nanosecondes, au-dessus de l'exponentielle
-  attendue) ;
-- le rapport variance sur moyenne des comptages (facteur de Fano) vaut 1
-  pour une statistique de Poisson ; il est inférieur à 1 quand le temps
-  mort intervient, supérieur quand l’*afterpulsing* ou la diaphonie
-  dominent.
-
 Liste de contrôle
 -----------------
 
@@ -367,7 +280,7 @@ Liste de contrôle
 Exercices
 ---------
 
-Exercice 6.1 · Nombre de photons
+Exercice 1.1 · Nombre de photons
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Une photodiode de référence de :math:`1\ \text{cm}^2` et de sensibilité
@@ -390,7 +303,7 @@ pixels font :math:`3.45\ \mu\text{m}` de côté.
       :math:`t_{\text{exp}} = 10 \times 16\,200/890 = 182` ms. Une série de
       30 pas ira donc de 0 à environ 200 ms, par pas d'environ 7 ms.
 
-Exercice 6.2 · Diagnostic
+Exercice 1.2 · Diagnostic
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Pour chacune des observations suivantes, proposer une cause et un remède.
@@ -418,3 +331,10 @@ Pour chacune des observations suivantes, proposer une cause et un remède.
    4. La non-uniformité de l'éclairement a été comptée comme PRNU. Retirer
       la tendance de basse fréquence de l'image moyenne (ajustement d'une
       surface de bas degré) ou améliorer l'homogénéité du montage.
+
+Références
+----------
+
+.. [EMVA1288] European Machine Vision Association, *EMVA Standard 1288:
+   Standard for characterization of image sensors and cameras*,
+   version 4.0 (2021).

@@ -231,7 +231,8 @@ est le gain de conversion** :math:`K`. Cette droite, appelée **courbe de
 transfert photonique** (*photon transfer curve*, PTC), permet de mesurer
 :math:`K` sans connaître ni le nombre de photons ni le rendement quantique.
 Elle repose sur une seule hypothèse physique : la statistique de Poisson
-des électrons. C'est la mesure centrale du :doc:`06_protocole`.
+des électrons. C'est la mesure centrale de la fiche
+:doc:`/modes_operatoires/bruit_camera`.
 
 Une fois :math:`K` connu, tout s'exprime en électrons : on divise les
 signaux par :math:`K` et les variances par :math:`K^2`. Si de plus on

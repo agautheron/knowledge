@@ -11,7 +11,6 @@ Bruit d'un système d'acquisition optique
    03_photodiodes
    04_detecteurs_gain
    05_spectrometres
-   06_protocole
 
 *Notes de cours, niveau M2.*
 
@@ -27,8 +26,9 @@ relie le nombre de photons reçus au signal numérique, avec quelques sources
 de bruit indépendantes. Ce modèle est celui de la norme **EMVA 1288**,
 publiée par l'*European Machine Vision Association* pour caractériser les
 caméras. Il s'étend sans difficulté aux photodiodes, aux détecteurs à gain
-interne et aux spectromètres. Le dernier chapitre en tire un **protocole
-pratique**, applicable en salle de TP avec un matériel modeste.
+interne et aux spectromètres. Les fiches de la carte :doc:`/modes_operatoires/index` en tirent des
+**protocoles pratiques**, applicables en salle de TP avec un matériel
+modeste.
 
 Objectifs
 ---------
@@ -48,7 +48,7 @@ Objectifs
   APD, EMCCD) et des non-linéarités du comptage de photons (SPAD) ;
 - propager les incertitudes d'une mesure de réflectance au spectromètre ;
 - conduire un protocole complet de caractérisation et l'analyser avec les
-  scripts fournis.
+  scripts fournis (fiches :doc:`/modes_operatoires/index`).
 
 Plan du cours
 -------------
@@ -79,10 +79,6 @@ Les symboles et unités sont rassemblés dans la page :doc:`notations`.
    * - :doc:`05_spectrometres`
      - Correction d'obscurité et de référence, rapport signal sur bruit
        spectral, moyennage, regroupement de pixels, lumière parasite.
-   * - :doc:`06_protocole`
-     - Protocole de caractérisation inspiré d'EMVA 1288 : montage, liste
-       des acquisitions, analyse avec les scripts Python et MATLAB,
-       variantes pour la photodiode et le spectromètre.
 
 Chaque chapitre se termine par des **exercices corrigés** : essayez de les
 résoudre avant de déplier la solution.
@@ -100,7 +96,9 @@ Prérequis
 Scripts
 -------
 
-Les scripts d'analyse sont fournis en Python et en MATLAB. Exécutés sans
+Les scripts d'analyse accompagnent les fiches de caractérisation de la
+carte :doc:`/modes_operatoires/index`, où ils sont listés en entier. Ils
+sont fournis en Python et en MATLAB. Exécutés sans
 argument, ils s'appliquent à des données **simulées** dont on connaît les
 paramètres, ce qui permet de vérifier l'analyse avant de l'appliquer à de
 vraies mesures. Les versions MATLAB n'utilisent aucune boîte à outils.
