@@ -1,0 +1,211 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "5 · Spectromètres"
+msgstr "5 · Spectrometers"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Appliquer le modèle linéaire à un spectromètre à barrette."
+msgstr "Apply the linear model to an array spectrometer."
+
+msgid "Calculer une réflectance ou une transmittance corrigée de l'obscurité et propager son incertitude, longueur d'onde par longueur d'onde."
+msgstr "Compute a dark-corrected reflectance or transmittance and propagate its uncertainty, wavelength by wavelength."
+
+msgid "Choisir entre temps d'intégration, moyennage et regroupement de pixels."
+msgstr "Choose between integration time, averaging and pixel binning."
+
+msgid "Reconnaître les erreurs systématiques : obscurité qui dérive, lumière parasite, non-linéarité."
+msgstr "Recognise systematic errors: drifting dark level, stray light, non-linearity."
+
+msgid "Un spectromètre est une caméra"
+msgstr "A spectrometer is a camera"
+
+msgid "Un spectromètre compact disperse la lumière avec un réseau sur une **barrette** de pixels (CCD ou CMOS), chacun correspondant à une bande de longueurs d'onde. Tout ce qui a été dit des caméras s'applique donc, pixel par pixel : modèle linéaire, bruit de photons, bruit de lecture, courant d'obscurité, non-uniformités. Deux différences importantes :"
+msgstr "A compact spectrometer disperses light with a grating onto an **array** of pixels (CCD or CMOS), each corresponding to a band of wavelengths. Everything said about cameras therefore applies, pixel by pixel: linear model, photon noise, read noise, dark current, non-uniformities. Two important differences:"
+
+msgid "le signal varie énormément d'un pixel à l'autre, car il est le produit du spectre de la source, de l'efficacité du réseau et du rendement quantique du détecteur : **le rapport signal sur bruit dépend fortement de la longueur d'onde** ;"
+msgstr "the signal varies enormously from one pixel to another, because it is the product of the source spectrum, the grating efficiency and the quantum efficiency of the detector: **the signal-to-noise ratio depends strongly on wavelength**;"
+
+msgid "la mesure utile est presque toujours un **rapport** à une référence (réflectance, transmittance, absorbance), ce qui fait intervenir trois spectres, chacun bruité."
+msgstr "the useful measurement is almost always a **ratio** to a reference (reflectance, transmittance, absorbance), which involves three spectra, each of them noisy."
+
+msgid "Correction d'obscurité et de référence"
+msgstr "Dark and reference correction"
+
+msgid "On acquiert, au même temps d'intégration :"
+msgstr "The following are acquired, with the same integration time:"
+
+msgid "un spectre d'obscurité :math:`S_d` (obturateur fermé ou source éteinte) ;"
+msgstr "a dark spectrum :math:`S_d` (shutter closed or source off);"
+
+msgid "un spectre de référence :math:`S_{\\text{ref}}` (étalon blanc diffusant de réflectance connue :math:`R_{\\text{ref}}`, ou trajet sans échantillon pour une transmittance) ;"
+msgstr "a reference spectrum :math:`S_{\\text{ref}}` (white diffuse standard of known reflectance :math:`R_{\\text{ref}}`, or path without sample for a transmittance);"
+
+msgid "le spectre de l'échantillon :math:`S`."
+msgstr "the spectrum of the sample :math:`S`."
+
+msgid "La réflectance vaut alors"
+msgstr "The reflectance is then"
+
+msgid ""
+"R(\\lambda) = \\frac{S(\\lambda) - S_d(\\lambda)}\n"
+"{S_{\\text{ref}}(\\lambda) - S_d(\\lambda)}\\;R_{\\text{ref}}(\\lambda) ."
+msgstr ""
+
+msgid "Cette formule corrige à la fois l'offset et le courant d'obscurité (par :math:`S_d`), et la réponse spectrale de l'ensemble source, optique, réseau et détecteur (par :math:`S_{\\text{ref}}`), y compris la PRNU des pixels."
+msgstr "This formula corrects both the offset and the dark current (through :math:`S_d`), and the spectral response of the whole source, optics, grating and detector (through :math:`S_{\\text{ref}}`), including the PRNU of the pixels."
+
+msgid "À gauche : spectres bruts de la référence, de l'échantillon et de l'obscurité, en DN. À droite : rapport signal sur bruit de la réflectance calculée, pour une acquisition unique (:math:`N = 1`) et pour la moyenne de 16 acquisitions. Le SNR suit la forme du spectre de la lampe et s'effondre aux extrémités, où le signal approche du niveau d'obscurité."
+msgstr "Left: raw spectra of the reference, the sample and the dark level, in DN. Right: signal-to-noise ratio of the computed reflectance, for a single acquisition (:math:`N = 1`) and for the mean of 16 acquisitions. The SNR follows the shape of the lamp spectrum and collapses at the edges, where the signal approaches the dark level."
+
+msgid "Propagation de l'incertitude"
+msgstr "Uncertainty propagation"
+
+msgid "Notons :math:`s = S - S_d` et :math:`r = S_{\\text{ref}} - S_d` les signaux nets, en électrons. Si les trois spectres sont indépendants, les dérivées partielles de :math:`R` donnent"
+msgstr "Let :math:`s = S - S_d` and :math:`r = S_{\\text{ref}} - S_d` be the net signals, in electrons. If the three spectra are independent, the partial derivatives of :math:`R` give"
+
+msgid ""
+"\\frac{\\sigma_R^2}{R^2} =\n"
+"\\frac{\\sigma_S^2}{s^2} + \\frac{\\sigma_{\\text{ref}}^2}{r^2}\n"
+"+ \\sigma_{d}^2\\left(\\frac1s - \\frac1r\\right)^2 ."
+msgstr ""
+
+msgid "Le dernier terme montre que le bruit de :math:`S_d` agit sur le numérateur et sur le dénominateur ; il disparaît quand :math:`s = r`. Dans le régime limité par le bruit de photons (:math:`\\sigma_S^2 = s`, :math:`\\sigma_{\\text{ref}}^2 = r`) :"
+msgstr "The last term shows that the noise of :math:`S_d` acts on both the numerator and the denominator; it vanishes when :math:`s = r`. In the photon-noise-limited regime (:math:`\\sigma_S^2 = s`, :math:`\\sigma_{\\text{ref}}^2 = r`):"
+
+msgid "\\text{SNR}(R) \\approx \\left(\\frac1s + \\frac1r\\right)^{-1/2} ."
+msgstr ""
+
+msgid "Ce SNR est **limité par le plus faible des deux signaux**. Il est inutile de mesurer la référence avec beaucoup plus de précision que l'échantillon, mais une référence trop bruitée dégrade toutes les mesures qui l'utilisent : on la moyenne au moins autant que l'échantillon."
+msgstr "This SNR is **limited by the weaker of the two signals**. There is no point in measuring the reference much more precisely than the sample, but a reference that is too noisy degrades all the measurements that use it: it should be averaged at least as much as the sample."
+
+msgid "Le script ``spectro_snr`` effectue ce calcul pixel par pixel à partir de :math:`N` répétitions de chaque spectre, en utilisant les écarts-types **mesurés** plutôt que le modèle : on obtient une barre d'erreur honnête même si le modèle de bruit est imparfait."
+msgstr "The ``spectro_snr`` script performs this computation pixel by pixel from :math:`N` repetitions of each spectrum, using the **measured** standard deviations rather than the model: this gives an honest error bar even if the noise model is imperfect."
+
+msgid "Le gain d'un spectromètre sans source étalonnée"
+msgstr "Spectrometer gain without a calibrated source"
+
+msgid "Comme le signal varie d'un pixel à l'autre, **un seul spectre de référence contient déjà toute une courbe de transfert photonique** : en traçant, pour chaque pixel, la variance temporelle en fonction du signal moyen (corrigés de l'obscurité), on obtient une droite de pente :math:`K`. On en déduit le nombre de photoélectrons par pixel, et donc la limite de bruit de photons de chaque mesure."
+msgstr "Since the signal varies from one pixel to another, **a single reference spectrum already contains a whole photon transfer curve**: by plotting, for each pixel, the temporal variance against the mean signal (both dark-corrected), we obtain a straight line of slope :math:`K`. From it we deduce the number of photoelectrons per pixel, hence the photon-noise limit of each measurement."
+
+msgid "Stratégies d'acquisition"
+msgstr "Acquisition strategies"
+
+msgid "Choisir le temps d'intégration"
+msgstr "Choosing the integration time"
+
+msgid "Le temps d'intégration se règle sur le spectre de **référence**, le plus intense : son maximum doit atteindre 70 à 85 % de la saturation. Au-delà, on risque la non-linéarité ou la saturation d'un pixel ; en deçà, on perd du SNR. Les spectres d'obscurité et de l'échantillon sont ensuite acquis **au même temps d'intégration**."
+msgstr "The integration time is set on the **reference** spectrum, the most intense: its maximum should reach 70 to 85 % of saturation. Above, one risks non-linearity or saturation of a pixel; below, SNR is lost. The dark and sample spectra are then acquired **with the same integration time**."
+
+msgid "Moyenner ou allonger ?"
+msgstr "Average or extend?"
+
+msgid "Pour un temps total :math:`T` donné, on peut faire une acquisition de durée :math:`T` ou moyenner :math:`N` acquisitions de durée :math:`T/N` :"
+msgstr "For a given total time :math:`T`, one can make a single acquisition of duration :math:`T` or average :math:`N` acquisitions of duration :math:`T/N`:"
+
+msgid "si le **bruit de photons** domine, les deux sont équivalents ;"
+msgstr "if **photon noise** dominates, both are equivalent;"
+
+msgid "si le **bruit de lecture** domine, une acquisition longue est meilleure : :math:`N` lectures ajoutent :math:`N\\sigma_r^2` au lieu de :math:`\\sigma_r^2` ;"
+msgstr "if **read noise** dominates, a long acquisition is better: :math:`N` readouts add :math:`N\\sigma_r^2` instead of :math:`\\sigma_r^2`;"
+
+msgid "mais la saturation limite le temps d'intégration : au-delà, seul le moyennage permet d'augmenter le SNR, qui croît alors comme :math:`\\sqrt N`."
+msgstr "but saturation limits the integration time: beyond it, only averaging can increase the SNR, which then grows as :math:`\\sqrt N`."
+
+msgid "Regrouper des pixels"
+msgstr "Binning pixels"
+
+msgid "La résolution spectrale d'un spectromètre compact couvre souvent plusieurs pixels. Moyenner :math:`b` pixels voisins (regroupement ou lissage) multiplie le SNR par :math:`\\sqrt b` sans perte de résolution réelle, tant que :math:`b` reste inférieur à la largeur de la fonction d'appareil. Attention : le bruit des pixels lissés devient **corrélé**, et un ajustement ultérieur doit en tenir compte."
+msgstr "The spectral resolution of a compact spectrometer often spans several pixels. Averaging :math:`b` neighbouring pixels (binning or smoothing) multiplies the SNR by :math:`\\sqrt b` with no loss of real resolution, as long as :math:`b` remains smaller than the width of the instrument function. Beware: the noise of the smoothed pixels becomes **correlated**, and a subsequent fit must take it into account."
+
+msgid "Les erreurs systématiques"
+msgstr "Systematic errors"
+
+msgid "Le bruit aléatoire n'est souvent pas la principale source d'erreur d'une mesure spectrale."
+msgstr "Random noise is often not the main source of error in a spectral measurement."
+
+msgid "**Dérive de l'obscurité.** Le spectre d'obscurité dépend de la température du détecteur, qui varie pendant les premières dizaines de minutes après la mise sous tension. On laisse le spectromètre se stabiliser, et on remesure l'obscurité régulièrement. Certains spectromètres disposent de pixels masqués (« obscurité électrique ») qui permettent de suivre l'offset à chaque acquisition."
+msgstr "**Dark drift.** The dark spectrum depends on the detector temperature, which varies during the first tens of minutes after power-up. The spectrometer is left to stabilise, and the dark level is measured again regularly. Some spectrometers have masked pixels (\"electrical dark\") that track the offset at each acquisition."
+
+msgid "**Dérive de la source.** Une lampe halogène dérive de quelques pourcents dans la première heure. On remesure la référence à une période inférieure au temps optimal donné par la déviation d'Allan (:doc:`03_photodiodes`), ou l'on utilise un montage à double voie."
+msgstr "**Source drift.** A halogen lamp drifts by a few percent during the first hour. The reference is measured again with a period shorter than the optimal time given by the Allan deviation (:doc:`03_photodiodes`), or a dual-beam set-up is used."
+
+msgid "**Lumière parasite.** Une petite fraction de la lumière est diffusée par le réseau et les parois et atteint des pixels qui ne lui correspondent pas. Elle est négligeable sur une réflectance de 50 %, mais domine la mesure d'une absorbance élevée ou d'une raie faible à côté d'une raie intense. On la mesure en plaçant devant l'entrée un filtre passe-haut coupant : le signal qui subsiste du côté coupé est de la lumière parasite."
+msgstr "**Stray light.** A small fraction of the light is scattered by the grating and the walls and reaches pixels that do not correspond to it. It is negligible on a 50 % reflectance, but dominates the measurement of a high absorbance or of a weak line next to an intense one. It is measured by placing a sharp long-pass filter in front of the entrance: the signal that remains on the blocked side is stray light."
+
+msgid "**Ordres supérieurs.** Le réseau envoie aussi le second ordre de :math:`\\lambda/2` à la position de :math:`\\lambda` : un filtre d'ordre est nécessaire si le spectre s'étend sur plus d'une octave."
+msgstr "**Higher orders.** The grating also sends the second order of :math:`\\lambda/2` to the position of :math:`\\lambda`: an order-sorting filter is needed if the spectrum spans more than an octave."
+
+msgid "**Non-linéarité.** Beaucoup de spectromètres à barrette CCD s'écartent de la linéarité de quelques pourcents près de la saturation. Le fabricant fournit souvent un polynôme de correction ; on le vérifie en traçant le signal en fonction du temps d'intégration à éclairement constant."
+msgstr "**Non-linearity.** Many CCD-array spectrometers deviate from linearity by a few percent near saturation. The manufacturer often provides a correction polynomial; it is checked by plotting the signal against integration time at constant illumination."
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 5.1 · SNR d'une réflectance"
+msgstr "Exercise 5.1 · SNR of a reflectance"
+
+msgid "Un spectromètre a un gain :math:`K = 0.15` DN/e⁻ et un bruit d'obscurité de 12 e⁻. À 500 nm, la référence donne 6000 DN nets et l'échantillon 1500 DN nets."
+msgstr "A spectrometer has a gain :math:`K = 0.15` DN/e⁻ and a dark noise of 12 e⁻. At 500 nm, the reference gives 6000 net DN and the sample 1500 net DN."
+
+msgid "Calculer les signaux en électrons et la réflectance."
+msgstr "Compute the signals in electrons and the reflectance."
+
+msgid "Calculer le SNR de la réflectance pour une acquisition unique."
+msgstr "Compute the SNR of the reflectance for a single acquisition."
+
+msgid "Combien d'acquisitions faut-il moyenner pour obtenir :math:`R` à 0.1 % près (en valeur relative) ?"
+msgstr "How many acquisitions must be averaged to get :math:`R` to within 0.1 % (relative)?"
+
+msgid ":math:`r = 40\\,000` e⁻, :math:`s = 10\\,000` e⁻, :math:`R = 0.25`."
+msgstr ""
+
+msgid ":math:`\\sigma_S^2 = 10\\,144`, :math:`\\sigma_{\\text{ref}}^2 = 40\\,144`, et le terme d'obscurité :math:`144 \\times (10^{-4} - 2.5\\times10^{-5})^2 \\approx 8\\times10^{-7}`, négligeable. On obtient :math:`\\sigma_R^2/R^2 = 1.01\\times10^{-4} + 2.5\\times10^{-5} = 1.26\\times10^{-4}`, soit SNR = 89."
+msgstr ":math:`\\sigma_S^2 = 10\\,144`, :math:`\\sigma_{\\text{ref}}^2 = 40\\,144`, and the dark term :math:`144 \\times (10^{-4} - 2.5\\times10^{-5})^2 \\approx 8\\times10^{-7}`, negligible. We get :math:`\\sigma_R^2/R^2 = 1.01\\times10^{-4} + 2.5\\times10^{-5} = 1.26\\times10^{-4}`, i.e. SNR = 89."
+
+msgid "Il faut un SNR de 1000 : :math:`N = (1000/89)^2 \\approx 127` acquisitions (de l'échantillon et de la référence)."
+msgstr "An SNR of 1000 is needed: :math:`N = (1000/89)^2 \\approx 127` acquisitions (of the sample and of the reference)."
+
+msgid "Exercice 5.2 · Moyenner ou allonger ?"
+msgstr "Exercise 5.2 · Average or extend?"
+
+msgid "Dans le domaine proche infrarouge, le même spectromètre ne reçoit que 50 e⁻ par pixel en 100 ms, avec un bruit de lecture de 12 e⁻ (courant d'obscurité négligeable)."
+msgstr "In the near infrared, the same spectrometer only receives 50 e⁻ per pixel in 100 ms, with a read noise of 12 e⁻ (dark current negligible)."
+
+msgid "Calculer le SNR d'une acquisition de 100 ms, puis de la moyenne de 10 acquisitions de 100 ms."
+msgstr "Compute the SNR of a 100 ms acquisition, then of the mean of 10 acquisitions of 100 ms."
+
+msgid "Calculer le SNR d'une acquisition unique de 1 s. Conclure."
+msgstr "Compute the SNR of a single 1 s acquisition. Conclude."
+
+msgid ":math:`50/\\sqrt{50 + 144} = 3.6` ; moyenne de 10 : :math:`3.6\\sqrt{10} = 11.4`."
+msgstr ":math:`50/\\sqrt{50 + 144} = 3.6`; mean of 10: :math:`3.6\\sqrt{10} = 11.4`."
+
+msgid ":math:`500/\\sqrt{500 + 144} = 19.7`. À bas flux, dominé par le bruit de lecture, il vaut mieux allonger le temps d'intégration, à condition que les pixels les plus éclairés ne saturent pas."
+msgstr ":math:`500/\\sqrt{500 + 144} = 19.7`. At low flux, dominated by read noise, it is better to extend the integration time, provided the most illuminated pixels do not saturate."
+
+msgid "Exercice 5.3 · Lumière parasite"
+msgstr "Exercise 5.3 · Stray light"
+
+msgid "Un spectromètre a un taux de lumière parasite de :math:`10^{-3}` (fraction du signal moyen de référence ajoutée uniformément à tous les pixels). On mesure une solution d'absorbance 3 (transmittance :math:`10^{-3}`)."
+msgstr "A spectrometer has a stray light level of :math:`10^{-3}` (fraction of the mean reference signal added uniformly to all pixels). A solution of absorbance 3 (transmittance :math:`10^{-3}`) is measured."
+
+msgid "Quelle transmittance mesure-t-on ? Quelle absorbance ?"
+msgstr "What transmittance is measured? What absorbance?"
+
+msgid "Quel taux de lumière parasite faudrait-il pour mesurer cette absorbance à 0.01 près ?"
+msgstr "What stray light level would be needed to measure this absorbance to within 0.01?"
+
+msgid "Le signal transmis vaut :math:`10^{-3} + 10^{-3}` (relativement à la référence), la référence :math:`1 + 10^{-3}` : :math:`T \\approx 2\\times10^{-3}` et :math:`A = 2.7`. L'erreur est de 0.3 unité d'absorbance, bien plus grande que le bruit."
+msgstr "The transmitted signal is :math:`10^{-3} + 10^{-3}` (relative to the reference), the reference :math:`1 + 10^{-3}`: :math:`T \\approx 2\\times10^{-3}` and :math:`A = 2.7`. The error is 0.3 absorbance units, much larger than the noise."
+
+msgid ":math:`A_{\\text{mes}} = -\\log_{10}(10^{-3} + p) = 3 - 0.01` donne :math:`10^{-3}+p = 10^{-2.99} = 1.023\\times10^{-3}`, soit :math:`p = 2.3\\times10^{-5}`. Il faut un spectromètre double ou un filtrage spectral très soigné."
+msgstr ":math:`A_{\\text{meas}} = -\\log_{10}(10^{-3} + p) = 3 - 0.01` gives :math:`10^{-3}+p = 10^{-2.99} = 1.023\\times10^{-3}`, i.e. :math:`p = 2.3\\times10^{-5}`. A double spectrometer or very careful spectral filtering is needed."

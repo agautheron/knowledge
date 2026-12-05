@@ -36,6 +36,8 @@ Knowledge Hub
    light_scattering/index
    transfert_radiatif/index
    radiometrie/index
+   bruit_acquisition/index
+   mcx_redbird/index
 
 .. toctree::
    :hidden:
@@ -345,6 +347,51 @@ Knowledge Hub
               <li>Étendue, luminance et sa conservation</li>
               <li>Corps noir, BRDF, photométrie</li>
               <li>Détecteurs, bruit, étalonnage</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="bruit_acquisition/index.html">
+          <div class="course-card__header course-card__header--bru">
+            <span class="course-card__badge">Instrumentation</span>
+            <span class="course-card__badge course-card__badge--program" title="Notes de cours, niveau Master 2">Notes de cours</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Bruit d'un système d'acquisition optique</h2>
+            <p class="course-card__desc">
+              Notes de cours de niveau M2 : modéliser et mesurer le bruit des
+              caméras, photodiodes, détecteurs à gain et spectromètres, avec
+              un protocole pratique inspiré d'EMVA 1288 et des scripts Python
+              et MATLAB. Exercices corrigés. Disponible en français et en
+              anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Modèle linéaire, SNR, courbe de transfert photonique</li>
+              <li>TIA, NEP, déviation d'Allan, facteur d'excès</li>
+              <li>Protocole de caractérisation pas à pas</li>
+            </ul>
+            <span class="course-card__cta">Accéder au cours →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="mcx_redbird/index.html">
+          <div class="course-card__header course-card__header--mr">
+            <span class="course-card__badge">Simulation</span>
+            <span class="course-card__badge course-card__badge--program" title="Notes de cours : trucs et astuces">Notes de cours</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Comparer MCX et Redbird</h2>
+            <p class="course-card__desc">
+              Trucs et astuces pour comparer le Monte Carlo MCX aux
+              solutions de diffusion de Redbird : conventions, détecteurs,
+              domaine temporel et fréquentiel, jacobiens. Scripts Python et
+              MATLAB. Disponible en français et en anglais.
+            </p>
+            <ul class="course-card__topics">
+              <li>Voxels, nœuds et repère commun</li>
+              <li>Fluence, réflectance, TPSF, phase</li>
+              <li>Jacobiens, règle de somme, ordre des paires</li>
             </ul>
             <span class="course-card__cta">Accéder au cours →</span>
           </div>
@@ -693,6 +740,50 @@ Knowledge Hub
               <li>Étendue, radiance and its conservation</li>
               <li>Blackbody, BRDF, photometry</li>
               <li>Detectors, noise, calibration</li>
+            </ul>
+            <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="bruit_acquisition/index.html">
+          <div class="course-card__header course-card__header--bru">
+            <span class="course-card__badge">Instrumentation</span>
+            <span class="course-card__badge course-card__badge--program" title="Lecture notes, Master 2 level">Lecture notes</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Noise in optical acquisition systems</h2>
+            <p class="course-card__desc">
+              M2-level lecture notes: modelling and measuring the noise of
+              cameras, photodiodes, gain detectors and spectrometers, with a
+              practical protocol inspired by EMVA 1288 and Python and MATLAB
+              scripts. Worked exercises. Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Linear model, SNR, photon transfer curve</li>
+              <li>TIA, NEP, Allan deviation, excess noise</li>
+              <li>Step-by-step characterisation protocol</li>
+            </ul>
+            <span class="course-card__cta">Open the course →</span>
+          </div>
+        </a>
+
+        <a class="course-card" href="mcx_redbird/index.html">
+          <div class="course-card__header course-card__header--mr">
+            <span class="course-card__badge">Simulation</span>
+            <span class="course-card__badge course-card__badge--program" title="Lecture notes: tips and tricks">Lecture notes</span>
+          </div>
+          <div class="course-card__body">
+            <h2 class="course-card__title">Comparing MCX and Redbird</h2>
+            <p class="course-card__desc">
+              Tips and tricks for comparing MCX Monte Carlo with Redbird
+              diffusion solutions: conventions, detectors, time and
+              frequency domains, Jacobians. Python and MATLAB scripts.
+              Available in French and English.
+            </p>
+            <ul class="course-card__topics">
+              <li>Voxels, nodes and a shared frame</li>
+              <li>Fluence, reflectance, TPSF, phase</li>
+              <li>Jacobians, sum rule, pair ordering</li>
             </ul>
             <span class="course-card__cta">Open the course →</span>
           </div>

@@ -1,0 +1,218 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Atelier : une comparaison complète"
+msgstr "Workshop: a complete comparison"
+
+msgid "Procédure"
+msgstr "Procedure"
+
+msgid "**Une seule définition du problème.** Un fichier (ou une cellule) fixe la taille de la grille, le pas, :math:`\\mu_a`, :math:`\\mu_s'`, :math:`g`, :math:`n`, les positions des sources et des détecteurs. Les configurations MCX et Redbird en sont **dérivées**, jamais recopiées."
+msgstr "**A single definition of the problem.** One file (or cell) sets the grid size, the step, :math:`\\mu_a`, :math:`\\mu_s'`, :math:`g`, :math:`n`, the positions of sources and detectors. The MCX and Redbird configurations are **derived** from it, never copied."
+
+msgid "**Maillage sur la grille** (``grille_tetra``) et ``issrcfrom0 = 1``."
+msgstr "**Mesh on the grid** (``grille_tetra``) and ``issrcfrom0 = 1``."
+
+msgid "**Cas test simple d'abord** : milieu homogène, :math:`n = 1`, une source, des détecteurs de 5 à 25 mm. Comparer Redbird à la solution analytique semi-infinie *évaluée au même point*. Puis MCX à la même solution."
+msgstr "**Simple test case first**: homogeneous medium, :math:`n = 1`, one source, detectors from 5 to 25 mm. Compare Redbird with the semi-infinite analytical solution *evaluated at the same point*. Then MCX with the same solution."
+
+msgid "**Indice réel** : :math:`n = 1.37`, ``isreflect = 1``. Refaire la comparaison."
+msgstr "**Actual index**: :math:`n = 1.37`, ``isreflect = 1``. Redo the comparison."
+
+msgid "**Temps et fréquence** : ``tend`` long, portes fines, TPSF puis FD par transformée de Fourier des temps de vol."
+msgstr "**Time and frequency**: long ``tend``, fine gates, TPSF then FD by Fourier transform of the times of flight."
+
+msgid "**Jacobiens** : règle de somme dans chaque code, puis forme, puis ordre des paires avec deux sources et trois détecteurs."
+msgstr "**Jacobians**: sum rule in each code, then shape, then pair ordering with two sources and three detectors."
+
+msgid "**Seulement ensuite** : hétérogénéités, géométrie réelle, plusieurs longueurs d'onde."
+msgstr "**Only then**: heterogeneities, real geometry, several wavelengths."
+
+msgid "À chaque étape, tracez des **rapports** (MCX/Redbird) en fonction de la distance, pas des courbes superposées en échelle logarithmique : un facteur 1.3 est invisible sur six décades."
+msgstr "At each step, plot **ratios** (MCX/Redbird) versus distance, not curves overlaid on a logarithmic scale: a factor of 1.3 is invisible over six decades."
+
+msgid "Scripts"
+msgstr ""
+
+msgid "Régime continu"
+msgstr "Continuous wave"
+
+msgid "Sur une grille 60 × 60 × 30, la partie Redbird affiche (rapports à la solution semi-infinie) :"
+msgstr "On a 60 × 60 × 30 grid, the Redbird part prints (ratios to the semi-infinite solution):"
+
+msgid "Le premier rapport compare deux fluences à :math:`z = \\ell_{tr}` : l'écart de 5 % vient de la discrétisation (éléments de 1 mm) et, à 25 mm, de la taille finie du domaine. Le second compare deux estimateurs de la réflectance : ils diffèrent près de la source (chapitre 4)."
+msgstr "The first ratio compares two fluences at :math:`z = \\ell_{tr}`: the 5 % gap comes from the discretisation (1 mm elements) and, at 25 mm, from the finite size of the domain. The second compares two reflectance estimators: they differ near the source (chapter 4)."
+
+msgid "Temps et fréquence"
+msgstr "Time and frequency"
+
+msgid "Sortie de la partie Redbird (grille 50 × 50 × 25, pas de 20 ps) :"
+msgstr "Output of the Redbird part (50 × 50 × 25 grid, 20 ps step):"
+
+msgid "La transformée de Fourier de la TPSF redonne **exactement** la solution fréquentielle : c'est la vérification à faire sur MCX, dont on ne peut tirer la FD qu'à partir des temps de vol."
+msgstr "The Fourier transform of the TPSF gives back the frequency-domain solution **exactly**: this is the check to perform on MCX, whose FD can only be derived from the times of flight."
+
+msgid "Jacobiens"
+msgstr "Jacobians"
+
+msgid "Les parties MCX de ces scripts n'ont pas pu être exécutées (pas de GPU lors de la rédaction). Elles suivent la documentation de ``pmcx`` et ``mcxlab`` ; adaptez au besoin les noms de champs à votre version (``res[\"flux\"]``, ``res[\"detp\"]``, ``res[\"seeds\"]`` en Python ; ``flux.data``, ``detp``, ``seeds.data`` en MATLAB)."
+msgstr "The MCX parts of these scripts could not be run (no GPU while writing). They follow the ``pmcx`` and ``mcxlab`` documentation; adapt the field names to your version if needed (``res[\"flux\"]``, ``res[\"detp\"]``, ``res[\"seeds\"]`` in Python; ``flux.data``, ``detp``, ``seeds.data`` in MATLAB)."
+
+msgid "Tableau de dépannage"
+msgstr "Troubleshooting table"
+
+msgid "Symptôme"
+msgstr "Symptom"
+
+msgid "Cause probable"
+msgstr "Likely cause"
+
+msgid "Chapitre"
+msgstr "Chapter"
+
+msgid "Rapport MCX/Redbird qui croît ou décroît exponentiellement avec :math:`\\rho`"
+msgstr "MCX/Redbird ratio growing or decaying exponentially with :math:`\\rho`"
+
+msgid ":math:`\\mu_s` et :math:`\\mu_s'` confondus ; :math:`\\mu_a` différent ; mauvais :math:`g`"
+msgstr ":math:`\\mu_s` and :math:`\\mu_s'` mixed up; different :math:`\\mu_a`; wrong :math:`g`"
+
+msgid ":doc:`01_conventions`"
+msgstr ""
+
+msgid "Rapport constant voisin de 0.1 à 0.2 (ou 5 à 10)"
+msgstr "Constant ratio around 0.1 to 0.2 (or 5 to 10)"
+
+msgid "réflectance comparée à une fluence"
+msgstr "reflectance compared with a fluence"
+
+msgid ":doc:`04_detecteurs`"
+msgstr ""
+
+msgid "fluence lue à :math:`z = 0` d'un côté, à :math:`\\ell_{tr}` de l'autre ; voxel de surface centré à 0.5 mm"
+msgstr "fluence read at :math:`z = 0` on one side, at :math:`\\ell_{tr}` on the other; surface voxel centred at 0.5 mm"
+
+msgid ":doc:`02_cw`, :doc:`04_detecteurs`"
+msgstr ""
+
+msgid "Écart de plusieurs dizaines de % qui disparaît avec :math:`n = 1`"
+msgstr "Gap of several tens of % that vanishes with :math:`n = 1`"
+
+msgid "``isreflect = 0`` dans MCX"
+msgstr "``isreflect = 0`` in MCX"
+
+msgid "Bon accord sauf près de la source"
+msgstr "Good agreement except near the source"
+
+msgid "limite de la diffusion (normal)"
+msgstr "limit of diffusion (normal)"
+
+msgid ":doc:`02_cw`"
+msgstr ""
+
+msgid "Accord qui se dégrade vers les bords"
+msgstr "Agreement degrading towards the edges"
+
+msgid "domaine trop petit"
+msgstr "domain too small"
+
+msgid "MCX trop faible loin de la source, surtout à faible :math:`\\mu_a`"
+msgstr "MCX too low far from the source, especially at low :math:`\\mu_a`"
+
+msgid "``tend`` trop court"
+msgstr "``tend`` too short"
+
+msgid ":doc:`03_temporel`"
+msgstr ""
+
+msgid "TPSF décalée d'une demi-porte"
+msgstr "TPSF shifted by half a gate"
+
+msgid "temps des portes pris au début au lieu du centre"
+msgstr "gate times taken at the beginning instead of the centre"
+
+msgid "Pic de la TPSF trop tôt ou trop tard"
+msgstr "TPSF peak too early or too late"
+
+msgid "indice :math:`n` différent dans les deux codes"
+msgstr "different index :math:`n` in the two codes"
+
+msgid "Phase de signe opposé"
+msgstr "Phase of opposite sign"
+
+msgid "convention :math:`e^{+i\\omega t}` contre :math:`e^{-i\\omega t}`"
+msgstr ":math:`e^{+i\\omega t}` versus :math:`e^{-i\\omega t}` convention"
+
+msgid "Écart de position d'un voxel"
+msgstr "One-voxel position offset"
+
+msgid "``issrcfrom0`` oublié"
+msgstr "``issrcfrom0`` forgotten"
+
+msgid "Jacobiens de même forme, valeurs × facteur constant"
+msgstr "Jacobians of the same shape, values × a constant factor"
+
+msgid "normalisation (:math:`M`, volume des cellules)"
+msgstr "normalisation (:math:`M`, cell volume)"
+
+msgid ":doc:`05_jacobiens`"
+msgstr ""
+
+msgid "Jacobiens corrects pour une paire, faux pour les autres"
+msgstr "Jacobians correct for one pair, wrong for the others"
+
+msgid "ordre des paires"
+msgstr "pair ordering"
+
+msgid "écart systématique, pas statistique : chercher une convention"
+msgstr "systematic, not statistical, gap: look for a convention"
+
+msgid "Liste de contrôle"
+msgstr "Checklist"
+
+msgid "Avant d'annoncer un écart entre MCX et Redbird :"
+msgstr "Before reporting a gap between MCX and Redbird:"
+
+msgid "☐ propriétés optiques dérivées d'une seule définition ; :math:`\\mu_s = \\mu_s'/(1-g)` pour MCX ;"
+msgstr "☐ optical properties derived from a single definition; :math:`\\mu_s = \\mu_s'/(1-g)` for MCX;"
+
+msgid "☐ même indice :math:`n` ; ``isreflect = 1`` si :math:`n \\neq 1` ;"
+msgstr "☐ same index :math:`n`; ``isreflect = 1`` if :math:`n \\neq 1`;"
+
+msgid "☐ ``issrcfrom0 = 1`` et maillage sur la grille ;"
+msgstr "☐ ``issrcfrom0 = 1`` and mesh on the grid;"
+
+msgid "☐ même point de lecture et même grandeur (fluence ou réflectance) ;"
+msgstr "☐ same reading point and same quantity (fluence or reflectance);"
+
+msgid "☐ comparaison à plus de 5 :math:`\\ell_{tr}` de la source et loin des bords ;"
+msgstr "☐ comparison more than 5 :math:`\\ell_{tr}` from the source and far from the edges;"
+
+msgid "☐ ``tend`` suffisant (fraction perdue < 0.1 %) ;"
+msgstr "☐ sufficient ``tend`` (lost fraction < 0.1 %);"
+
+msgid "☐ incertitude Monte Carlo estimée (deux germes différents) ;"
+msgstr "☐ Monte Carlo uncertainty estimated (two different seeds);"
+
+msgid "☐ règle de somme vérifiée pour les jacobiens ;"
+msgstr "☐ sum rule checked for the Jacobians;"
+
+msgid "☐ ordre des paires lu dans ``sd`` et testé avec plusieurs sources et détecteurs."
+msgstr "☐ pair ordering read in ``sd`` and tested with several sources and detectors."
+
+msgid "**Grandeurs de détecteur** : réflectance MCX (``cwdref``) contre :math:`\\phi(z{=}0)/(2A)` de Redbird."
+msgstr "**Detector quantities**: MCX reflectance (``cwdref``) versus Redbird :math:`\\phi(z{=}0)/(2A)`."
+
+msgid "Rapport constant de 0.65 à 0.9"
+msgstr "Constant ratio of 0.65 to 0.9"
+
+msgid "Écart qui ne diminue pas avec le nombre de photons"
+msgstr "Gap that does not decrease with the number of photons"
+
+msgid "Ce chapitre assemble les précédents en une procédure, fournit les scripts complets et un tableau de dépannage. Les scripts reposent sur [redbirdpy]_, [Redbird]_, [pmcx]_ et [MCXdoc]_."
+msgstr "This chapter assembles the previous ones into a procedure, provides the complete scripts and a troubleshooting table. The scripts rely on [redbirdpy]_, [Redbird]_, [pmcx]_ and [MCXdoc]_."

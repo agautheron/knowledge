@@ -26,7 +26,7 @@ import polib
 DOCUMENTS = {
     "fr": ["biomedical_optics/", "light_scattering/"],
     "en": ["transfert_radiatif/", "capteurs_instrumentation/", "dm_optique/",
-           "radiometrie/",
+           "radiometrie/", "bruit_acquisition/", "mcx_redbird/",
            "electronique_numerique/", "traitement_signal/",
            "signaux_aleatoires/", "synthese_filtres/", "opto_electronique/",
            "python_avance/", "detection_contours/", "reconstruction_3d/",

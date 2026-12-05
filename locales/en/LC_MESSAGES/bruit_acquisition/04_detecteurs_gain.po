@@ -1,0 +1,249 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "4 · Détecteurs à gain : PMT, APD, EMCCD, SPAD"
+msgstr "4 · Gain detectors: PMT, APD, EMCCD, SPAD"
+
+msgid "Objectifs"
+msgstr "Objectives"
+
+msgid "Comprendre pourquoi un gain interne rend le bruit de lecture négligeable, et ce qu'il coûte : le facteur d'excès de bruit."
+msgstr "Understand why an internal gain makes read noise negligible, and what it costs: the excess noise factor."
+
+msgid "Comparer CCD, EMCCD et PMT selon le flux."
+msgstr "Compare CCD, EMCCD and PMT depending on the flux."
+
+msgid "Décrire le comptage de photons : coups d'obscurité, temps mort, *afterpulsing*, et corriger les pertes de comptage."
+msgstr "Describe photon counting: dark counts, dead time, afterpulsing, and correct counting losses."
+
+msgid "Pourquoi un gain interne ?"
+msgstr "Why an internal gain?"
+
+msgid "Au :doc:`01_modele`, on a vu qu'à faible flux le bruit d'obscurité impose un seuil de détection de l'ordre de :math:`\\sigma_d/\\eta` photons. Pour détecter quelques photons, il faut donc **amplifier le signal avant qu'il ne rencontre le bruit de lecture**. C'est le rôle d'un gain interne :math:`G` : dans un photomultiplicateur (PMT), chaque photoélectron déclenche une cascade d'électrons secondaires sur des dynodes ; dans une photodiode à avalanche (APD), chaque porteur crée de nouvelles paires par ionisation par impact ; dans un EMCCD, la charge traverse un registre de multiplication de plusieurs centaines d'étages."
+msgstr "In :doc:`01_modele`, we saw that at low flux, dark noise imposes a detection threshold of the order of :math:`\\sigma_d/\\eta` photons. To detect a few photons, the signal must therefore be **amplified before it meets the read noise**. This is the role of an internal gain :math:`G`: in a photomultiplier (PMT), each photoelectron triggers a cascade of secondary electrons on dynodes; in an avalanche photodiode (APD), each carrier creates new pairs by impact ionisation; in an EMCCD, the charge goes through a multiplication register of several hundred stages."
+
+msgid "Ramené à l'entrée, le bruit de lecture devient :math:`\\sigma_r/G` : avec :math:`G = 1000`, un bruit de lecture de 50 e⁻ devient 0.05 e⁻, négligeable même pour un seul photon."
+msgstr "Referred to the input, the read noise becomes :math:`\\sigma_r/G`: with :math:`G = 1000`, a read noise of 50 e⁻ becomes 0.05 e⁻, negligible even for a single photon."
+
+msgid "Le facteur d'excès de bruit"
+msgstr "The excess noise factor"
+
+msgid "Pour un signal poissonien de :math:`\\eta\\mu_p` électrons, avec des électrons d'obscurité :math:`\\mu_d` et un bruit de lecture :math:`\\sigma_r` (après gain), le rapport signal sur bruit devient"
+msgstr "For a Poisson signal of :math:`\\eta\\mu_p` electrons, with dark electrons :math:`\\mu_d` and a read noise :math:`\\sigma_r` (after the gain), the signal-to-noise ratio becomes"
+
+msgid ""
+"\\text{SNR} = \\frac{\\eta\\,\\mu_p}{\\sqrt{F^2\\,(\\eta\\mu_p + \\mu_d)\n"
+"+ \\sigma_r^2/G^2}} ."
+msgstr ""
+
+msgid "Le gain supprime le bruit de lecture, mais **multiplie le bruit de photons par** :math:`F`. À fort flux, un détecteur à gain est donc **moins bon** qu'un détecteur sans gain de même rendement quantique."
+msgstr "The gain removes the read noise, but **multiplies the photon noise by** :math:`F`. At high flux, a gain detector is therefore **worse** than a detector without gain with the same quantum efficiency."
+
+msgid "Détecteur"
+msgstr "Detector"
+
+msgid ":math:`F^2` typique"
+msgstr "Typical :math:`F^2`"
+
+msgid "Remarque"
+msgstr "Remark"
+
+msgid "PMT"
+msgstr ""
+
+msgid "1.1 à 1.5"
+msgstr "1.1 to 1.5"
+
+msgid ":math:`F^2 \\approx \\delta/(\\delta-1)`, :math:`\\delta` gain de la première dynode"
+msgstr ":math:`F^2 \\approx \\delta/(\\delta-1)`, :math:`\\delta` gain of the first dynode"
+
+msgid "APD silicium"
+msgstr "Silicon APD"
+
+msgid "2 à 5"
+msgstr "2 to 5"
+
+msgid "croît avec le gain :math:`M`"
+msgstr "grows with the gain :math:`M`"
+
+msgid "APD InGaAs"
+msgstr "InGaAs APD"
+
+msgid "5 à 20"
+msgstr "5 to 20"
+
+msgid "rapport d'ionisation défavorable"
+msgstr "unfavourable ionisation ratio"
+
+msgid "EMCCD"
+msgstr ""
+
+msgid "2"
+msgstr ""
+
+msgid "limite à fort gain, quel que soit :math:`G`"
+msgstr "limit at high gain, whatever :math:`G`"
+
+msgid "Pour une APD, la théorie de McIntyre donne"
+msgstr "For an APD, McIntyre's theory gives"
+
+msgid "F^2(M) = kM + (1-k)\\left(2 - \\frac1M\\right),"
+msgstr ""
+
+msgid "où :math:`k` est le rapport des coefficients d'ionisation des trous et des électrons (environ 0.02 pour le silicium, 0.5 pour l'InGaAs). Le bruit d'excès croissant avec :math:`M`, il existe un **gain optimal**, au-delà duquel l'augmentation de :math:`F^2` coûte plus que la réduction du bruit de l'amplificateur."
+msgstr "where :math:`k` is the ratio of the ionisation coefficients of holes and electrons (about 0.02 for silicon, 0.5 for InGaAs). Since the excess noise grows with :math:`M`, there is an **optimal gain**, beyond which the increase of :math:`F^2` costs more than the reduction of the amplifier noise."
+
+msgid "Pour un EMCCD, la multiplication est faite de centaines d'étages à faible probabilité d'ionisation, et :math:`F^2` tend vers 2 : **tout se passe comme si le rendement quantique était divisé par deux**."
+msgstr "For an EMCCD, multiplication is made of hundreds of stages with a low ionisation probability, and :math:`F^2` tends to 2: **everything happens as if the quantum efficiency were halved**."
+
+msgid "Quel détecteur choisir ?"
+msgstr "Which detector should we choose?"
+
+msgid "Rapport signal sur bruit de trois détecteurs en fonction du nombre de photons par pixel : CCD de bon rendement quantique et de bruit de lecture 10 e⁻ ; EMCCD de même rendement quantique, avec un gain de 1000 et :math:`F^2 = 2` ; PMT de rendement quantique 0.25 et :math:`F^2 = 1.3`. La droite en pointillés est la limite idéale :math:`\\sqrt{\\mu_p}`. La verticale marque le croisement des courbes CCD et EMCCD, à :math:`\\eta\\mu_p = \\sigma_r^2`."
+msgstr "Signal-to-noise ratio of three detectors versus the number of photons per pixel: CCD with a good quantum efficiency and 10 e⁻ read noise; EMCCD with the same quantum efficiency, a gain of 1000 and :math:`F^2 = 2`; PMT with a quantum efficiency of 0.25 and :math:`F^2 = 1.3`. The dotted line is the ideal limit :math:`\\sqrt{\\mu_p}`. The vertical line marks where the CCD and EMCCD curves cross, at :math:`\\eta\\mu_p = \\sigma_r^2`."
+
+msgid "La figure montre trois régimes :"
+msgstr "The figure shows three regimes:"
+
+msgid "**à très faible flux**, quelques photons par pixel, l'EMCCD est imbattable ; le PMT, au faible rendement quantique, suit ;"
+msgstr "**at very low flux**, a few photons per pixel, the EMCCD is unbeatable; the PMT, with its low quantum efficiency, follows;"
+
+msgid "**le croisement** entre CCD et EMCCD a lieu quand le bruit de photons doublé égale bruit de photons plus bruit de lecture : :math:`2\\eta\\mu_p = \\eta\\mu_p + \\sigma_r^2`, soit :math:`\\eta\\mu_p = \\sigma_r^2` (100 photoélectrons ici) ;"
+msgstr "**the crossing** between CCD and EMCCD occurs when doubled photon noise equals photon noise plus read noise: :math:`2\\eta\\mu_p = \\eta\\mu_p + \\sigma_r^2`, i.e. :math:`\\eta\\mu_p = \\sigma_r^2` (100 photoelectrons here);"
+
+msgid "**à fort flux**, le CCD l'emporte d'un facteur :math:`\\sqrt2`."
+msgstr "**at high flux**, the CCD wins by a factor :math:`\\sqrt2`."
+
+msgid "Un sCMOS récent, avec un bruit de lecture de 1 à 1.5 e⁻, déplace le croisement vers quelques photoélectrons : l'EMCCD ne garde l'avantage qu'au niveau du photon unique."
+msgstr "A recent sCMOS, with a read noise of 1 to 1.5 e⁻, moves the crossing down to a few photoelectrons: the EMCCD only keeps the advantage at the single-photon level."
+
+msgid "Le comptage de photons"
+msgstr "Photon counting"
+
+msgid "Quand le gain est assez grand pour que chaque photoélectron produise une impulsion bien au-dessus du bruit, on peut **compter les impulsions** au lieu de mesurer une charge. Un discriminateur élimine les impulsions trop faibles (bruit électronique) et la dispersion du gain n'a plus d'importance : **le facteur d'excès disparaît**, :math:`F^2 = 1`. C'est le principe des PMT en mode comptage, des **SPAD** (*single-photon avalanche diodes*, APD polarisées au-delà de la tension de claquage, en mode Geiger) et du mode « comptage de photons » des EMCCD."
+msgstr "When the gain is large enough for each photoelectron to produce a pulse well above the noise, the pulses can be **counted** instead of measuring a charge. A discriminator rejects pulses that are too weak (electronic noise) and the spread of the gain no longer matters: **the excess factor disappears**, :math:`F^2 = 1`. This is the principle of PMTs in counting mode, of **SPADs** (*single-photon avalanche diodes*, APDs biased beyond breakdown, in Geiger mode) and of the \"photon counting\" mode of EMCCDs."
+
+msgid "Le nombre de coups suit alors une loi de Poisson. Pour un flux :math:`\\Phi` (photons/s), un rendement de détection :math:`\\eta` et un taux de coups d'obscurité :math:`\\text{DCR}`, pendant un temps :math:`t` :"
+msgstr "The number of counts then follows a Poisson distribution. For a flux :math:`\\Phi` (photons/s), a detection efficiency :math:`\\eta` and a dark count rate :math:`\\text{DCR}`, during a time :math:`t`:"
+
+msgid "\\text{SNR} = \\frac{\\eta\\,\\Phi\\,t}{\\sqrt{\\eta\\,\\Phi\\,t + \\text{DCR}\\;t}} ."
+msgstr ""
+
+msgid "Si l'on soustrait une mesure d'obscurité de même durée, son propre bruit s'ajoute : remplacer :math:`\\text{DCR}` par :math:`2\\,\\text{DCR}`."
+msgstr "If a dark measurement of the same duration is subtracted, its own noise adds up: replace :math:`\\text{DCR}` with :math:`2\\,\\text{DCR}`."
+
+msgid "Les défauts du comptage"
+msgstr "The defects of counting"
+
+msgid "**Coups d'obscurité.** Émission thermique de la photocathode (PMT) ou génération thermique dans la jonction (SPAD), de quelques coups à quelques milliers de coups par seconde. Ils diminuent fortement avec le refroidissement."
+msgstr "**Dark counts.** Thermal emission from the photocathode (PMT) or thermal generation in the junction (SPAD), from a few to a few thousand counts per second. They decrease strongly with cooling."
+
+msgid "**Temps mort.** Après chaque détection, le détecteur ou l'électronique est aveugle pendant un temps :math:`\\tau` (de 20 ns à 100 ns pour un SPAD avec extinction active). Le taux mesuré :math:`m` est inférieur au taux vrai :math:`n`. Deux modèles encadrent le comportement réel :"
+msgstr "**Dead time.** After each detection, the detector or the electronics is blind for a time :math:`\\tau` (20 ns to 100 ns for a SPAD with active quenching). The measured rate :math:`m` is lower than the true rate :math:`n`. Two models bracket the real behaviour:"
+
+msgid ""
+"m = \\frac{n}{1 + n\\tau}\\quad\\text{(non paralysable)},\n"
+"\\qquad\n"
+"m = n\\,e^{-n\\tau}\\quad\\text{(paralysable)} ."
+msgstr ""
+
+msgid "Taux mesuré en fonction du taux vrai pour un temps mort de 50 ns. En non paralysable, le taux sature à :math:`1/\\tau` ; en paralysable, il passe par un maximum en :math:`n = 1/\\tau` puis s'effondre : un même taux mesuré correspond alors à deux taux vrais."
+msgstr "Measured rate versus true rate for a dead time of 50 ns. In the non-paralysable case, the rate saturates at :math:`1/\\tau`; in the paralysable case, it goes through a maximum at :math:`n = 1/\\tau` then collapses: the same measured rate then corresponds to two true rates."
+
+msgid "Le modèle non paralysable s'inverse simplement, :math:`n = m/(1 - m\\tau)`. La correction devient incertaine dès que :math:`m\\tau` dépasse quelques dizaines de pourcents : on limite le taux de comptage à environ 10 % de :math:`1/\\tau` (perte de 10 %). Le temps mort rend aussi la statistique **sous-poissonienne** : la variance du nombre de coups est réduite d'un facteur environ :math:`(1-m\\tau)^2`."
+msgstr "The non-paralysable model is easily inverted, :math:`n = m/(1 - m\\tau)`. The correction becomes uncertain as soon as :math:`m\\tau` exceeds a few tens of percent: the count rate is limited to about 10 % of :math:`1/\\tau` (10 % loss). Dead time also makes the statistics **sub-Poissonian**: the variance of the number of counts is reduced by a factor of about :math:`(1-m\\tau)^2`."
+
+msgid "**Afterpulsing.** Une avalanche peut piéger des porteurs qui sont libérés plus tard et déclenchent une fausse détection, quelques centaines de nanosecondes après la vraie. Ces coups sont **corrélés** au signal : ils augmentent la variance au-delà du bruit de Poisson et faussent les mesures de corrélation temporelle. Leur probabilité, de 0.1 à quelques pourcents, se mesure sur l'histogramme des intervalles entre coups."
+msgstr "**Afterpulsing.** An avalanche can trap carriers that are released later and trigger a false detection, a few hundred nanoseconds after the real one. These counts are **correlated** with the signal: they increase the variance beyond Poisson noise and bias temporal correlation measurements. Their probability, from 0.1 to a few percent, is measured on the histogram of inter-count intervals."
+
+msgid "**Diaphonie** (*crosstalk*). Dans une matrice de SPAD (SiPM), une avalanche émet des photons qui déclenchent les pixels voisins : un photon produit parfois deux ou trois coups. Cela se traduit, là aussi, par un facteur d'excès effectif supérieur à 1."
+msgstr "**Crosstalk.** In a SPAD array (SiPM), an avalanche emits photons that trigger neighbouring pixels: one photon sometimes produces two or three counts. This also translates into an effective excess factor greater than 1."
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 4.1 · EMCCD ou CCD ?"
+msgstr "Exercise 4.1 · EMCCD or CCD?"
+
+msgid "Une caméra EMCCD (:math:`\\eta = 0.9`, :math:`\\sigma_r = 40` e⁻ à la vitesse de lecture utilisée) peut fonctionner avec ou sans multiplication. Avec multiplication, :math:`G = 300` et :math:`F^2 = 2`."
+msgstr "An EMCCD camera (:math:`\\eta = 0.9`, :math:`\\sigma_r = 40` e⁻ at the readout speed used) can operate with or without multiplication. With multiplication, :math:`G = 300` and :math:`F^2 = 2`."
+
+msgid "Calculer le SNR avec et sans multiplication pour 10, 1000 et 100 000 photons par pixel (on néglige le courant d'obscurité)."
+msgstr "Compute the SNR with and without multiplication for 10, 1000 and 100,000 photons per pixel (dark current is neglected)."
+
+msgid "Au-delà de quel flux faut-il désactiver la multiplication ?"
+msgstr "Beyond what flux should multiplication be switched off?"
+
+msgid "Sans multiplication : :math:`\\text{SNR} = 0.9\\mu_p/\\sqrt{0.9\\mu_p + 1600}`, soit 0.22, 18.0 et 297. Avec : :math:`0.9\\mu_p/\\sqrt{1.8\\mu_p + 0.018}`, soit 2.1, 21.2 et 212."
+msgstr "Without multiplication: :math:`\\text{SNR} = 0.9\\mu_p/\\sqrt{0.9\\mu_p + 1600}`, i.e. 0.22, 18.0 and 297. With: :math:`0.9\\mu_p/\\sqrt{1.8\\mu_p + 0.018}`, i.e. 2.1, 21.2 and 212."
+
+msgid "Croisement pour :math:`0.9\\mu_p = 1600 - 0.018 \\approx 1600`, soit environ 1800 photons. On remarque qu'à 1000 photons l'avantage de la multiplication n'est plus que de 18 %."
+msgstr "Crossing for :math:`0.9\\mu_p = 1600 - 0.018 \\approx 1600`, i.e. about 1800 photons. Note that at 1000 photons the advantage of multiplication is only 18 %."
+
+msgid "Exercice 4.2 · Gain optimal d'une APD"
+msgstr "Exercise 4.2 · Optimal gain of an APD"
+
+msgid "Une APD silicium (:math:`k = 0.02`) reçoit un photocourant primaire de 1 nA. Elle est suivie d'un amplificateur dont le bruit ramené en entrée vaut :math:`2\\ \\text{pA}/\\sqrt{\\text{Hz}}`."
+msgstr "A silicon APD (:math:`k = 0.02`) receives a primary photocurrent of 1 nA. It is followed by an amplifier whose input-referred noise is :math:`2\\ \\text{pA}/\\sqrt{\\text{Hz}}`."
+
+msgid "Écrire le SNR (dans 1 Hz) en fonction de :math:`M`."
+msgstr "Write the SNR (in 1 Hz) as a function of :math:`M`."
+
+msgid "Calculer le SNR pour :math:`M = 1, 10, 50, 100, 300`. Conclure."
+msgstr "Compute the SNR for :math:`M = 1, 10, 50, 100, 300`. Conclude."
+
+msgid "Signal :math:`M I_0`, bruit :math:`\\sqrt{2qI_0 M^2 F^2(M) + i_a^2}` : :math:`\\text{SNR} = I_0/\\sqrt{2qI_0F^2(M) + i_a^2/M^2}`."
+msgstr "Signal :math:`M I_0`, noise :math:`\\sqrt{2qI_0 M^2 F^2(M) + i_a^2}`: :math:`\\text{SNR} = I_0/\\sqrt{2qI_0F^2(M) + i_a^2/M^2}`."
+
+msgid ":math:`2qI_0 = 3.2\\times10^{-28}\\ \\text{A}^2/\\text{Hz}`, :math:`i_a^2 = 4\\times10^{-24}\\ \\text{A}^2/\\text{Hz}`."
+msgstr ""
+
+msgid ":math:`M = 1` : :math:`F^2 = 1.0`, SNR = 500 ;"
+msgstr ":math:`M = 1`: :math:`F^2 = 1.0`, SNR = 500;"
+
+msgid ":math:`M = 10` : :math:`F^2 = 2.06`, SNR = 4 960 ;"
+msgstr ":math:`M = 10`: :math:`F^2 = 2.06`, SNR = 4,960;"
+
+msgid ":math:`M = 50` : :math:`F^2 = 2.94`, SNR = 19 800 ;"
+msgstr ":math:`M = 50`: :math:`F^2 = 2.94`, SNR = 19,800;"
+
+msgid ":math:`M = 100` : :math:`F^2 = 3.95`, SNR = 24 500 ;"
+msgstr ":math:`M = 100`: :math:`F^2 = 3.95`, SNR = 24,500;"
+
+msgid ":math:`M = 300` : :math:`F^2 = 7.96`, SNR = 19 600."
+msgstr ":math:`M = 300`: :math:`F^2 = 7.96`, SNR = 19,600."
+
+msgid "Le SNR est maximal vers :math:`M \\approx 100` : au-delà, le bruit d'excès l'emporte. Le gain optimal augmente quand le bruit de l'amplificateur augmente."
+msgstr "The SNR is maximal around :math:`M \\approx 100`: beyond, the excess noise wins. The optimal gain increases when the amplifier noise increases."
+
+msgid "Exercice 4.3 · Correction du temps mort"
+msgstr "Exercise 4.3 · Dead-time correction"
+
+msgid "Un SPAD de temps mort 50 ns (non paralysable) mesure :math:`2\\times10^6` coups/s, dont 500 coups/s d'obscurité."
+msgstr "A SPAD with a dead time of 50 ns (non-paralysable) measures :math:`2\\times10^6` counts/s, of which 500 counts/s are dark counts."
+
+msgid "Calculer le taux vrai et la perte relative."
+msgstr "Compute the true rate and the relative loss."
+
+msgid "On mesure pendant 10 ms. Calculer le SNR, en tenant compte de la statistique sous-poissonienne."
+msgstr "The measurement lasts 10 ms. Compute the SNR, taking the sub-Poissonian statistics into account."
+
+msgid ":math:`m\\tau = 0.1`, donc :math:`n = 2\\times10^6/0.9 = 2.22\\times10^6` coups/s : 10 % de perte. Les coups d'obscurité sont négligeables."
+msgstr ":math:`m\\tau = 0.1`, so :math:`n = 2\\times10^6/0.9 = 2.22\\times10^6` counts/s: 10 % loss. Dark counts are negligible."
+
+msgid ":math:`N = 2\\times10^4` coups mesurés, de variance :math:`(1 - 0.1)^2 \\times 2\\times10^4 = 1.62\\times10^4`, soit un écart-type de 127 et un SNR de 157 (contre 141 pour une statistique de Poisson). Le taux corrigé a la même incertitude relative."
+msgstr ":math:`N = 2\\times10^4` measured counts, with variance :math:`(1 - 0.1)^2 \\times 2\\times10^4 = 1.62\\times10^4`, i.e. a standard deviation of 127 and an SNR of 157 (compared with 141 for Poisson statistics). The corrected rate has the same relative uncertainty."
+
+msgid "Le gain n'est pas fixe : le nombre d'électrons produits par un photoélectron est lui-même aléatoire. Cette fluctuation supplémentaire s'ajoute au bruit de Poisson. On la décrit par le **facteur d'excès de bruit** :math:`F^2`, défini à partir des variances en entrée (:math:`\\sigma_e^2`, en électrons primaires) et en sortie (:math:`\\sigma_y^2`) du multiplicateur :"
+msgstr "The gain is not fixed: the number of electrons produced by one photoelectron is itself random. This extra fluctuation adds to the Poisson noise. It is described by the **excess noise factor** :math:`F^2`, defined from the variances at the input (:math:`\\sigma_e^2`, in primary electrons) and at the output (:math:`\\sigma_y^2`) of the multiplier:"
+
+msgid ""
+"\\sigma_y^2 = G^2\\,F^2\\,\\sigma_e^2,\n"
+"\\qquad F^2 = 1 + \\frac{\\sigma_G^2}{\\langle G\\rangle^2} ."
+msgstr ""

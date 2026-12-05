@@ -1,0 +1,236 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Jacobiens"
+msgstr "Jacobians"
+
+msgid "Le jacobien (ou matrice de sensibilité) dit de combien varie une mesure quand on change l'absorption en un point. C'est l'objet central de la reconstruction en tomographie optique diffuse. Les comparer entre MCX et Redbird pose trois questions : **quelle grandeur** (dérivée de :math:`M` ou de :math:`\\ln M`), **quelle discrétisation** (nœud, élément ou voxel) et **quel ordre** des paires source-détecteur."
+msgstr "The Jacobian (or sensitivity matrix) tells how much a measurement changes when the absorption is changed at a point. It is the central object of reconstruction in diffuse optical tomography. Comparing Jacobians between MCX and Redbird raises three questions: **which quantity** (derivative of :math:`M` or of :math:`\\ln M`), **which discretisation** (node, element or voxel) and **which ordering** of source-detector pairs."
+
+msgid "Ce que l'on dérive"
+msgstr "What is differentiated"
+
+msgid "Pour une perturbation :math:`\\delta\\mu_a(\\mathbf r)`, au premier ordre :"
+msgstr "For a perturbation :math:`\\delta\\mu_a(\\mathbf r)`, to first order:"
+
+msgid ""
+"\\delta M = \\int J(\\mathbf r)\\,\\delta\\mu_a(\\mathbf r)\\,d^3r\n"
+"\\qquad\\text{(Born)}, \\qquad\n"
+"\\delta \\ln M = \\int \\frac{J(\\mathbf r)}{M}\\,\\delta\\mu_a(\\mathbf r)\\,d^3r\n"
+"\\qquad\\text{(Rytov)}."
+msgstr ""
+
+msgid "J(\\mathbf r) = -\\phi_s(\\mathbf r)\\,\\phi_d(\\mathbf r),"
+msgstr ""
+
+msgid ""
+"\\frac{\\partial \\ln M}{\\partial \\mu_{a,j}}\n"
+"= -\\frac{\\sum_i w_i L_{ij}}{\\sum_i w_i}."
+msgstr ""
+
+msgid "**Les deux sont négatifs** : augmenter l'absorption diminue le signal. Certains codes ou certaines figures affichent :math:`-J` ou :math:`|J|` ; vérifiez le signe avant de comparer."
+msgstr "**Both are negative**: increasing absorption decreases the signal. Some codes or figures display :math:`-J` or :math:`|J|`; check the sign before comparing."
+
+msgid "La règle de somme"
+msgstr "The sum rule"
+
+msgid "Si l'on augmente :math:`\\mu_a` **partout** de :math:`\\delta\\mu_a`, la somme sur les voxels de l'expression précédente donne :"
+msgstr "If :math:`\\mu_a` is increased **everywhere** by :math:`\\delta\\mu_a`, the sum over the voxels of the previous expression gives:"
+
+msgid ""
+"\\sum_j \\frac{\\partial \\ln M}{\\partial \\mu_{a,j}}\n"
+"= \\frac{d\\ln M}{d\\mu_a}\n"
+"= -\\frac{\\sum_i w_i L_i}{\\sum_i w_i} = -\\langle L\\rangle,"
+msgstr ""
+
+msgid "le **chemin moyen** des photons détectés. C'est le test le plus utile de ce chapitre : il vérifie d'un coup le signe, la normalisation par :math:`M` et le facteur de volume."
+msgstr "the **mean path length** of the detected photons. This is the most useful test of this chapter: it checks the sign, the normalisation by :math:`M` and the volume factor in one go."
+
+msgid "Côté **Redbird** : :math:`\\sum_k J_k/M` doit égaler la différence finie :math:`[\\ln M(\\mu_a(1+\\epsilon)) - \\ln M(\\mu_a)]/(\\epsilon\\mu_a)`."
+msgstr "On the **Redbird** side: :math:`\\sum_k J_k/M` must equal the finite difference :math:`[\\ln M(\\mu_a(1+\\epsilon)) - \\ln M(\\mu_a)]/(\\epsilon\\mu_a)`."
+
+msgid "Côté **MCX** : :math:`\\langle L\\rangle` se calcule directement sur les photons détectés (``detp.ppath``, ou ``pmcx.meanpath``)."
+msgstr "On the **MCX** side: :math:`\\langle L\\rangle` is computed directly from the detected photons (``detp.ppath``, or ``pmcx.meanpath``)."
+
+msgid "Entre les deux : :math:`\\langle L\\rangle_{\\text{MCX}}` doit être proche de :math:`-\\sum_k J_k/M` de Redbird, avec l'écart du modèle de diffusion (quelques pour cent loin de la source)."
+msgstr "Between the two: :math:`\\langle L\\rangle_{\\text{MCX}}` must be close to Redbird's :math:`-\\sum_k J_k/M`, within the error of the diffusion model (a few per cent far from the source)."
+
+msgid "Sur la configuration du script ``compare_jacobien`` (grille 40 × 40 × 20, :math:`\\mu_a = 0.01`, :math:`\\mu_s' = 1` mm\\ :sup:`-1`), Redbird donne :"
+msgstr "On the configuration of the ``compare_jacobien`` script (40 × 40 × 20 grid, :math:`\\mu_a = 0.01`, :math:`\\mu_s' = 1` mm\\ :sup:`-1`), Redbird gives:"
+
+msgid "Paire (distance)"
+msgstr "Pair (distance)"
+
+msgid ":math:`-\\sum_k J_k/M` (mm)"
+msgstr ""
+
+msgid "différence finie, :math:`\\epsilon = 1\\,\\%` (mm)"
+msgstr "finite difference, :math:`\\epsilon = 1\\,\\%` (mm)"
+
+msgid "10 mm"
+msgstr ""
+
+msgid "60.5"
+msgstr ""
+
+msgid "61.5"
+msgstr ""
+
+msgid "15 mm"
+msgstr ""
+
+msgid "97.9"
+msgstr ""
+
+msgid "99.4"
+msgstr ""
+
+msgid "L'écart de 1.5 % vient de la différence finie elle-même (:math:`\\ln M` n'est pas linéaire en :math:`\\mu_a`) : il diminue avec :math:`\\epsilon`."
+msgstr "The 1.5 % gap comes from the finite difference itself (:math:`\\ln M` is not linear in :math:`\\mu_a`): it decreases with :math:`\\epsilon`."
+
+msgid "Pour la configuration des figures (une source, un détecteur à 15 mm, grille 50 × 50 × 25), Redbird donne :math:`-\\sum_k J_k/M = 98.7` mm et le Monte Carlo CPU :math:`\\langle L\\rangle = 98.4` mm : 0.3 % d'écart."
+msgstr "For the configuration of the figures (one source, one detector at 15 mm, 50 × 50 × 25 grid), Redbird gives :math:`-\\sum_k J_k/M = 98.7` mm and the CPU Monte Carlo :math:`\\langle L\\rangle = 98.4` mm: a 0.3 % gap."
+
+msgid "Nœuds, éléments et voxels"
+msgstr "Nodes, elements and voxels"
+
+msgid "Objet"
+msgstr "Object"
+
+msgid "Sens d'un coefficient"
+msgstr "Meaning of a coefficient"
+
+msgid "Pour obtenir une densité (mm\\ :sup:`-3`)"
+msgstr "To obtain a density (mm\\ :sup:`-3`)"
+
+msgid "Redbird, nodal"
+msgstr ""
+
+msgid ":math:`\\int J\\,\\psi_k\\,dV` (fonction chapeau :math:`\\psi_k` du nœud)"
+msgstr ":math:`\\int J\\,\\psi_k\\,dV` (hat function :math:`\\psi_k` of the node)"
+
+msgid "diviser par ``nvol`` (volume de support du nœud)"
+msgstr "divide by ``nvol`` (support volume of the node)"
+
+msgid "Redbird, élémentaire"
+msgstr "Redbird, elemental"
+
+msgid ":math:`\\int_{e} J\\,dV`"
+msgstr ""
+
+msgid "diviser par ``evol``"
+msgstr "divide by ``evol``"
+
+msgid "MCX (rejeu)"
+msgstr "MCX (replay)"
+
+msgid "somme sur le voxel"
+msgstr "sum over the voxel"
+
+msgid "diviser par le volume du voxel (:math:`\\text{unitinmm}^3`)"
+msgstr "divide by the voxel volume (:math:`\\text{unitinmm}^3`)"
+
+msgid "Les trois sont des **intégrales** sur une cellule : leurs sommes sont égales (c'est la règle de somme), mais leurs valeurs ponctuelles dépendent de la taille des cellules. On compare donc des **densités**, puis on ramène Redbird sur la grille de MCX par la moyenne des huit coins (chapitre 1)."
+msgstr "All three are **integrals** over a cell: their sums are equal (this is the sum rule), but their pointwise values depend on the cell size. So compare **densities**, then bring Redbird onto the MCX grid by the average of the eight corners (chapter 1)."
+
+msgid "Densité de sensibilité :math:`-\\partial\\ln M/\\partial\\mu_a` dans le plan qui contient la source (:math:`x = 0`) et le détecteur (:math:`x = 15` mm). À gauche, Monte Carlo CPU (photons sortis dans un anneau, ramenés dans le plan) ; au centre, Redbird ; à droite, profil en profondeur à mi-distance. La « banane » a la même forme ; les deux codes diffèrent près de la source et du détecteur, où la diffusion n'est pas valable."
+msgstr "Sensitivity density :math:`-\\partial\\ln M/\\partial\\mu_a` in the plane containing the source (:math:`x = 0`) and the detector (:math:`x = 15` mm). Left, CPU Monte Carlo (photons exiting within a ring, rotated into the plane); centre, Redbird; right, depth profile at mid-distance. The \"banana\" has the same shape; the two codes differ near the source and the detector, where diffusion is not valid."
+
+msgid "Rejeu ou méthode adjointe dans MCX"
+msgstr "Replay or adjoint method in MCX"
+
+msgid "MCX propose deux façons de calculer un jacobien :"
+msgstr "MCX offers two ways to compute a Jacobian:"
+
+msgid "``'jacobian'`` : jacobien en absorption ;"
+msgstr "``'jacobian'``: absorption Jacobian;"
+
+msgid "``'wl'`` : poids × chemin partiel par voxel (le numérateur de la formule de Monte Carlo ci-dessus) ;"
+msgstr "``'wl'``: weight × partial path length per voxel (the numerator of the Monte Carlo formula above);"
+
+msgid "``'wp'`` : poids × nombre de diffusions (jacobien en diffusion)."
+msgstr "``'wp'``: weight × number of scattering events (scattering Jacobian)."
+
+msgid "``replaydet`` choisit le détecteur (0 : tous ensemble). Il faut **une simulation par source**, et un rejeu par détecteur."
+msgstr "``replaydet`` selects the detector (0: all together). One needs **one simulation per source**, and one replay per detector."
+
+msgid "**Méthode adjointe** (``outputtype = 'adjoint'``, versions récentes). MCX lance aussi des photons depuis les détecteurs et forme le produit des fluences, comme Redbird. Le résultat contient une colonne par paire source-détecteur."
+msgstr "**Adjoint method** (``outputtype = 'adjoint'``, recent versions). MCX also launches photons from the detectors and forms the product of the fluences, as Redbird does. The result contains one column per source-detector pair."
+
+msgid "La normalisation absolue des sorties de rejeu dépend de la version et de ``isnormalized``. La méthode sûre : calculer :math:`\\langle L\\rangle` sur les photons détectés, puis normaliser la carte ``'wl'`` pour que sa somme vaille :math:`-\\langle L\\rangle`. On compare alors **la forme** du jacobien à celle de Redbird, et :math:`\\langle L\\rangle` à la règle de somme de Redbird séparément. C'est ce que font les scripts."
+msgstr "The absolute normalisation of replay outputs depends on the version and on ``isnormalized``. The safe method: compute :math:`\\langle L\\rangle` from the detected photons, then normalise the ``'wl'`` map so that its sum equals :math:`-\\langle L\\rangle`. One then compares **the shape** of the Jacobian with Redbird's, and :math:`\\langle L\\rangle` with Redbird's sum rule separately. This is what the scripts do."
+
+msgid "Ordre des paires"
+msgstr "Pair ordering"
+
+msgid "Deux sources et trois détecteurs. MCX range les colonnes du jacobien adjoint avec le détecteur le plus rapide (:math:`sN_d + d`, indices à partir de 0) ; redbirdpy range les lignes de son jacobien avec la source la plus rapide (:math:`dN_s + s`)."
+msgstr "Two sources and three detectors. MCX orders the columns of the adjoint Jacobian with the detector fastest (:math:`sN_d + d`, indices from 0); redbirdpy orders the rows of its Jacobian with the source fastest (:math:`dN_s + s`)."
+
+msgid "L'ordre des paires est **un piège** : il n'est pas le même d'un code à l'autre, ni même entre les deux versions de Redbird. Sur les versions utilisées pour ces notes :"
+msgstr "Pair ordering is **a trap**: it is not the same from one code to another, nor even between the two versions of Redbird. On the versions used for these notes:"
+
+msgid "Code"
+msgstr ""
+
+msgid "MCX (adjoint, rejeu dans une boucle source puis détecteur)"
+msgstr "MCX (adjoint, replay in a source then detector loop)"
+
+msgid "détecteur le plus rapide : :math:`s N_d + d`"
+msgstr "detector fastest: :math:`s N_d + d`"
+
+msgid "redbirdpy 0.6 (lignes de ``jac``, ``sd``)"
+msgstr "redbirdpy 0.6 (rows of ``jac``, ``sd``)"
+
+msgid "source la plus rapide : :math:`d N_s + s`"
+msgstr "source fastest: :math:`d N_s + s`"
+
+msgid "Redbird MATLAB (lignes de ``rbjac``, ``sd``)"
+msgstr "Redbird MATLAB (rows of ``rbjac``, ``sd``)"
+
+msgid "La règle : **lire l'ordre dans** ``sd``. Chaque ligne de ``sd`` donne la source, la colonne du détecteur dans ``phi`` (décalée de :math:`N_s`) et un indicateur d'activité ; les lignes de ``jac`` suivent ``sd``. Dans redbirdpy, les indices de ``sd`` commencent à 0 ; dans MATLAB, à 1."
+msgstr "The rule: **read the ordering in** ``sd``. Each row of ``sd`` gives the source, the detector column in ``phi`` (offset by :math:`N_s`) and an activity flag; the rows of ``jac`` follow ``sd``. In redbirdpy, the indices in ``sd`` start at 0; in MATLAB, at 1."
+
+msgid "Un mauvais ordre ne se voit pas sur une source et un détecteur : testez toujours avec **au moins deux sources et deux détecteurs à des distances différentes**."
+msgstr "A wrong ordering is invisible with one source and one detector: always test with **at least two sources and two detectors at different distances**."
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 5.1 · Un jacobien positif"
+msgstr "Exercise 5.1 · A positive Jacobian"
+
+msgid "La carte MCX est positive, celle de Redbird négative, et leurs formes coïncident. Faut-il s'inquiéter ?"
+msgstr "The MCX map is positive, Redbird's negative, and their shapes coincide. Should one worry?"
+
+msgid "Solution"
+msgstr ""
+
+msgid "Non : MCX (ou le script qui l'a normalisée) affiche :math:`-J` ou un numérateur de la forme :math:`\\sum w_i L_{ij}`, toujours positif. La dérivée physique est négative. Vérifiez sur la règle de somme : la somme doit valoir :math:`-\\langle L\\rangle`."
+msgstr "No: MCX (or the script that normalised it) displays :math:`-J` or a numerator of the form :math:`\\sum w_i L_{ij}`, always positive. The physical derivative is negative. Check with the sum rule: the sum must equal :math:`-\\langle L\\rangle`."
+
+msgid "Exercice 5.2 · Trouver l'ordre"
+msgstr "Exercise 5.2 · Finding the ordering"
+
+msgid "Avec deux sources et trois détecteurs, la règle de somme de Redbird donne :math:`-\\sum J/M = (60.5, 70.6, 97.9, 105.0, 70.6, 93.6)` mm, et celle de MCX :math:`\\langle L\\rangle = (61, 99, 71, 71, 106, 95)` mm environ. Retrouver la permutation."
+msgstr "With two sources and three detectors, Redbird's sum rule gives :math:`-\\sum J/M = (60.5, 70.6, 97.9, 105.0, 70.6, 93.6)` mm, and MCX gives :math:`\\langle L\\rangle = (61, 99, 71, 71, 106, 95)` mm roughly. Find the permutation."
+
+msgid "Les chemins moyens croissent avec la distance : on apparie les valeurs les plus proches. MCX (détecteur le plus rapide) : (s1d1, s1d2, s1d3, s2d1, s2d2, s2d3). Redbird : 60.5 ↔ 61 (s1d1), 70.6 ↔ 71 (s2d1), 97.9 ↔ 99 (s1d2), 105.0 ↔ 106 (s2d2), 70.6 ↔ 71 (s1d3), 93.6 ↔ 95 (s2d3). Redbird suit donc l'ordre s1d1, s2d1, s1d2, s2d2, s1d3, s2d3 : la source est la plus rapide, comme dans redbirdpy. L'égalité 70.6 / 70.6 (deux paires symétriques à la même distance) montre pourquoi il faut des distances toutes différentes pour un test sans ambiguïté."
+msgstr "Mean path lengths increase with distance: match the closest values. MCX (detector fastest): (s1d1, s1d2, s1d3, s2d1, s2d2, s2d3). Redbird: 60.5 ↔ 61 (s1d1), 70.6 ↔ 71 (s2d1), 97.9 ↔ 99 (s1d2), 105.0 ↔ 106 (s2d2), 70.6 ↔ 71 (s1d3), 93.6 ↔ 95 (s2d3). Redbird thus follows the ordering s1d1, s2d1, s1d2, s2d2, s1d3, s2d3: the source is fastest, as in redbirdpy. The equality 70.6 / 70.6 (two symmetric pairs at the same distance) shows why all distances must differ for an unambiguous test."
+
+msgid "En diffusion, la méthode adjointe donne [Arridge1995]_ [Arridge1999]_ :"
+msgstr "In diffusion, the adjoint method gives [Arridge1995]_ [Arridge1999]_:"
+
+msgid "où :math:`\\phi_s` est la fluence créée par la source et :math:`\\phi_d` celle créée par une source placée au détecteur (réciprocité). En Monte Carlo, la même dérivée s'écrit avec les **chemins partiels** des photons détectés. Pour un photon :math:`i` de poids :math:`w_i = \\exp(-\\sum_j \\mu_{a,j} L_{ij})`, :math:`L_{ij}` étant la longueur parcourue dans le voxel :math:`j` [Hiraoka1993]_ :"
+msgstr "where :math:`\\phi_s` is the fluence created by the source and :math:`\\phi_d` the one created by a source placed at the detector (reciprocity). In Monte Carlo, the same derivative is written with the **partial path lengths** of the detected photons. For a photon :math:`i` of weight :math:`w_i = \\exp(-\\sum_j \\mu_{a,j} L_{ij})`, :math:`L_{ij}` being the length travelled in voxel :math:`j` [Hiraoka1993]_:"
+
+msgid "Le chemin moyen est aussi le **facteur de chemin différentiel** (DPF) [Delpy1988]_ multiplié par :math:`\\rho` : :math:`\\langle L\\rangle \\approx 6` × 10 mm ici. Si vous trouvez :math:`\\langle L\\rangle \\approx \\rho`, vous avez oublié la diffusion dans MCX (voir le chapitre 1)."
+msgstr "The mean path length is also the **differential pathlength factor** (DPF) [Delpy1988]_ times :math:`\\rho`: :math:`\\langle L\\rangle \\approx 6` × 10 mm here. If you find :math:`\\langle L\\rangle \\approx \\rho`, you forgot the scattering in MCX (see chapter 1)."
+
+msgid "**Rejeu des photons détectés** (``replay``) [Yao2018]_. On lance une première simulation en enregistrant les germes aléatoires des photons détectés (``issaveseed = 1``, ``savedetflag`` contenant ``'p'``), puis on relance **les mêmes photons** avec ``cfg.seed`` égal à ces germes et un ``outputtype`` de rejeu :"
+msgstr "**Replay of detected photons** (``replay``) [Yao2018]_. A first simulation is run saving the random seeds of the detected photons (``issaveseed = 1``, ``savedetflag`` containing ``'p'``), then **the same photons** are relaunched with ``cfg.seed`` set to these seeds and a replay ``outputtype``:"

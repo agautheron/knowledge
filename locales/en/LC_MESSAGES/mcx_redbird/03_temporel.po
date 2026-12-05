@@ -1,0 +1,138 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Temps et fréquence"
+msgstr "Time and frequency"
+
+msgid "En domaine temporel, on compare des **TPSF** (*temporal point spread functions*) : la réponse à une impulsion lumineuse. En domaine fréquentiel, on compare une **amplitude** et une **phase** à une fréquence de modulation. MCX travaille naturellement en temps ; Redbird sait faire les deux. Les pièges sont la **grille temporelle** de MCX, sa **durée** et les **conventions de phase**."
+msgstr "In the time domain, one compares **TPSFs** (*temporal point spread functions*): the response to a light impulse. In the frequency domain, one compares an **amplitude** and a **phase** at a modulation frequency. MCX naturally works in time; Redbird can do both. The pitfalls are the MCX **time grid**, its **duration** and the **phase conventions**."
+
+msgid "Les portes temporelles de MCX"
+msgstr "MCX time gates"
+
+msgid "la valeur correspond au **centre** de la porte, :math:`t_k = t_{\\text{start}} + (k + \\tfrac12)\\Delta t`, pas à son début : sinon la TPSF paraît en avance d'une demi-porte ;"
+msgstr "the value corresponds to the **centre** of the gate, :math:`t_k = t_{\\text{start}} + (k + \\tfrac12)\\Delta t`, not to its beginning: otherwise the TPSF appears half a gate early;"
+
+msgid "pour comparer à une solution ponctuelle (Redbird ou analytique), la porte doit être **courte devant les variations de la TPSF** : 20 à 50 ps pour des distances de 10 à 30 mm."
+msgstr "to compare with a pointwise solution (Redbird or analytical), the gate must be **short compared with the variations of the TPSF**: 20 to 50 ps for distances of 10 to 30 mm."
+
+msgid "Avec ``outputtype = 'fluence'``, la valeur est déjà intégrée sur la porte (mm\\ :sup:`-2`) : pas de multiplication par :math:`\\Delta t`."
+msgstr "With ``outputtype = 'fluence'``, the value is already integrated over the gate (mm\\ :sup:`-2`): no multiplication by :math:`\\Delta t`."
+
+msgid "La troncature par ``tend``"
+msgstr "Truncation by ``tend``"
+
+msgid "MCX **arrête** chaque photon quand son temps de vol dépasse ``tend``. Ces photons sont perdus pour la fluence **et** pour les détecteurs. Or les photons tardifs sont ceux qui ont parcouru les plus longs chemins : ils comptent d'autant plus que l'absorption est faible et la distance grande."
+msgstr "MCX **stops** each photon when its time of flight exceeds ``tend``. These photons are lost for the fluence **and** for the detectors. Yet late photons are those that travelled the longest paths: they matter all the more as absorption is low and distance large."
+
+msgid "Une comparaison **CW** faite avec une seule porte trop courte sous-estime donc la fluence de MCX, de plus en plus loin de la source. À 20 mm, une fenêtre de 5 ns (valeur courante dans les exemples et les ponts entre les codes) perd moins de :math:`10^{-5}` du signal pour :math:`\\mu_a = 0.01`, :math:`3\\times 10^{-4}` pour :math:`0.005` et 0.7 % pour :math:`0.002` mm\\ :sup:`-1`. Une fenêtre de 2 ns perd 12 % à :math:`\\mu_a = 0.002`. Les pertes croissent vite avec la distance."
+msgstr "A **CW** comparison made with a single gate that is too short therefore underestimates the MCX fluence, increasingly so far from the source. At 20 mm, a 5 ns window (a common value in examples and in bridges between the codes) loses less than :math:`10^{-5}` of the signal for :math:`\\mu_a = 0.01`, :math:`3\\times 10^{-4}` for :math:`0.005` and 0.7 % for :math:`0.002` mm\\ :sup:`-1`. A 2 ns window loses 12 % at :math:`\\mu_a = 0.002`. Losses grow quickly with distance."
+
+msgid "Choisissez ``tend`` pour que la fraction perdue soit inférieure à :math:`10^{-3}` au détecteur le plus éloigné. La queue de la TPSF décroît comme :math:`t^{-5/2}e^{-\\mu_a v t}` : à 20 mm, la figure donne 3 ns pour :math:`\\mu_a = 0.01`, 4 ns pour :math:`0.005` et 8 ns pour :math:`0.002` mm\\ :sup:`-1`. En cas de doute, doublez ``tend`` et vérifiez que rien ne change."
+msgstr "Choose ``tend`` so that the lost fraction is below :math:`10^{-3}` at the most distant detector. The TPSF tail decays as :math:`t^{-5/2}e^{-\\mu_a v t}`: at 20 mm, the figure gives 3 ns for :math:`\\mu_a = 0.01`, 4 ns for :math:`0.005` and 8 ns for :math:`0.002` mm\\ :sup:`-1`. When in doubt, double ``tend`` and check that nothing changes."
+
+msgid "Vitesse de la lumière"
+msgstr "Speed of light"
+
+msgid "Les deux codes utilisent :math:`v = c_0/n` avec l'indice du milieu. L'indice fixe donc la position du pic de la TPSF : une erreur de 5 % sur :math:`n` décale le pic de 5 %. Dans un milieu hétérogène, MCX utilise l'indice de chaque voxel (et réfracte aux interfaces) ; Redbird prend l'indice de chaque élément dans le terme :math:`1/v`."
+msgstr "Both codes use :math:`v = c_0/n` with the index of the medium. The index thus sets the position of the TPSF peak: a 5 % error on :math:`n` shifts the peak by 5 %. In a heterogeneous medium, MCX uses the index of each voxel (and refracts at interfaces); Redbird takes the index of each element in the :math:`1/v` term."
+
+msgid "Pour les photons détectés, MCX ne stocke pas le temps mais les **chemins partiels** :math:`L_j` dans chaque milieu. Le temps de vol vaut :"
+msgstr "For detected photons, MCX does not store the time but the **partial path lengths** :math:`L_j` in each medium. The time of flight is:"
+
+msgid "``dettpsf`` ajoute les photons **hors de la fenêtre** demandée dans la première ou la dernière case : la dernière case de la TPSF n'est pas fiable. Prenez une fenêtre plus large que la zone d'intérêt."
+msgstr "``dettpsf`` adds the photons **outside the requested window** to the first or last bin: the last bin of the TPSF is not reliable. Take a window wider than the region of interest."
+
+msgid "Redbird en temps"
+msgstr "Redbird in time"
+
+msgid "Domaine fréquentiel"
+msgstr "Frequency domain"
+
+msgid "Redbird résout directement en fréquence avec ``cfg.omega`` :math:`= 2\\pi f` (rad/s). MCX n'a pas de mode fréquentiel : on obtient l'amplitude et la phase par **transformée de Fourier** des temps de vol des photons détectés :"
+msgstr "Redbird solves directly in frequency with ``cfg.omega`` :math:`= 2\\pi f` (rad/s). MCX has no frequency mode: amplitude and phase are obtained by **Fourier transform** of the times of flight of the detected photons:"
+
+msgid "\\tilde M(\\omega) = \\frac{1}{N\\pi r_d^2}\\sum_i w_i\\,e^{-i\\omega t_i},"
+msgstr ""
+
+msgid "ou de la TPSF par portes (moins précis : il faut :math:`\\Delta t \\ll 1/f` et ``tend`` assez long)."
+msgstr "or of the gated TPSF (less accurate: one needs :math:`\\Delta t \\ll 1/f` and a long enough ``tend``)."
+
+msgid "Les deux conventions de signe existent dans la littérature (:math:`e^{+i\\omega t}` ou :math:`e^{-i\\omega t}`). Celle de Redbird correspond à :math:`\\tilde\\phi(\\omega) = \\int \\phi(t)\\,e^{-i\\omega t}dt`, de sorte que le **retard de phase** est :math:`\\varphi = -\\arg\\tilde\\phi`, positif et croissant avec la distance. Le moyen le plus sûr de le vérifier : calculer la transformée de Fourier de la TPSF de Redbird et la comparer à sa solution fréquentielle. Sur la grille du script ``compare_temporel``, les deux coïncident à :math:`10^{-3}` près en amplitude et à 0.01° près en phase."
+msgstr "Both sign conventions exist in the literature (:math:`e^{+i\\omega t}` or :math:`e^{-i\\omega t}`). Redbird's corresponds to :math:`\\tilde\\phi(\\omega) = \\int \\phi(t)\\,e^{-i\\omega t}dt`, so that the **phase delay** is :math:`\\varphi = -\\arg\\tilde\\phi`, positive and increasing with distance. The safest way to check it: compute the Fourier transform of the Redbird TPSF and compare it with its frequency-domain solution. On the grid of the ``compare_temporel`` script, the two agree within :math:`10^{-3}` in amplitude and 0.01° in phase."
+
+msgid "À 100 MHz : à gauche, amplitude (:math:`\\ln \\rho^2|\\tilde\\phi|`, droite en diffusion) ; à droite, retard de phase, Monte Carlo (réflectance par transformée de Fourier des temps de vol) et Redbird (fluence à :math:`\\ell_{tr}`, domaine 50 × 50 × 25). Les amplitudes sont ramenées à zéro à 5 mm. Les phases coïncident à 0.4° près ; les pentes d'amplitude diffèrent de 5 % (réflectance contre fluence, domaine fini)."
+msgstr "At 100 MHz: left, amplitude (:math:`\\ln \\rho^2|\\tilde\\phi|`, a straight line in diffusion); right, phase delay, Monte Carlo (reflectance by Fourier transform of the times of flight) and Redbird (fluence at :math:`\\ell_{tr}`, 50 × 50 × 25 domain). Amplitudes are set to zero at 5 mm. Phases agree within 0.4°; amplitude slopes differ by 5 % (reflectance versus fluence, finite domain)."
+
+msgid "Comparez donc :"
+msgstr "So compare:"
+
+msgid "les **différences** de phase entre détecteurs, plutôt que la phase absolue, qui dépend du point de lecture (fluence ou réflectance, profondeur) et de la modélisation de la source. Ici l'écart de phase absolue est faible (0.4° au plus), mais il peut atteindre quelques degrés près de la source ou à haute fréquence."
+msgstr "phase **differences** between detectors, rather than the absolute phase, which depends on the reading point (fluence or reflectance, depth) and on the source model. Here the absolute phase gap is small (0.4° at most), but it can reach a few degrees near the source or at high frequency."
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 3.1 · Une demi-porte"
+msgstr "Exercise 3.1 · Half a gate"
+
+msgid "Avec ``tstep = 100`` ps, la TPSF de MCX semble en avance de 50 ps sur celle de Redbird. Pourquoi ?"
+msgstr "With ``tstep = 100`` ps, the MCX TPSF seems 50 ps ahead of Redbird's. Why?"
+
+msgid "Solution"
+msgstr ""
+
+msgid "Le temps associé à la porte :math:`k` a été pris au début de la porte, :math:`t_{\\text{start}} + k\\Delta t`, au lieu de son centre :math:`t_{\\text{start}} + (k + 1/2)\\Delta t`. La différence vaut une demi-porte : 50 ps."
+msgstr "The time associated with gate :math:`k` was taken at the beginning of the gate, :math:`t_{\\text{start}} + k\\Delta t`, instead of its centre :math:`t_{\\text{start}} + (k + 1/2)\\Delta t`. The difference is half a gate: 50 ps."
+
+msgid "Exercice 3.2 · Faible absorption"
+msgstr "Exercise 3.2 · Low absorption"
+
+msgid "Les photons plus lents que 2 ns sont perdus ; à 20 mm et faible absorption, ils portent une part importante du signal (12 % d'après la figure de troncature). Près de la source, les chemins sont courts et rien n'est perdu. Test : refaire la simulation avec ``tend = 10`` ns ; l'écart doit tomber sous 0.1 %. Ordre de grandeur : :math:`v = 0.219` mm/ps et :math:`1/(\\mu_a v) = 2.3` ns, du même ordre que la fenêtre."
+msgstr "Photons slower than 2 ns are lost; at 20 mm and low absorption, they carry a large part of the signal (12 % according to the truncation figure). Near the source, paths are short and nothing is lost. Test: rerun the simulation with ``tend = 10`` ns; the gap must drop below 0.1 %. Order of magnitude: :math:`v = 0.219` mm/ps and :math:`1/(\\mu_a v) = 2.3` ns, of the same order as the window."
+
+msgid "Exercice 3.3 · Le signe de la phase"
+msgstr "Exercise 3.3 · The sign of the phase"
+
+msgid "On calcule la phase de MCX par ``np.angle(np.sum(wgt * np.exp(-1j * w * t)))`` et l'on obtient des valeurs négatives qui décroissent avec la distance, alors que Redbird donne des valeurs positives et croissantes. Que faire ?"
+msgstr "The MCX phase is computed as ``np.angle(np.sum(wgt * np.exp(-1j * w * t)))`` and gives negative values that decrease with distance, whereas Redbird gives positive, increasing values. What should be done?"
+
+msgid "Rien n'est faux, il manque un signe. Avec :math:`e^{-i\\omega t}`, la somme a un argument voisin de :math:`-\\omega\\langle t\\rangle`, négatif. Le **retard** de phase est :math:`\\varphi = -\\arg\\tilde M`, positif et croissant avec la distance : c'est la grandeur que l'on compare à ``-np.angle(detval)`` de Redbird. Fixez une fois pour toutes la convention (transformée en :math:`e^{-i\\omega t}`, retard :math:`-\\arg`) et vérifiez-la sur la transformée de Fourier de la TPSF de Redbird."
+msgstr "Nothing is wrong, a sign is missing. With :math:`e^{-i\\omega t}`, the sum has an argument close to :math:`-\\omega\\langle t\\rangle`, negative. The phase **delay** is :math:`\\varphi = -\\arg\\tilde M`, positive and increasing with distance: this is the quantity to compare with ``-np.angle(detval)`` from Redbird. Fix the convention once and for all (transform with :math:`e^{-i\\omega t}`, delay :math:`-\\arg`) and check it on the Fourier transform of the Redbird TPSF."
+
+msgid ""
+"N_g = \\left\\lceil \\frac{t_{\\text{end}} - t_{\\text{start}}}{\\Delta t}\n"
+"\\right\\rceil, \\qquad\n"
+"G_k = \\big[t_{\\text{start}} + k\\Delta t,\\;\n"
+"t_{\\text{start}} + (k+1)\\Delta t\\big],"
+msgstr ""
+
+msgid "où :math:`G_k` est la porte d'indice :math:`k`, compté à partir de 0. Avec ``outputtype = 'flux'``, la valeur d'une porte est un **taux de fluence moyen** sur la porte (mm\\ :sup:`-2` s\\ :sup:`-1`). Deux conséquences :"
+msgstr "where :math:`G_k` is the gate of index :math:`k`, counted from 0. With ``outputtype = 'flux'``, the value of a gate is the **mean fluence rate** over the gate (mm\\ :sup:`-2` s\\ :sup:`-1`). Two consequences:"
+
+msgid "t = \\sum_j \\frac{n_j L_j}{c_0}."
+msgstr ""
+
+msgid "les **pentes** :math:`d\\ln(\\rho^2 |\\tilde M|)/d\\rho` et :math:`d\\varphi/d\\rho`, qui ne dépendent que des propriétés optiques ;"
+msgstr "the **slopes** :math:`d\\ln(\\rho^2 |\\tilde M|)/d\\rho` and :math:`d\\varphi/d\\rho`, which only depend on the optical properties;"
+
+msgid "Avec :math:`\\mu_a = 0.002` mm\\ :sup:`-1`, :math:`n = 1.37`, la fluence CW de MCX (une porte de 2 ns) est 12 % plus faible que celle de Redbird à 20 mm, et l'écart est presque nul à 5 mm. Proposer une explication et un test."
+msgstr "With :math:`\\mu_a = 0.002` mm\\ :sup:`-1`, :math:`n = 1.37`, the MCX CW fluence (a single 2 ns gate) is 12 % lower than Redbird's at 20 mm, and the gap is almost zero at 5 mm. Suggest an explanation and a test."
+
+msgid "MCX enregistre la fluence dans des **portes** [MCXdoc]_ définies par ``tstart``, ``tend`` et ``tstep`` :"
+msgstr "MCX records the fluence in **gates** [MCXdoc]_ defined by ``tstart``, ``tend`` and ``tstep``:"
+
+msgid "À gauche, TPSF de réflectance à 10 et 20 mm : Monte Carlo CPU (points) et diffusion (traits, [Patterson1989]_ [Kienle1997]_), normalisées par leur maximum. À droite, fraction du signal CW à 20 mm portée par les photons plus lents que :math:`t_{\\text{end}}`, pour trois absorptions. Le trait vertical marque 5 ns."
+msgstr "Left, reflectance TPSF at 10 and 20 mm: CPU Monte Carlo (dots) and diffusion (lines, [Patterson1989]_ [Kienle1997]_), normalised by their maximum. Right, fraction of the CW signal at 20 mm carried by photons slower than :math:`t_{\\text{end}}`, for three absorptions. The vertical line marks 5 ns."
+
+msgid "Les fonctions ``pmcx.dettime`` et ``mcxdettime`` font ce calcul [pmcx]_. C'est ce qui permet de recalculer une TPSF avec d'autres portes que celles de la simulation, ou pour un autre :math:`\\mu_a` (en repondérant par :math:`e^{-\\mu_a L}`)."
+msgstr "The functions ``pmcx.dettime`` and ``mcxdettime`` do this computation [pmcx]_. This is what makes it possible to recompute a TPSF with gates other than those of the simulation, or for another :math:`\\mu_a` (by reweighting with :math:`e^{-\\mu_a L}`)."
+
+msgid "Si ``cfg`` contient ``tstart``, ``tstep`` et ``tend``, ``runforward`` appelle un solveur temporel (Crank-Nicolson) [redbirdpy]_. Le résultat a la forme :math:`N_{\\text{det}} \\times N_{\\text{src}} \\times N_t`, en mm\\ :sup:`-2` s\\ :sup:`-1`, et l'impulsion est appliquée à ``tstart``. Le pas de temps fixe la précision : avec 20 ps et des éléments de 1 mm, le pic est reproduit à 3 ou 4 % près et son instant à un pas près."
+msgstr "If ``cfg`` contains ``tstart``, ``tstep`` and ``tend``, ``runforward`` calls a time-domain solver (Crank-Nicolson) [redbirdpy]_. The result has shape :math:`N_{\\text{det}} \\times N_{\\text{src}} \\times N_t`, in mm\\ :sup:`-2` s\\ :sup:`-1`, and the impulse is applied at ``tstart``. The time step sets the accuracy: with 20 ps and 1 mm elements, the peak is reproduced within 3 or 4 % and its time within one step."

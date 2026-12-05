@@ -197,6 +197,26 @@ RADIOMETRIE_IMAGES = $(addprefix $(RAD_FIG)/, \
 $(RADIOMETRIE_IMAGES) &: $(RAD_FIG)/figures.py style.py
 	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
 
+BRU_FIG = bruit_acquisition/figures
+BRUIT_IMAGES = $(addprefix $(BRU_FIG)/, \
+	bru_modele.png bru_poisson.png bru_temporel_spatial.png bru_snr.png \
+	bru_quantification.png bru_ptc.png bru_obscurite.png bru_scmos.png \
+	bru_spectre_spatial.png bru_tia_schema.png bru_tia_psd.png \
+	bru_allan.png bru_gain.png bru_comptage.png bru_spectro.png \
+	bru_montage.png)
+$(BRUIT_IMAGES) &: $(BRU_FIG)/figures.py style.py
+	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
+
+# donnees.json est produit par calculs.py (redbirdpy + numba, ~10 min),
+# qui n'est pas lancé par make.
+MR_FIG = mcx_redbird/figures
+MCXRB_IMAGES = $(addprefix $(MR_FIG)/, \
+	mr_modeles.png mr_grille.png mr_detecteurs.png mr_ordre.png \
+	mr_cw_profondeur.png mr_cw_profil.png mr_reflectance.png \
+	mr_tpsf.png mr_fd.png mr_jacobien.png)
+$(MCXRB_IMAGES) &: $(MR_FIG)/figures.py $(MR_FIG)/donnees.json style.py
+	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
+
 #-------------------------------------------------------------------------------
 
 IMAGES = \
@@ -216,7 +236,9 @@ IMAGES = \
 	$(DETECTION_IMAGES) \
 	$(RECO3D_IMAGES) \
 	$(DM_OPTIQUE_IMAGES) \
-	$(RADIOMETRIE_IMAGES)
+	$(RADIOMETRIE_IMAGES) \
+	$(BRUIT_IMAGES) \
+	$(MCXRB_IMAGES)
 
 # Le site est construit deux fois : français à la racine de $(BUILDDIR),
 # anglais dans $(BUILDDIR)/en (traductions dans locales/).
