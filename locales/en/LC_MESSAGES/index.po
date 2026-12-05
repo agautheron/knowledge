@@ -16,6 +16,9 @@ msgstr "Hardware & Systems"
 msgid "Annexes"
 msgstr "Appendices"
 
+msgid "Modélisation"
+msgstr "Modelling"
+
 msgid "Knowledge Hub"
 msgstr "Knowledge Hub"
 

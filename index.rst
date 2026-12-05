@@ -37,7 +37,7 @@ Knowledge Hub
 
 .. toctree::
    :hidden:
-   :caption: Simulation
+   :caption: Modélisation
 
    transfert_radiatif/index
    radiometrie/index
@@ -322,7 +322,7 @@ Knowledge Hub
 
       </div>
 
-      <h2 class="course-group__title">Simulation</h2>
+      <h2 class="course-group__title">Modélisation</h2>
 
       <div class="course-grid">
 
@@ -752,7 +752,7 @@ Knowledge Hub
 
       </div>
 
-      <h2 class="course-group__title">Simulation</h2>
+      <h2 class="course-group__title">Modelling</h2>
 
       <div class="course-grid">
 
