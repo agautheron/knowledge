@@ -1,0 +1,185 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Comparer MCX et Redbird"
+msgstr "Comparing MCX and Redbird"
+
+msgid "*Notes de cours : trucs et astuces.*"
+msgstr "*Lecture notes: tips and tricks.*"
+
+msgid "`MCX <https://mcx.space>`_ (*Monte Carlo eXtreme*) suit des photons un par un dans une grille de voxels, sur GPU. `Redbird <https://github.com/fangq/redbird>`_ résout l'équation de diffusion par éléments finis sur un maillage tétraédrique. Les deux codes sont du même auteur, partagent le format des propriétés optiques et s'appellent l'un l'autre ; on les compare pourtant rarement du premier coup. Un écart de 30 %, un facteur 2 ou une phase décalée viennent presque toujours d'une **convention**, pas d'un bug : repère des voxels, point où l'on lit le détecteur, fluence ou réflectance, portes temporelles trop courtes, ordre des paires source-détecteur."
+msgstr "`MCX <https://mcx.space>`_ (*Monte Carlo eXtreme*) tracks photons one by one through a voxel grid, on a GPU. `Redbird <https://github.com/fangq/redbird>`_ solves the diffusion equation with finite elements on a tetrahedral mesh. Both codes have the same author, share the format of the optical properties and can call each other; yet they rarely agree at the first attempt. A 30 % gap, a factor of 2 or a shifted phase almost always comes from a **convention**, not from a bug: the voxel frame, the point where the detector is read, fluence versus reflectance, time gates that are too short, the ordering of source-detector pairs."
+
+msgid "Ces notes rassemblent ces pièges et la façon de les éviter. Elles supposent connus le principe du Monte Carlo et l'approximation de la diffusion (voir les cours *Radiative Transfer* et *Biomedical Optics*)."
+msgstr "These notes collect these pitfalls and how to avoid them. They assume that the principle of Monte Carlo and the diffusion approximation are known (see the *Radiative Transfer* and *Biomedical Optics* courses)."
+
+msgid "Règles d'or"
+msgstr "Golden rules"
+
+msgid "Règle"
+msgstr "Rule"
+
+msgid "Pourquoi"
+msgstr "Why"
+
+msgid "1"
+msgstr ""
+
+msgid "Construire le maillage **sur la grille de voxels** et poser ``cfg.issrcfrom0 = 1`` dans MCX."
+msgstr "Build the mesh **on the voxel grid** and set ``cfg.issrcfrom0 = 1`` in MCX."
+
+msgid "Les deux codes partagent alors exactement le même repère ; plus d'erreur d'un demi-voxel."
+msgstr "Both codes then share exactly the same frame; no more half-voxel errors."
+
+msgid "2"
+msgstr ""
+
+msgid "Passer :math:`\\mu_s = \\mu_s'/(1-g)` et :math:`g` à MCX, :math:`\\mu_s'` à Redbird, avec le **même indice** :math:`n`."
+msgstr "Give :math:`\\mu_s = \\mu_s'/(1-g)` and :math:`g` to MCX, :math:`\\mu_s'` to Redbird, with the **same index** :math:`n`."
+
+msgid "La diffusion ne voit que :math:`\\mu_s'` ; :math:`n` fixe à la fois la vitesse et la réflexion au bord."
+msgstr "Diffusion only sees :math:`\\mu_s'`; :math:`n` sets both the speed and the reflection at the boundary."
+
+msgid "3"
+msgstr ""
+
+msgid "``isreflect = 1`` dans MCX si le milieu a :math:`n \\neq 1`."
+msgstr "``isreflect = 1`` in MCX if the medium has :math:`n \\neq 1`."
+
+msgid "Redbird applique toujours la condition de bord de Robin avec :math:`R_{\\text{eff}}(n)`."
+msgstr "Redbird always applies the Robin boundary condition with :math:`R_{\\text{eff}}(n)`."
+
+msgid "4"
+msgstr ""
+
+msgid "Comparer **la même grandeur au même point** : fluence ou réflectance, à :math:`z = 0` ou à :math:`z = \\ell_{tr}`."
+msgstr "Compare **the same quantity at the same point**: fluence or reflectance, at :math:`z = 0` or at :math:`z = \\ell_{tr}`."
+
+msgid "Redbird lit ses détecteurs à :math:`\\ell_{tr}` sous la surface : jusqu'à 50 % d'écart sinon."
+msgstr "Redbird reads its detectors :math:`\\ell_{tr}` below the surface: up to 50 % difference otherwise."
+
+msgid "5"
+msgstr ""
+
+msgid "Ne comparer qu'à plus de 5 :math:`\\ell_{tr}` de la source et loin des bords latéraux du domaine."
+msgstr "Only compare more than 5 :math:`\\ell_{tr}` away from the source and far from the lateral edges of the domain."
+
+msgid "La diffusion est fausse près de la source ; un domaine trop petit perd des photons que le Monte Carlo aurait comptés."
+msgstr "Diffusion is wrong near the source; a domain that is too small loses photons that Monte Carlo would have counted."
+
+msgid "6"
+msgstr ""
+
+msgid "Choisir ``tend`` assez long (> 10 ns pour les faibles absorptions)."
+msgstr "Choose a long enough ``tend`` (> 10 ns for low absorption)."
+
+msgid "Les photons plus lents que ``tend`` sont perdus pour la fluence de MCX."
+msgstr "Photons slower than ``tend`` are lost for the MCX fluence."
+
+msgid "7"
+msgstr ""
+
+msgid "Lire l'ordre des paires source-détecteur dans ``sd``, ne jamais le supposer."
+msgstr "Read the ordering of source-detector pairs in ``sd``, never assume it."
+
+msgid "MCX, redbirdpy et Redbird MATLAB n'utilisent pas le même ordre."
+msgstr "MCX, redbirdpy and Redbird MATLAB do not use the same ordering."
+
+msgid "8"
+msgstr ""
+
+msgid "Vérifier la **règle de somme** :math:`\\sum_k J_k / M = -\\langle L \\rangle`."
+msgstr "Check the **sum rule** :math:`\\sum_k J_k / M = -\\langle L \\rangle`."
+
+msgid "Elle teste d'un coup le signe, la normalisation et le volume des jacobiens."
+msgstr "It tests the sign, the normalisation and the volume of the Jacobians in one go."
+
+msgid "Plan"
+msgstr "Outline"
+
+msgid "Chapitre"
+msgstr "Chapter"
+
+msgid "Contenu"
+msgstr "Content"
+
+msgid ":doc:`01_conventions`"
+msgstr ""
+
+msgid "Deux modèles, un repère : unités, propriétés optiques, voxels et nœuds, maillage sur la grille, conditions aux limites, sources."
+msgstr "Two models, one frame: units, optical properties, voxels and nodes, mesh on the grid, boundary conditions, sources."
+
+msgid ":doc:`02_cw`"
+msgstr ""
+
+msgid "Régime continu : point de comparaison, zone de validité de la diffusion, taille du domaine, bruit Monte Carlo."
+msgstr "Continuous wave: comparison point, validity range of diffusion, domain size, Monte Carlo noise."
+
+msgid ":doc:`03_temporel`"
+msgstr ""
+
+msgid "Portes temporelles, troncature par ``tend``, vitesse de la lumière, TPSF, domaine fréquentiel et conventions de phase."
+msgstr "Time gates, truncation by ``tend``, speed of light, TPSF, frequency domain and phase conventions."
+
+msgid ":doc:`04_detecteurs`"
+msgstr ""
+
+msgid "Fluence ou réflectance, :math:`\\phi/(2A)` et formule de Kienle, rayon des détecteurs, moyennage sur des voxels."
+msgstr "Fluence or reflectance, :math:`\\phi/(2A)` and Kienle's formula, detector radius, averaging over voxels."
+
+msgid ":doc:`05_jacobiens`"
+msgstr ""
+
+msgid "Born et Rytov, rejeu et méthode adjointe, signe, ordre des paires, normalisation nodale ou voxel, règle de somme."
+msgstr "Born and Rytov, replay and adjoint method, sign, pair ordering, nodal or voxel normalisation, sum rule."
+
+msgid ":doc:`06_atelier`"
+msgstr ""
+
+msgid "Procédure complète, scripts Python et MATLAB, tableau de dépannage, liste de contrôle."
+msgstr "Complete procedure, Python and MATLAB scripts, troubleshooting table, checklist."
+
+msgid "Scripts"
+msgstr ""
+
+msgid "Les scripts sont fournis en Python (``redbirdpy``, ``pmcx``) et en MATLAB (Redbird, ``mcxlab``) :"
+msgstr "The scripts are provided in Python (``redbirdpy``, ``pmcx``) and in MATLAB (Redbird, ``mcxlab``):"
+
+msgid "Script"
+msgstr ""
+
+msgid "Rôle"
+msgstr "Role"
+
+msgid "``grille_tetra``"
+msgstr ""
+
+msgid "Maillage tétraédrique construit sur la grille de voxels de MCX (6 tétraèdres par voxel) ; moyenne des nœuds par voxel."
+msgstr "Tetrahedral mesh built on the MCX voxel grid (6 tetrahedra per voxel); node average per voxel."
+
+msgid "``compare_cw``"
+msgstr ""
+
+msgid "Fluence et réflectance en régime continu."
+msgstr "Fluence and reflectance in continuous wave."
+
+msgid "``compare_temporel``"
+msgstr ""
+
+msgid "TPSF, domaine fréquentiel, transformée de Fourier."
+msgstr "TPSF, frequency domain, Fourier transform."
+
+msgid "``compare_jacobien``"
+msgstr ""
+
+msgid "Jacobien en absorption, différence finie, règle de somme, rejeu MCX."
+msgstr "Absorption Jacobian, finite difference, sum rule, MCX replay."
+
+msgid "Aucun GPU n'était disponible pour préparer ces notes. Les parties Redbird et analytiques des scripts ont été exécutées (Python et Octave) ; les parties MCX sont écrites d'après la documentation de ``mcxlab`` et ``pmcx`` mais **n'ont pas été exécutées**. Les courbes « MC » des figures viennent d'un petit Monte Carlo CPU écrit pour l'occasion (``figures/mc_cpu.py`` : milieu semi-infini, diffusion isotrope, réflexion de Fresnel), **pas de MCX**."
+msgstr "No GPU was available to prepare these notes. The Redbird and analytical parts of the scripts were run (Python and Octave); the MCX parts are written from the ``mcxlab`` and ``pmcx`` documentation but **were not run**. The \"MC\" curves in the figures come from a small CPU Monte Carlo written for the occasion (``figures/mc_cpu.py``: semi-infinite medium, isotropic scattering, Fresnel reflection), **not from MCX**."

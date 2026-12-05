@@ -1,0 +1,139 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Régime continu"
+msgstr "Continuous wave"
+
+msgid "Le régime continu (CW) est le premier test : une source constante, une fluence stationnaire. Si MCX et Redbird ne s'accordent pas ici, inutile d'aller plus loin. Les écarts viennent de trois sources : le **point** où l'on compare, la **zone** où la diffusion est valable, et la **taille du domaine** ; il faut ensuite les distinguer du **bruit** du Monte Carlo."
+msgstr "Continuous wave (CW) is the first test: a constant source, a steady fluence. If MCX and Redbird do not agree here, there is no point going further. Discrepancies come from three sources: the **point** where one compares, the **region** where diffusion is valid, and the **domain size**; they must then be told apart from Monte Carlo **noise**."
+
+msgid "Comparer au même point"
+msgstr "Comparing at the same point"
+
+msgid "``detval``, la valeur que Redbird renvoie pour un détecteur, est la fluence au point **enfoncé de** :math:`\\ell_{tr}` sous la surface (chapitre 1). Or la fluence varie fortement sur ce premier millimètre : près de la surface, elle **augmente** avec la profondeur, parce que des photons s'échappent par le bord."
+msgstr "``detval``, the value Redbird returns for a detector, is the fluence at the point **pushed in by** :math:`\\ell_{tr}` below the surface (chapter 1). Yet the fluence varies strongly over this first millimetre: near the surface it **increases** with depth, because photons escape through the boundary."
+
+msgid "À gauche, fluence de Redbird (traits pleins) à la surface et à :math:`z = \\ell_{tr}`, et solution analytique semi-infinie aux mêmes profondeurs (tirets). À droite, rapport entre ``detval`` et la solution analytique : évaluée à :math:`z = \\ell_{tr}` pour deux tailles de domaine, et à :math:`z = 0` (gris)."
+msgstr "Left, Redbird fluence (solid lines) at the surface and at :math:`z = \\ell_{tr}`, and semi-infinite analytical solution at the same depths (dashed). Right, ratio between ``detval`` and the analytical solution: evaluated at :math:`z = \\ell_{tr}` for two domain sizes, and at :math:`z = 0` (grey)."
+
+msgid "Comparer ``detval`` à la solution analytique **à la surface** donne un rapport de 1.3 à 1.5, presque constant : ce n'est pas une erreur de Redbird mais une erreur de lecture. Évaluée au bon point, la solution analytique s'accorde à quelques pour cent. Il en va de même avec MCX :"
+msgstr "Comparing ``detval`` with the analytical solution **at the surface** gives a ratio of 1.3 to 1.5, almost constant: this is not a Redbird error but a reading error. Evaluated at the right point, the analytical solution agrees within a few per cent. The same holds for MCX:"
+
+msgid "pour la fluence volumique, interpolez MCX à :math:`z = \\ell_{tr}` (ou moyennez Redbird sur les voxels de MCX) ;"
+msgstr "for the volume fluence, interpolate MCX at :math:`z = \\ell_{tr}` (or average Redbird over the MCX voxels);"
+
+msgid "pour les photons détectés, comparez à :math:`\\phi(z=0)/(2A)` (chapitre 4)."
+msgstr "for detected photons, compare with :math:`\\phi(z=0)/(2A)` (chapter 4)."
+
+msgid "Le voxel de surface de MCX est centré à :math:`z = 0.5` mm (voxels de 1 mm). Ce n'est ni la surface ni :math:`\\ell_{tr}` : sa fluence est 10 à 15 % plus faible que ``detval``."
+msgstr "The MCX surface voxel is centred at :math:`z = 0.5` mm (1 mm voxels). It is neither the surface nor :math:`\\ell_{tr}`: its fluence is 10 to 15 % lower than ``detval``."
+
+msgid "Là où la diffusion est valable"
+msgstr "Where diffusion is valid"
+
+msgid "La diffusion suppose une luminance presque isotrope. C'est faux :"
+msgstr "Diffusion assumes an almost isotropic radiance. This is wrong:"
+
+msgid "**près de la source**, à moins de quelques :math:`\\ell_{tr}` : le faisceau collimaté n'a pas encore été diffusé ;"
+msgstr "**near the source**, within a few :math:`\\ell_{tr}`: the collimated beam has not been scattered yet;"
+
+msgid "**près des bords**, sur une épaisseur de l'ordre de :math:`\\ell_{tr}` : la luminance sortante manque ;"
+msgstr "**near boundaries**, over a thickness of the order of :math:`\\ell_{tr}`: the outgoing radiance is missing;"
+
+msgid "dans les régions **peu diffusantes** ou très absorbantes (:math:`\\mu_a \\not\\ll \\mu_s'`) : liquide céphalo-rachidien, vaisseaux."
+msgstr "in **weakly scattering** or strongly absorbing regions (:math:`\\mu_a \\not\\ll \\mu_s'`): cerebrospinal fluid, vessels."
+
+msgid "À gauche, fluence le long de l'axe de la source : Monte Carlo CPU (points), solution semi-infinie et Redbird. Les traits verticaux marquent 1 et 3 :math:`\\ell_{tr}`. À droite, rapport du Monte Carlo à la diffusion juste sous la surface (:math:`z = 0.75` mm), en fonction de la distance à la source."
+msgstr "Left, fluence along the source axis: CPU Monte Carlo (dots), semi-infinite solution and Redbird. Vertical lines mark 1 and 3 :math:`\\ell_{tr}`. Right, ratio of Monte Carlo to diffusion just below the surface (:math:`z = 0.75` mm), versus distance from the source."
+
+msgid "Sous la source, le Monte Carlo voit le faisceau collimaté qui pénètre avant d'être diffusé ; la diffusion le remplace par une source isotrope à :math:`\\ell_{tr}`. Sur l'axe, la fluence Monte Carlo dépasse la diffusion d'un facteur 2 vers 3 mm et ne la rejoint qu'au-delà de 8 mm environ. Le long de la surface, l'accord est meilleur : 5 % dès 2 mm. Notez aussi la chute de Redbird vers 25 mm sur l'axe : c'est le fond du domaine (:math:`n_z = 25`)."
+msgstr "Below the source, Monte Carlo sees the collimated beam penetrating before being scattered; diffusion replaces it by an isotropic source at :math:`\\ell_{tr}`. On the axis, the Monte Carlo fluence exceeds diffusion by a factor of 2 around 3 mm and only joins it beyond about 8 mm. Along the surface, agreement is better: 5 % from 2 mm on. Note also the drop of Redbird towards 25 mm on the axis: this is the bottom of the domain (:math:`n_z = 25`)."
+
+msgid "Règle pratique : ne comparer qu'à plus de 5 :math:`\\ell_{tr}` de la source (au moins 5 mm) le long de la surface, et à plus de 8 à 10 :math:`\\ell_{tr}` sous la source. Avec :math:`\\mu_s' = 0.5` mm\\ :sup:`-1`, doublez ces distances."
+msgstr "Rule of thumb: only compare more than 5 :math:`\\ell_{tr}` from the source (at least 5 mm) along the surface, and more than 8 to 10 :math:`\\ell_{tr}` below the source. With :math:`\\mu_s' = 0.5` mm\\ :sup:`-1`, double these distances."
+
+msgid "Taille du domaine"
+msgstr "Domain size"
+
+msgid "Pour :math:`\\mu_a = 0.01` et :math:`\\mu_s' = 1` mm\\ :sup:`-1`, :math:`3/\\mu_{\\text{eff}} \\approx 17` mm : un détecteur à 20 mm demande une demi-largeur de près de 40 mm. La figure précédente (à droite) montre la chute du rapport aux grandes distances dans le petit domaine."
+msgstr "For :math:`\\mu_a = 0.01` and :math:`\\mu_s' = 1` mm\\ :sup:`-1`, :math:`3/\\mu_{\\text{eff}} \\approx 17` mm: a detector at 20 mm requires a half-width of nearly 40 mm. The previous figure (right) shows the drop of the ratio at large distances in the small domain."
+
+msgid "Si MCX et Redbird **partagent le même domaine fini**, la taille n'a plus d'importance pour la comparaison entre eux : les deux perdent les mêmes photons. Elle n'en a que pour la comparaison à l'analytique."
+msgstr "If MCX and Redbird **share the same finite domain**, its size no longer matters for the comparison between them: both lose the same photons. It only matters for the comparison with the analytical solution."
+
+msgid "Les deux codes ne traitent pas les faces de la même façon : MCX applique Fresnel sur toutes les faces (avec ``isreflect = 1``), Redbird la condition de Robin sur tout le bord du maillage. C'est cohérent. Mais si vous coupez le volume de MCX (``cfg.bc``, faces absorbantes) pour gagner du temps, le maillage de Redbird ne le sait pas."
+msgstr "The two codes do not treat faces the same way: MCX applies Fresnel on all faces (with ``isreflect = 1``), Redbird the Robin condition on the whole mesh boundary. This is consistent. But if you cut the MCX volume (``cfg.bc``, absorbing faces) to save time, the Redbird mesh does not know about it."
+
+msgid "Le bruit du Monte Carlo"
+msgstr "Monte Carlo noise"
+
+msgid "Le Monte Carlo est une estimation statistique. Pour une réflectance mesurée avec :math:`N_d` photons détectés de poids comparables :"
+msgstr "Monte Carlo is a statistical estimate. For a reflectance measured with :math:`N_d` detected photons of comparable weights:"
+
+msgid ""
+"\\frac{\\sigma_R}{R} \\approx \\frac{1}{\\sqrt{N_d}}, \\qquad\n"
+"N_d \\approx N\\,R\\,\\pi r_d^2."
+msgstr ""
+
+msgid "Avec :math:`R \\approx 1.8\\times 10^{-6}` mm\\ :sup:`-2` à 25 mm (:math:`\\mu_a = 0.01`, :math:`\\mu_s' = 1` mm\\ :sup:`-1`) et un détecteur de 1 mm de rayon, :math:`10^8` photons lancés n'en donnent qu'environ 570 au détecteur : 4 % d'incertitude."
+msgstr "With :math:`R \\approx 1.8\\times 10^{-6}` mm\\ :sup:`-2` at 25 mm (:math:`\\mu_a = 0.01`, :math:`\\mu_s' = 1` mm\\ :sup:`-1`) and a detector of 1 mm radius, :math:`10^8` launched photons give only about 570 at the detector: 4 % uncertainty."
+
+msgid "En pratique :"
+msgstr "In practice:"
+
+msgid "estimez l'incertitude par **deux simulations de germes différents** (ou en découpant les photons détectés en lots) ;"
+msgstr "estimate the uncertainty with **two simulations with different seeds** (or by splitting the detected photons into batches);"
+
+msgid "un écart MCX/Redbird qui **ne diminue pas** quand on multiplie :math:`N` par 4 n'est pas statistique : c'est une convention ;"
+msgstr "an MCX/Redbird gap that **does not decrease** when :math:`N` is multiplied by 4 is not statistical: it is a convention;"
+
+msgid "pour la fluence volumique, l'incertitude par voxel est bien plus grande près des détecteurs éloignés : moyennez sur des anneaux (symétrie de révolution) plutôt que de comparer voxel par voxel."
+msgstr "for the volume fluence, the per-voxel uncertainty is much larger near distant detectors: average over rings (rotational symmetry) rather than comparing voxel by voxel."
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 2.1 · Un rapport de 1.4"
+msgstr "Exercise 2.1 · A ratio of 1.4"
+
+msgid "On compare ``detval`` de Redbird à ``semi_infinite_cw`` évaluée aux positions des détecteurs, ``detpos`` (à :math:`z = 0`). Le rapport vaut 1.43 à 1.50 de 10 à 20 mm. Expliquer, puis corriger."
+msgstr "One compares Redbird ``detval`` with ``semi_infinite_cw`` evaluated at the detector positions, ``detpos`` (at :math:`z = 0`). The ratio is 1.43 to 1.50 from 10 to 20 mm. Explain, then correct."
+
+msgid "Solution"
+msgstr ""
+
+msgid "``meshprep`` a enfoncé les détecteurs de :math:`\\ell_{tr} \\approx 1` mm : ``detval`` est la fluence à :math:`z = \\ell_{tr}`, où elle est environ 1.45 fois plus grande qu'à la surface. Il faut évaluer la solution analytique en :math:`(\\rho, 0, \\ell_{tr})`. Le rapport tombe alors à :math:`1 \\pm 0.05`."
+msgstr "``meshprep`` pushed the detectors in by :math:`\\ell_{tr} \\approx 1` mm: ``detval`` is the fluence at :math:`z = \\ell_{tr}`, where it is about 1.45 times larger than at the surface. The analytical solution must be evaluated at :math:`(\\rho, 0, \\ell_{tr})`. The ratio then drops to :math:`1 \\pm 0.05`."
+
+msgid "Exercice 2.2 · Combien de photons ?"
+msgstr "Exercise 2.2 · How many photons?"
+
+msgid "À :math:`\\rho = 20` mm, la réflectance vaut :math:`6.8\\times 10^{-6}` mm\\ :sup:`-2` (:math:`\\mu_a = 0.01`, :math:`\\mu_s' = 1` mm\\ :sup:`-1`, :math:`n = 1.37`). Combien de photons faut-il lancer pour 2 % d'incertitude avec un détecteur de 1 mm de rayon ?"
+msgstr "At :math:`\\rho = 20` mm, the reflectance is :math:`6.8\\times 10^{-6}` mm\\ :sup:`-2` (:math:`\\mu_a = 0.01`, :math:`\\mu_s' = 1` mm\\ :sup:`-1`, :math:`n = 1.37`). How many photons must be launched for 2 % uncertainty with a detector of 1 mm radius?"
+
+msgid "Il faut :math:`N_d = 1/0.02^2 = 2500` photons détectés, donc :math:`N = N_d/(R\\,\\pi r_d^2) = 2500/(6.8\\times 10^{-6}\\times\\pi) \\approx 1.2\\times 10^8` photons lancés. À 25 mm, où :math:`R` est quatre fois plus faible, il en faudrait :math:`5\\times 10^8`."
+msgstr "One needs :math:`N_d = 1/0.02^2 = 2500` detected photons, hence :math:`N = N_d/(R\\,\\pi r_d^2) = 2500/(6.8\\times 10^{-6}\\times\\pi) \\approx 1.2\\times 10^8` launched photons. At 25 mm, where :math:`R` is four times lower, :math:`5\\times 10^8` would be needed."
+
+msgid "Exercice 2.3 · Domaine trop petit"
+msgstr "Exercise 2.3 · Domain too small"
+
+msgid "Le rapport MCX/analytique vaut 1.00 à 10 mm et 0.85 à 25 mm ; le rapport MCX/Redbird vaut 1.00 partout. Que conclure ?"
+msgstr "The MCX/analytical ratio is 1.00 at 10 mm and 0.85 at 25 mm; the MCX/Redbird ratio is 1.00 everywhere. What do you conclude?"
+
+msgid "Les deux codes s'accordent : la comparaison MCX/Redbird est réussie. L'écart à l'analytique vient du domaine fini, qui perd des photons par les bords, et que la solution semi-infinie ne voit pas. Pour comparer à l'analytique, il faut un domaine plus large et plus profond."
+msgstr "The two codes agree: the MCX/Redbird comparison is successful. The gap to the analytical solution comes from the finite domain, which loses photons through its boundaries, and which the semi-infinite solution does not see. To compare with the analytical solution, a wider and deeper domain is needed."
+
+msgid "Redbird résout dans le maillage, MCX dans le volume : un photon qui sort par une face latérale ou par le fond est perdu pour les deux. Si l'on compare à une solution **semi-infinie**, le domaine doit être assez grand pour que ces pertes soient négligeables. Avec :math:`W` la demi-largeur et :math:`H` l'épaisseur du domaine :"
+msgstr "Redbird solves inside the mesh, MCX inside the volume: a photon leaving through a lateral face or the bottom is lost for both. When comparing to a **semi-infinite** solution, the domain must be large enough for these losses to be negligible. With :math:`W` the half-width and :math:`H` the thickness of the domain:"
+
+msgid ""
+"W \\gtrsim \\rho_{\\max} + \\frac{3}{\\mu_{\\text{eff}}},\n"
+"\\qquad H \\gtrsim \\frac{\\rho_{\\max}}{2} + \\frac{3}{\\mu_{\\text{eff}}},\n"
+"\\qquad \\mu_{\\text{eff}} = \\sqrt{3\\mu_a(\\mu_a + \\mu_s')}."
+msgstr ""

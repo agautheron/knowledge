@@ -207,6 +207,16 @@ BRUIT_IMAGES = $(addprefix $(BRU_FIG)/, \
 $(BRUIT_IMAGES) &: $(BRU_FIG)/figures.py style.py
 	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
 
+# donnees.json est produit par calculs.py (redbirdpy + numba, ~10 min),
+# qui n'est pas lancé par make.
+MR_FIG = mcx_redbird/figures
+MCXRB_IMAGES = $(addprefix $(MR_FIG)/, \
+	mr_modeles.png mr_grille.png mr_detecteurs.png mr_ordre.png \
+	mr_cw_profondeur.png mr_cw_profil.png mr_reflectance.png \
+	mr_tpsf.png mr_fd.png mr_jacobien.png)
+$(MCXRB_IMAGES) &: $(MR_FIG)/figures.py $(MR_FIG)/donnees.json style.py
+	PYTHONPATH="$(PWD)":$(PYTHONPATH) python3 $<
+
 #-------------------------------------------------------------------------------
 
 IMAGES = \
@@ -227,7 +237,8 @@ IMAGES = \
 	$(RECO3D_IMAGES) \
 	$(DM_OPTIQUE_IMAGES) \
 	$(RADIOMETRIE_IMAGES) \
-	$(BRUIT_IMAGES)
+	$(BRUIT_IMAGES) \
+	$(MCXRB_IMAGES)
 
 # Le site est construit deux fois : français à la racine de $(BUILDDIR),
 # anglais dans $(BUILDDIR)/en (traductions dans locales/).

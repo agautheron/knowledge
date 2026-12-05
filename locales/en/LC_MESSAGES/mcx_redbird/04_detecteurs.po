@@ -1,0 +1,211 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Mesures aux détecteurs"
+msgstr "Detector measurements"
+
+msgid "« La valeur au détecteur » n'a pas le même sens dans les deux codes. MCX compte les photons qui **sortent** du milieu dans un disque ; Redbird lit la **fluence** en un point situé **sous** la surface. Ce chapitre fait le lien entre les deux."
+msgstr "\"The detector value\" does not have the same meaning in the two codes. MCX counts photons that **exit** the medium within a disc; Redbird reads the **fluence** at a point located **below** the surface. This chapter links the two."
+
+msgid "Trois façons de lire un détecteur"
+msgstr "Three ways to read a detector"
+
+msgid "Trois lectures d'un même détecteur. En (a), fluence moyenne dans quelques voxels de MCX sous le détecteur. En (b), photons détectés de MCX : réflectance diffuse, poids des photons sortis dans le disque de rayon :math:`r_d`, divisé par l'aire et le nombre de photons lancés. En (c), valeur de Redbird : fluence au point enfoncé de :math:`\\ell_{tr}` sous le détecteur."
+msgstr "Three readings of the same detector. In (a), mean fluence in a few MCX voxels below the detector. In (b), MCX detected photons: diffuse reflectance, weight of the photons exiting within the disc of radius :math:`r_d`, divided by the area and the number of launched photons. In (c), Redbird value: fluence at the point pushed in by :math:`\\ell_{tr}` below the detector."
+
+msgid "Lecture"
+msgstr "Reading"
+
+msgid "Grandeur"
+msgstr "Quantity"
+
+msgid "Unité (source unité)"
+msgstr "Unit (unit source)"
+
+msgid "Comment l'obtenir"
+msgstr "How to obtain it"
+
+msgid "volume MCX"
+msgstr "MCX volume"
+
+msgid "fluence :math:`\\phi` moyenne dans des voxels"
+msgstr "mean fluence :math:`\\phi` in voxels"
+
+msgid "mm\\ :sup:`-2`"
+msgstr ""
+
+msgid "``flux`` × ``tstep``, sommé sur les portes"
+msgstr "``flux`` × ``tstep``, summed over the gates"
+
+msgid "photons détectés MCX"
+msgstr "MCX detected photons"
+
+msgid "réflectance :math:`R` (flux sortant)"
+msgstr "reflectance :math:`R` (exiting flux)"
+
+msgid "``pmcx.cwdref`` / ``mcxcwdref``"
+msgstr ""
+
+msgid "Redbird"
+msgstr ""
+
+msgid "fluence :math:`\\phi(\\mathbf r_d + \\ell_{tr}\\hat{\\mathbf n})`"
+msgstr ""
+
+msgid "``detval`` de ``runforward``"
+msgstr "``detval`` from ``runforward``"
+
+msgid "Les trois ont la même unité, mais ce ne sont pas les mêmes grandeurs : la fluence et la réflectance diffèrent d'un facteur de l'ordre de :math:`2A \\approx 5.5` pour :math:`n = 1.37`. Une comparaison de (b) avec (c) sans conversion est fausse d'un facteur 8 à 9 ; une comparaison de (a) avec (c) l'est de 10 à 30 % parce que les profondeurs diffèrent."
+msgstr "All three have the same unit, but they are not the same quantities: fluence and reflectance differ by a factor of the order of :math:`2A \\approx 5.5` for :math:`n = 1.37`. Comparing (b) with (c) without conversion is wrong by a factor of 8 to 9; comparing (a) with (c) is wrong by 10 to 30 % because the depths differ."
+
+msgid "Fluence et réflectance en diffusion"
+msgstr "Fluence and reflectance in diffusion"
+
+msgid "En diffusion, le flux qui sort par la surface est :math:`J = -D\\, \\partial\\phi/\\partial z` (vers l'extérieur). La condition de Robin le relie à la fluence au bord :"
+msgstr "In diffusion, the flux exiting through the surface is :math:`J = -D\\, \\partial\\phi/\\partial z` (outwards). The Robin condition relates it to the fluence at the boundary:"
+
+msgid "J(\\rho) = \\frac{\\phi(\\rho, 0)}{2A}."
+msgstr ""
+
+msgid "C'est la formule à utiliser pour **Redbird** : on lit la fluence aux **nœuds de surface** (pas ``detval``) et on divise par :math:`2A`. La formule analytique de Kienle et Patterson (``semi_infinite_cw_flux``) calcule la même grandeur dans un milieu semi-infini ; elle combine dérivée normale et fluence à :math:`z = 0`."
+msgstr "This is the formula to use for **Redbird**: read the fluence at the **surface nodes** (not ``detval``) and divide by :math:`2A`. The analytical formula of Kienle and Patterson (``semi_infinite_cw_flux``) computes the same quantity in a semi-infinite medium; it combines the normal derivative and the fluence at :math:`z = 0`."
+
+msgid "À gauche, réflectance Monte Carlo (points, CPU) et formule de Kienle (traits) pour trois absorptions. À droite, rapport des deux, et rapport à :math:`\\phi(0)/(2A)` (carrés, :math:`\\mu_a = 0.01`). Au-delà de 4 mm, le Monte Carlo s'accorde avec Kienle à 3 à 8 % près ; près de la source, la diffusion est en défaut."
+msgstr "Left, Monte Carlo reflectance (dots, CPU) and Kienle's formula (lines) for three absorptions. Right, ratio of the two, and ratio to :math:`\\phi(0)/(2A)` (squares, :math:`\\mu_a = 0.01`). Beyond 4 mm, Monte Carlo agrees with Kienle within 3 to 8 %; near the source, diffusion fails."
+
+msgid "Rayon du détecteur"
+msgstr "Detector radius"
+
+msgid "Plus le disque de MCX est grand, plus il capte de photons : le bruit diminue comme :math:`1/r_d`. Mais la réflectance n'est pas constante sur le disque. Pour une fonction régulière, la moyenne sur un disque vaut :"
+msgstr "The larger the MCX disc, the more photons it collects: the noise decreases as :math:`1/r_d`. But the reflectance is not constant over the disc. For a smooth function, the average over a disc is:"
+
+msgid "et comme :math:`R` est convexe (décroissance quasi exponentielle), la moyenne est **toujours trop grande**. Pour :math:`\\mu_a = 0.01`, :math:`\\mu_s' = 1` mm\\ :sup:`-1`, :math:`n = 1.37` :"
+msgstr "and since :math:`R` is convex (nearly exponential decay), the average is **always too large**. For :math:`\\mu_a = 0.01`, :math:`\\mu_s' = 1` mm\\ :sup:`-1`, :math:`n = 1.37`:"
+
+msgid ":math:`\\rho` (mm)"
+msgstr ""
+
+msgid ":math:`r_d = 0.5`"
+msgstr ""
+
+msgid ":math:`r_d = 1`"
+msgstr ""
+
+msgid ":math:`r_d = 2`"
+msgstr ""
+
+msgid ":math:`r_d = 3`"
+msgstr ""
+
+msgid "5"
+msgstr ""
+
+msgid "1.006"
+msgstr ""
+
+msgid "1.025"
+msgstr ""
+
+msgid "1.108"
+msgstr ""
+
+msgid "1.286"
+msgstr ""
+
+msgid "10"
+msgstr ""
+
+msgid "1.004"
+msgstr ""
+
+msgid "1.014"
+msgstr ""
+
+msgid "1.058"
+msgstr ""
+
+msgid "1.134"
+msgstr ""
+
+msgid "20"
+msgstr ""
+
+msgid "1.002"
+msgstr ""
+
+msgid "1.009"
+msgstr ""
+
+msgid "1.035"
+msgstr ""
+
+msgid "1.079"
+msgstr ""
+
+msgid "Avec :math:`r_d = 1` mm, le biais reste sous 3 %. Au-delà, comparez Redbird **moyenné sur le même disque** (moyenne des nœuds de surface dans le disque, ou formule ci-dessus), pas sa valeur au centre."
+msgstr "With :math:`r_d = 1` mm, the bias stays below 3 %. Beyond that, compare with Redbird **averaged over the same disc** (average of the surface nodes within the disc, or the formula above), not with its value at the centre."
+
+msgid "Dans MCX, un photon est compté par un détecteur s'il sort du domaine à moins de :math:`r_d` du centre ``detpos``. Le détecteur doit donc être **sur** la surface (``detpos`` en :math:`z = 0` avec ``issrcfrom0 = 1``) ; un détecteur à l'intérieur ne capte que les photons sortis par une face voisine."
+msgstr "In MCX, a photon is counted by a detector if it exits the domain within :math:`r_d` of the ``detpos`` centre. The detector must therefore be **on** the surface (``detpos`` at :math:`z = 0` with ``issrcfrom0 = 1``); a detector inside only collects photons exiting through a nearby face."
+
+msgid "Moyenner des voxels"
+msgstr "Averaging voxels"
+
+msgid "Lire la fluence de MCX dans **un seul voxel** sous le détecteur est possible, mais le voxel de surface est centré à :math:`z = 0.5` mm (avec des voxels de 1 mm), alors que ``detval`` est à :math:`z = \\ell_{tr} \\approx 1` mm. Près de la surface, :math:`\\phi` **augmente** avec la profondeur (de 30 % environ entre :math:`z = 0` et :math:`z = 1` mm) : le voxel de surface donne 10 à 15 % de moins que ``detval``."
+msgstr "Reading the MCX fluence in **a single voxel** below the detector is possible, but the surface voxel is centred at :math:`z = 0.5` mm (with 1 mm voxels), whereas ``detval`` is at :math:`z = \\ell_{tr} \\approx 1` mm. Near the surface, :math:`\\phi` **increases** with depth (by about 30 % between :math:`z = 0` and :math:`z = 1` mm): the surface voxel gives 10 to 15 % less than ``detval``."
+
+msgid "Les ponts entre les deux codes (Redbird appelle MCX lorsque ``cfg`` contient un volume ``vol`` au lieu d'un maillage) lisent la fluence de MCX par une **moyenne sur un petit cube de voxels** autour du détecteur (paramètre ``avgsize``, voir ``rbvoxelmean``). C'est robuste au bruit, mais :"
+msgstr "The bridges between the two codes (Redbird calls MCX when ``cfg`` contains a ``vol`` volume instead of a mesh) read the MCX fluence by an **average over a small cube of voxels** around the detector (``avgsize`` parameter, see ``rbvoxelmean``). This is robust to noise, but:"
+
+msgid "la moyenne mélange plusieurs profondeurs et plusieurs distances ; elle n'est pas égale à la fluence au point ;"
+msgstr "the average mixes several depths and several distances; it is not equal to the fluence at the point;"
+
+msgid "sur la face du domaine, les voxels du cube qui tombent à l'extérieur ne doivent pas compter."
+msgstr "on the face of the domain, the voxels of the cube that fall outside must not count."
+
+msgid "Pour une **comparaison quantitative**, appliquez exactement la même moyenne à la solution de Redbird (moyenne des nœuds, puis des voxels du cube), plutôt que d'espérer que les deux lectures coïncident."
+msgstr "For a **quantitative comparison**, apply exactly the same average to the Redbird solution (node average, then average over the voxels of the cube), rather than hoping that the two readings coincide."
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "On compare ``cwdref`` de MCX à ``detval`` de Redbird et l'on trouve un rapport voisin de 0.11, presque constant avec :math:`\\rho`. D'où vient-il ?"
+msgstr "One compares MCX ``cwdref`` with Redbird ``detval`` and finds a ratio close to 0.11, almost constant with :math:`\\rho`. Where does it come from?"
+
+msgid "Solution"
+msgstr ""
+
+msgid "Exercice 4.2 · Choisir le rayon"
+msgstr "Exercise 4.2 · Choosing the radius"
+
+msgid "On veut une réflectance MCX à :math:`\\rho = 10` mm avec une incertitude statistique de 1 % et un biais de taille inférieur à 1 %. Avec :math:`r_d = 1` mm, :math:`10^8` photons donnent 2 % d'incertitude. Quel rayon et combien de photons ?"
+msgstr "One wants an MCX reflectance at :math:`\\rho = 10` mm with 1 % statistical uncertainty and a size bias below 1 %. With :math:`r_d = 1` mm, :math:`10^8` photons give 2 % uncertainty. Which radius and how many photons?"
+
+msgid "Le tableau donne un biais de 1.4 % pour :math:`r_d = 1` mm : il faut :math:`r_d \\approx 0.8` mm (le biais varie comme :math:`r_d^2`, soit :math:`1.4\\,\\% \\times 0.64 = 0.9\\,\\%`). Le nombre de photons détectés varie comme :math:`r_d^2` et l'incertitude comme :math:`1/(r_d\\sqrt{N})` : pour passer de 2 % à 1 % en réduisant :math:`r_d` de 1 à 0.8 mm, il faut :math:`N = 10^8 \\times 4 / 0.64 \\approx 6\\times 10^8` photons. On peut aussi garder :math:`r_d = 2` mm et corriger le biais en moyennant Redbird sur le même disque."
+msgstr "The table gives a 1.4 % bias for :math:`r_d = 1` mm: one needs :math:`r_d \\approx 0.8` mm (the bias scales as :math:`r_d^2`, giving :math:`1.4\\,\\% \\times 0.64 = 0.9\\,\\%`). The number of detected photons scales as :math:`r_d^2` and the uncertainty as :math:`1/(r_d\\sqrt{N})`: to go from 2 % to 1 % while reducing :math:`r_d` from 1 to 0.8 mm, one needs :math:`N = 10^8 \\times 4 / 0.64 \\approx 6\\times 10^8` photons. One can also keep :math:`r_d = 2` mm and correct the bias by averaging Redbird over the same disc."
+
+msgid "Les deux estimateurs de diffusion ne sont pas équivalents : :math:`\\phi(0)/(2A)` surestime la réflectance près de la source (de 25 % à 3 mm, 10 % à 10 mm) et ne rejoint le Monte Carlo qu'au-delà de 20 mm. La formule de Kienle, qui combine fluence et flux avec des coefficients tirés des équations de Fresnel, est plus proche du Monte Carlo. Ces écarts sont **du modèle**, pas des codes : ne cherchez pas à les corriger, mais choisissez le même estimateur quand vous comparez deux calculs de diffusion."
+msgstr "The two diffusion estimators are not equivalent: :math:`\\phi(0)/(2A)` overestimates the reflectance near the source (by 25 % at 3 mm, 10 % at 10 mm) and only joins Monte Carlo beyond 20 mm. Kienle's formula, which combines fluence and flux with coefficients derived from the Fresnel equations, is closer to Monte Carlo. These gaps belong **to the model**, not to the codes: do not try to correct them, but use the same estimator when comparing two diffusion calculations."
+
+msgid "Pour comparer Redbird à MCX par **les photons détectés**, calculez :math:`\\phi(z{=}0)/(2A)` dans Redbird. Pour comparer par **la fluence volumique**, utilisez ``detval`` (à :math:`\\ell_{tr}`) et la fluence MCX **interpolée à la même profondeur**, ou la moyenne des nœuds dans les voxels de MCX (chapitre 1)."
+msgstr "To compare Redbird with MCX through **detected photons**, compute :math:`\\phi(z{=}0)/(2A)` in Redbird. To compare through **the volume fluence**, use ``detval`` (at :math:`\\ell_{tr}`) and the MCX fluence **interpolated at the same depth**, or the node average in the MCX voxels (chapter 1)."
+
+msgid ""
+"\\langle R\\rangle_{r_d} \\approx R(\\rho) + \\frac{r_d^2}{8}\\,\n"
+"\\nabla^2 R(\\rho),"
+msgstr ""
+
+msgid "Rapport :math:`\\langle R\\rangle_{r_d}/R(\\rho)`"
+msgstr "Ratio :math:`\\langle R\\rangle_{r_d}/R(\\rho)`"
+
+msgid "Exercice 4.1 · Un facteur 9"
+msgstr "Exercise 4.1 · A factor of 9"
+
+msgid "``cwdref`` est une réflectance (flux sortant), ``detval`` une fluence à :math:`\\ell_{tr}`. Loin de la source, :math:`R \\approx \\phi(0)/(2A)` et, d'après la solution semi-infinie, :math:`\\phi(0)/\\phi(\\ell_{tr}) \\approx 0.7` pour :math:`\\rho` de 10 à 20 mm (la fluence croît sur le premier millimètre). Le rapport vaut donc :math:`0.7/(2A) = 0.7/5.5 \\approx 0.13`, et la formule de Kienle donne 0.11 à 0.12 : c'est bien l'écart observé. Il faut comparer des grandeurs identiques (:math:`\\phi(z{=}0)/(2A)` dans Redbird)."
+msgstr "``cwdref`` is a reflectance (exiting flux), ``detval`` a fluence at :math:`\\ell_{tr}`. Far from the source, :math:`R \\approx \\phi(0)/(2A)` and, from the semi-infinite solution, :math:`\\phi(0)/\\phi(\\ell_{tr}) \\approx 0.7` for :math:`\\rho` from 10 to 20 mm (the fluence increases over the first millimetre). The ratio is thus :math:`0.7/(2A) = 0.7/5.5 \\approx 0.13`, and Kienle's formula gives 0.11 to 0.12: this is indeed the observed gap. Identical quantities must be compared (:math:`\\phi(z{=}0)/(2A)` in Redbird)."

@@ -1,0 +1,285 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Knowledge\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Deux modèles, un repère"
+msgstr "Two models, one frame"
+
+msgid "Avant de comparer deux nombres, il faut s'assurer qu'ils décrivent **la même expérience** : même milieu, même source, même point d'observation, mêmes unités. Ce chapitre fixe ces conventions une fois pour toutes."
+msgstr "Before comparing two numbers, make sure they describe **the same experiment**: same medium, same source, same observation point, same units. This chapter sets these conventions once and for all."
+
+msgid "Ce que calcule chaque code"
+msgstr "What each code computes"
+
+msgid "À gauche, MCX lance des photons depuis un faisceau pinceau à la surface et les suit jusqu'à leur sortie ou leur absorption. À droite, Redbird remplace le faisceau par une source ponctuelle isotrope placée à :math:`z_0 = \\ell_{tr}` sous la surface et impose une condition de Robin, équivalente à une source image au-delà d'une frontière extrapolée :math:`-z_b`."
+msgstr "Left, MCX launches photons from a pencil beam at the surface and follows them until they exit or are absorbed. Right, Redbird replaces the beam by an isotropic point source placed at :math:`z_0 = \\ell_{tr}` below the surface and imposes a Robin condition, equivalent to an image source beyond an extrapolated boundary :math:`-z_b`."
+
+msgid "**MCX** résout l'équation du transfert radiatif (ETR) de manière statistique. Ses entrées sont :math:`\\mu_a`, :math:`\\mu_s`, :math:`g` et :math:`n` dans chaque voxel ; ses sorties sont une fluence (ou un taux de fluence) par voxel et par porte temporelle, et, si on le demande, la liste des photons détectés avec leurs chemins partiels."
+msgstr "**MCX** solves the radiative transfer equation (RTE) statistically. Its inputs are :math:`\\mu_a`, :math:`\\mu_s`, :math:`g` and :math:`n` in each voxel; its outputs are a fluence (or fluence rate) per voxel and per time gate and, on request, the list of detected photons with their partial path lengths."
+
+msgid "**Redbird** résout l'approximation de la diffusion :"
+msgstr "**Redbird** solves the diffusion approximation:"
+
+msgid ""
+"-\\nabla\\cdot\\big(D\\,\\nabla\\phi\\big) + \\Big(\\mu_a + \\frac{i\\omega}{v}\\Big)\\phi\n"
+"= S, \\qquad D = \\frac{1}{3(\\mu_a + \\mu_s')}, \\qquad v = \\frac{c_0}{n},"
+msgstr ""
+
+msgid "avec la condition de bord de Robin :"
+msgstr "with the Robin boundary condition:"
+
+msgid ""
+"\\phi + 2AD\\,\\frac{\\partial\\phi}{\\partial\\hat{\\mathbf n}} = 0, \\qquad\n"
+"A = \\frac{1 + R_{\\text{eff}}}{1 - R_{\\text{eff}}}."
+msgstr ""
+
+msgid "Ses entrées sont :math:`\\mu_a`, :math:`\\mu_s'` et :math:`n` par élément (ou par nœud) ; sa sortie est la fluence :math:`\\phi` à chaque nœud du maillage, et sa valeur aux détecteurs."
+msgstr "Its inputs are :math:`\\mu_a`, :math:`\\mu_s'` and :math:`n` per element (or per node); its output is the fluence :math:`\\phi` at every node of the mesh, and its value at the detectors."
+
+msgid "Les deux résultats ne peuvent coïncider que **là où la diffusion est valable** : loin de la source (plus de quelques :math:`\\ell_{tr} = 1/(\\mu_a + \\mu_s')`), pour :math:`\\mu_a \\ll \\mu_s'`, et en dehors des zones peu diffusantes. Le Monte Carlo est la référence ; la diffusion est une approximation."
+msgstr "The two results can only agree **where diffusion is valid**: far from the source (more than a few :math:`\\ell_{tr} = 1/(\\mu_a + \\mu_s')`), for :math:`\\mu_a \\ll \\mu_s'`, and outside weakly scattering regions. Monte Carlo is the reference; diffusion is an approximation."
+
+msgid "Unités"
+msgstr "Units"
+
+msgid "Les deux codes travaillent en **millimètres** :"
+msgstr "Both codes work in **millimetres**:"
+
+msgid "Grandeur"
+msgstr "Quantity"
+
+msgid "MCX"
+msgstr ""
+
+msgid "Redbird"
+msgstr ""
+
+msgid "Longueurs"
+msgstr "Lengths"
+
+msgid "voxels × ``unitinmm``"
+msgstr ""
+
+msgid "mm (coordonnées des nœuds)"
+msgstr "mm (node coordinates)"
+
+msgid ":math:`\\mu_a`, :math:`\\mu_s`, :math:`\\mu_s'`"
+msgstr ""
+
+msgid "mm\\ :sup:`-1`"
+msgstr ""
+
+msgid "Temps"
+msgstr "Time"
+
+msgid "s (``tstart``, ``tend``, ``tstep``)"
+msgstr ""
+
+msgid "s (``tstart``, ``tstep``, ``tend``), rad/s (``omega``)"
+msgstr ""
+
+msgid "Fluence CW, source unité"
+msgstr "CW fluence, unit source"
+
+msgid "mm\\ :sup:`-2` (après intégration sur les portes)"
+msgstr "mm\\ :sup:`-2` (after integration over the gates)"
+
+msgid "mm\\ :sup:`-2`"
+msgstr ""
+
+msgid "Réflectance"
+msgstr "Reflectance"
+
+msgid "mm\\ :sup:`-2` (``cwdref``)"
+msgstr ""
+
+msgid "à calculer : :math:`\\phi/(2A)` (chapitre 4)"
+msgstr "to be computed: :math:`\\phi/(2A)` (chapter 4)"
+
+msgid "Gardez ``unitinmm = 1`` (voxels de 1 mm) pendant la mise au point. Avec un autre pas, les positions de MCX (``srcpos``, ``detpos``) restent en **unités de voxel** alors que le maillage de Redbird est en mm : multipliez les coordonnées des nœuds par ``unitinmm``."
+msgstr "Keep ``unitinmm = 1`` (1 mm voxels) while debugging. With another step, MCX positions (``srcpos``, ``detpos``) stay in **voxel units** while the Redbird mesh is in mm: multiply the node coordinates by ``unitinmm``."
+
+msgid "Propriétés optiques"
+msgstr "Optical properties"
+
+msgid "Les deux codes rangent les propriétés dans un tableau ``prop`` de même forme : **une ligne par milieu**, la ligne 0 (première ligne) décrivant l'extérieur, colonnes ``[mua mus g n]``. Mais la deuxième colonne n'a pas le même sens :"
+msgstr "Both codes store the properties in a ``prop`` array of the same shape: **one row per medium**, row 0 (the first row) describing the outside, columns ``[mua mus g n]``. But the second column does not have the same meaning:"
+
+msgid "Colonne"
+msgstr "Column"
+
+msgid "1"
+msgstr ""
+
+msgid ":math:`\\mu_a`"
+msgstr ""
+
+msgid "2"
+msgstr ""
+
+msgid ":math:`\\mu_s` (coefficient de diffusion)"
+msgstr ":math:`\\mu_s` (scattering coefficient)"
+
+msgid ":math:`\\mu_s'` (coefficient réduit)"
+msgstr ":math:`\\mu_s'` (reduced coefficient)"
+
+msgid "3"
+msgstr ""
+
+msgid ":math:`g` (anisotropie)"
+msgstr ":math:`g` (anisotropy)"
+
+msgid "ignoré (souvent 0)"
+msgstr "ignored (often 0)"
+
+msgid "4"
+msgstr ""
+
+msgid ":math:`n`"
+msgstr ""
+
+msgid "On écrit donc une seule fois les propriétés :"
+msgstr "So the properties are written only once:"
+
+msgid "Passer :math:`\\mu_s'` à MCX avec :math:`g = 0.9` revient à diviser la diffusion par 10 : l'erreur la plus fréquente, et la plus spectaculaire. Inversement, ``g = 0`` avec :math:`\\mu_s = \\mu_s'` est parfaitement légitime pour MCX (diffusion isotrope) : loin de la source, le résultat est le même et la simulation est plus rapide."
+msgstr "Giving :math:`\\mu_s'` to MCX with :math:`g = 0.9` divides the scattering by 10: the most frequent mistake, and the most spectacular. Conversely, ``g = 0`` with :math:`\\mu_s = \\mu_s'` is perfectly legitimate for MCX (isotropic scattering): far from the source the result is the same and the simulation is faster."
+
+msgid "L'indice :math:`n` intervient **deux fois** : dans la vitesse :math:`v = c_0/n` (temps de vol, phase) et dans la réflexion au bord (:math:`R_{\\text{eff}}`). Un indice différent entre les deux codes donne à la fois un décalage temporel et une erreur d'amplitude."
+msgstr "The index :math:`n` enters **twice**: in the speed :math:`v = c_0/n` (time of flight, phase) and in the boundary reflection (:math:`R_{\\text{eff}}`). A different index between the two codes gives both a time shift and an amplitude error."
+
+msgid "Voxels et nœuds"
+msgstr "Voxels and nodes"
+
+msgid "C'est la source d'écart la plus sournoise : un décalage d'un demi-voxel sur la position de la source change la fluence de quelques pour cent près de la surface, et beaucoup plus près de la source."
+msgstr "This is the most insidious source of discrepancy: a half-voxel shift of the source position changes the fluence by a few per cent near the surface, and much more near the source."
+
+msgid "À gauche, avec ``cfg.issrcfrom0 = 1``, le voxel d'indice :math:`i` (compté à partir de 0) occupe :math:`[i, i+1]` : les coins des voxels (points bleus) sont aux coordonnées entières, les centres (croix) aux demi-entiers. Avec la convention par défaut (indices à partir de 1, en gris), tout est décalé d'une unité. À droite, chaque voxel est découpé en six tétraèdres le long de sa diagonale."
+msgstr "Left, with ``cfg.issrcfrom0 = 1``, the voxel of index :math:`i` (counted from 0) occupies :math:`[i, i+1]`: voxel corners (blue dots) are at integer coordinates, centres (crosses) at half-integers. With the default convention (indices from 1, in grey), everything is shifted by one unit. Right, each voxel is split into six tetrahedra along its diagonal."
+
+msgid "Dans MCX, ``cfg.issrcfrom0`` fixe l'origine du repère :"
+msgstr "In MCX, ``cfg.issrcfrom0`` sets the origin of the frame:"
+
+msgid "``issrcfrom0 = 1`` : le premier voxel occupe :math:`[0, 1]^3`. Une source en ``srcpos = [25, 25, 0]`` est sur la face supérieure, au coin commun de quatre voxels."
+msgstr "``issrcfrom0 = 1``: the first voxel occupies :math:`[0, 1]^3`. A source at ``srcpos = [25, 25, 0]`` is on the top face, at the corner shared by four voxels."
+
+msgid "``issrcfrom0 = 0`` (défaut de ``mcxlab``) : le premier voxel occupe :math:`[1, 2]^3` et la même source se trouve **un voxel plus loin** dans chaque direction, c'est-à-dire **à l'intérieur** du milieu en :math:`z`."
+msgstr "``issrcfrom0 = 0`` (``mcxlab`` default): the first voxel occupies :math:`[1, 2]^3` and the same source is **one voxel further** in each direction, that is **inside** the medium along :math:`z`."
+
+msgid "La solution la plus sûre : **construire le maillage de Redbird sur la grille de voxels**. Chaque coin de voxel devient un nœud, chaque voxel devient six tétraèdres. Avec ``issrcfrom0 = 1``, un point de coordonnées :math:`(x, y, z)` désigne le même endroit dans les deux codes. C'est ce que fait ``grille_tetra`` :"
+msgstr "The safest solution: **build the Redbird mesh on the voxel grid**. Each voxel corner becomes a node, each voxel becomes six tetrahedra. With ``issrcfrom0 = 1``, a point of coordinates :math:`(x, y, z)` refers to the same place in both codes. This is what ``grille_tetra`` does:"
+
+msgid "Pour comparer des volumes, on ramène la solution de Redbird aux voxels de MCX :"
+msgstr "To compare volumes, bring the Redbird solution onto the MCX voxels:"
+
+msgid "Un maillage plus fin que la grille (``iso2mesh``, ``s2m``) est possible, mais il faut alors **interpoler** la solution de Redbird aux centres des voxels (``meshinterp`` ou ``tsearchn``) plutôt que moyenner des nœuds. La grille tétraédrique a aussi l'avantage de donner exactement les mêmes frontières de régions que le volume étiqueté de MCX."
+msgstr "A mesh finer than the grid (``iso2mesh``, ``s2m``) is possible, but the Redbird solution must then be **interpolated** at the voxel centres (``meshinterp`` or ``tsearchn``) rather than averaged over nodes. The tetrahedral grid also has the advantage of giving exactly the same region boundaries as the labelled MCX volume."
+
+msgid "Conditions aux limites"
+msgstr "Boundary conditions"
+
+msgid "Situation"
+msgstr ""
+
+msgid "Milieu d'indice :math:`n`, extérieur d'indice 1"
+msgstr "Medium of index :math:`n`, outside of index 1"
+
+msgid "``isreflect = 1`` (Fresnel à chaque sortie)"
+msgstr "``isreflect = 1`` (Fresnel at every exit)"
+
+msgid ":math:`R_{\\text{eff}}(n)` calculé à partir de ``prop``"
+msgstr ":math:`R_{\\text{eff}}(n)` computed from ``prop``"
+
+msgid "Bord parfaitement absorbant"
+msgstr "Perfectly absorbing boundary"
+
+msgid "``isreflect = 0`` ou :math:`n = 1`"
+msgstr "``isreflect = 0`` or :math:`n = 1`"
+
+msgid ":math:`n = 1` (:math:`R_{\\text{eff}} = 0`, :math:`A = 1`)"
+msgstr ""
+
+msgid "Faces différentes"
+msgstr "Different faces"
+
+msgid "``cfg.bc`` (lettres par face)"
+msgstr "``cfg.bc`` (letters per face)"
+
+msgid "non prévu sur un maillage général"
+msgstr "not provided on a general mesh"
+
+msgid "Avec :math:`n = 1.37`, :math:`R_{\\text{eff}} \\approx 0.47` et :math:`A \\approx 2.8` : oublier ``isreflect`` dans MCX revient à simuler un autre milieu : la réflectance et la fluence diffèrent de plusieurs dizaines de pour cent."
+msgstr "With :math:`n = 1.37`, :math:`R_{\\text{eff}} \\approx 0.47` and :math:`A \\approx 2.8`: forgetting ``isreflect`` in MCX amounts to simulating another medium: reflectance and fluence differ by several tens of per cent."
+
+msgid "Pour un premier essai, mettez :math:`n = 1` **dans les deux codes** : plus de Fresnel ni de :math:`R_{\\text{eff}}`. Une fois l'accord obtenu, repassez à l'indice réel."
+msgstr "For a first try, set :math:`n = 1` **in both codes**: no more Fresnel nor :math:`R_{\\text{eff}}`. Once they agree, go back to the actual index."
+
+msgid "Sources"
+msgstr ""
+
+msgid "**MCX** lance par défaut un **faisceau pinceau** (``srctype = 'pencil'``) à ``srcpos`` dans la direction ``srcdir``. Le premier événement de diffusion a lieu en moyenne à :math:`1/\\mu_t` sous la surface."
+msgstr "**MCX** launches a **pencil beam** by default (``srctype = 'pencil'``) at ``srcpos`` in direction ``srcdir``. The first scattering event occurs on average :math:`1/\\mu_t` below the surface."
+
+msgid "**Redbird** place une **source ponctuelle isotrope** que ``meshprep`` enfonce de :math:`\\ell_{tr} = 1/(\\mu_a + \\mu_s')` le long de ``srcdir`` (et fait de même pour les détecteurs, le long de ``detdir``). C'est le modèle classique du faisceau collimaté en diffusion."
+msgstr "**Redbird** places an **isotropic point source** that ``meshprep`` pushes in by :math:`\\ell_{tr} = 1/(\\mu_a + \\mu_s')` along ``srcdir`` (and does the same for detectors, along ``detdir``). This is the classical model of a collimated beam in diffusion."
+
+msgid "Les deux sources sont équivalentes **loin de la source** seulement ; près d'elle, la diffusion surestime ou sous-estime la fluence selon la profondeur (chapitre 2)."
+msgstr "The two sources are equivalent **far from the source** only; near it, diffusion over- or underestimates the fluence depending on depth (chapter 2)."
+
+msgid "Donnez à Redbird la position **de surface** (comme à MCX) et laissez ``meshprep`` l'enfoncer. Si vous placez vous-même la source à :math:`\\ell_{tr}`, elle sera enfoncée deux fois."
+msgstr "Give Redbird the **surface** position (as for MCX) and let ``meshprep`` push it in. If you place the source at :math:`\\ell_{tr}` yourself, it will be pushed in twice."
+
+msgid "Normalisation"
+msgstr ""
+
+msgid "Avec ``isnormalized = 1`` (défaut), MCX normalise la fluence par l'énergie lancée : pour ``outputtype = 'flux'``, on obtient un taux de fluence en mm\\ :sup:`-2` s\\ :sup:`-1` par porte, pour une source d'énergie unité. La **fluence CW** est la somme sur les portes multipliée par la durée d'une porte :"
+msgstr "With ``isnormalized = 1`` (default), MCX normalises the fluence by the launched energy: for ``outputtype = 'flux'``, one obtains a fluence rate in mm\\ :sup:`-2` s\\ :sup:`-1` per gate, for a source of unit energy. The **CW fluence** is the sum over the gates times the gate duration:"
+
+msgid "\\phi_{\\text{CW}}(\\mathbf r) = \\sum_k \\text{flux}_k(\\mathbf r)\\,\\Delta t."
+msgstr ""
+
+msgid "Redbird résout pour une source de puissance unité : :math:`\\phi` est directement en mm\\ :sup:`-2`. Les deux nombres se comparent alors sans autre facteur."
+msgstr "Redbird solves for a source of unit power: :math:`\\phi` is directly in mm\\ :sup:`-2`. The two numbers can then be compared without any other factor."
+
+msgid "Exercices"
+msgstr "Exercises"
+
+msgid "Exercice 1.1 · Propriétés mal recopiées"
+msgstr "Exercise 1.1 · Mis-copied properties"
+
+msgid "Un utilisateur passe ``prop = [[0,0,1,1],[0.01, 1, 0.9, 1.37]]`` aux deux codes. Que simule MCX ? Quel est le rapport des :math:`\\ell_{tr}` vus par les deux codes ?"
+msgstr "A user gives ``prop = [[0,0,1,1],[0.01, 1, 0.9, 1.37]]`` to both codes. What does MCX simulate? What is the ratio of the :math:`\\ell_{tr}` seen by the two codes?"
+
+msgid "Solution"
+msgstr ""
+
+msgid "MCX voit :math:`\\mu_s = 1` mm\\ :sup:`-1` et :math:`g = 0.9`, donc :math:`\\mu_s' = 0.1` mm\\ :sup:`-1` ; Redbird voit :math:`\\mu_s' = 1` mm\\ :sup:`-1`. :math:`\\ell_{tr}` vaut 9.1 mm pour MCX et 0.99 mm pour Redbird : un rapport de 9. Le milieu de MCX est presque transparent à l'échelle des distances source-détecteur usuelles, la comparaison n'a aucun sens."
+msgstr "MCX sees :math:`\\mu_s = 1` mm\\ :sup:`-1` and :math:`g = 0.9`, hence :math:`\\mu_s' = 0.1` mm\\ :sup:`-1`; Redbird sees :math:`\\mu_s' = 1` mm\\ :sup:`-1`. :math:`\\ell_{tr}` is 9.1 mm for MCX and 0.99 mm for Redbird: a ratio of 9. The MCX medium is almost transparent on the scale of usual source-detector distances; the comparison is meaningless."
+
+msgid "Exercice 1.2 · Voxels de 0.5 mm"
+msgstr "Exercise 1.2 · 0.5 mm voxels"
+
+msgid "Un volume MCX de 60 × 60 × 30 voxels de 0.5 mm (``unitinmm = 0.5``), ``issrcfrom0 = 1``, source en ``srcpos = [60, 60, 0]``. Où placer la source dans un maillage Redbird construit avec ``grille_tetra(60, 60, 30, h=0.5)`` ?"
+msgstr "An MCX volume of 60 × 60 × 30 voxels of 0.5 mm (``unitinmm = 0.5``), ``issrcfrom0 = 1``, source at ``srcpos = [60, 60, 0]``. Where should the source go in a Redbird mesh built with ``grille_tetra(60, 60, 30, h=0.5)``?"
+
+msgid "La source MCX est en voxels : :math:`(60, 60, 0) \\times 0.5 = (30, 30, 0)` mm, sur la face supérieure. Le maillage a ses nœuds en mm (pas de 0.5) : on donne ``srcpos = [30, 30, 0]`` à Redbird."
+msgstr "The MCX source is in voxels: :math:`(60, 60, 0) \\times 0.5 = (30, 30, 0)` mm, on the top face. The mesh has its nodes in mm (step 0.5): give ``srcpos = [30, 30, 0]`` to Redbird."
+
+msgid "Exercice 1.3 · Moyenne des coins"
+msgstr "Exercise 1.3 · Corner average"
+
+msgid "Pourquoi la moyenne des huit coins est-elle une bonne estimation de la fluence au centre d'un voxel loin de la source, mais pas dans le voxel qui contient la source ?"
+msgstr "Why is the average of the eight corners a good estimate of the fluence at the centre of a voxel far from the source, but not in the voxel that contains the source?"
+
+msgid "La moyenne des coins est exacte pour une fonction trilinéaire et d'ordre :math:`h^2` pour une fonction régulière. Près de la source, :math:`\\phi \\propto 1/r` n'est ni régulière ni bien représentée par des éléments linéaires : ni la valeur aux nœuds ni la moyenne ne représentent la fluence moyenne du voxel. De toute façon, la diffusion n'est pas valable à cet endroit."
+msgstr "The corner average is exact for a trilinear function and of order :math:`h^2` for a smooth function. Near the source, :math:`\\phi \\propto 1/r` is neither smooth nor well represented by linear elements: neither the nodal value nor the average represents the mean fluence of the voxel. In any case, diffusion is not valid there."
+
+msgid "\\phi_{\\text{vox}}(i,j,k) \\approx \\frac18 \\sum_{c=1}^{8} \\phi_c,"
+msgstr ""
+
+msgid "où les :math:`\\phi_c` sont les valeurs aux huit coins du voxel. C'est la valeur au centre du voxel (exacte pour une fonction trilinéaire). Inversement, ne comparez pas le voxel de surface de MCX (centré à :math:`z = 0.5` mm) au nœud de surface de Redbird (à :math:`z = 0`) : près de la source, la fluence varie d'un facteur 2 sur un millimètre."
+msgstr "where the :math:`\\phi_c` are the values at the eight corners of the voxel. This is the value at the voxel centre (exact for a trilinear function). Conversely, do not compare the MCX surface voxel (centred at :math:`z = 0.5` mm) with the Redbird surface node (at :math:`z = 0`): near the source, the fluence changes by a factor of 2 over one millimetre."

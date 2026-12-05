@@ -33,6 +33,7 @@
   --dmo-accent: #0e7490;
   --rad-accent: #b45309;
   --bru-accent: #475569;
+  --mr-accent: #991b1b;
   --rt-accent-dark:   hsl(var(--rt-hue), 62%, 36%);
   --rt-bg:            hsl(var(--rt-hue), 55%, 96%);
 
@@ -364,6 +365,18 @@
 
 .course-card__header--bru ~ .course-card__body .course-card__cta {
   color: var(--bru-accent);
+}
+
+.course-card__header--mr {
+  background: var(--mr-accent);
+}
+
+.course-card__header--mr ~ .course-card__body .course-card__topics li::before {
+  color: var(--mr-accent);
+}
+
+.course-card__header--mr ~ .course-card__body .course-card__cta {
+  color: var(--mr-accent);
 }
 
 .course-card__header--ci {

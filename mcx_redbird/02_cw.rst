@@ -1,0 +1,184 @@
+Régime continu
+==============
+
+Le régime continu (CW) est le premier test : une source constante, une
+fluence stationnaire. Si MCX et Redbird ne s'accordent pas ici, inutile
+d'aller plus loin. Les écarts viennent de trois sources : le **point**
+où l'on compare, la **zone** où la diffusion est valable, et la **taille
+du domaine** ; il faut ensuite les distinguer du **bruit** du Monte Carlo.
+
+Comparer au même point
+----------------------
+
+``detval``, la valeur que Redbird renvoie pour un détecteur, est la
+fluence au point **enfoncé de** :math:`\ell_{tr}` sous la surface
+(chapitre 1). Or la fluence varie fortement sur ce premier millimètre :
+près de la surface, elle **augmente** avec la profondeur, parce que des
+photons s'échappent par le bord.
+
+.. figure:: figures/mr_cw_profondeur.png
+   :width: 100%
+   :align: center
+
+   À gauche, fluence de Redbird (traits pleins) à la surface et à
+   :math:`z = \ell_{tr}`, et solution analytique semi-infinie aux mêmes
+   profondeurs (tirets). À droite, rapport entre ``detval`` et la solution
+   analytique : évaluée à :math:`z = \ell_{tr}` pour deux tailles de
+   domaine, et à :math:`z = 0` (gris).
+
+Comparer ``detval`` à la solution analytique **à la surface** donne un
+rapport de 1.3 à 1.5, presque constant : ce n'est pas une erreur de
+Redbird mais une erreur de lecture. Évaluée au bon point, la solution
+analytique s'accorde à quelques pour cent. Il en va de même avec MCX :
+
+- pour la fluence volumique, interpolez MCX à :math:`z = \ell_{tr}` (ou
+  moyennez Redbird sur les voxels de MCX) ;
+- pour les photons détectés, comparez à :math:`\phi(z=0)/(2A)` (chapitre 4).
+
+.. warning::
+
+   Le voxel de surface de MCX est centré à :math:`z = 0.5` mm (voxels de
+   1 mm). Ce n'est ni la surface ni :math:`\ell_{tr}` : sa fluence est 10
+   à 15 % plus faible que ``detval``.
+
+Là où la diffusion est valable
+------------------------------
+
+La diffusion suppose une luminance presque isotrope. C'est faux :
+
+- **près de la source**, à moins de quelques :math:`\ell_{tr}` : le faisceau
+  collimaté n'a pas encore été diffusé ;
+- **près des bords**, sur une épaisseur de l'ordre de :math:`\ell_{tr}` :
+  la luminance sortante manque ;
+- dans les régions **peu diffusantes** ou très absorbantes
+  (:math:`\mu_a \not\ll \mu_s'`) : liquide céphalo-rachidien, vaisseaux.
+
+.. figure:: figures/mr_cw_profil.png
+   :width: 100%
+   :align: center
+
+   À gauche, fluence le long de l'axe de la source : Monte Carlo CPU
+   (points), solution semi-infinie et Redbird. Les traits verticaux
+   marquent 1 et 3 :math:`\ell_{tr}`. À droite, rapport du Monte Carlo à
+   la diffusion juste sous la surface (:math:`z = 0.75` mm), en fonction
+   de la distance à la source.
+
+Sous la source, le Monte Carlo voit le faisceau collimaté qui pénètre
+avant d'être diffusé ; la diffusion le remplace par une source isotrope à
+:math:`\ell_{tr}`. Sur l'axe, la fluence Monte Carlo dépasse la diffusion
+d'un facteur 2 vers 3 mm et ne la rejoint qu'au-delà de 8 mm environ. Le
+long de la surface, l'accord est meilleur : 5 % dès 2 mm. Notez aussi la
+chute de Redbird vers 25 mm sur l'axe : c'est le fond du domaine
+(:math:`n_z = 25`).
+
+.. tip::
+
+   Règle pratique : ne comparer qu'à plus de 5 :math:`\ell_{tr}` de la
+   source (au moins 5 mm) le long de la surface, et à plus de 8 à
+   10 :math:`\ell_{tr}` sous la source. Avec :math:`\mu_s' = 0.5`
+   mm\ :sup:`-1`, doublez ces distances.
+
+Taille du domaine
+-----------------
+
+Redbird résout dans le maillage, MCX dans le volume : un photon qui sort
+par une face latérale ou par le fond est perdu pour les deux. Si l'on
+compare à une solution **semi-infinie**, le domaine doit être assez grand
+pour que ces pertes soient négligeables. Avec :math:`W` la demi-largeur
+et :math:`H` l'épaisseur du domaine :
+
+.. math::
+
+   W \gtrsim \rho_{\max} + \frac{3}{\mu_{\text{eff}}},
+   \qquad H \gtrsim \frac{\rho_{\max}}{2} + \frac{3}{\mu_{\text{eff}}},
+   \qquad \mu_{\text{eff}} = \sqrt{3\mu_a(\mu_a + \mu_s')}.
+
+Pour :math:`\mu_a = 0.01` et :math:`\mu_s' = 1` mm\ :sup:`-1`,
+:math:`3/\mu_{\text{eff}} \approx 17` mm : un détecteur à 20 mm demande une
+demi-largeur de près de 40 mm. La figure précédente (à droite) montre la
+chute du rapport aux grandes distances dans le petit domaine.
+
+Si MCX et Redbird **partagent le même domaine fini**, la taille n'a plus
+d'importance pour la comparaison entre eux : les deux perdent les mêmes
+photons. Elle n'en a que pour la comparaison à l'analytique.
+
+.. note::
+
+   Les deux codes ne traitent pas les faces de la même façon : MCX applique
+   Fresnel sur toutes les faces (avec ``isreflect = 1``), Redbird la
+   condition de Robin sur tout le bord du maillage. C'est cohérent.
+   Mais si vous coupez le volume de MCX (``cfg.bc``, faces absorbantes)
+   pour gagner du temps, le maillage de Redbird ne le sait pas.
+
+Le bruit du Monte Carlo
+-----------------------
+
+Le Monte Carlo est une estimation statistique. Pour une réflectance
+mesurée avec :math:`N_d` photons détectés de poids comparables :
+
+.. math::
+
+   \frac{\sigma_R}{R} \approx \frac{1}{\sqrt{N_d}}, \qquad
+   N_d \approx N\,R\,\pi r_d^2.
+
+Avec :math:`R \approx 1.8\times 10^{-6}` mm\ :sup:`-2` à 25 mm
+(:math:`\mu_a = 0.01`, :math:`\mu_s' = 1` mm\ :sup:`-1`) et un détecteur
+de 1 mm de rayon, :math:`10^8` photons lancés n'en donnent qu'environ 570
+au détecteur : 4 % d'incertitude.
+
+En pratique :
+
+- estimez l'incertitude par **deux simulations de germes différents**
+  (ou en découpant les photons détectés en lots) ;
+- un écart MCX/Redbird qui **ne diminue pas** quand on multiplie
+  :math:`N` par 4 n'est pas statistique : c'est une convention ;
+- pour la fluence volumique, l'incertitude par voxel est bien plus grande
+  près des détecteurs éloignés : moyennez sur des anneaux (symétrie de
+  révolution) plutôt que de comparer voxel par voxel.
+
+Exercices
+---------
+
+Exercice 2.1 · Un rapport de 1.4
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+On compare ``detval`` de Redbird à ``semi_infinite_cw`` évaluée aux
+positions des détecteurs, ``detpos`` (à :math:`z = 0`). Le rapport vaut
+1.43 à 1.50 de 10 à 20 mm. Expliquer, puis corriger.
+
+.. solution::
+
+   ``meshprep`` a enfoncé les détecteurs de :math:`\ell_{tr} \approx 1`
+   mm : ``detval`` est la fluence à :math:`z = \ell_{tr}`, où elle est
+   environ 1.45 fois plus grande qu'à la surface. Il faut évaluer la
+   solution analytique en :math:`(\rho, 0, \ell_{tr})`. Le rapport tombe
+   alors à :math:`1 \pm 0.05`.
+
+Exercice 2.2 · Combien de photons ?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+À :math:`\rho = 20` mm, la réflectance vaut :math:`6.8\times 10^{-6}`
+mm\ :sup:`-2` (:math:`\mu_a = 0.01`, :math:`\mu_s' = 1`
+mm\ :sup:`-1`, :math:`n = 1.37`). Combien de photons faut-il lancer pour
+2 % d'incertitude avec un détecteur de 1 mm de rayon ?
+
+.. solution::
+
+   Il faut :math:`N_d = 1/0.02^2 = 2500` photons détectés, donc
+   :math:`N = N_d/(R\,\pi r_d^2) = 2500/(6.8\times 10^{-6}\times\pi)
+   \approx 1.2\times 10^8` photons lancés. À 25 mm, où :math:`R` est
+   quatre fois plus faible, il en faudrait :math:`5\times 10^8`.
+
+Exercice 2.3 · Domaine trop petit
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Le rapport MCX/analytique vaut 1.00 à 10 mm et 0.85 à 25 mm ; le rapport
+MCX/Redbird vaut 1.00 partout. Que conclure ?
+
+.. solution::
+
+   Les deux codes s'accordent : la comparaison MCX/Redbird est réussie.
+   L'écart à l'analytique vient du domaine fini, qui perd des photons
+   par les bords, et que la solution semi-infinie ne voit pas. Pour
+   comparer à l'analytique, il faut un domaine plus large et plus
+   profond.
