@@ -9,6 +9,8 @@ Reconstruction 3D par stéréovision
    - Estimer un modèle de façon robuste avec RANSAC.
    - Exprimer la géométrie épipolaire et l'exploiter pour la reconstruction.
 
+Diapositives du cours : `diapositives <../slides/reco3d/index.html>`__.
+
 Introduction
 ------------
 

@@ -162,3 +162,6 @@ msgstr "Animate with a ``QTimer`` and ``update()``, never with a loop."
 
 msgid "Ressources : documentation de Qt 5 (https://doc.qt.io/qt-5/classes.html) et de PyQt5 (https://www.riverbankcomputing.com/static/Docs/PyQt5/)."
 msgstr "Resources: Qt 5 documentation (https://doc.qt.io/qt-5/classes.html) and PyQt5 documentation (https://www.riverbankcomputing.com/static/Docs/PyQt5/)."
+
+msgid "Diapositives du cours : `diapositives <../slides/gui/index.html>`__."
+msgstr "Lecture slides: `slides <../slides/gui/index.html>`__."

@@ -232,3 +232,6 @@ msgstr "The Canny detector chains smoothing, gradient magnitude, non-maximum sup
 
 msgid "La transformée de Hough transforme la détection d'une forme paramétrée en une recherche de maxima dans une matrice d'accumulation ; la paramétrisation polaire :math:`\\rho = x\\cos\\theta + y\\sin\\theta` traite toutes les droites."
 msgstr "The Hough transform turns the detection of a parametric shape into a search for maxima in an accumulator matrix; the polar parameterisation :math:`\\rho = x\\cos\\theta + y\\sin\\theta` handles all lines."
+
+msgid "Diapositives du cours : `diapositives <../slides/detection-contours/index.html>`__."
+msgstr "Lecture slides: `slides <../slides/detection-contours/index.html>`__."

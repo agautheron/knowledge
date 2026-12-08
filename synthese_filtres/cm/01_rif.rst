@@ -11,6 +11,8 @@ Partie 1 · Synthèse de filtres RIF
    - Synthétiser un filtre RIF par la méthode des fenêtres, par
      échantillonnage fréquentiel et par l'algorithme de Parks-McClellan.
 
+Diapositives du cours : `diapositives <../slides/partie1/index.html>`__.
+
 Rappels
 -------
 

@@ -11,6 +11,8 @@ Partie 1 · Programmation orientée objet en Python
      le polymorphisme.
    - Structurer une application selon l'architecture modèle-vue-contrôleur.
 
+Diapositives du cours : `diapositives <../slides/poo/index.html>`__.
+
 Langages et paradigmes
 ----------------------
 

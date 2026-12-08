@@ -712,3 +712,6 @@ msgstr ""
 
 msgid ":math:`\\Gamma_Y(\\nu) = |H(\\nu)|^2\\,\\Gamma_X(\\nu)`"
 msgstr ""
+
+msgid "Diapositives du cours : `diapositives <../slides/caracterisation/index.html>`__."
+msgstr "Lecture slides: `slides <../slides/caracterisation/index.html>`__."

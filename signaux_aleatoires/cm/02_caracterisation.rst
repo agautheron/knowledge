@@ -14,6 +14,8 @@ Chapitre 2 · Caractérisation des signaux aléatoires
    - Prédire les caractéristiques d'un signal aléatoire en sortie d'un
      filtre linéaire invariant dans le temps.
 
+Diapositives du cours : `diapositives <../slides/caracterisation/index.html>`__.
+
 Signal aléatoire et moments statistiques
 ----------------------------------------
 

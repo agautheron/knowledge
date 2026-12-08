@@ -450,3 +450,6 @@ msgstr "The epipolar constraint :math:`x_d^{\\,t}\\,F\\,x_g = 0` reduces the cor
 
 msgid "En configuration rectifiée, la profondeur se déduit de la disparité."
 msgstr "In a rectified configuration, depth is deduced from disparity."
+
+msgid "Diapositives du cours : `diapositives <../slides/reco3d/index.html>`__."
+msgstr "Lecture slides: `slides <../slides/reco3d/index.html>`__."

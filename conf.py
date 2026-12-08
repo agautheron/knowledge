@@ -27,7 +27,7 @@ gettext_location = False
 tags.add("lang_" + language)  # noqa: F821
 
 templates_path   = ["_templates"]
-exclude_patterns = ["_build", "public", "locales", "biomedical_optics/slides"]
+exclude_patterns = ["_build", "public", "locales", "*/slides", "node_modules"]
 html_static_path = ["_static"]
 html_extra_path  = []
 

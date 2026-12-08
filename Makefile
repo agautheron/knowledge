@@ -282,17 +282,18 @@ html: Makefile _static/katex/katex.min.js $(IMAGES)
 		"$(SOURCEDIR)" "$(BUILDDIR)/en" $(SPHINXOPTS) $(O)
 	$(call copy_extra,$(BUILDDIR)/en)
 
-# Slides Slidev du cours Biomedical Optics (CM1–CM5), à lancer après html :
-# nécessite Node.js >= 20. Les decks sont construits dans
-# $(BUILDDIR)/biomedical_optics/slides puis copiés pour le site anglais,
-# afin que les liens relatifs vers les notes de cours restent valides.
-BO_SLIDES = biomedical_optics/slides
+# Slides Slidev (sources dans <cours>/slides/), à lancer après html :
+# nécessite Node.js >= 20. Chaque deck est construit dans
+# $(BUILDDIR)/<cours>/slides/<deck>/ (voir slides.mjs), puis copié pour le
+# site anglais, afin que les liens relatifs depuis les pages restent valides.
+SLIDE_COURSES = $(patsubst %/slides/,%,$(wildcard */slides/))
 slides: $(BIOMEDICAL_OPTICS_IMAGES)
-	cd $(BO_SLIDES) && npm ci --no-audit --no-fund \
-		&& node build.mjs "$(abspath $(BUILDDIR))/biomedical_optics/slides"
-	rm -rf "$(BUILDDIR)/en/biomedical_optics/slides"
-	mkdir -p "$(BUILDDIR)/en/biomedical_optics"
-	cp -r "$(BUILDDIR)/biomedical_optics/slides" "$(BUILDDIR)/en/biomedical_optics/"
+	npm ci --no-audit --no-fund
+	node slides.mjs "$(abspath $(BUILDDIR))"
+	for c in $(SLIDE_COURSES); do \
+		rm -rf "$(BUILDDIR)/en/$$c/slides"; mkdir -p "$(BUILDDIR)/en/$$c"; \
+		cp -r "$(BUILDDIR)/$$c/slides" "$(BUILDDIR)/en/$$c/"; \
+	done
 
 # Mise à jour des catalogues de traduction après modification des sources
 gettext: Makefile

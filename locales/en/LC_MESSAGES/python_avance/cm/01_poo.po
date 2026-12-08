@@ -276,3 +276,6 @@ msgstr "Unit tests automate checking and non-regression."
 
 msgid "La POO facilite la réutilisation d'une chaîne de traitement de données."
 msgstr "OOP makes it easier to reuse a data processing pipeline."
+
+msgid "Diapositives du cours : `diapositives <../slides/poo/index.html>`__."
+msgstr "Lecture slides: `slides <../slides/poo/index.html>`__."

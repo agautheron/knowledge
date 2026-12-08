@@ -259,3 +259,6 @@ msgstr "Risk of instability due to the poles."
 
 msgid "Plus sensibles aux erreurs de quantification des coefficients."
 msgstr "More sensitive to coefficient quantisation errors."
+
+msgid "Diapositives du cours : `diapositives <../slides/partie2/index.html>`__."
+msgstr "Lecture slides: `slides <../slides/partie2/index.html>`__."

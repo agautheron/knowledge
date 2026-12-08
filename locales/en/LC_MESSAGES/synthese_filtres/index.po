@@ -72,3 +72,6 @@ msgstr "Prerequisites"
 
 msgid "Transformée en :math:`z`, transformée de Fourier à temps discret, convolution (voir :doc:`../traitement_signal/index`)."
 msgstr ":math:`z`-transform, discrete-time Fourier transform, convolution (see :doc:`../traitement_signal/index`)."
+
+msgid "Diapositives de présentation du module : `cadre du module <slides/partie0/index.html>`__."
+msgstr "Module introduction slides: `module overview <slides/partie0/index.html>`__."

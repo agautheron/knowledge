@@ -11,6 +11,8 @@ Chapitre 3 · Estimation
    - Comparer les estimateurs spectraux simple, moyenné et de Welch, et
      choisir leurs paramètres.
 
+Diapositives du cours : `diapositives <../slides/estimation/index.html>`__.
+
 Pourquoi estimer ?
 ------------------
 

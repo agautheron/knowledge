@@ -9,6 +9,8 @@ Contours et transformée de Hough
    - Comprendre les quatre étapes du détecteur de Canny.
    - Détecter des droites et des cercles avec la transformée de Hough.
 
+Diapositives du cours : `diapositives <../slides/detection-contours/index.html>`__.
+
 Détection de contours
 ---------------------
 

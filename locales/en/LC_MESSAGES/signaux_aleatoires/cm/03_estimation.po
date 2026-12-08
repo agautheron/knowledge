@@ -448,3 +448,6 @@ msgstr "fairly fine (:math:`1/M_3`)"
 
 msgid "En pratique, l'estimateur de Welch est le plus utilisé (``scipy.signal.welch`` en Python, ``pwelch`` en MATLAB)."
 msgstr "In practice, the Welch estimator is the most widely used (``scipy.signal.welch`` in Python, ``pwelch`` in MATLAB)."
+
+msgid "Diapositives du cours : `diapositives <../slides/estimation/index.html>`__."
+msgstr "Lecture slides: `slides <../slides/estimation/index.html>`__."

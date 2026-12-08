@@ -10,6 +10,8 @@ Chapitre 4 · Filtrage adapté : détecter un signal noyé dans le bruit
    - Établir le filtre adapté, qui maximise le SNR en sortie, pour un bruit
      blanc, coloré ou quelconque.
 
+Diapositives du cours : `diapositives <../slides/filtrage/index.html>`__.
+
 Problème de détection
 ---------------------
 
