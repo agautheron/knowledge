@@ -19,9 +19,14 @@
 .box {
   border-left: 4px solid var(--bo-accent);
   background: #fdf2f4;
+  color: #1f2937;
   padding: 0.4rem 0.8rem;
   margin: 0.5rem 0;
   border-radius: 0.2rem;
 }
 .small { font-size: 0.8rem; }
 .caption { font-size: 0.7rem; color: #4b5563; text-align: center; margin-top: 0.2rem; }
+/* Les decks sont en mode clair (colorSchema: light) : figures sur fond blanc.
+   Si le mode sombre est forcé, les encadrés restent lisibles. */
+html.dark .box { background: #3a1a22; color: #f3f4f6; }
+html.dark .caption, html.dark .cite { color: #9ca3af; }
