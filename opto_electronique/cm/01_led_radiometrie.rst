@@ -13,6 +13,8 @@ Chapitre 1 · LED, radiométrie et sources d'éclairage
    - Comparer les sources d'éclairage (efficacité lumineuse, indice de rendu
      des couleurs, durée de vie).
 
+Diapositives du cours : `diapositives <../slides/led/index.html>`__.
+
 .. note::
 
    Ce chapitre est adapté d'un contenu original de Raphaël Clerc.

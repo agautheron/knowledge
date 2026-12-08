@@ -12,6 +12,8 @@ Partie « Filtrage numérique » du module *Filtrage numérique avancé* de CPE
 Lyon, en 4\ :sup:`e` année PSM (semestre S8). Ce module est préparé avec
 Mathieu Bajodek et Abdelbassat Massouri.
 
+Diapositives de présentation du module : `cadre du module <slides/partie0/index.html>`__.
+
 Présentation
 ------------
 

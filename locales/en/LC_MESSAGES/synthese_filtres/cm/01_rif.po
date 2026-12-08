@@ -368,3 +368,6 @@ msgstr "They are less efficient than an IIR filter with the same characteristics
 
 msgid "**Méthodes de synthèse** : fenêtres, échantillonnage fréquentiel, Parks-McClellan (Remez)."
 msgstr "**Design methods**: windows, frequency sampling, Parks-McClellan (Remez)."
+
+msgid "Diapositives du cours : `diapositives <../slides/partie1/index.html>`__."
+msgstr "Lecture slides: `slides <../slides/partie1/index.html>`__."

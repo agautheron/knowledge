@@ -12,6 +12,8 @@ CM1 · Light-tissue interaction: an introduction
    - Understand the origin of the "therapeutic window" and the ballistic and
      diffusive regimes.
 
+Slides of this lecture: `CM1 slides <../slides/cm01/index.html>`__.
+
 Why use light in medicine?
 --------------------------
 

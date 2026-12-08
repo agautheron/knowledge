@@ -6,7 +6,7 @@ BUILDDIR      = _build
 KATEX := https://github.com/KaTeX/KaTeX/releases/download
 KATEX_VERSION := v0.16.9
 
-.PHONY: all html gettext clean
+.PHONY: all html slides gettext clean
 
 all: html
 
@@ -281,6 +281,19 @@ html: Makefile _static/katex/katex.min.js $(IMAGES)
 	SPHINX_LANGUAGE=en $(SPHINXBUILD) -b html -d "$(BUILDDIR)/.doctrees/en" \
 		"$(SOURCEDIR)" "$(BUILDDIR)/en" $(SPHINXOPTS) $(O)
 	$(call copy_extra,$(BUILDDIR)/en)
+
+# Slides Slidev (sources dans <cours>/slides/), à lancer après html :
+# nécessite Node.js >= 20. Chaque deck est construit dans
+# $(BUILDDIR)/<cours>/slides/<deck>/ (voir slides.mjs), puis copié pour le
+# site anglais, afin que les liens relatifs depuis les pages restent valides.
+SLIDE_COURSES = $(patsubst %/slides/,%,$(wildcard */slides/))
+slides: $(BIOMEDICAL_OPTICS_IMAGES)
+	npm ci --no-audit --no-fund
+	node slides.mjs "$(abspath $(BUILDDIR))"
+	for c in $(SLIDE_COURSES); do \
+		rm -rf "$(BUILDDIR)/en/$$c/slides"; mkdir -p "$(BUILDDIR)/en/$$c"; \
+		cp -r "$(BUILDDIR)/$$c/slides" "$(BUILDDIR)/en/$$c/"; \
+	done
 
 # Mise à jour des catalogues de traduction après modification des sources
 gettext: Makefile

@@ -10,6 +10,8 @@ CM4 · Radiative transfer equation and diffusion approximation
      spatially resolved reflectance).
    - Define :math:`\mu_\text{eff}` and the penetration depth.
 
+Slides of this lecture: `CM4 slides <../slides/cm04/index.html>`__.
+
 CM2 and CM3 described a single interaction: one absorption, one scattering
 event. In tissue, a photon is scattered hundreds of times before it is
 absorbed or leaves the tissue. This session builds the equation that

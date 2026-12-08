@@ -10,6 +10,8 @@ Partie 2 · Interfaces graphiques avec Qt
    - Connecter signaux et slots pour réagir aux actions de l'utilisateur.
    - Dessiner, gérer le clavier et la souris, et animer avec un timer.
 
+Diapositives du cours : `diapositives <../slides/gui/index.html>`__.
+
 Choisir un outil
 ----------------
 

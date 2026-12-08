@@ -1,2 +1,5 @@
 # Catalogues de traduction compilés par Sphinx à chaque build
 *.mo
+
+# Slides Slidev (dépendances Node et figures copiées au build)
+node_modules/

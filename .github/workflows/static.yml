@@ -45,8 +45,16 @@ jobs:
         
       - name: Install Dependencies
         run: sudo apt install -y --no-install-recommends make curl
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: package-lock.json
       - name: Build
         run: make html BUILDDIR=public
+      - name: Build slides
+        run: make slides BUILDDIR=public
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

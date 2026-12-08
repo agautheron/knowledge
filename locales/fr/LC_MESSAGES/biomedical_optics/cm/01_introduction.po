@@ -418,3 +418,6 @@ msgstr "**Modèles de propagation** (CM4, CM5, CM6) : comment la lumière se pro
 
 msgid "**Imaging** (CM7, CM8): how do we form images in the incoherent and coherent cases, and what limits their resolution?"
 msgstr "**Imagerie** (CM7, CM8) : comment forme-t-on des images dans les cas incohérent et cohérent, et qu'est-ce qui limite leur résolution ?"
+
+msgid "Slides of this lecture: `CM1 slides <../slides/cm01/index.html>`__."
+msgstr "Diapositives de la séance : `slides du CM1 <../slides/cm01/index.html>`__."

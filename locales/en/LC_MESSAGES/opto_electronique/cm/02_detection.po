@@ -351,3 +351,6 @@ msgstr ":math:`R(\\lambda) = \\eta e\\lambda/(hc)`, multiplied by the gain for a
 
 msgid "Les bruits indépendants s'ajoutent quadratiquement ; la détectivité spécifique :math:`D^*` permet de comparer les détecteurs."
 msgstr "Independent noises add in quadrature; the specific detectivity :math:`D^*` makes it possible to compare detectors."
+
+msgid "Diapositives du cours : `systèmes de détection <../slides/detecteurs/index.html>`__ et `détecteurs 2D <../slides/detecteurs-2d/index.html>`__."
+msgstr "Lecture slides: `detection systems <../slides/detecteurs/index.html>`__ and `2D detectors <../slides/detecteurs-2d/index.html>`__."

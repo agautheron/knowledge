@@ -9,6 +9,8 @@ CM5 · Monte Carlo simulation of photon transport
    - Know the photon weight technique and Russian roulette.
    - Know the reference codes (MCML, mcxyz, MCmatlab, MCX).
 
+Slides of this lecture: `CM5 slides <../slides/cm05/index.html>`__.
+
 The diffusion approximation of :doc:`04_rte_diffusion` gives fast,
 analytical results, but it fails close to sources, at high absorption and in
 complex geometries. The **Monte Carlo method** solves the radiative

@@ -10,6 +10,8 @@ Chapitre 1 · Introduction : signaux, bruit et rappels de probabilités
    - Manipuler les outils de probabilités continues utiles au cours :
      densité de probabilité, fonction de répartition, espérance, moments.
 
+Diapositives du cours : `diapositives <../slides/introduction/index.html>`__.
+
 Qu'est-ce qu'un signal ?
 ------------------------
 

@@ -547,3 +547,6 @@ msgstr "Key points"
 
 msgid "Un signal aléatoire a des amplitudes **imprévisibles**, mais ses réalisations partagent des **caractéristiques statistiques communes**. La suite du module définit ces caractéristiques (chapitre 2), apprend à les estimer (chapitre 3) et à filtrer ces signaux (chapitre 4)."
 msgstr "A random signal has **unpredictable** amplitudes, but its realisations share **common statistical characteristics**. The rest of the module defines these characteristics (chapter 2), shows how to estimate them (chapter 3) and how to filter these signals (chapter 4)."
+
+msgid "Diapositives du cours : `diapositives <../slides/introduction/index.html>`__."
+msgstr "Lecture slides: `slides <../slides/introduction/index.html>`__."

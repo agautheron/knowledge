@@ -10,6 +10,8 @@ Partie 2 · Synthèse de filtres RII
    - Énoncer les contraintes d'une conversion analogique/numérique.
    - Synthétiser un filtre RII par la transformation bilinéaire.
 
+Diapositives du cours : `diapositives <../slides/partie2/index.html>`__.
+
 Introduction
 ------------
 

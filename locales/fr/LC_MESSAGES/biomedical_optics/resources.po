@@ -189,3 +189,9 @@ msgstr ""
 
 msgid "CM8"
 msgstr ""
+
+msgid "Lecture slides"
+msgstr "Diapositives des cours"
+
+msgid "Slides of the lectures (Slidev, in English), with the references cited at the bottom of each slide: `CM1 <slides/cm01/index.html>`__ · `CM2 <slides/cm02/index.html>`__ · `CM3 <slides/cm03/index.html>`__ · `CM4 <slides/cm04/index.html>`__ · `CM5 <slides/cm05/index.html>`__. Arrow keys or space to navigate, ``o`` for the overview, ``f`` for full screen. The sources (``biomedical_optics/slides/cmXX.md``) are built with ``make slides``."
+msgstr "Diapositives des cours magistraux (Slidev, en anglais), avec les références citées en bas de chaque diapositive : `CM1 <slides/cm01/index.html>`__ · `CM2 <slides/cm02/index.html>`__ · `CM3 <slides/cm03/index.html>`__ · `CM4 <slides/cm04/index.html>`__ · `CM5 <slides/cm05/index.html>`__. Flèches ou espace pour naviguer, ``o`` pour la vue d'ensemble, ``f`` pour le plein écran. Les sources (``biomedical_optics/slides/cmXX.md``) sont construites avec ``make slides``."

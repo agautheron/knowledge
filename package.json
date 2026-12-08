@@ -1,0 +1,14 @@
+{
+  "name": "knowledge-slides",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node slides.mjs",
+    "dev": "slidev"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.0.0",
+    "@slidev/theme-default": "latest",
+    "vue": "^3.5.0"
+  }
+}

@@ -410,3 +410,6 @@ msgstr "Flux (W, lm), irradiance (W·m\\ :sup:`-2`, lx), intensity (W·sr\\ :sup
 
 msgid "L'étendue géométrique et la luminance se conservent dans un système sans perte : on ne concentre pas la lumière sans perdre de flux."
 msgstr "Geometrical étendue and radiance are conserved in a lossless system: light cannot be concentrated without losing flux."
+
+msgid "Diapositives du cours : `diapositives <../slides/led/index.html>`__."
+msgstr "Lecture slides: `slides <../slides/led/index.html>`__."

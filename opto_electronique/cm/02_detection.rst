@@ -16,6 +16,8 @@ Chapitre 2 · Systèmes de détection
    - Expliquer le fonctionnement et la limite de rendement d'une cellule
      solaire.
 
+Diapositives du cours : `systèmes de détection <../slides/detecteurs/index.html>`__ et `détecteurs 2D <../slides/detecteurs-2d/index.html>`__.
+
 .. note::
 
    Ce chapitre est adapté d'un contenu original de Riad Haidar.

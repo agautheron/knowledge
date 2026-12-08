@@ -257,5 +257,8 @@ msgstr "For coloured noise, the noise is first whitened, then the filter matched
 msgid "Détection d'un motif dans un bruit blanc par filtrage adapté. De haut en bas : motif émis deux fois, observation sous :math:`(\\mathcal{H}_1)`, sortie du filtre adapté et décision par seuillage de son enveloppe."
 msgstr "Detection of a pattern in white noise by matched filtering. From top to bottom: pattern transmitted twice, observation under :math:`(\\mathcal{H}_1)`, output of the matched filter and decision by thresholding its envelope."
 
+msgid "Diapositives du cours : `diapositives <../slides/filtrage/index.html>`__."
+msgstr "Lecture slides: `slides <../slides/filtrage/index.html>`__."
+
 #~ msgid "Détection d'un motif dans un bruit blanc par filtrage adapté. À gauche, observation sous :math:`(\\mathcal{H}_1)` ; à droite, sortie du filtre adapté et décision par seuillage de l'enveloppe."
 #~ msgstr ""
