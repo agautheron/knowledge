@@ -409,6 +409,7 @@ layout: cpe
 ---
 title: "Slide 37"
 layout: cpe
+class: cpe-end
 ---
 
 <div class="ab" style="left:267.6px;top:400.2px;width:500.0px;height:171.7px;padding:5.0px 10.0px 5.0px 10.0px;display:flex;flex-direction:column;justify-content:flex-start"><div style="line-height:1.20;padding-left:0.0px"><span style="font-size:16.7px;font-family:'Arial',Calibri,sans-serif;color:#FFFFFF">Arthur Gautheron</span></div><div style="height:20.0px"></div><div style="line-height:1.20;padding-left:0.0px"><span style="font-size:16.7px;font-family:'Arial',Calibri,sans-serif;color:#FFFFFF">Enseignant Chercheur | CPE Lyon - CREATIS</span><br></div><div style="height:20.0px"></div><div style="line-height:1.20;padding-left:0.0px"><span style="font-style:italic;font-size:16.7px;font-family:'Arial',Calibri,sans-serif;color:#FFFFFF">Cours adapté de Cyril&nbsp;</span><span style="font-style:italic;font-size:16.7px;font-family:'Arial',Calibri,sans-serif;color:#FFFFFF">Keime</span><span style="font-style:italic;font-size:16.7px;font-family:'Arial',Calibri,sans-serif;color:#FFFFFF">&nbsp;&amp; Arnaud Bêche&nbsp;</span></div></div>
