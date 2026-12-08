@@ -1,0 +1,14 @@
+{
+  "name": "biomedical-optics-slides",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev cm01.md",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.0.0",
+    "@slidev/theme-default": "latest",
+    "vue": "^3.5.0"
+  }
+}

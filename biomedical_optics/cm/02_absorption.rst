@@ -11,6 +11,8 @@ CM2 · Absorption
    - Understand the principle of two-wavelength oximetry.
    - Know the limits of the Beer-Lambert law in a scattering medium.
 
+Slides of this lecture: `CM2 slides <../slides/cm02/index.html>`__.
+
 Physical origin of absorption
 -----------------------------
 

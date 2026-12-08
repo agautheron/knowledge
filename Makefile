@@ -6,7 +6,7 @@ BUILDDIR      = _build
 KATEX := https://github.com/KaTeX/KaTeX/releases/download
 KATEX_VERSION := v0.16.9
 
-.PHONY: all html gettext clean
+.PHONY: all html slides gettext clean
 
 all: html
 
@@ -281,6 +281,18 @@ html: Makefile _static/katex/katex.min.js $(IMAGES)
 	SPHINX_LANGUAGE=en $(SPHINXBUILD) -b html -d "$(BUILDDIR)/.doctrees/en" \
 		"$(SOURCEDIR)" "$(BUILDDIR)/en" $(SPHINXOPTS) $(O)
 	$(call copy_extra,$(BUILDDIR)/en)
+
+# Slides Slidev du cours Biomedical Optics (CM1–CM5), à lancer après html :
+# nécessite Node.js >= 20. Les decks sont construits dans
+# $(BUILDDIR)/biomedical_optics/slides puis copiés pour le site anglais,
+# afin que les liens relatifs vers les notes de cours restent valides.
+BO_SLIDES = biomedical_optics/slides
+slides: $(BIOMEDICAL_OPTICS_IMAGES)
+	cd $(BO_SLIDES) && npm ci --no-audit --no-fund \
+		&& node build.mjs "$(abspath $(BUILDDIR))/biomedical_optics/slides"
+	rm -rf "$(BUILDDIR)/en/biomedical_optics/slides"
+	mkdir -p "$(BUILDDIR)/en/biomedical_optics"
+	cp -r "$(BUILDDIR)/biomedical_optics/slides" "$(BUILDDIR)/en/biomedical_optics/"
 
 # Mise à jour des catalogues de traduction après modification des sources
 gettext: Makefile

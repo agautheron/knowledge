@@ -7,6 +7,20 @@ Resources
    and the code licences (GPL for MCX and Toast++, MIT for miepython) should
    be checked again before distribution to the students.
 
+Lecture slides
+--------------
+
+Slides of the lectures (Slidev, in English), with the references cited at the
+bottom of each slide:
+`CM1 <slides/cm01/index.html>`__ ·
+`CM2 <slides/cm02/index.html>`__ ·
+`CM3 <slides/cm03/index.html>`__ ·
+`CM4 <slides/cm04/index.html>`__ ·
+`CM5 <slides/cm05/index.html>`__.
+Arrow keys or space to navigate, ``o`` for the overview, ``f`` for full
+screen. The sources (``biomedical_optics/slides/cmXX.md``) are built with
+``make slides``.
+
 Textbooks
 ---------
 

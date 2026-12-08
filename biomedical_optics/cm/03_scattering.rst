@@ -13,6 +13,8 @@ CM3 · Scattering
    - Use the power law :math:`\mu_s' = a(\lambda/500\,\text{nm})^{-b}`
      describing tissues.
 
+Slides of this lecture: `CM3 slides <../slides/cm03/index.html>`__.
+
 Origin of scattering in tissue
 ------------------------------
 

@@ -373,3 +373,6 @@ msgstr "Bigio & Fantini, chapitres 2 et 3."
 
 msgid "S. L. Jacques, \"Optical properties of biological tissues: a review\", *Phys. Med. Biol.* 58, R37 (2013), section on absorption."
 msgstr "S. L. Jacques, « Optical properties of biological tissues: a review », *Phys. Med. Biol.* 58, R37 (2013), section sur l'absorption."
+
+msgid "Slides of this lecture: `CM2 slides <../slides/cm02/index.html>`__."
+msgstr "Diapositives de la séance : `slides du CM2 <../slides/cm02/index.html>`__."

@@ -342,3 +342,6 @@ msgstr "avec :math:`\\mu_t = \\mu_a + \\mu_s` et :math:`c` la vitesse de la lumi
 
 msgid "*Going further: this section is not covered in class.*"
 msgstr "*Pour aller plus loin : cette partie n'est pas traitée en séance.*"
+
+msgid "Slides of this lecture: `CM4 slides <../slides/cm04/index.html>`__."
+msgstr "Diapositives de la séance : `slides du CM4 <../slides/cm04/index.html>`__."

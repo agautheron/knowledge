@@ -330,3 +330,6 @@ msgstr "Vous écrirez un code simple dans le :doc:`../tp/tp1_monte_carlo` et uti
 
 msgid "Lab sessions :doc:`../tp/tp1_monte_carlo` and :doc:`../tp/tp2_monte_carlo_3d`."
 msgstr "TP :doc:`../tp/tp1_monte_carlo` et :doc:`../tp/tp2_monte_carlo_3d`."
+
+msgid "Slides of this lecture: `CM5 slides <../slides/cm05/index.html>`__."
+msgstr "Diapositives de la séance : `slides du CM5 <../slides/cm05/index.html>`__."
